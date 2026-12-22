@@ -1,0 +1,52 @@
+/* Dibujos propios, de linea, para pintar (blanco y negro). viewBox 0 0 64 64. */
+window.ICONOS = {
+  pencil: '<rect x="13" y="25" width="33" height="14" rx="2"/><path d="M46 25 L58 32 L46 39 Z"/><path d="M53 29.3 L58 32 L53 34.7 Z" fill="currentColor"/><rect x="6" y="25" width="7" height="14" rx="2"/><path d="M13 32 H46"/>',
+  pen: '<path d="M14 46 L40 20 L46 26 L20 52 L11 54 Z"/><path d="M40 20 L44 16 a3 3 0 0 1 4 0 L50 18 a3 3 0 0 1 0 4 L46 26"/><path d="M14 46 L20 52"/>',
+  book: '<path d="M32 18 C24 13 14 13 8 15 V49 C14 47 24 47 32 52 C40 47 50 47 56 49 V15 C50 13 40 13 32 18 Z"/><path d="M32 18 V52 M13 22 C18 21 23 21 27 23 M13 29 C18 28 23 28 27 30 M37 23 C41 21 46 21 51 22 M37 30 C41 28 46 28 51 29"/>',
+  bag: '<rect x="13" y="18" width="38" height="40" rx="9"/><path d="M24 18 V14 a8 8 0 0 1 16 0 V18"/><rect x="20" y="36" width="24" height="13" rx="3"/><path d="M20 41 H44"/>',
+  crayon: '<path d="M9 26 H44 L57 32 L44 38 H9 Z"/><path d="M18 26 V38 M37 26 V38"/><path d="M9 26 a3 6 0 0 0 0 12"/>',
+  rubber: '<path d="M8 38 L28 18 L56 30 L36 50 Z"/><path d="M20 26 L48 38"/><path d="M8 38 L8 42 L36 54 L36 50 M36 54 L56 34 L56 30"/>',
+  ruler: '<rect x="5" y="23" width="54" height="18" rx="2"/><path d="M11 23 v7 M17 23 v4 M23 23 v7 M29 23 v4 M35 23 v7 M41 23 v4 M47 23 v7 M53 23 v4"/>',
+  scissors: '<circle cx="15" cy="45" r="7"/><circle cx="15" cy="19" r="7"/><path d="M21 41 L56 15 M21 23 L56 49"/><circle cx="33" cy="32" r="1.6" fill="currentColor"/>',
+  glue: '<rect x="20" y="24" width="24" height="32" rx="4"/><rect x="24" y="12" width="16" height="12" rx="2"/><path d="M20 36 H44"/>',
+  desk: '<rect x="6" y="20" width="52" height="9" rx="2"/><path d="M12 29 V56 M52 29 V56 M12 40 H30 V29"/>',
+  chair: '<rect x="18" y="6" width="9" height="30" rx="3"/><rect x="18" y="31" width="30" height="8" rx="2"/><path d="M22 39 V58 M44 39 V58"/>',
+  board: '<rect x="5" y="9" width="54" height="36" rx="2"/><rect x="9" y="13" width="46" height="28"/><path d="M15 21 H31 M15 28 H41 M15 35 H27 M24 45 L18 57 M40 45 L46 57"/>',
+  clock: '<circle cx="32" cy="32" r="23"/><path d="M32 17 V32 L43 38"/><path d="M32 11 v3 M32 50 v3 M11 32 h3 M50 32 h3"/>',
+  window: '<rect x="11" y="9" width="42" height="46" rx="2"/><path d="M32 9 V55 M11 32 H53"/><path d="M7 55 H57"/>',
+  door: '<rect x="17" y="5" width="30" height="54" rx="2"/><circle cx="40" cy="33" r="2.5"/><path d="M22 11 H42 V27 H22 Z M22 33 H34"/>',
+  laptop: '<rect x="13" y="13" width="38" height="26" rx="2"/><path d="M7 47 H57 L52 39 H12 Z"/><path d="M27 43 H37"/>',
+  boy: '<circle cx="32" cy="21" r="11"/><path d="M13 59 C13 41 51 41 51 59"/><path d="M21 17 C24 8 40 8 43 17 C38 14 30 15 27 12 C26 15 24 16 21 17 Z"/><circle cx="28" cy="22" r="1.4" fill="currentColor"/><circle cx="36" cy="22" r="1.4" fill="currentColor"/><path d="M28 27 C30 29 34 29 36 27"/>',
+  girl: '<path d="M20 22 C18 6 46 6 44 22 L48 36 C44 38 40 36 40 32 M20 22 L16 36 C20 38 24 36 24 32"/><circle cx="32" cy="22" r="10"/><path d="M13 59 C13 42 51 42 51 59"/><circle cx="28" cy="23" r="1.4" fill="currentColor"/><circle cx="36" cy="23" r="1.4" fill="currentColor"/><path d="M28 27 C30 29 34 29 36 27"/><path d="M22 17 C28 17 34 13 36 10"/>',
+  balloon: '<ellipse cx="32" cy="25" rx="16" ry="19"/><path d="M29 44 h6 l-3 4 z"/><path d="M32 48 C27 53 37 55 32 61"/><path d="M24 17 C25 13 28 11 31 10"/>',
+  star: '<path d="M32 7 L38.5 23.5 L56 24.5 L42.5 35.5 L47 53 L32 43.5 L17 53 L21.5 35.5 L8 24.5 L25.5 23.5 Z"/>',
+  happy: '<circle cx="32" cy="32" r="23"/><circle cx="24" cy="27" r="2.6" fill="currentColor"/><circle cx="40" cy="27" r="2.6" fill="currentColor"/><path d="M21 38 C26 46 38 46 43 38"/>',
+  sad: '<circle cx="32" cy="32" r="23"/><circle cx="24" cy="27" r="2.6" fill="currentColor"/><circle cx="40" cy="27" r="2.6" fill="currentColor"/><path d="M21 45 C26 38 38 38 43 45"/>',
+  maths: '<rect x="9" y="9" width="46" height="46" rx="7"/><path d="M17 21 H29 M23 15 V27 M35 21 H47 M18 36 L28 46 M28 36 L18 46 M35 39 H47 M35 44 H47"/>',
+  science: '<path d="M25 7 H39 M28 7 V26 L13 51 a5 5 0 0 0 4.5 7 H46.5 a5 5 0 0 0 4.5 -7 L36 26 V7"/><path d="M19 42 H45"/><circle cx="28" cy="49" r="2"/><circle cx="37" cy="51" r="1.6"/>',
+  art: '<path d="M32 8 C16 8 7 20 7 32 C7 46 19 56 30 56 C36 56 37 50 33 46 C30 42 34 37 40 39 C49 42 57 38 57 30 C57 18 47 8 32 8 Z"/><circle cx="21" cy="24" r="3.5"/><circle cx="33" cy="17" r="3.5"/><circle cx="45" cy="24" r="3.5"/><circle cx="18" cy="37" r="3.5"/>',
+  music: '<path d="M24 47 V15 L51 9 V41"/><path d="M24 23 L51 17"/><ellipse cx="18" cy="48" rx="7" ry="5.5"/><ellipse cx="45" cy="42" rx="7" ry="5.5"/>',
+  pe: '<circle cx="32" cy="32" r="23"/><path d="M32 9 C23 21 23 43 32 55 M9 32 H55 M13 19 C24 26 40 26 51 19 M13 45 C24 38 40 38 51 45"/>',
+  english: '<path d="M8 12 H56 V43 H30 L17 54 V43 H8 Z"/><text x="32" y="34" font-size="15" text-anchor="middle" font-family="Nunito,Arial,sans-serif" font-weight="900" fill="currentColor" stroke="none">ABC</text>',
+  lengua: '<path d="M8 12 H56 V43 H30 L17 54 V43 H8 Z"/><text x="32" y="35" font-size="19" text-anchor="middle" font-family="Nunito,Arial,sans-serif" font-weight="900" fill="currentColor" stroke="none">Ñ</text>',
+  globe: '<circle cx="32" cy="32" r="23"/><path d="M9 32 H55 M32 9 C21 20 21 44 32 55 C43 44 43 20 32 9 M13 20 H51 M13 44 H51"/>',
+  library: '<rect x="7" y="7" width="50" height="50" rx="2"/><path d="M7 32 H57 M13 32 V14 H18 V32 M20 32 V17 H25 V32 M28 32 V12 L33 13 L30 32 M38 57 V38 H43 V57 M45 57 V41 H50 V57"/>',
+  playground: '<path d="M7 58 L15 9 H49 L57 58 M25 9 V40 M39 9 V40 M21 40 H43 V44 H21 Z"/>',
+  dining: '<circle cx="32" cy="32" r="16"/><circle cx="32" cy="32" r="9"/><path d="M7 13 V25 M11 13 V25 M9 13 V55 M7 25 H11 M57 13 C50 17 50 31 57 33 V55"/>',
+  beach: '<circle cx="49" cy="13" r="6"/><path d="M5 52 C20 47 44 47 59 52 M27 21 L22 52 M10 27 C13 13 42 10 47 25 C40 21 34 22 30 25 C25 21 17 22 10 27 Z"/>',
+  swim: '<circle cx="23" cy="23" r="7"/><path d="M31 28 L49 21 a3 3 0 0 1 2 5 L37 33"/><path d="M6 40 C12 34 18 46 24 40 C30 34 36 46 42 40 C48 34 54 46 58 40 M6 51 C12 45 18 57 24 51 C30 45 36 57 42 51 C48 45 54 57 58 51"/>',
+  bike: '<circle cx="15" cy="42" r="10"/><circle cx="49" cy="42" r="10"/><path d="M15 42 L25 25 H40 L49 42 M25 25 L33 42 L40 25 M21 19 H30 M40 25 L38 16 H45"/><circle cx="33" cy="42" r="2"/>',
+  mountain: '<path d="M3 54 L23 16 L35 37 L44 26 L61 54 Z"/><path d="M17 27 L23 16 L29 27 L26 25 L23 28 L20 25 Z"/>',
+  plane: '<path d="M6 35 L55 19 C60 17 61 23 56 25 L38 33 L31 51 H25 L27 38 L15 42 L11 47 H7 L9 39 Z"/>',
+  bus: '<rect x="7" y="12" width="50" height="35" rx="6"/><path d="M7 30 H57 M19 12 V30 M32 12 V30 M45 12 V30 M7 40 H13 M51 40 H57"/><circle cx="19" cy="49" r="5"/><circle cx="45" cy="49" r="5"/>',
+  camera: '<rect x="7" y="20" width="50" height="33" rx="5"/><circle cx="32" cy="36" r="10"/><circle cx="32" cy="36" r="4"/><path d="M22 20 L26 12 H38 L42 20"/>',
+  icecream: '<path d="M21 31 L32 59 L43 31 Z"/><path d="M26 39 L38 39 M29 47 L35 47"/><circle cx="25" cy="25" r="8"/><circle cx="39" cy="25" r="8"/><circle cx="32" cy="16" r="8"/>',
+  tent: '<path d="M5 53 L32 11 L59 53 Z M32 11 V53 M23 53 L32 37 L41 53"/><path d="M28 11 L32 5 L36 11"/>',
+  sun: '<circle cx="32" cy="32" r="11"/><path d="M32 7 V15 M32 49 V57 M7 32 H15 M49 32 H57 M14 14 L20 20 M44 44 L50 50 M14 50 L20 44 M44 20 L50 14"/>',
+  house: '<path d="M7 31 L32 10 L57 31 M14 26 V55 H50 V26"/><rect x="27" y="38" width="11" height="17"/><rect x="18" y="32" width="7" height="7"/>'
+};
+window.icono = function (nombre, clase) {
+  var d = window.ICONOS[nombre];
+  if (!d) return '';
+  return '<svg class="ic ' + (clase || '') + '" viewBox="0 0 64 64" aria-hidden="true" fill="#fff" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round">' + d + '</svg>';
+};
