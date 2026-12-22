@@ -234,3 +234,10 @@ h1,h2,h3,h4{margin:0;line-height:1.12;font-weight:900}
   .b-frases li,.b-vf li,.or-item{min-height:52px}
   .renglon{height:34px}
 }
+/* varias unidades: tarjeta por unidad disponible y fila del plan con botón */
+.unidad-abierta + .unidad-abierta{margin-top:12px}
+.plan-anio li.disponible{padding:0}
+.plan-anio li.disponible a{display:flex;gap:12px;align-items:center;width:100%;padding:12px 14px;color:inherit;text-decoration:none}
+.plan-anio li.disponible a div{flex:1}
+.plan-anio li.disponible a svg{flex:none;color:var(--rojo)}
+.hoja-card .hn.azul,.hoja-card .hn.rojo{color:#fff}.hoja-card .hn.amarillo{color:var(--azul)} /* el número de la hoja se leía mal (gris sobre color) */

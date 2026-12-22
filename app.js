@@ -24,9 +24,17 @@
     return esc(s).replace(/_{2,}/g, function (m) { return '<span class="hueco" style="min-width:' + Math.max(2.2, m.length * 0.55) + 'em"></span>'; });
   }
   function grado(n) { return B.grados[n - 1]; }
+  // solo las unidades que existen de verdad (las demás son plan, sin botón)
+  function unidad(g, k) {
+    for (var i = 0; i < g.disponibles.length; i++) if (g.disponibles[i].u === k) return g.disponibles[i];
+    return null;
+  }
+  function hojasDe(g) { return g.disponibles.reduce(function (a, u) { return a.concat(u.hojas); }, []); }
   function buscarHoja(id) {
-    for (var i = 0; i < B.grados.length; i++) for (var j = 0; j < B.grados[i].hojas.length; j++)
-      if (B.grados[i].hojas[j].id === id) return { g: B.grados[i], h: B.grados[i].hojas[j], n: j + 1 };
+    for (var i = 0; i < B.grados.length; i++) for (var k = 0; k < B.grados[i].disponibles.length; k++) {
+      var u = B.grados[i].disponibles[k];
+      for (var j = 0; j < u.hojas.length; j++) if (u.hojas[j].id === id) return { g: B.grados[i], u: u, h: u.hojas[j], n: j + 1 };
+    }
     return null;
   }
   function urlAudio(id) { return new URL('audio/' + id + '.mp3', location.href.split('#')[0]).href; }
@@ -134,7 +142,7 @@
     return '';
   }
 
-  function hojaHTML(g, hoja, nh, k) {
+  function hojaHTML(g, u, hoja, nh, k) {
     var niv = hoja.niveles[k];
     return '<article class="hoja-papel">' +
       '<header class="hp-cab"><div class="hp-datos"><span>Name: <i></i></span><span>Date: <i></i></span></div>' +
@@ -142,7 +150,7 @@
       '<div class="hp-titulo"><h2>' + esc(hoja.titulo_en) + '</h2><span class="hp-nivel">' + esc(NIVEL_CORTO[k]) + '</span></div>' +
       '<p class="hp-consigna"><b>' + esc(niv.consigna_en) + '</b> <span>' + esc(niv.consigna_es) + '</span></p>' +
       niv.bloques.map(bloque).join('') +
-      '<footer class="hp-pie">La Biblia del Teacher 2027 · ' + esc(g.titulo) + ' · Unit 1 · Hoja ' + nh + '</footer></article>';
+      '<footer class="hp-pie">La Biblia del Teacher 2027 · ' + esc(g.titulo) + ' · Unit ' + u.u + ' · Hoja ' + nh + '</footer></article>';
   }
 
   /* ------------------------------------------------ pantallas */
@@ -169,24 +177,28 @@
 
   function pantallaGrado(n) {
     var g = grado(n); if (!g) return inicio();
-    var h = barra(g.titulo, '#/', esc(g.nivel)) + '<main class="contenido">' +
-      '<a class="unidad-abierta ' + COLORES[(n - 1) % 3] + '" href="#/g/' + n + '/u1"><small>Unidad 1 · Marzo</small><b>Hello, school!</b><span>3 hojas · 3 niveles · audios · clase paso a paso</span>' + ICO.flecha + '</a>' +
-      '<h2 class="titulo-sec">El plan del año</h2><p class="nota">«Un tema por mes»: el mismo tema en todos los grados.</p><ol class="plan-anio">';
+    var h = barra(g.titulo, '#/', esc(g.nivel)) + '<main class="contenido">';
+    g.disponibles.forEach(function (u, i) {
+      h += '<a class="unidad-abierta ' + COLORES[(n - 1 + i) % 3] + '" href="#/g/' + n + '/u' + u.u + '"><small>Unidad ' + u.u + ' · ' + esc(u.mes) + '</small><b>' + esc(u.tema_en) + '</b><span>' + u.hojas.length + ' hojas · 3 niveles · audios · clase paso a paso</span>' + ICO.flecha + '</a>';
+    });
+    h += '<h2 class="titulo-sec">El plan del año</h2><p class="nota">«Un tema por mes»: el mismo tema en todos los grados.</p><ol class="plan-anio">';
     g.plan.forEach(function (u) {
       if (u.u === 5) h += '<li class="comodin"><span class="mes">Julio</span><div><b>2 semanas comodín</b><span>Receso de invierno, repaso y actos.</span></div></li>';
-      h += '<li' + (u.u === 1 ? ' class="actual"' : '') + '><span class="mes">' + esc(u.mes) + '</span><div><b>U' + u.u + ' · ' + esc(u.tema_en) + '</b><span>' + esc(u.tema_es) + ' · ' + esc(u.frases) + '</span></div></li>';
+      var fila = '<span class="mes">' + esc(u.mes) + '</span><div><b>U' + u.u + ' · ' + esc(u.tema_en) + '</b><span>' + esc(u.tema_es) + ' · ' + esc(u.frases) + '</span></div>';
+      h += unidad(g, u.u) ? '<li class="actual disponible"><a href="#/g/' + n + '/u' + u.u + '">' + fila + ICO.flecha + '</a></li>' : '<li>' + fila + '</li>';
     });
     h += '</ol><button class="boton secundario" id="btnOffline">' + ICO.bajar + ' Guardar los audios de ' + esc(g.titulo) + ' en el celular</button><p class="nota" id="estadoOffline"></p></main>';
     $app.innerHTML = h;
     document.getElementById('btnOffline').onclick = function () { guardarOffline(g); };
   }
 
-  function pantallaUnidad(n) {
+  function pantallaUnidad(n, k) {
     var g = grado(n); if (!g) return inicio();
-    var h = barra('Unidad 1 · Hello, school!', '#/g/' + n, esc(g.titulo) + ' · Marzo') + '<main class="contenido">' +
-      '<section class="caja-info"><h3>Frases de la unidad</h3><ul>' + g.frases.map(function (f) { return '<li>' + esc(f) + '</li>'; }).join('') + '</ul>' +
-      '<h3>Vocabulario</h3><p>' + esc(g.vocabulario) + '</p></section><h2 class="titulo-sec">Las 3 hojas (una por clase)</h2>';
-    g.hojas.forEach(function (hj, i) {
+    var u = unidad(g, k); if (!u) return pantallaGrado(n);
+    var h = barra('Unidad ' + u.u + ' · ' + esc(u.tema_en), '#/g/' + n, esc(g.titulo) + ' · ' + esc(u.mes)) + '<main class="contenido">' +
+      '<section class="caja-info"><h3>Frases de la unidad</h3><ul>' + u.frases.map(function (f) { return '<li>' + esc(f) + '</li>'; }).join('') + '</ul>' +
+      '<h3>Vocabulario</h3><p>' + esc(u.vocabulario) + '</p></section><h2 class="titulo-sec">Las ' + u.hojas.length + ' hojas (una por clase)</h2>';
+    u.hojas.forEach(function (hj, i) {
       h += '<a class="hoja-card" href="#/g/' + n + '/h/' + hj.id + '"><span class="hn ' + COLORES[i] + '">' + (i + 1) + '</span><div><b>' + esc(hj.titulo_en) + '</b><span>' + esc(hj.titulo_es) + ' · ' + esc(hj.clase.objetivo) + '</span></div>' + ICO.flecha + '</a>';
     });
     $app.innerHTML = h + '<p class="nota">Cada hoja trae: la clase paso a paso, la hoja para imprimir en 3 niveles, su audio con QR y la guía con respuestas.</p></main>';
@@ -198,15 +210,15 @@
   function pantallaHoja(n, id, tab) {
     var r = buscarHoja(id); if (!r) return inicio();
     tab = tab || 'clase';
-    var g = r.g, hoja = r.h, base = '#/g/' + n + '/h/' + id;
-    var h = barra('Hoja ' + r.n + ' · ' + esc(hoja.titulo_en), '#/g/' + n + '/u1', esc(g.titulo) + ' · Unidad 1 · ' + esc(hoja.titulo_es)) +
+    var g = r.g, u = r.u, hoja = r.h, base = '#/g/' + n + '/h/' + id;
+    var h = barra('Hoja ' + r.n + ' · ' + esc(hoja.titulo_en), '#/g/' + n + '/u' + u.u, esc(g.titulo) + ' · Unidad ' + u.u + ' · ' + esc(hoja.titulo_es)) +
       '<nav class="tabs">' + TABS.map(function (t) { return '<a href="' + base + '/' + t[0] + '"' + (t[0] === tab ? ' class="on"' : '') + '>' + t[1] + '</a>'; }).join('') + '</nav><main class="contenido">';
     if (tab === 'clase') h += vistaClase(hoja);
-    else if (tab === 'hoja') h += vistaHoja(g, hoja, r.n);
+    else if (tab === 'hoja') h += vistaHoja(g, u, hoja, r.n);
     else if (tab === 'audio') h += vistaAudio(hoja);
     else h += vistaRespuestas(hoja);
     $app.innerHTML = h + '</main>';
-    if (tab === 'hoja') conectarHoja(g, hoja, r.n);
+    if (tab === 'hoja') conectarHoja(g, u, hoja, r.n);
   }
 
   function pasos(lista) {
@@ -225,24 +237,24 @@
       '<li><h3><span class="t">1\'</span> Control</h3><div class="paso"><p class="en">' + esc(c.control.en) + '</p><p class="es">' + esc(c.control.es) + '</p><p class="ok">Sabés que entendieron si: ' + esc(c.control.ok) + '</p></div></li>' +
       '</ol><section class="error-tipico"><h3>Error típico</h3><p><b>' + esc(c.error.que) + '</b></p><p>' + esc(c.error.como) + '</p></section>';
   }
-  function vistaHoja(g, hoja, nh) {
+  function vistaHoja(g, u, hoja, nh) {
     var h = '<div class="niveles" role="group" aria-label="Nivel">';
     hoja.niveles.forEach(function (nv, k) { h += '<button data-k="' + k + '"' + (k === nivelElegido ? ' class="on"' : '') + '>' + esc(nv.nombre) + '</button>'; });
     h += '</div><p class="nota">Mismo ejercicio en 3 niveles: el que no llega y el que se aburre trabajan a la vez. Blanco y negro, para fotocopiar.</p>' +
       '<div class="acciones"><button class="boton" id="btnImprimir">' + ICO.imprimir + ' Imprimir este nivel</button><button class="boton secundario" id="btnImprimir3">Imprimir los 3</button></div>' +
-      '<div class="vista-previa" id="vistaPrevia">' + hojaHTML(g, hoja, nh, nivelElegido) + '</div>';
+      '<div class="vista-previa" id="vistaPrevia">' + hojaHTML(g, u, hoja, nh, nivelElegido) + '</div>';
     return h;
   }
-  function conectarHoja(g, hoja, nh) {
+  function conectarHoja(g, u, hoja, nh) {
     [].forEach.call(document.querySelectorAll('.niveles button'), function (b) {
       b.onclick = function () {
         nivelElegido = +b.dataset.k;
         [].forEach.call(document.querySelectorAll('.niveles button'), function (x) { x.classList.toggle('on', x === b); });
-        document.getElementById('vistaPrevia').innerHTML = hojaHTML(g, hoja, nh, nivelElegido);
+        document.getElementById('vistaPrevia').innerHTML = hojaHTML(g, u, hoja, nh, nivelElegido);
       };
     });
-    document.getElementById('btnImprimir').onclick = function () { imprimir([hojaHTML(g, hoja, nh, nivelElegido)]); };
-    document.getElementById('btnImprimir3').onclick = function () { imprimir([0, 1, 2].map(function (k) { return hojaHTML(g, hoja, nh, k); })); };
+    document.getElementById('btnImprimir').onclick = function () { imprimir([hojaHTML(g, u, hoja, nh, nivelElegido)]); };
+    document.getElementById('btnImprimir3').onclick = function () { imprimir([0, 1, 2].map(function (k) { return hojaHTML(g, u, hoja, nh, k); })); };
   }
   function imprimir(hojas) {
     $imp.innerHTML = hojas.join('');
@@ -300,7 +312,7 @@
     if (!('caches' in window)) { est.textContent = 'Este navegador no permite guardar. Probá con Chrome.'; return; }
     est.textContent = 'Guardando…';
     caches.open('biblia-audios').then(function (c) {
-      return Promise.all(g.hojas.map(function (h) { return c.add('audio/' + h.id + '.mp3'); }));
+      return Promise.all(hojasDe(g).map(function (h) { return c.add('audio/' + h.id + '.mp3'); }));
     }).then(function () { est.textContent = 'Listo: los audios de ' + g.titulo + ' ya andan sin internet.'; })
       .catch(function () { est.textContent = 'No se pudo guardar. Probá de nuevo con wifi.'; });
   }
@@ -328,7 +340,7 @@
     window.scrollTo(0, 0);
     document.querySelectorAll('.nav-abajo a').forEach(function (a) { a.classList.toggle('on', a.dataset.s === (p[0] || 'inicio') || (p[0] === 'g' && a.dataset.s === 'inicio')); });
     if (p[0] === 'g' && p[2] === 'h') return pantallaHoja(+p[1], p[3], p[4]);
-    if (p[0] === 'g' && p[2] === 'u1') return pantallaUnidad(+p[1]);
+    if (p[0] === 'g' && /^u\d+$/.test(p[2] || '')) return pantallaUnidad(+p[1], +p[2].slice(1));
     if (p[0] === 'g') return pantallaGrado(+p[1]);
     if (p[0] === 'plan') return pantallaPlan();
     if (p[0] === 'secundaria') return pantallaSecundaria();
