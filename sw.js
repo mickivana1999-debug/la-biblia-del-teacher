@@ -1,6 +1,6 @@
 /* Guarda la App en el celular: lo ya visto anda sin internet.
  * Al cambiar cualquier archivo, subir VERSION para que los celulares bajen lo nuevo. */
-var VERSION = 'biblia-primaria-v5';
+var VERSION = 'biblia-primaria-v6';
 var BASE = [
   './', 'index.html', 'estilos.css', 'app.js', 'iconos.js', 'acceso.js', 'datos/contenido.js',
   'vendor/qrcode.js', 'vendor/nunito.woff2', 'manifest.webmanifest',
