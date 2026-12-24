@@ -251,10 +251,14 @@
     var c = hoja.clase;
     return '<section class="caja-info"><p><b>Objetivo:</b> ' + esc(c.objetivo) + '</p><p><b>Necesitás:</b> ' + esc(c.material) + '</p></section>' +
       '<ol class="momentos">' +
-      '<li><h3><span class="t">5\'</span> Arranque: que escuchen</h3>' + reproductor(hoja, true) + pasos(c.arranque) + '</li>' +
+      (hoja.juego ? '<li><h3><span class="t">5\'</span> Hello · juego para que te escuchen</h3><div class="juego"><b>' + esc(hoja.juego.titulo) + '</b>' + pasos(hoja.juego.pasos) +
+        (hoja.juego.frase ? '<div class="frase-aula"><b>' + esc(hoja.juego.frase.en) + '</b><span>' + esc(hoja.juego.frase.es) + '</span></div>' : '') +
+        (hoja.juego.nota ? '<div class="nota-bonus">' + esc(hoja.juego.nota) + '</div>' : '') + '<a class="nota" href="#/bonus/b2">Otro juego: los 40 del banco →</a></div></li>' : '') +
+      '<li><h3>Escuchar</h3>' + reproductor(hoja, true) + pasos(c.arranque) + '</li>' +
       '<li><h3>Mostrar</h3>' + pasos(c.mostrar) + '</li>' +
       '<li><h3>Practicar</h3>' + pasos(c.practicar) + '<a class="boton chico" href="#/g/' + hoja.id.split('-')[0].slice(1) + '/h/' + hoja.id + '/hoja">' + ICO.imprimir + ' Ir a la hoja para imprimir</a></li>' +
-      '<li><h3><span class="t">1\'</span> Control</h3><div class="paso"><p class="en">' + esc(c.control.en) + '</p><p class="es">' + esc(c.control.es) + '</p><p class="ok">Sabés que entendieron si: ' + esc(c.control.ok) + '</p></div></li>' +
+      '<li><h3><span class="t">1\'</span> Bye · pregunta de salida</h3><div class="paso"><p class="en">' + esc(c.control.en) + '</p><p class="es">' + esc(c.control.es) + '</p><p class="ok">Sabés que entendieron si: ' + esc(c.control.ok) + '</p></div>' +
+        (hoja.registro ? '<div class="registro"><b>Para el registro</b><span>' + esc(hoja.registro) + '</span></div>' : '') + '</li>' +
       '</ol><section class="error-tipico"><h3>Error típico</h3><p><b>' + esc(c.error.que) + '</b></p><p>' + esc(c.error.como) + '</p></section>';
   }
   function vistaHoja(g, u, hoja, nh) {
@@ -391,6 +395,26 @@
     var bt = document.getElementById('btnImpTodo'); if (bt) bt.onclick = function () { imprimir(imps.map(function (s) { return seccionPapel(bo, s); })); };
   }
 
+  /* ------------------------------------------------ carteles del aula (order bump: solo con el link de compra) */
+  function cartelHTML(c) {
+    var h = '<article class="hoja-papel cartel"><h2>' + esc(c.titulo) + '</h2>';
+    if (c.tipo === 'rutina') h += '<div class="c-rutina">' + c.items.map(function (x, i) { return '<div>' + window.icono(x[0], 'grande') + '<b>' + (i + 1) + ' · ' + esc(x[1]) + '</b><span>' + esc(x[2]) + '</span></div>'; }).join('') + '</div>';
+    else if (c.tipo === 'frases') h += '<ul class="c-frases">' + c.items.map(function (x) { return '<li><b>' + esc(x[0]) + '</b><span>' + esc(x[1]) + '</span></li>'; }).join('') + '</ul>';
+    else if (c.tipo === 'dibujos') h += '<div class="c-dibujos n' + Math.min(c.items.length, 12) + '">' + c.items.map(function (x) { return '<div>' + window.icono(x[0], 'grande') + '<b>' + esc(x[1]) + '</b></div>'; }).join('') + '</div>';
+    else if (c.tipo === 'cumple') h += '<div class="c-cumple">' + c.items.map(function (x) { return '<div><b>' + esc(x) + '</b></div>'; }).join('') + '</div>';
+    else h += '<div class="c-letras' + (c.items.length > 12 ? ' muchas' : '') + '">' + c.items.map(function (x) { return '<span>' + esc(x) + '</span>'; }).join('') + '</div>';
+    return h + '<footer class="hp-pie">La Biblia del Teacher 2027 · Carteles del Aula</footer></article>';
+  }
+  function pantallaCarteles() {
+    var h = barra('Carteles del Aula en Inglés', '#/', B.carteles.length + ' afiches A4 para imprimir y pegar') + '<main class="contenido">' +
+      '<div class="acciones"><button class="boton" id="btnImpCart">' + ICO.imprimir + ' Imprimir todos (' + B.carteles.length + ')</button></div>' +
+      '<p class="nota">Rutina de la clase, frases del aula, abecedario, números, días, meses, colores, clima, emociones, cumpleaños y un muro de palabras por mes, que sirve para todos tus grados. Guardá este link: es tu acceso.</p>';
+    B.carteles.forEach(function (c, i) { h += '<a class="hoja-card" href="javascript:void 0" data-c="' + i + '"><span class="hn ' + COLORES[i % 3] + '">' + (i + 1) + '</span><div><b>' + esc(c.titulo) + '</b><span>Tocá para imprimir</span></div>' + ICO.imprimir + '</a>'; });
+    $app.innerHTML = h + '</main>';
+    [].forEach.call(document.querySelectorAll('[data-c]'), function (a) { a.onclick = function () { imprimir([cartelHTML(B.carteles[+a.dataset.c])]); }; });
+    document.getElementById('btnImpCart').onclick = function () { imprimir(B.carteles.map(cartelHTML)); };
+  }
+
   function pantallaPlan() {
     var h = barra('Planificación anual 2027', '#/', 'Los 7 grados · 8 unidades · lista para presentar') + '<main class="contenido">' +
       '<a class="boton grande" href="descargas/planificacion-anual-2027-ingles-primaria.docx" download>' + ICO.bajar + ' Bajar en Word (editable)</a>' +
@@ -460,6 +484,7 @@
     if (p[0] === 'g' && /^u\d+$/.test(p[2] || '') && p[3] === 'cuento') return pantallaCuento(+p[1], +p[2].slice(1));
     if (p[0] === 'g' && /^u\d+$/.test(p[2] || '')) return pantallaUnidad(+p[1], +p[2].slice(1));
     if (p[0] === 'bonus') return pantallaBonus(p[1]);
+    if (p[0] === 'carteles') return pantallaCarteles();
     if (p[0] === 'g') return pantallaGrado(+p[1]);
     if (p[0] === 'plan') return pantallaPlan();
     if (p[0] === 'secundaria') return pantallaSecundaria();

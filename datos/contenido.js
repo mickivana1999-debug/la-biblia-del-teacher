@@ -267,7 +267,30 @@ window.BIBLIA = {
          "que": "Dicen «I'm is Juan» o «My name Juan».",
          "como": "No digas «no»: repetí bien con una sonrisa («Yes! I'm Juan!») y que lo repita una vez."
         }
-       }
+       },
+       "juego": {
+        "titulo": "Juego 6 · Thumbs Up, Thumbs Down (Pulgar arriba, pulgar abajo) — Practica: verdadero / falso oral con vocabulario. Participan: cuerpo · todos a la vez.",
+        "pasos": [
+         {
+          "en": "Look. It's a window.",
+          "es": "Señalás algo del aula y decís una frase verdadera o falsa."
+         },
+         {
+          "en": "Thumbs up or thumbs down?",
+          "es": "Todos muestran pulgar arriba (verdad) o abajo (mentira), a la vez."
+         },
+         {
+          "en": "Yes! It's a door!",
+          "es": "Corregís en voz alta las falsas y la repiten."
+         }
+        ],
+        "frase": {
+         "en": "Thumbs up if it's true!",
+         "es": "¡Pulgar arriba si es verdad!"
+        },
+        "nota": "Versión sin competir: Nadie pierde. Hacé que voten con los ojos cerrados: así cada uno contesta lo suyo sin copiar al de al lado."
+       },
+       "registro": "Inglés · saludar, despedirse y decir el nombre: ✓ lo logra · ½ con ayuda · ○ todavía no."
       },
       {
        "id": "g1-h2",
@@ -416,7 +439,30 @@ window.BIBLIA = {
          "que": "Dicen «gren» o «yelou».",
          "como": "Exagerá la i larga de green (griin) con una sonrisa bien estirada; yellow con la y de «yo»."
         }
-       }
+       },
+       "juego": {
+        "titulo": "Juego 7 · Be an Animal! (¡Sé un animal!) — Practica: animales y acciones. Participan: cuerpo · todos a la vez.",
+        "pasos": [
+         {
+          "en": "Be a cat!",
+          "es": "Decís un animal; todos lo imitan en el lugar (movimiento y sonido)."
+         },
+         {
+          "en": "Freeze!",
+          "es": "Se congelan en la pose."
+         },
+         {
+          "en": "Be a frog! Jump!",
+          "es": "En 2.º-3.º sumás la acción: «Be a bird. Fly!», «Be a fish. Swim!»."
+         }
+        ],
+        "frase": {
+         "en": "Be a monkey! Freeze!",
+         "es": "¡Sean monos! ¡Congelados!"
+        },
+        "nota": "Versión sin competir: Sin competir: al final cada fila inventa un animal mezclado («a cat-fish!») y el resto lo imita."
+       },
+       "registro": "Inglés · reconocer y decir 4 colores: ✓ lo logra · ½ con ayuda · ○ todavía no."
       },
       {
        "id": "g1-h3",
@@ -597,7 +643,30 @@ window.BIBLIA = {
          "que": "Cuando no les sale, lo dicen en castellano («¡lápiz!»).",
          "como": "Hacé el gesto de escribir y empezá la palabra («pen…») para que la terminen. Rubber (británico) y eraser (de EE. UU.) se aceptan las dos."
         }
-       }
+       },
+       "juego": {
+        "titulo": "Juego 8 · Clap and Stomp (Aplauso y pisotón) — Practica: números del 1 al 20. Participan: cuerpo y voz · todos a la vez.",
+        "pasos": [
+         {
+          "en": "One, two, three…",
+          "es": "Cuentan en coro del 1 al 10 (o al 20) aplaudiendo en cada número."
+         },
+         {
+          "en": "Stomp on three!",
+          "es": "Elegís un número especial: en ese, en vez de aplaudir, pisan fuerte."
+         },
+         {
+          "en": "Stomp on three and six!",
+          "es": "Agregás más números especiales. En 3.º: todos los que terminan en 5."
+         }
+        ],
+        "frase": {
+         "en": "Count with me!",
+         "es": "¡Cuenten conmigo!"
+        },
+        "nota": "Versión sin competir: Objetivo de grupo: llegar al 20 sin que nadie se equivoque. Si alguien se equivoca, se vuelve a empezar todos juntos, sin señalar."
+       },
+       "registro": "Inglés · nombrar 6 útiles (y unirlos con los colores): ✓ lo logra · ½ con ayuda · ○ todavía no."
       }
      ],
      "flash": [
@@ -892,7 +961,30 @@ window.BIBLIA = {
          "que": "Confunden grandma con grandpa.",
          "como": "Grandma termina como mamá (ma) y grandpa como papá (pa). Decilo con las manos: ma a un lado, pa al otro."
         }
-       }
+       },
+       "juego": {
+        "titulo": "Juego 9 · Point Fast (Señalá rápido) — Practica: objetos del aula y del cuerpo. Participan: cuerpo · todos a la vez.",
+        "pasos": [
+         {
+          "en": "Point to the board!",
+          "es": "Nombrás algo del aula; todos señalan."
+         },
+         {
+          "en": "Point to the window! The door! The clock!",
+          "es": "Cada vez más rápido."
+         },
+         {
+          "en": "Point to your nose! Your ear!",
+          "es": "Mezclás aula y cuerpo para que estén atentos."
+         }
+        ],
+        "frase": {
+         "en": "Point to the door!",
+         "es": "¡Señalen la puerta!"
+        },
+        "nota": "Versión sin competir: Sin competir: de vez en cuando señalás vos algo equivocado a propósito; la clase te corrige en coro («No! The window!»)."
+       },
+       "registro": "Inglés · presentar a la familia: This is my…: ✓ lo logra · ½ con ayuda · ○ todavía no."
       },
       {
        "id": "g1-u2-h2",
@@ -1056,7 +1148,30 @@ window.BIBLIA = {
          "que": "Mezclan eye y ear.",
          "como": "Eye suena «ai» (como un ¡ay!) y ear suena «ía». Tocate el ojo con «ai» y la oreja con «ía», bien exagerado."
         }
-       }
+       },
+       "juego": {
+        "titulo": "Juego 10 · Rainbow Rows (Filas arcoíris) — Practica: colores y órdenes. Participan: cuerpo · por grupos, todos atentos.",
+        "pasos": [
+         {
+          "en": "This row is red. This row is blue…",
+          "es": "Cada fila recibe un color. Lo repiten para acordarse."
+         },
+         {
+          "en": "Red row, stand up! Blue row, wave!",
+          "es": "Llamás a un color y una acción. Solo esa fila la hace."
+         },
+         {
+          "en": "All the colours, jump!",
+          "es": "Cada tanto llamás a todos juntos."
+         }
+        ],
+        "frase": {
+         "en": "Green row, sit down!",
+         "es": "¡Fila verde, siéntense!"
+        },
+        "nota": "Versión sin competir: Sin puntos: la meta es que el aula parezca un arcoíris que se mueve. Al final todas las filas hacen la ola de colores."
+       },
+       "registro": "Inglés · nombrar partes de la cara y del cuerpo y seguir la orden Touch your…: ✓ lo logra · ½ con ayuda · ○ todavía no."
       },
       {
        "id": "g1-u2-h3",
@@ -1205,7 +1320,30 @@ window.BIBLIA = {
          "que": "Llaman «brother» o «sister» a cualquier compañero del grado.",
          "como": "Brother y sister son de la familia. Al compañero se le dice «friend»: mostralo con la familia de Tomi y con dos chicos del grado."
         }
-       }
+       },
+       "juego": {
+        "titulo": "Juego 11 · Body Letters (Letras con el cuerpo) — Practica: abecedario y deletreo (3.º). Participan: cuerpo · todos a la vez.",
+        "pasos": [
+         {
+          "en": "Make a T!",
+          "es": "Decís una letra; todos la forman con los brazos y el cuerpo, parados en su lugar."
+         },
+         {
+          "en": "C-A-T. Cat!",
+          "es": "Deletreás una palabra corta; hacen cada letra mientras la decís."
+         },
+         {
+          "en": "Now you spell. I make the letters.",
+          "es": "Al revés: la clase deletrea en coro una palabra y vos formás las letras."
+         }
+        ],
+        "frase": {
+         "en": "Make the letter with your body.",
+         "es": "Hagan la letra con el cuerpo."
+        },
+        "nota": "Versión sin competir: Sin competir: en parejas, uno hace una letra con el cuerpo y el otro la adivina. Después cambian."
+       },
+       "registro": "Inglés · repasar la familia junto con los colores de marzo: ✓ lo logra · ½ con ayuda · ○ todavía no."
       }
      ],
      "flash": [
@@ -1520,7 +1658,30 @@ window.BIBLIA = {
          "que": "Dicen «a shoe» y «a sock» como si fueran palabras sueltas, o «trouser».",
          "como": "Los zapatos y las medias van de a dos: shoes, socks. Trousers siempre termina en s (como en castellano «pantalones»). Mostralo con un par en la mano."
         }
-       }
+       },
+       "juego": {
+        "titulo": "Juego 12 · Mystery Mouth (Boca misteriosa) — Practica: vocabulario de la unidad. Participan: voz · todos a la vez.",
+        "pasos": [
+         {
+          "en": "Watch my mouth.",
+          "es": "Movés la boca diciendo una palabra sin sonido, bien exagerado."
+         },
+         {
+          "en": "What's the word?",
+          "es": "Cuando creen saberla, se tocan la nariz. A la cuenta de 3 la dicen todos juntos en voz alta."
+         },
+         {
+          "en": "Yes! Pencil!",
+          "es": "Confirmás y la repiten una vez más con la voz bien clara."
+         }
+        ],
+        "frase": {
+         "en": "Watch my mouth. What's the word?",
+         "es": "Miren mi boca. ¿Qué palabra es?"
+        },
+        "nota": "Versión sin competir: Ya es sin competir porque contestan todos juntos a la cuenta de 3. En parejas: uno hace la boca muda y el otro adivina."
+       },
+       "registro": "Inglés · nombrar 6 prendas: It's a T-shirt: ✓ lo logra · ½ con ayuda · ○ todavía no."
       },
       {
        "id": "g1-u3-h2",
@@ -1661,7 +1822,30 @@ window.BIBLIA = {
          "que": "Confunden happy con hungry (suenan parecido).",
          "como": "Happy: sonrisa grande. Hungry: mano en la panza y «ñam». Que digan la palabra haciendo el gesto."
         }
-       }
+       },
+       "juego": {
+        "titulo": "Juego 13 · Feelings Faces (Caras de emociones) — Practica: emociones: happy, sad, tired, angry, scared, hungry. Participan: cuerpo y voz · todos a la vez.",
+        "pasos": [
+         {
+          "en": "I'm happy!",
+          "es": "Decís una emoción con cara y cuerpo exagerados."
+         },
+         {
+          "en": "Show me sad!",
+          "es": "Todos ponen esa cara a la vez y dicen «I'm sad»."
+         },
+         {
+          "en": "How do you feel?",
+          "es": "Al final cada uno muestra cómo se siente de verdad hoy. Vos lo nombrás en inglés."
+         }
+        ],
+        "frase": {
+         "en": "Show me happy!",
+         "es": "¡Muéstrenme contentos!"
+        },
+        "nota": "Versión sin competir: No hay forma de perder. Sirve para tomar la temperatura del grupo antes de la clase."
+       },
+       "registro": "Inglés · decir cómo se siente alguien: I'm happy, sad, tired, hungry: ✓ lo logra · ½ con ayuda · ○ todavía no."
       },
       {
        "id": "g1-u3-h3",
@@ -1810,7 +1994,30 @@ window.BIBLIA = {
          "que": "Dicen «hat red» (el color después, como en castellano).",
          "como": "En inglés el color va primero: «a red hat». Decilo señalando primero el color y después la prenda."
         }
-       }
+       },
+       "juego": {
+        "titulo": "Juego 14 · Touch and Freeze (Tocá y congelá) — Practica: partes del cuerpo. Participan: cuerpo · todos a la vez.",
+        "pasos": [
+         {
+          "en": "Touch your head!",
+          "es": "Todos tocan la parte del cuerpo que decís."
+         },
+         {
+          "en": "Touch your nose and your ear!",
+          "es": "Combinás dos partes, con una mano en cada una."
+         },
+         {
+          "en": "Freeze!",
+          "es": "Se quedan quietos en la pose rara que les quedó. Mirás y te reís con ellos."
+         }
+        ],
+        "frase": {
+         "en": "Touch your knees!",
+         "es": "¡Tóquense las rodillas!"
+        },
+        "nota": "Versión sin competir: Sin competir: cerrás con «Touch your friend's shoulder» (hombro del compañero), todos en ronda de filas."
+       },
+       "registro": "Inglés · repasar la ropa junto con los colores de marzo: ✓ lo logra · ½ con ayuda · ○ todavía no."
       }
      ],
      "flash": [
@@ -2117,7 +2324,30 @@ window.BIBLIA = {
          "que": "Dicen «orange» como en castellano («o-ran-ge»).",
          "como": "Suena «órinch». Decilo cortito, dos golpes con las manos: «Ó-rinch»."
         }
-       }
+       },
+       "juego": {
+        "titulo": "Juego 15 · Invisible Ball (La pelota invisible) — Practica: categorías de vocabulario. Participan: voz · por filas en coro.",
+        "pasos": [
+         {
+          "en": "I've got an invisible ball. Catch!",
+          "es": "Hacés como que tirás una pelota a una fila. La fila la «atrapa» con las manos."
+         },
+         {
+          "en": "Colours!",
+          "es": "Decís una categoría. La fila que atrapó dice una palabra de esa categoría en coro."
+         },
+         {
+          "en": "Throw it to another row!",
+          "es": "La fila tira la pelota invisible a otra fila, que dice otra palabra."
+         }
+        ],
+        "frase": {
+         "en": "Catch the ball! Say a colour!",
+         "es": "¡Atrapen la pelota! ¡Digan un color!"
+        },
+        "nota": "Versión sin competir: Meta del grupo: cuántas palabras distintas dicen sin repetir. Anotá el número en la esquina del pizarrón y superenlo la próxima."
+       },
+       "registro": "Inglés · nombrar 5 frutas: It's an apple: ✓ lo logra · ½ con ayuda · ○ todavía no."
       },
       {
        "id": "g1-u4-h2",
@@ -2268,7 +2498,30 @@ window.BIBLIA = {
          "que": "Dicen «I like apple» (sin s).",
          "como": "Cuando hablamos de lo que nos gusta, la fruta va en plural: apples, bananas, pears. Remarcá la s como una serpiente: «apple-sss»."
         }
-       }
+       },
+       "juego": {
+        "titulo": "Juego 1 · Colour Statues (Estatuas de colores) — Practica: colores. Participan: cuerpo · todos a la vez.",
+        "pasos": [
+         {
+          "en": "Walk, walk, walk…",
+          "es": "Todos se paran al lado del banco y caminan en el lugar."
+         },
+         {
+          "en": "Freeze! Touch something blue!",
+          "es": "Decís un color. Se congelan tocando algo de ese color: su ropa, el banco, la cartuchera."
+         },
+         {
+          "en": "Well done! Walk again…",
+          "es": "Revisás con la mirada y repetís con otro color. Subí la velocidad."
+         }
+        ],
+        "frase": {
+         "en": "Touch something red!",
+         "es": "¡Toquen algo rojo!"
+        },
+        "nota": "Versión sin competir: Nadie queda afuera: al final contás en voz alta cuántas estatuas lo lograron («Twenty-five statues! Great!») y se proponen superar la marca."
+       },
+       "registro": "Inglés · decir lo que me gusta: I like apples. Yum!: ✓ lo logra · ½ con ayuda · ○ todavía no."
       },
       {
        "id": "g1-u4-h3",
@@ -2446,7 +2699,30 @@ window.BIBLIA = {
          "que": "Dicen «three banana» (sin s).",
          "como": "Más de una: s al final. «One banana, two banana-sss.» Que hagan la serpiente con la mano."
         }
-       }
+       },
+       "juego": {
+        "titulo": "Juego 2 · Whisper, Shout (Susurro y grito) — Practica: pronunciación de cualquier palabra. Participan: voz · todos a la vez.",
+        "pasos": [
+         {
+          "en": "(susurrando) Banana…",
+          "es": "Decís una palabra de la unidad muy bajito."
+         },
+         {
+          "en": "BANANA!",
+          "es": "Ellos la repiten fuerte (sin gritar de verdad: «voz de cancha chiquita»)."
+         },
+         {
+          "en": "(fuerte) APPLE!",
+          "es": "Ahora al revés: vos fuerte, ellos en susurro. Tu mano arriba = fuerte, abajo = bajito."
+         }
+        ],
+        "frase": {
+         "en": "Say it quietly. Now say it loudly!",
+         "es": "Díganlo bajito. ¡Ahora fuerte!"
+        },
+        "nota": "Versión sin competir: Ya es cooperativo. Para cerrar, que la clase entera diga la palabra bajando la voz de a poco hasta el silencio total."
+       },
+       "registro": "Inglés · contar frutas del 1 al 5: How many pears? Three!: ✓ lo logra · ½ con ayuda · ○ todavía no."
       }
      ],
      "flash": [
@@ -2723,7 +2999,30 @@ window.BIBLIA = {
          "que": "Mezclan bedroom y bathroom.",
          "como": "Bed es cama (gesto de dormir) y bath es bañadera (gesto de frotarse). Decí bed-room y bath-room separando, con el gesto."
         }
-       }
+       },
+       "juego": {
+        "titulo": "Juego 3 · Robot Teacher (La seño robot) — Practica: órdenes del aula: stand up, sit down, walk, stop, turn around. Participan: voz · todos a la vez.",
+        "pasos": [
+         {
+          "en": "I'm a robot. Give me orders!",
+          "es": "Te ponés en modo robot (brazos rígidos). Solo te movés si la clase te da una orden en inglés y en coro."
+         },
+         {
+          "en": "Walk! Stop! Turn around!",
+          "es": "Escribí 4 órdenes en el pizarrón con un dibujito. La clase las grita juntas y vos obedecés."
+         },
+         {
+          "en": "Now you are robots!",
+          "es": "Cambio: ellos son robots y vos das las órdenes."
+         }
+        ],
+        "frase": {
+         "en": "Stand up! Sit down! Stop!",
+         "es": "¡Párense! ¡Siéntense! ¡Alto!"
+        },
+        "nota": "Versión sin competir: Sin ganadores: si alguien se equivoca, el robot «se descompone» y todos hacen ruido de robot roto. Se ríen y sigue."
+       },
+       "registro": "Inglés · nombrar los lugares de la casa: kitchen, bedroom, bathroom: ✓ lo logra · ½ con ayuda · ○ todavía no."
       },
       {
        "id": "g1-u5-h2",
@@ -2855,7 +3154,30 @@ window.BIBLIA = {
          "que": "Dicen «on» cuando está adentro (en castellano las dos son «en»).",
          "como": "En castellano decimos «en la caja» para las dos. En inglés no: adentro es IN, arriba es ON. Volvé al gesto de manos."
         }
-       }
+       },
+       "juego": {
+        "titulo": "Juego 4 · Sleepy Lions (Leones dormidos) — Practica: escuchar una palabra clave entre otras. Participan: cuerpo y voz · todos a la vez.",
+        "pasos": [
+         {
+          "en": "Sleep, lions, sleep…",
+          "es": "Todos apoyan la cabeza en los brazos sobre el banco, ojos cerrados."
+         },
+         {
+          "en": "Red… blue… cat… YELLOW!",
+          "es": "Decís palabras de la unidad despacio. La palabra mágica es la que anunciaste (por ejemplo YELLOW)."
+         },
+         {
+          "en": "ROAR!",
+          "es": "Cuando la escuchan, se despiertan y rugen. Si se despiertan con otra palabra, se vuelven a dormir sin problema."
+         }
+        ],
+        "frase": {
+         "en": "Wake up, lions!",
+         "es": "¡Despiértense, leones!"
+        },
+        "nota": "Versión sin competir: No hay eliminados: el juego es lograr que TODA la clase ruja junta en el momento justo. Contalo como logro del grupo."
+       },
+       "registro": "Inglés · decir dónde está algo: in (adentro) y on (arriba): ✓ lo logra · ½ con ayuda · ○ todavía no."
       },
       {
        "id": "g1-u5-h3",
@@ -3005,7 +3327,30 @@ window.BIBLIA = {
          "que": "Pintan todo de una sin esperar el número.",
          "como": "Pausá el audio después de cada número. Primero levantan el lápiz y lo muestran, recién ahí pintan."
         }
-       }
+       },
+       "juego": {
+        "titulo": "Juego 5 · Funny Voices (Voces locas) — Practica: frases modelo de la unidad. Participan: voz · todos a la vez.",
+        "pasos": [
+         {
+          "en": "Hello! I'm a mouse!",
+          "es": "Decís una frase de la unidad con voz de ratón (finita)."
+         },
+         {
+          "en": "Hello! I'm a mouse!",
+          "es": "La repiten igual, misma voz."
+         },
+         {
+          "en": "Now a giant! Now a baby! Now a robot!",
+          "es": "Cambiás de voz: gigante, bebé, robot, abuela. Siempre la misma frase."
+         }
+        ],
+        "frase": {
+         "en": "Repeat with my voice.",
+         "es": "Repitan con mi voz."
+        },
+        "nota": "Versión sin competir: Es cooperativo por naturaleza. Dejá que un chico elija la próxima voz (en castellano está bien: vos la traducís)."
+       },
+       "registro": "Inglés · repasar la casa y los muebles junto con los colores: ✓ lo logra · ½ con ayuda · ○ todavía no."
       }
      ],
      "flash": [
@@ -3312,7 +3657,30 @@ window.BIBLIA = {
          "que": "Leen bird como se escribe («bird» con i).",
          "como": "Bird suena «berd», como cuando uno se queda pensando: «eeerrr». Decilo exagerado y el pajarito vuela con la mano."
         }
-       }
+       },
+       "juego": {
+        "titulo": "Juego 6 · Thumbs Up, Thumbs Down (Pulgar arriba, pulgar abajo) — Practica: verdadero / falso oral con vocabulario. Participan: cuerpo · todos a la vez.",
+        "pasos": [
+         {
+          "en": "Look. It's a window.",
+          "es": "Señalás algo del aula y decís una frase verdadera o falsa."
+         },
+         {
+          "en": "Thumbs up or thumbs down?",
+          "es": "Todos muestran pulgar arriba (verdad) o abajo (mentira), a la vez."
+         },
+         {
+          "en": "Yes! It's a door!",
+          "es": "Corregís en voz alta las falsas y la repiten."
+         }
+        ],
+        "frase": {
+         "en": "Thumbs up if it's true!",
+         "es": "¡Pulgar arriba si es verdad!"
+        },
+        "nota": "Versión sin competir: Nadie pierde. Hacé que voten con los ojos cerrados: así cada uno contesta lo suyo sin copiar al de al lado."
+       },
+       "registro": "Inglés · nombrar 6 animales: It's a cat: ✓ lo logra · ½ con ayuda · ○ todavía no."
       },
       {
        "id": "g1-u6-h2",
@@ -3460,7 +3828,30 @@ window.BIBLIA = {
          "que": "Dicen «It's sun» o «It's rain».",
          "como": "Al nombre del tiempo se le suma una «i» al final: sun → sunny, rain → rainy. Hacelo con un saltito en la «y»."
         }
-       }
+       },
+       "juego": {
+        "titulo": "Juego 7 · Be an Animal! (¡Sé un animal!) — Practica: animales y acciones. Participan: cuerpo · todos a la vez.",
+        "pasos": [
+         {
+          "en": "Be a cat!",
+          "es": "Decís un animal; todos lo imitan en el lugar (movimiento y sonido)."
+         },
+         {
+          "en": "Freeze!",
+          "es": "Se congelan en la pose."
+         },
+         {
+          "en": "Be a frog! Jump!",
+          "es": "En 2.º-3.º sumás la acción: «Be a bird. Fly!», «Be a fish. Swim!»."
+         }
+        ],
+        "frase": {
+         "en": "Be a monkey! Freeze!",
+         "es": "¡Sean monos! ¡Congelados!"
+        },
+        "nota": "Versión sin competir: Sin competir: al final cada fila inventa un animal mezclado («a cat-fish!») y el resto lo imita."
+       },
+       "registro": "Inglés · decir cómo está el día: It's sunny. It's rainy: ✓ lo logra · ½ con ayuda · ○ todavía no."
       },
       {
        "id": "g1-u6-h3",
@@ -3626,7 +4017,30 @@ window.BIBLIA = {
          "que": "Contestan solo el lugar sin in u on («The bed!»).",
          "como": "Está bien como arranque. Después pedí la palabrita mágica antes: «ON the bed». Ayudalo con el gesto de manos."
         }
-       }
+       },
+       "juego": {
+        "titulo": "Juego 8 · Clap and Stomp (Aplauso y pisotón) — Practica: números del 1 al 20. Participan: cuerpo y voz · todos a la vez.",
+        "pasos": [
+         {
+          "en": "One, two, three…",
+          "es": "Cuentan en coro del 1 al 10 (o al 20) aplaudiendo en cada número."
+         },
+         {
+          "en": "Stomp on three!",
+          "es": "Elegís un número especial: en ese, en vez de aplaudir, pisan fuerte."
+         },
+         {
+          "en": "Stomp on three and six!",
+          "es": "Agregás más números especiales. En 3.º: todos los que terminan en 5."
+         }
+        ],
+        "frase": {
+         "en": "Count with me!",
+         "es": "¡Cuenten conmigo!"
+        },
+        "nota": "Versión sin competir: Objetivo de grupo: llegar al 20 sin que nadie se equivoque. Si alguien se equivoca, se vuelve a empezar todos juntos, sin señalar."
+       },
+       "registro": "Inglés · juntar animales y lugares de la casa: Where's the cat? On the bed!: ✓ lo logra · ½ con ayuda · ○ todavía no."
       }
      ],
      "flash": [
@@ -3908,7 +4322,30 @@ window.BIBLIA = {
          "que": "Dicen «teddy bear» para cualquier peluche, o «kit» para kite.",
          "como": "Kite suena «kait» (como «ai»). Teddy es el osito; los demás peluches son «toys»."
         }
-       }
+       },
+       "juego": {
+        "titulo": "Juego 9 · Point Fast (Señalá rápido) — Practica: objetos del aula y del cuerpo. Participan: cuerpo · todos a la vez.",
+        "pasos": [
+         {
+          "en": "Point to the board!",
+          "es": "Nombrás algo del aula; todos señalan."
+         },
+         {
+          "en": "Point to the window! The door! The clock!",
+          "es": "Cada vez más rápido."
+         },
+         {
+          "en": "Point to your nose! Your ear!",
+          "es": "Mezclás aula y cuerpo para que estén atentos."
+         }
+        ],
+        "frase": {
+         "en": "Point to the door!",
+         "es": "¡Señalen la puerta!"
+        },
+        "nota": "Versión sin competir: Sin competir: de vez en cuando señalás vos algo equivocado a propósito; la clase te corrige en coro («No! The window!»)."
+       },
+       "registro": "Inglés · nombrar 5 juguetes y decir I've got a…: ✓ lo logra · ½ con ayuda · ○ todavía no."
       },
       {
        "id": "g1-u7-h2",
@@ -4045,7 +4482,30 @@ window.BIBLIA = {
          "que": "Dicen jump con la j de «jirafa», raspando la garganta.",
          "como": "En inglés la j no raspa: suena parecido a «dy» («dyamp»). Decilo saltando en cada «dy» y que te copien."
         }
-       }
+       },
+       "juego": {
+        "titulo": "Juego 10 · Rainbow Rows (Filas arcoíris) — Practica: colores y órdenes. Participan: cuerpo · por grupos, todos atentos.",
+        "pasos": [
+         {
+          "en": "This row is red. This row is blue…",
+          "es": "Cada fila recibe un color. Lo repiten para acordarse."
+         },
+         {
+          "en": "Red row, stand up! Blue row, wave!",
+          "es": "Llamás a un color y una acción. Solo esa fila la hace."
+         },
+         {
+          "en": "All the colours, jump!",
+          "es": "Cada tanto llamás a todos juntos."
+         }
+        ],
+        "frase": {
+         "en": "Green row, sit down!",
+         "es": "¡Fila verde, siéntense!"
+        },
+        "nota": "Versión sin competir: Sin puntos: la meta es que el aula parezca un arcoíris que se mueve. Al final todas las filas hacen la ola de colores."
+       },
+       "registro": "Inglés · seguir órdenes de movimiento y decir I can jump / run / swim: ✓ lo logra · ½ con ayuda · ○ todavía no."
       },
       {
        "id": "g1-u7-h3",
@@ -4194,7 +4654,30 @@ window.BIBLIA = {
          "que": "Dicen el color antes del «It's»: «Blue it's».",
          "como": "Primero la cosa y después el color: «It's – blue». Dos palmadas."
         }
-       }
+       },
+       "juego": {
+        "titulo": "Juego 11 · Body Letters (Letras con el cuerpo) — Practica: abecedario y deletreo (3.º). Participan: cuerpo · todos a la vez.",
+        "pasos": [
+         {
+          "en": "Make a T!",
+          "es": "Decís una letra; todos la forman con los brazos y el cuerpo, parados en su lugar."
+         },
+         {
+          "en": "C-A-T. Cat!",
+          "es": "Deletreás una palabra corta; hacen cada letra mientras la decís."
+         },
+         {
+          "en": "Now you spell. I make the letters.",
+          "es": "Al revés: la clase deletrea en coro una palabra y vos formás las letras."
+         }
+        ],
+        "frase": {
+         "en": "Make the letter with your body.",
+         "es": "Hagan la letra con el cuerpo."
+        },
+        "nota": "Versión sin competir: Sin competir: en parejas, uno hace una letra con el cuerpo y el otro la adivina. Después cambian."
+       },
+       "registro": "Inglés · repasar los colores de marzo con los juguetes nuevos: ✓ lo logra · ½ con ayuda · ○ todavía no."
       }
      ],
      "flash": [
@@ -4486,7 +4969,30 @@ window.BIBLIA = {
          "que": "Usan Good night para saludar al llegar a la tarde (como «buenas noches» al entrar).",
          "como": "Good night es para irse a dormir o despedirse de noche. Mostralo con el gesto de dormir: si no hay almohada, no es good night."
         }
-       }
+       },
+       "juego": {
+        "titulo": "Juego 12 · Mystery Mouth (Boca misteriosa) — Practica: vocabulario de la unidad. Participan: voz · todos a la vez.",
+        "pasos": [
+         {
+          "en": "Watch my mouth.",
+          "es": "Movés la boca diciendo una palabra sin sonido, bien exagerado."
+         },
+         {
+          "en": "What's the word?",
+          "es": "Cuando creen saberla, se tocan la nariz. A la cuenta de 3 la dicen todos juntos en voz alta."
+         },
+         {
+          "en": "Yes! Pencil!",
+          "es": "Confirmás y la repiten una vez más con la voz bien clara."
+         }
+        ],
+        "frase": {
+         "en": "Watch my mouth. What's the word?",
+         "es": "Miren mi boca. ¿Qué palabra es?"
+        },
+        "nota": "Versión sin competir: Ya es sin competir porque contestan todos juntos a la cuenta de 3. En parejas: uno hace la boca muda y el otro adivina."
+       },
+       "registro": "Inglés · saludar según el momento del día: Good morning / Good night: ✓ lo logra · ½ con ayuda · ○ todavía no."
       },
       {
        "id": "g1-u8-h2",
@@ -4657,7 +5163,30 @@ window.BIBLIA = {
          "que": "Contestan «I have six» (como «tengo seis»).",
          "como": "La edad en inglés se «es»: I'm six. Tocate el pecho en «I'm»."
         }
-       }
+       },
+       "juego": {
+        "titulo": "Juego 13 · Feelings Faces (Caras de emociones) — Practica: emociones: happy, sad, tired, angry, scared, hungry. Participan: cuerpo y voz · todos a la vez.",
+        "pasos": [
+         {
+          "en": "I'm happy!",
+          "es": "Decís una emoción con cara y cuerpo exagerados."
+         },
+         {
+          "en": "Show me sad!",
+          "es": "Todos ponen esa cara a la vez y dicen «I'm sad»."
+         },
+         {
+          "en": "How do you feel?",
+          "es": "Al final cada uno muestra cómo se siente de verdad hoy. Vos lo nombrás en inglés."
+         }
+        ],
+        "frase": {
+         "en": "Show me happy!",
+         "es": "¡Muéstrenme contentos!"
+        },
+        "nota": "Versión sin competir: No hay forma de perder. Sirve para tomar la temperatura del grupo antes de la clase."
+       },
+       "registro": "Inglés · contar del 1 al 6 y decir la edad: How old are you? I'm six!: ✓ lo logra · ½ con ayuda · ○ todavía no."
       },
       {
        "id": "g1-u8-h3",
@@ -4815,7 +5344,30 @@ window.BIBLIA = {
          "que": "Se olvidan de palabras de marzo y abril.",
          "como": "Es normal: no es un examen. Dales una pista con el gesto de la clase de ese mes (la mímica, el color) y casi siempre aparece."
         }
-       }
+       },
+       "juego": {
+        "titulo": "Juego 14 · Touch and Freeze (Tocá y congelá) — Practica: partes del cuerpo. Participan: cuerpo · todos a la vez.",
+        "pasos": [
+         {
+          "en": "Touch your head!",
+          "es": "Todos tocan la parte del cuerpo que decís."
+         },
+         {
+          "en": "Touch your nose and your ear!",
+          "es": "Combinás dos partes, con una mano en cada una."
+         },
+         {
+          "en": "Freeze!",
+          "es": "Se quedan quietos en la pose rara que les quedó. Mirás y te reís con ellos."
+         }
+        ],
+        "frase": {
+         "en": "Touch your knees!",
+         "es": "¡Tóquense las rodillas!"
+        },
+        "nota": "Versión sin competir: Sin competir: cerrás con «Touch your friend's shoulder» (hombro del compañero), todos en ronda de filas."
+       },
+       "registro": "Inglés · repasar el año: útiles, familia, cuerpo, juguetes, día y noche, cumpleaños: ✓ lo logra · ½ con ayuda · ○ todavía no."
       }
      ],
      "flash": [
@@ -5206,7 +5758,30 @@ window.BIBLIA = {
          "que": "Contestan solo «orange» o «is orange» (sin It).",
          "como": "Señalá el objeto al decir «it» y que repitan la frase entera: «It's orange»."
         }
-       }
+       },
+       "juego": {
+        "titulo": "Juego 11 · Body Letters (Letras con el cuerpo) — Practica: abecedario y deletreo (3.º). Participan: cuerpo · todos a la vez.",
+        "pasos": [
+         {
+          "en": "Make a T!",
+          "es": "Decís una letra; todos la forman con los brazos y el cuerpo, parados en su lugar."
+         },
+         {
+          "en": "C-A-T. Cat!",
+          "es": "Deletreás una palabra corta; hacen cada letra mientras la decís."
+         },
+         {
+          "en": "Now you spell. I make the letters.",
+          "es": "Al revés: la clase deletrea en coro una palabra y vos formás las letras."
+         }
+        ],
+        "frase": {
+         "en": "Make the letter with your body.",
+         "es": "Hagan la letra con el cuerpo."
+        },
+        "nota": "Versión sin competir: Sin competir: en parejas, uno hace una letra con el cuerpo y el otro la adivina. Después cambian."
+       },
+       "registro": "Inglés · preguntar y decir el color con frase completa: ✓ lo logra · ½ con ayuda · ○ todavía no."
       },
       {
        "id": "g2-h2",
@@ -5413,7 +5988,30 @@ window.BIBLIA = {
          "que": "En coro cuentan bien, pero solos arrancan siempre desde «one» para llegar al siete.",
          "como": "Hacé conteos salteados («five… six… ?») para que digan el número sin recitar toda la cadena."
         }
-       }
+       },
+       "juego": {
+        "titulo": "Juego 12 · Mystery Mouth (Boca misteriosa) — Practica: vocabulario de la unidad. Participan: voz · todos a la vez.",
+        "pasos": [
+         {
+          "en": "Watch my mouth.",
+          "es": "Movés la boca diciendo una palabra sin sonido, bien exagerado."
+         },
+         {
+          "en": "What's the word?",
+          "es": "Cuando creen saberla, se tocan la nariz. A la cuenta de 3 la dicen todos juntos en voz alta."
+         },
+         {
+          "en": "Yes! Pencil!",
+          "es": "Confirmás y la repiten una vez más con la voz bien clara."
+         }
+        ],
+        "frase": {
+         "en": "Watch my mouth. What's the word?",
+         "es": "Miren mi boca. ¿Qué palabra es?"
+        },
+        "nota": "Versión sin competir: Ya es sin competir porque contestan todos juntos a la cuenta de 3. En parejas: uno hace la boca muda y el otro adivina."
+       },
+       "registro": "Inglés · contar del 1 al 10 y preguntar How many?: ✓ lo logra · ½ con ayuda · ○ todavía no."
       },
       {
        "id": "g2-h3",
@@ -5578,7 +6176,30 @@ window.BIBLIA = {
          "que": "Dicen «I have a got» o «I got a pencil».",
          "como": "Decila con palmas en 4 golpes: «I've-got-a-PEN-cil». El ritmo arma la frase."
         }
-       }
+       },
+       "juego": {
+        "titulo": "Juego 13 · Feelings Faces (Caras de emociones) — Practica: emociones: happy, sad, tired, angry, scared, hungry. Participan: cuerpo y voz · todos a la vez.",
+        "pasos": [
+         {
+          "en": "I'm happy!",
+          "es": "Decís una emoción con cara y cuerpo exagerados."
+         },
+         {
+          "en": "Show me sad!",
+          "es": "Todos ponen esa cara a la vez y dicen «I'm sad»."
+         },
+         {
+          "en": "How do you feel?",
+          "es": "Al final cada uno muestra cómo se siente de verdad hoy. Vos lo nombrás en inglés."
+         }
+        ],
+        "frase": {
+         "en": "Show me happy!",
+         "es": "¡Muéstrenme contentos!"
+        },
+        "nota": "Versión sin competir: No hay forma de perder. Sirve para tomar la temperatura del grupo antes de la clase."
+       },
+       "registro": "Inglés · decir lo que tengo: I've got a…: ✓ lo logra · ½ con ayuda · ○ todavía no."
       }
      ],
      "flash": [
@@ -5870,7 +6491,30 @@ window.BIBLIA = {
          "que": "Dicen «Dis is my…» o «This my mum» (sin is).",
          "como": "Para «th», la lengua asoma entre los dientes: que lo exageren como un juego. Y la frase tiene 3 golpes: This – is – my."
         }
-       }
+       },
+       "juego": {
+        "titulo": "Juego 14 · Touch and Freeze (Tocá y congelá) — Practica: partes del cuerpo. Participan: cuerpo · todos a la vez.",
+        "pasos": [
+         {
+          "en": "Touch your head!",
+          "es": "Todos tocan la parte del cuerpo que decís."
+         },
+         {
+          "en": "Touch your nose and your ear!",
+          "es": "Combinás dos partes, con una mano en cada una."
+         },
+         {
+          "en": "Freeze!",
+          "es": "Se quedan quietos en la pose rara que les quedó. Mirás y te reís con ellos."
+         }
+        ],
+        "frase": {
+         "en": "Touch your knees!",
+         "es": "¡Tóquense las rodillas!"
+        },
+        "nota": "Versión sin competir: Sin competir: cerrás con «Touch your friend's shoulder» (hombro del compañero), todos en ronda de filas."
+       },
+       "registro": "Inglés · presentar a la familia: This is my…: ✓ lo logra · ½ con ayuda · ○ todavía no."
       },
       {
        "id": "g2-u2-h2",
@@ -6045,7 +6689,30 @@ window.BIBLIA = {
          "que": "Dicen «two eye» o «four arm» (sin la s).",
          "como": "Más de uno lleva s: que la estiren como una serpiente: «two eyesss»."
         }
-       }
+       },
+       "juego": {
+        "titulo": "Juego 15 · Invisible Ball (La pelota invisible) — Practica: categorías de vocabulario. Participan: voz · por filas en coro.",
+        "pasos": [
+         {
+          "en": "I've got an invisible ball. Catch!",
+          "es": "Hacés como que tirás una pelota a una fila. La fila la «atrapa» con las manos."
+         },
+         {
+          "en": "Colours!",
+          "es": "Decís una categoría. La fila que atrapó dice una palabra de esa categoría en coro."
+         },
+         {
+          "en": "Throw it to another row!",
+          "es": "La fila tira la pelota invisible a otra fila, que dice otra palabra."
+         }
+        ],
+        "frase": {
+         "en": "Catch the ball! Say a colour!",
+         "es": "¡Atrapen la pelota! ¡Digan un color!"
+        },
+        "nota": "Versión sin competir: Meta del grupo: cuántas palabras distintas dicen sin repetir. Anotá el número en la esquina del pizarrón y superenlo la próxima."
+       },
+       "registro": "Inglés · nombrar partes del cuerpo y decir cuántas tengo: I've got two eyes: ✓ lo logra · ½ con ayuda · ○ todavía no."
       },
       {
        "id": "g2-u2-h3",
@@ -6178,7 +6845,30 @@ window.BIBLIA = {
          "que": "Cuentan a los grandes y se olvidan de «me».",
          "como": "Siempre se termina con «… and me!» tocándose el pecho: así nadie se olvida de contarse."
         }
-       }
+       },
+       "juego": {
+        "titulo": "Juego 1 · Colour Statues (Estatuas de colores) — Practica: colores. Participan: cuerpo · todos a la vez.",
+        "pasos": [
+         {
+          "en": "Walk, walk, walk…",
+          "es": "Todos se paran al lado del banco y caminan en el lugar."
+         },
+         {
+          "en": "Freeze! Touch something blue!",
+          "es": "Decís un color. Se congelan tocando algo de ese color: su ropa, el banco, la cartuchera."
+         },
+         {
+          "en": "Well done! Walk again…",
+          "es": "Revisás con la mirada y repetís con otro color. Subí la velocidad."
+         }
+        ],
+        "frase": {
+         "en": "Touch something red!",
+         "es": "¡Toquen algo rojo!"
+        },
+        "nota": "Versión sin competir: Nadie queda afuera: al final contás en voz alta cuántas estatuas lo lograron («Twenty-five statues! Great!») y se proponen superar la marca."
+       },
+       "registro": "Inglés · contar cuántos somos: We are five! (repaso de números y familia): ✓ lo logra · ½ con ayuda · ○ todavía no."
       }
      ],
      "flash": [
@@ -6499,7 +7189,30 @@ window.BIBLIA = {
          "que": "Dicen «jumper» como «yamper» y lo confunden con jacket.",
          "como": "Jumper suena «yámper» y es el buzo o pulóver (no tiene cierre). Jacket es la campera (con cierre): hacé el gesto del cierre."
         }
-       }
+       },
+       "juego": {
+        "titulo": "Juego 2 · Whisper, Shout (Susurro y grito) — Practica: pronunciación de cualquier palabra. Participan: voz · todos a la vez.",
+        "pasos": [
+         {
+          "en": "(susurrando) Banana…",
+          "es": "Decís una palabra de la unidad muy bajito."
+         },
+         {
+          "en": "BANANA!",
+          "es": "Ellos la repiten fuerte (sin gritar de verdad: «voz de cancha chiquita»)."
+         },
+         {
+          "en": "(fuerte) APPLE!",
+          "es": "Ahora al revés: vos fuerte, ellos en susurro. Tu mano arriba = fuerte, abajo = bajito."
+         }
+        ],
+        "frase": {
+         "en": "Say it quietly. Now say it loudly!",
+         "es": "Díganlo bajito. ¡Ahora fuerte!"
+        },
+        "nota": "Versión sin competir: Ya es cooperativo. Para cerrar, que la clase entera diga la palabra bajando la voz de a poco hasta el silencio total."
+       },
+       "registro": "Inglés · nombrar la ropa de invierno y seguir la orden Put on your…: ✓ lo logra · ½ con ayuda · ○ todavía no."
       },
       {
        "id": "g2-u3-h2",
@@ -6671,7 +7384,30 @@ window.BIBLIA = {
          "que": "Contestan «Yes, I'm» o «No, I am not tired» todo junto.",
          "como": "La respuesta corta termina en am: «Yes, I am.» Y el no: «No, I'm not.» Dos palmadas para cada una."
         }
-       }
+       },
+       "juego": {
+        "titulo": "Juego 3 · Robot Teacher (La seño robot) — Practica: órdenes del aula: stand up, sit down, walk, stop, turn around. Participan: voz · todos a la vez.",
+        "pasos": [
+         {
+          "en": "I'm a robot. Give me orders!",
+          "es": "Te ponés en modo robot (brazos rígidos). Solo te movés si la clase te da una orden en inglés y en coro."
+         },
+         {
+          "en": "Walk! Stop! Turn around!",
+          "es": "Escribí 4 órdenes en el pizarrón con un dibujito. La clase las grita juntas y vos obedecés."
+         },
+         {
+          "en": "Now you are robots!",
+          "es": "Cambio: ellos son robots y vos das las órdenes."
+         }
+        ],
+        "frase": {
+         "en": "Stand up! Sit down! Stop!",
+         "es": "¡Párense! ¡Siéntense! ¡Alto!"
+        },
+        "nota": "Versión sin competir: Sin ganadores: si alguien se equivoca, el robot «se descompone» y todos hacen ruido de robot roto. Se ríen y sigue."
+       },
+       "registro": "Inglés · preguntar y contestar: Are you happy? Yes, I am. / No, I'm not: ✓ lo logra · ½ con ayuda · ○ todavía no."
       },
       {
        "id": "g2-u3-h3",
@@ -6866,7 +7602,30 @@ window.BIBLIA = {
          "que": "Dicen «scarfs» o se traban con «scarves».",
          "como": "Una bufanda: scarf. Muchas: scarves (la f se vuelve v). Si se traban, alcanza con que lo entiendan cuando lo oyen."
         }
-       }
+       },
+       "juego": {
+        "titulo": "Juego 4 · Sleepy Lions (Leones dormidos) — Practica: escuchar una palabra clave entre otras. Participan: cuerpo y voz · todos a la vez.",
+        "pasos": [
+         {
+          "en": "Sleep, lions, sleep…",
+          "es": "Todos apoyan la cabeza en los brazos sobre el banco, ojos cerrados."
+         },
+         {
+          "en": "Red… blue… cat… YELLOW!",
+          "es": "Decís palabras de la unidad despacio. La palabra mágica es la que anunciaste (por ejemplo YELLOW)."
+         },
+         {
+          "en": "ROAR!",
+          "es": "Cuando la escuchan, se despiertan y rugen. Si se despiertan con otra palabra, se vuelven a dormir sin problema."
+         }
+        ],
+        "frase": {
+         "en": "Wake up, lions!",
+         "es": "¡Despiértense, leones!"
+        },
+        "nota": "Versión sin competir: No hay eliminados: el juego es lograr que TODA la clase ruja junta en el momento justo. Contalo como logro del grupo."
+       },
+       "registro": "Inglés · contar ropa hasta 10 y repasar I've got: ✓ lo logra · ½ con ayuda · ○ todavía no."
       }
      ],
      "flash": [
@@ -7190,7 +7949,30 @@ window.BIBLIA = {
          "que": "Dicen «tomate» y «potate».",
          "como": "En inglés terminan en o: tomato («toméitou»), potato («potéitou»). Que rimen las dos con las manos."
         }
-       }
+       },
+       "juego": {
+        "titulo": "Juego 5 · Funny Voices (Voces locas) — Practica: frases modelo de la unidad. Participan: voz · todos a la vez.",
+        "pasos": [
+         {
+          "en": "Hello! I'm a mouse!",
+          "es": "Decís una frase de la unidad con voz de ratón (finita)."
+         },
+         {
+          "en": "Hello! I'm a mouse!",
+          "es": "La repiten igual, misma voz."
+         },
+         {
+          "en": "Now a giant! Now a baby! Now a robot!",
+          "es": "Cambiás de voz: gigante, bebé, robot, abuela. Siempre la misma frase."
+         }
+        ],
+        "frase": {
+         "en": "Repeat with my voice.",
+         "es": "Repitan con mi voz."
+        },
+        "nota": "Versión sin competir: Es cooperativo por naturaleza. Dejá que un chico elija la próxima voz (en castellano está bien: vos la traducís)."
+       },
+       "registro": "Inglés · nombrar frutas y verduras con su color: It's a carrot. It's orange: ✓ lo logra · ½ con ayuda · ○ todavía no."
       },
       {
        "id": "g2-u4-h2",
@@ -7356,7 +8138,30 @@ window.BIBLIA = {
          "que": "Contestan «Yes, I like» o «No, I not».",
          "como": "La respuesta corta repite la palabra de la pregunta: «Do you…?» → «Yes, I do. / No, I don't.» Marcá el «do» en los dos lados del pizarrón."
         }
-       }
+       },
+       "juego": {
+        "titulo": "Juego 6 · Thumbs Up, Thumbs Down (Pulgar arriba, pulgar abajo) — Practica: verdadero / falso oral con vocabulario. Participan: cuerpo · todos a la vez.",
+        "pasos": [
+         {
+          "en": "Look. It's a window.",
+          "es": "Señalás algo del aula y decís una frase verdadera o falsa."
+         },
+         {
+          "en": "Thumbs up or thumbs down?",
+          "es": "Todos muestran pulgar arriba (verdad) o abajo (mentira), a la vez."
+         },
+         {
+          "en": "Yes! It's a door!",
+          "es": "Corregís en voz alta las falsas y la repiten."
+         }
+        ],
+        "frase": {
+         "en": "Thumbs up if it's true!",
+         "es": "¡Pulgar arriba si es verdad!"
+        },
+        "nota": "Versión sin competir: Nadie pierde. Hacé que voten con los ojos cerrados: así cada uno contesta lo suyo sin copiar al de al lado."
+       },
+       "registro": "Inglés · preguntar y contestar: Do you like…? Yes, I do. / No, I don't: ✓ lo logra · ½ con ayuda · ○ todavía no."
       },
       {
        "id": "g2-u4-h3",
@@ -7496,7 +8301,30 @@ window.BIBLIA = {
          "que": "Dicen «a milk» o «a bread».",
          "como": "La leche, el agua, el pan y el queso no se cuentan de a uno: sin «a». El huevo y la manzana sí: «an egg», «an apple»."
         }
-       }
+       },
+       "juego": {
+        "titulo": "Juego 7 · Be an Animal! (¡Sé un animal!) — Practica: animales y acciones. Participan: cuerpo · todos a la vez.",
+        "pasos": [
+         {
+          "en": "Be a cat!",
+          "es": "Decís un animal; todos lo imitan en el lugar (movimiento y sonido)."
+         },
+         {
+          "en": "Freeze!",
+          "es": "Se congelan en la pose."
+         },
+         {
+          "en": "Be a frog! Jump!",
+          "es": "En 2.º-3.º sumás la acción: «Be a bird. Fly!», «Be a fish. Swim!»."
+         }
+        ],
+        "frase": {
+         "en": "Be a monkey! Freeze!",
+         "es": "¡Sean monos! ¡Congelados!"
+        },
+        "nota": "Versión sin competir: Sin competir: al final cada fila inventa un animal mezclado («a cat-fish!») y el resto lo imita."
+       },
+       "registro": "Inglés · nombrar comidas y bebidas del desayuno: I like milk and bread: ✓ lo logra · ½ con ayuda · ○ todavía no."
       }
      ],
      "flash": [
@@ -7794,7 +8622,30 @@ window.BIBLIA = {
          "que": "Dicen «chicken» en vez de «kitchen».",
          "como": "Kitchen es cocina; chicken es pollo. Jueguen: «The chicken is in the kitchen!» y que se rían: así no se olvidan."
         }
-       }
+       },
+       "juego": {
+        "titulo": "Juego 8 · Clap and Stomp (Aplauso y pisotón) — Practica: números del 1 al 20. Participan: cuerpo y voz · todos a la vez.",
+        "pasos": [
+         {
+          "en": "One, two, three…",
+          "es": "Cuentan en coro del 1 al 10 (o al 20) aplaudiendo en cada número."
+         },
+         {
+          "en": "Stomp on three!",
+          "es": "Elegís un número especial: en ese, en vez de aplaudir, pisan fuerte."
+         },
+         {
+          "en": "Stomp on three and six!",
+          "es": "Agregás más números especiales. En 3.º: todos los que terminan en 5."
+         }
+        ],
+        "frase": {
+         "en": "Count with me!",
+         "es": "¡Cuenten conmigo!"
+        },
+        "nota": "Versión sin competir: Objetivo de grupo: llegar al 20 sin que nadie se equivoque. Si alguien se equivoca, se vuelve a empezar todos juntos, sin señalar."
+       },
+       "registro": "Inglés · nombrar los lugares de la casa y algunos muebles: ✓ lo logra · ½ con ayuda · ○ todavía no."
       },
       {
        "id": "g2-u5-h2",
@@ -7972,7 +8823,30 @@ window.BIBLIA = {
          "que": "Dicen «in the table» cuando está arriba.",
          "como": "En castellano es «en la mesa» para todo. En inglés: arriba es on, adentro es in. Volvé al gesto de las manos."
         }
-       }
+       },
+       "juego": {
+        "titulo": "Juego 9 · Point Fast (Señalá rápido) — Practica: objetos del aula y del cuerpo. Participan: cuerpo · todos a la vez.",
+        "pasos": [
+         {
+          "en": "Point to the board!",
+          "es": "Nombrás algo del aula; todos señalan."
+         },
+         {
+          "en": "Point to the window! The door! The clock!",
+          "es": "Cada vez más rápido."
+         },
+         {
+          "en": "Point to your nose! Your ear!",
+          "es": "Mezclás aula y cuerpo para que estén atentos."
+         }
+        ],
+        "frase": {
+         "en": "Point to the door!",
+         "es": "¡Señalen la puerta!"
+        },
+        "nota": "Versión sin competir: Sin competir: de vez en cuando señalás vos algo equivocado a propósito; la clase te corrige en coro («No! The window!»)."
+       },
+       "registro": "Inglés · decir dónde está algo: in, on, under: ✓ lo logra · ½ con ayuda · ○ todavía no."
       },
       {
        "id": "g2-u5-h3",
@@ -8129,7 +9003,30 @@ window.BIBLIA = {
          "que": "Dicen «Put the ball in box» (sin the).",
          "como": "En inglés van dos «the»: Put THE ball in THE box. Marcá cada the con una palmada."
         }
-       }
+       },
+       "juego": {
+        "titulo": "Juego 10 · Rainbow Rows (Filas arcoíris) — Practica: colores y órdenes. Participan: cuerpo · por grupos, todos atentos.",
+        "pasos": [
+         {
+          "en": "This row is red. This row is blue…",
+          "es": "Cada fila recibe un color. Lo repiten para acordarse."
+         },
+         {
+          "en": "Red row, stand up! Blue row, wave!",
+          "es": "Llamás a un color y una acción. Solo esa fila la hace."
+         },
+         {
+          "en": "All the colours, jump!",
+          "es": "Cada tanto llamás a todos juntos."
+         }
+        ],
+        "frase": {
+         "en": "Green row, sit down!",
+         "es": "¡Fila verde, siéntense!"
+        },
+        "nota": "Versión sin competir: Sin puntos: la meta es que el aula parezca un arcoíris que se mueve. Al final todas las filas hacen la ola de colores."
+       },
+       "registro": "Inglés · seguir y dar órdenes: Put the ball in the box: ✓ lo logra · ½ con ayuda · ○ todavía no."
       }
      ],
      "flash": [
@@ -8472,7 +9369,30 @@ window.BIBLIA = {
          "que": "Dicen «a elephant».",
          "como": "Antes de a, e, i, o, u va «an»: an elephant. Decilo con la trompa: «an-elephant», todo pegado."
         }
-       }
+       },
+       "juego": {
+        "titulo": "Juego 11 · Body Letters (Letras con el cuerpo) — Practica: abecedario y deletreo (3.º). Participan: cuerpo · todos a la vez.",
+        "pasos": [
+         {
+          "en": "Make a T!",
+          "es": "Decís una letra; todos la forman con los brazos y el cuerpo, parados en su lugar."
+         },
+         {
+          "en": "C-A-T. Cat!",
+          "es": "Deletreás una palabra corta; hacen cada letra mientras la decís."
+         },
+         {
+          "en": "Now you spell. I make the letters.",
+          "es": "Al revés: la clase deletrea en coro una palabra y vos formás las letras."
+         }
+        ],
+        "frase": {
+         "en": "Make the letter with your body.",
+         "es": "Hagan la letra con el cuerpo."
+        },
+        "nota": "Versión sin competir: Sin competir: en parejas, uno hace una letra con el cuerpo y el otro la adivina. Después cambian."
+       },
+       "registro": "Inglés · nombrar animales de granja y de zoológico: ✓ lo logra · ½ con ayuda · ○ todavía no."
       },
       {
        "id": "g2-u6-h2",
@@ -8632,7 +9552,30 @@ window.BIBLIA = {
          "que": "Dicen «Is big» (sin It).",
          "como": "Como en «It's red» de marzo: la frase arranca con It's. Tres palmadas: It's – very – big."
         }
-       }
+       },
+       "juego": {
+        "titulo": "Juego 12 · Mystery Mouth (Boca misteriosa) — Practica: vocabulario de la unidad. Participan: voz · todos a la vez.",
+        "pasos": [
+         {
+          "en": "Watch my mouth.",
+          "es": "Movés la boca diciendo una palabra sin sonido, bien exagerado."
+         },
+         {
+          "en": "What's the word?",
+          "es": "Cuando creen saberla, se tocan la nariz. A la cuenta de 3 la dicen todos juntos en voz alta."
+         },
+         {
+          "en": "Yes! Pencil!",
+          "es": "Confirmás y la repiten una vez más con la voz bien clara."
+         }
+        ],
+        "frase": {
+         "en": "Watch my mouth. What's the word?",
+         "es": "Miren mi boca. ¿Qué palabra es?"
+        },
+        "nota": "Versión sin competir: Ya es sin competir porque contestan todos juntos a la cuenta de 3. En parejas: uno hace la boca muda y el otro adivina."
+       },
+       "registro": "Inglés · describir animales: It's big. It's small: ✓ lo logra · ½ con ayuda · ○ todavía no."
       },
       {
        "id": "g2-u6-h3",
@@ -8811,7 +9754,30 @@ window.BIBLIA = {
          "que": "Contestan «Yes, it fly» o solo «Yes».",
          "como": "La respuesta corta repite can: Yes, it can. No, it can't. Pulgar arriba o abajo y las tres palabras."
         }
-       }
+       },
+       "juego": {
+        "titulo": "Juego 13 · Feelings Faces (Caras de emociones) — Practica: emociones: happy, sad, tired, angry, scared, hungry. Participan: cuerpo y voz · todos a la vez.",
+        "pasos": [
+         {
+          "en": "I'm happy!",
+          "es": "Decís una emoción con cara y cuerpo exagerados."
+         },
+         {
+          "en": "Show me sad!",
+          "es": "Todos ponen esa cara a la vez y dicen «I'm sad»."
+         },
+         {
+          "en": "How do you feel?",
+          "es": "Al final cada uno muestra cómo se siente de verdad hoy. Vos lo nombrás en inglés."
+         }
+        ],
+        "frase": {
+         "en": "Show me happy!",
+         "es": "¡Muéstrenme contentos!"
+        },
+        "nota": "Versión sin competir: No hay forma de perder. Sirve para tomar la temperatura del grupo antes de la clase."
+       },
+       "registro": "Inglés · preguntar y contestar sobre animales: Can it fly? Yes, it can. / No, it can't: ✓ lo logra · ½ con ayuda · ○ todavía no."
       }
      ],
      "flash": [
@@ -9120,7 +10086,30 @@ window.BIBLIA = {
          "que": "Dicen «a kite red», como en castellano.",
          "como": "En inglés el color va primero: a RED kite. Mostralo con dos tarjetas en el pizarrón y dalas vuelta."
         }
-       }
+       },
+       "juego": {
+        "titulo": "Juego 14 · Touch and Freeze (Tocá y congelá) — Practica: partes del cuerpo. Participan: cuerpo · todos a la vez.",
+        "pasos": [
+         {
+          "en": "Touch your head!",
+          "es": "Todos tocan la parte del cuerpo que decís."
+         },
+         {
+          "en": "Touch your nose and your ear!",
+          "es": "Combinás dos partes, con una mano en cada una."
+         },
+         {
+          "en": "Freeze!",
+          "es": "Se quedan quietos en la pose rara que les quedó. Mirás y te reís con ellos."
+         }
+        ],
+        "frase": {
+         "en": "Touch your knees!",
+         "es": "¡Tóquense las rodillas!"
+        },
+        "nota": "Versión sin competir: Sin competir: cerrás con «Touch your friend's shoulder» (hombro del compañero), todos en ronda de filas."
+       },
+       "registro": "Inglés · decir qué juguete tengo y de qué color: I've got a red kite: ✓ lo logra · ½ con ayuda · ○ todavía no."
       },
       {
        "id": "g2-u7-h2",
@@ -9286,7 +10275,30 @@ window.BIBLIA = {
          "que": "Contestan «Yes, I can't» o solo «Yes».",
          "como": "La respuesta repite el can: pulgar arriba «Yes, I can», pulgar abajo «No, I can't». Que lo hagan con el pulgar."
         }
-       }
+       },
+       "juego": {
+        "titulo": "Juego 15 · Invisible Ball (La pelota invisible) — Practica: categorías de vocabulario. Participan: voz · por filas en coro.",
+        "pasos": [
+         {
+          "en": "I've got an invisible ball. Catch!",
+          "es": "Hacés como que tirás una pelota a una fila. La fila la «atrapa» con las manos."
+         },
+         {
+          "en": "Colours!",
+          "es": "Decís una categoría. La fila que atrapó dice una palabra de esa categoría en coro."
+         },
+         {
+          "en": "Throw it to another row!",
+          "es": "La fila tira la pelota invisible a otra fila, que dice otra palabra."
+         }
+        ],
+        "frase": {
+         "en": "Catch the ball! Say a colour!",
+         "es": "¡Atrapen la pelota! ¡Digan un color!"
+        },
+        "nota": "Versión sin competir: Meta del grupo: cuántas palabras distintas dicen sin repetir. Anotá el número en la esquina del pizarrón y superenlo la próxima."
+       },
+       "registro": "Inglés · preguntar y contestar sobre habilidades: Can you…? Yes, I can. / No, I can't: ✓ lo logra · ½ con ayuda · ○ todavía no."
       },
       {
        "id": "g2-u7-h3",
@@ -9462,7 +10474,30 @@ window.BIBLIA = {
          "que": "Dicen «She cans» o «She can skips».",
          "como": "Can no cambia nunca: I can, she can, he can. Y la acción queda tal cual: can skip."
         }
-       }
+       },
+       "juego": {
+        "titulo": "Juego 1 · Colour Statues (Estatuas de colores) — Practica: colores. Participan: cuerpo · todos a la vez.",
+        "pasos": [
+         {
+          "en": "Walk, walk, walk…",
+          "es": "Todos se paran al lado del banco y caminan en el lugar."
+         },
+         {
+          "en": "Freeze! Touch something blue!",
+          "es": "Decís un color. Se congelan tocando algo de ese color: su ropa, el banco, la cartuchera."
+         },
+         {
+          "en": "Well done! Walk again…",
+          "es": "Revisás con la mirada y repetís con otro color. Subí la velocidad."
+         }
+        ],
+        "frase": {
+         "en": "Touch something red!",
+         "es": "¡Toquen algo rojo!"
+        },
+        "nota": "Versión sin competir: Nadie queda afuera: al final contás en voz alta cuántas estatuas lo lograron («Twenty-five statues! Great!») y se proponen superar la marca."
+       },
+       "registro": "Inglés · contar qué puede y qué no puede hacer otro chico: She can skip. He can't climb: ✓ lo logra · ½ con ayuda · ○ todavía no."
       }
      ],
      "flash": [
@@ -9764,7 +10799,30 @@ window.BIBLIA = {
          "que": "Confunden Tuesday con Thursday.",
          "como": "TUesday es el martes (tu), THursday es el jueves (la lengua entre los dientes). Decilos con el gesto de la lengua."
         }
-       }
+       },
+       "juego": {
+        "titulo": "Juego 2 · Whisper, Shout (Susurro y grito) — Practica: pronunciación de cualquier palabra. Participan: voz · todos a la vez.",
+        "pasos": [
+         {
+          "en": "(susurrando) Banana…",
+          "es": "Decís una palabra de la unidad muy bajito."
+         },
+         {
+          "en": "BANANA!",
+          "es": "Ellos la repiten fuerte (sin gritar de verdad: «voz de cancha chiquita»)."
+         },
+         {
+          "en": "(fuerte) APPLE!",
+          "es": "Ahora al revés: vos fuerte, ellos en susurro. Tu mano arriba = fuerte, abajo = bajito."
+         }
+        ],
+        "frase": {
+         "en": "Say it quietly. Now say it loudly!",
+         "es": "Díganlo bajito. ¡Ahora fuerte!"
+        },
+        "nota": "Versión sin competir: Ya es cooperativo. Para cerrar, que la clase entera diga la palabra bajando la voz de a poco hasta el silencio total."
+       },
+       "registro": "Inglés · decir los días de la semana y qué día es hoy: It's Monday: ✓ lo logra · ½ con ayuda · ○ todavía no."
       },
       {
        "id": "g2-u8-h2",
@@ -9929,7 +10987,30 @@ window.BIBLIA = {
          "que": "Confunden thirteen (13) con thirty (30).",
          "como": "En los -teen la fuerza va al final: thir-TEEN. Por ahora llegamos hasta 20: si suena «tiiin», es de la familia del diez."
         }
-       }
+       },
+       "juego": {
+        "titulo": "Juego 3 · Robot Teacher (La seño robot) — Practica: órdenes del aula: stand up, sit down, walk, stop, turn around. Participan: voz · todos a la vez.",
+        "pasos": [
+         {
+          "en": "I'm a robot. Give me orders!",
+          "es": "Te ponés en modo robot (brazos rígidos). Solo te movés si la clase te da una orden en inglés y en coro."
+         },
+         {
+          "en": "Walk! Stop! Turn around!",
+          "es": "Escribí 4 órdenes en el pizarrón con un dibujito. La clase las grita juntas y vos obedecés."
+         },
+         {
+          "en": "Now you are robots!",
+          "es": "Cambio: ellos son robots y vos das las órdenes."
+         }
+        ],
+        "frase": {
+         "en": "Stand up! Sit down! Stop!",
+         "es": "¡Párense! ¡Siéntense! ¡Alto!"
+        },
+        "nota": "Versión sin competir: Sin ganadores: si alguien se equivoca, el robot «se descompone» y todos hacen ruido de robot roto. Se ríen y sigue."
+       },
+       "registro": "Inglés · contar del 11 al 20: ✓ lo logra · ½ con ayuda · ○ todavía no."
       },
       {
        "id": "g2-u8-h3",
@@ -10095,7 +11176,30 @@ window.BIBLIA = {
          "que": "Escriben «I have eight» o «I like banana».",
          "como": "La edad va con I'm (I'm eight). Y lo que me gusta en general va en plural: I like bananaS."
         }
-       }
+       },
+       "juego": {
+        "titulo": "Juego 4 · Sleepy Lions (Leones dormidos) — Practica: escuchar una palabra clave entre otras. Participan: cuerpo y voz · todos a la vez.",
+        "pasos": [
+         {
+          "en": "Sleep, lions, sleep…",
+          "es": "Todos apoyan la cabeza en los brazos sobre el banco, ojos cerrados."
+         },
+         {
+          "en": "Red… blue… cat… YELLOW!",
+          "es": "Decís palabras de la unidad despacio. La palabra mágica es la que anunciaste (por ejemplo YELLOW)."
+         },
+         {
+          "en": "ROAR!",
+          "es": "Cuando la escuchan, se despiertan y rugen. Si se despiertan con otra palabra, se vuelven a dormir sin problema."
+         }
+        ],
+        "frase": {
+         "en": "Wake up, lions!",
+         "es": "¡Despiértense, leones!"
+        },
+        "nota": "Versión sin competir: No hay eliminados: el juego es lograr que TODA la clase ruja junta en el momento justo. Contalo como logro del grupo."
+       },
+       "registro": "Inglés · repasar el año contando todo sobre mí: edad, familia, color, comida y lo que puedo hacer: ✓ lo logra · ½ con ayuda · ○ todavía no."
       }
      ],
      "flash": [
@@ -10481,7 +11585,30 @@ window.BIBLIA = {
          "que": "Leen las vocales en castellano: dicen «a» por A y «e» por E.",
          "como": "Volvé al rincón del pizarrón: A = «ei», E = «i», I = «ai». Señalalo sin decir nada."
         }
-       }
+       },
+       "juego": {
+        "titulo": "Juego 1 · Colour Statues (Estatuas de colores) — Practica: colores. Participan: cuerpo · todos a la vez.",
+        "pasos": [
+         {
+          "en": "Walk, walk, walk…",
+          "es": "Todos se paran al lado del banco y caminan en el lugar."
+         },
+         {
+          "en": "Freeze! Touch something blue!",
+          "es": "Decís un color. Se congelan tocando algo de ese color: su ropa, el banco, la cartuchera."
+         },
+         {
+          "en": "Well done! Walk again…",
+          "es": "Revisás con la mirada y repetís con otro color. Subí la velocidad."
+         }
+        ],
+        "frase": {
+         "en": "Touch something red!",
+         "es": "¡Toquen algo rojo!"
+        },
+        "nota": "Versión sin competir: Nadie queda afuera: al final contás en voz alta cuántas estatuas lo lograron («Twenty-five statues! Great!») y se proponen superar la marca."
+       },
+       "registro": "Inglés · reconocer letras en inglés y deletrear palabras cortas: ✓ lo logra · ½ con ayuda · ○ todavía no."
       },
       {
        "id": "g3-h2",
@@ -10643,7 +11770,30 @@ window.BIBLIA = {
          "que": "Confunden thirteen con thirty y fourteen con forty.",
          "como": "Los -teen se estiran: «fif-TEEEN». Los -ty, cortos: «FIF-ty»."
         }
-       }
+       },
+       "juego": {
+        "titulo": "Juego 2 · Whisper, Shout (Susurro y grito) — Practica: pronunciación de cualquier palabra. Participan: voz · todos a la vez.",
+        "pasos": [
+         {
+          "en": "(susurrando) Banana…",
+          "es": "Decís una palabra de la unidad muy bajito."
+         },
+         {
+          "en": "BANANA!",
+          "es": "Ellos la repiten fuerte (sin gritar de verdad: «voz de cancha chiquita»)."
+         },
+         {
+          "en": "(fuerte) APPLE!",
+          "es": "Ahora al revés: vos fuerte, ellos en susurro. Tu mano arriba = fuerte, abajo = bajito."
+         }
+        ],
+        "frase": {
+         "en": "Say it quietly. Now say it loudly!",
+         "es": "Díganlo bajito. ¡Ahora fuerte!"
+        },
+        "nota": "Versión sin competir: Ya es cooperativo. Para cerrar, que la clase entera diga la palabra bajando la voz de a poco hasta el silencio total."
+       },
+       "registro": "Inglés · decir y escribir los números del 11 al 20: ✓ lo logra · ½ con ayuda · ○ todavía no."
       },
       {
        "id": "g3-h3",
@@ -10799,7 +11949,30 @@ window.BIBLIA = {
          "que": "Dicen «It's door» (sin a) o «Is a door» (sin It).",
          "como": "Una palmita en «a»: «It's – a – door». La frase tiene 3 golpes."
         }
-       }
+       },
+       "juego": {
+        "titulo": "Juego 3 · Robot Teacher (La seño robot) — Practica: órdenes del aula: stand up, sit down, walk, stop, turn around. Participan: voz · todos a la vez.",
+        "pasos": [
+         {
+          "en": "I'm a robot. Give me orders!",
+          "es": "Te ponés en modo robot (brazos rígidos). Solo te movés si la clase te da una orden en inglés y en coro."
+         },
+         {
+          "en": "Walk! Stop! Turn around!",
+          "es": "Escribí 4 órdenes en el pizarrón con un dibujito. La clase las grita juntas y vos obedecés."
+         },
+         {
+          "en": "Now you are robots!",
+          "es": "Cambio: ellos son robots y vos das las órdenes."
+         }
+        ],
+        "frase": {
+         "en": "Stand up! Sit down! Stop!",
+         "es": "¡Párense! ¡Siéntense! ¡Alto!"
+        },
+        "nota": "Versión sin competir: Sin ganadores: si alguien se equivoca, el robot «se descompone» y todos hacen ruido de robot roto. Se ríen y sigue."
+       },
+       "registro": "Inglés · preguntar What's this? y describir el aula con There is / There are: ✓ lo logra · ½ con ayuda · ○ todavía no."
       }
      ],
      "flash": [
@@ -11111,7 +12284,30 @@ window.BIBLIA = {
          "que": "Contestan «Is my grandma» (sin It).",
          "como": "Como en marzo: «It's – my – grandma», con 3 palmadas. La frase arranca con It."
         }
-       }
+       },
+       "juego": {
+        "titulo": "Juego 4 · Sleepy Lions (Leones dormidos) — Practica: escuchar una palabra clave entre otras. Participan: cuerpo y voz · todos a la vez.",
+        "pasos": [
+         {
+          "en": "Sleep, lions, sleep…",
+          "es": "Todos apoyan la cabeza en los brazos sobre el banco, ojos cerrados."
+         },
+         {
+          "en": "Red… blue… cat… YELLOW!",
+          "es": "Decís palabras de la unidad despacio. La palabra mágica es la que anunciaste (por ejemplo YELLOW)."
+         },
+         {
+          "en": "ROAR!",
+          "es": "Cuando la escuchan, se despiertan y rugen. Si se despiertan con otra palabra, se vuelven a dormir sin problema."
+         }
+        ],
+        "frase": {
+         "en": "Wake up, lions!",
+         "es": "¡Despiértense, leones!"
+        },
+        "nota": "Versión sin competir: No hay eliminados: el juego es lograr que TODA la clase ruja junta en el momento justo. Contalo como logro del grupo."
+       },
+       "registro": "Inglés · preguntar Who's this? y presentar a la familia con un detalle: ✓ lo logra · ½ con ayuda · ○ todavía no."
       },
       {
        "id": "g3-u2-h2",
@@ -11282,7 +12478,30 @@ window.BIBLIA = {
          "que": "Dicen «She's got tall» o «He's glasses».",
          "como": "Tall y short se «son»: She's tall. El pelo y los anteojos se «tienen»: She's got glasses. Volvé a las dos columnas."
         }
-       }
+       },
+       "juego": {
+        "titulo": "Juego 5 · Funny Voices (Voces locas) — Practica: frases modelo de la unidad. Participan: voz · todos a la vez.",
+        "pasos": [
+         {
+          "en": "Hello! I'm a mouse!",
+          "es": "Decís una frase de la unidad con voz de ratón (finita)."
+         },
+         {
+          "en": "Hello! I'm a mouse!",
+          "es": "La repiten igual, misma voz."
+         },
+         {
+          "en": "Now a giant! Now a baby! Now a robot!",
+          "es": "Cambiás de voz: gigante, bebé, robot, abuela. Siempre la misma frase."
+         }
+        ],
+        "frase": {
+         "en": "Repeat with my voice.",
+         "es": "Repitan con mi voz."
+        },
+        "nota": "Versión sin competir: Es cooperativo por naturaleza. Dejá que un chico elija la próxima voz (en castellano está bien: vos la traducís)."
+       },
+       "registro": "Inglés · describir a alguien: He's tall. She's got long hair: ✓ lo logra · ½ con ayuda · ○ todavía no."
       },
       {
        "id": "g3-u2-h3",
@@ -11434,7 +12653,30 @@ window.BIBLIA = {
          "que": "Escriben «Grandma have got» o «She are short».",
          "como": "Con he y she: has got y is. Volvé a los dos colores del texto."
         }
-       }
+       },
+       "juego": {
+        "titulo": "Juego 6 · Thumbs Up, Thumbs Down (Pulgar arriba, pulgar abajo) — Practica: verdadero / falso oral con vocabulario. Participan: cuerpo · todos a la vez.",
+        "pasos": [
+         {
+          "en": "Look. It's a window.",
+          "es": "Señalás algo del aula y decís una frase verdadera o falsa."
+         },
+         {
+          "en": "Thumbs up or thumbs down?",
+          "es": "Todos muestran pulgar arriba (verdad) o abajo (mentira), a la vez."
+         },
+         {
+          "en": "Yes! It's a door!",
+          "es": "Corregís en voz alta las falsas y la repiten."
+         }
+        ],
+        "frase": {
+         "en": "Thumbs up if it's true!",
+         "es": "¡Pulgar arriba si es verdad!"
+        },
+        "nota": "Versión sin competir: Nadie pierde. Hacé que voten con los ojos cerrados: así cada uno contesta lo suyo sin copiar al de al lado."
+       },
+       "registro": "Inglés · leer y escribir sobre una familia con is y has got: ✓ lo logra · ½ con ayuda · ○ todavía no."
       }
      ],
      "flash": [
@@ -11726,7 +12968,30 @@ window.BIBLIA = {
          "que": "Dicen «He wearing» o «He's wear».",
          "como": "Siempre las dos partes: He's + wearing. Que lo marquen con dos dedos: «He's» (uno) «wearing» (dos)."
         }
-       }
+       },
+       "juego": {
+        "titulo": "Juego 7 · Be an Animal! (¡Sé un animal!) — Practica: animales y acciones. Participan: cuerpo · todos a la vez.",
+        "pasos": [
+         {
+          "en": "Be a cat!",
+          "es": "Decís un animal; todos lo imitan en el lugar (movimiento y sonido)."
+         },
+         {
+          "en": "Freeze!",
+          "es": "Se congelan en la pose."
+         },
+         {
+          "en": "Be a frog! Jump!",
+          "es": "En 2.º-3.º sumás la acción: «Be a bird. Fly!», «Be a fish. Swim!»."
+         }
+        ],
+        "frase": {
+         "en": "Be a monkey! Freeze!",
+         "es": "¡Sean monos! ¡Congelados!"
+        },
+        "nota": "Versión sin competir: Sin competir: al final cada fila inventa un animal mezclado («a cat-fish!») y el resto lo imita."
+       },
+       "registro": "Inglés · describir la ropa de alguien: He's wearing a green jacket: ✓ lo logra · ½ con ayuda · ○ todavía no."
       },
       {
        "id": "g3-u3-h2",
@@ -11890,7 +13155,30 @@ window.BIBLIA = {
          "que": "Dicen «I have scared» o «He has angry» (como «tengo miedo»).",
          "como": "Las emociones se «son» o se «están»: I'm scared, he's angry. Nunca con have."
         }
-       }
+       },
+       "juego": {
+        "titulo": "Juego 8 · Clap and Stomp (Aplauso y pisotón) — Practica: números del 1 al 20. Participan: cuerpo y voz · todos a la vez.",
+        "pasos": [
+         {
+          "en": "One, two, three…",
+          "es": "Cuentan en coro del 1 al 10 (o al 20) aplaudiendo en cada número."
+         },
+         {
+          "en": "Stomp on three!",
+          "es": "Elegís un número especial: en ese, en vez de aplaudir, pisan fuerte."
+         },
+         {
+          "en": "Stomp on three and six!",
+          "es": "Agregás más números especiales. En 3.º: todos los que terminan en 5."
+         }
+        ],
+        "frase": {
+         "en": "Count with me!",
+         "es": "¡Cuenten conmigo!"
+        },
+        "nota": "Versión sin competir: Objetivo de grupo: llegar al 20 sin que nadie se equivoque. Si alguien se equivoca, se vuelve a empezar todos juntos, sin señalar."
+       },
+       "registro": "Inglés · preguntar y decir cómo se siente alguien: How does he feel? He's scared: ✓ lo logra · ½ con ayuda · ○ todavía no."
       },
       {
        "id": "g3-u3-h3",
@@ -12042,7 +13330,30 @@ window.BIBLIA = {
          "que": "Escriben «a dress black» o «a hat blacks».",
          "como": "El color va antes y nunca lleva s: «a black dress», «black boots»."
         }
-       }
+       },
+       "juego": {
+        "titulo": "Juego 9 · Point Fast (Señalá rápido) — Practica: objetos del aula y del cuerpo. Participan: cuerpo · todos a la vez.",
+        "pasos": [
+         {
+          "en": "Point to the board!",
+          "es": "Nombrás algo del aula; todos señalan."
+         },
+         {
+          "en": "Point to the window! The door! The clock!",
+          "es": "Cada vez más rápido."
+         },
+         {
+          "en": "Point to your nose! Your ear!",
+          "es": "Mezclás aula y cuerpo para que estén atentos."
+         }
+        ],
+        "frase": {
+         "en": "Point to the door!",
+         "es": "¡Señalen la puerta!"
+        },
+        "nota": "Versión sin competir: Sin competir: de vez en cuando señalás vos algo equivocado a propósito; la clase te corrige en coro («No! The window!»)."
+       },
+       "registro": "Inglés · leer y escribir una descripción de ropa con color: I'm wearing a black hat: ✓ lo logra · ½ con ayuda · ○ todavía no."
       }
      ],
      "flash": [
@@ -12362,7 +13673,30 @@ window.BIBLIA = {
          "que": "Dicen «I no like» o «I not like».",
          "como": "Para decir que no, entre el I y el like va don't: «I don't like». Que lo digan moviendo la cabeza que no."
         }
-       }
+       },
+       "juego": {
+        "titulo": "Juego 10 · Rainbow Rows (Filas arcoíris) — Practica: colores y órdenes. Participan: cuerpo · por grupos, todos atentos.",
+        "pasos": [
+         {
+          "en": "This row is red. This row is blue…",
+          "es": "Cada fila recibe un color. Lo repiten para acordarse."
+         },
+         {
+          "en": "Red row, stand up! Blue row, wave!",
+          "es": "Llamás a un color y una acción. Solo esa fila la hace."
+         },
+         {
+          "en": "All the colours, jump!",
+          "es": "Cada tanto llamás a todos juntos."
+         }
+        ],
+        "frase": {
+         "en": "Green row, sit down!",
+         "es": "¡Fila verde, siéntense!"
+        },
+        "nota": "Versión sin competir: Sin puntos: la meta es que el aula parezca un arcoíris que se mueve. Al final todas las filas hacen la ola de colores."
+       },
+       "registro": "Inglés · decir lo que me gusta y lo que no: I like… / I don't like…: ✓ lo logra · ½ con ayuda · ○ todavía no."
       },
       {
        "id": "g3-u4-h2",
@@ -12508,7 +13842,30 @@ window.BIBLIA = {
          "que": "Dicen «Give me an empanada» o se olvidan del please.",
          "como": "En inglés se pide preguntando: «Can I have…?» y please va al final. Hacé de kiosquero que no escucha hasta que oye «please»."
         }
-       }
+       },
+       "juego": {
+        "titulo": "Juego 11 · Body Letters (Letras con el cuerpo) — Practica: abecedario y deletreo (3.º). Participan: cuerpo · todos a la vez.",
+        "pasos": [
+         {
+          "en": "Make a T!",
+          "es": "Decís una letra; todos la forman con los brazos y el cuerpo, parados en su lugar."
+         },
+         {
+          "en": "C-A-T. Cat!",
+          "es": "Deletreás una palabra corta; hacen cada letra mientras la decís."
+         },
+         {
+          "en": "Now you spell. I make the letters.",
+          "es": "Al revés: la clase deletrea en coro una palabra y vos formás las letras."
+         }
+        ],
+        "frase": {
+         "en": "Make the letter with your body.",
+         "es": "Hagan la letra con el cuerpo."
+        },
+        "nota": "Versión sin competir: Sin competir: en parejas, uno hace una letra con el cuerpo y el otro la adivina. Después cambian."
+       },
+       "registro": "Inglés · pedir algo con cortesía: Can I have…, please?: ✓ lo logra · ½ con ayuda · ○ todavía no."
       },
       {
        "id": "g3-u4-h3",
@@ -12668,7 +14025,30 @@ window.BIBLIA = {
          "que": "Escriben «There is six empanadas».",
          "como": "Si son varias: There are. Si es una o no se cuenta: There's. Volvé a la canasta y contá."
         }
-       }
+       },
+       "juego": {
+        "titulo": "Juego 12 · Mystery Mouth (Boca misteriosa) — Practica: vocabulario de la unidad. Participan: voz · todos a la vez.",
+        "pasos": [
+         {
+          "en": "Watch my mouth.",
+          "es": "Movés la boca diciendo una palabra sin sonido, bien exagerado."
+         },
+         {
+          "en": "What's the word?",
+          "es": "Cuando creen saberla, se tocan la nariz. A la cuenta de 3 la dicen todos juntos en voz alta."
+         },
+         {
+          "en": "Yes! Pencil!",
+          "es": "Confirmás y la repiten una vez más con la voz bien clara."
+         }
+        ],
+        "frase": {
+         "en": "Watch my mouth. What's the word?",
+         "es": "Miren mi boca. ¿Qué palabra es?"
+        },
+        "nota": "Versión sin competir: Ya es sin competir porque contestan todos juntos a la cuenta de 3. En parejas: uno hace la boca muda y el otro adivina."
+       },
+       "registro": "Inglés · leer y escribir sobre comida con There's / There are y like: ✓ lo logra · ½ con ayuda · ○ todavía no."
       }
      ],
      "flash": [
@@ -12982,7 +14362,30 @@ window.BIBLIA = {
          "que": "Dicen «There is two beds».",
          "como": "Una cosa: There's. Dos o más: There are. Mostrá un dedo y después la mano abierta."
         }
-       }
+       },
+       "juego": {
+        "titulo": "Juego 13 · Feelings Faces (Caras de emociones) — Practica: emociones: happy, sad, tired, angry, scared, hungry. Participan: cuerpo y voz · todos a la vez.",
+        "pasos": [
+         {
+          "en": "I'm happy!",
+          "es": "Decís una emoción con cara y cuerpo exagerados."
+         },
+         {
+          "en": "Show me sad!",
+          "es": "Todos ponen esa cara a la vez y dicen «I'm sad»."
+         },
+         {
+          "en": "How do you feel?",
+          "es": "Al final cada uno muestra cómo se siente de verdad hoy. Vos lo nombrás en inglés."
+         }
+        ],
+        "frase": {
+         "en": "Show me happy!",
+         "es": "¡Muéstrenme contentos!"
+        },
+        "nota": "Versión sin competir: No hay forma de perder. Sirve para tomar la temperatura del grupo antes de la clase."
+       },
+       "registro": "Inglés · describir una casa con There's y There are: ✓ lo logra · ½ con ayuda · ○ todavía no."
       },
       {
        "id": "g3-u5-h2",
@@ -13139,7 +14542,30 @@ window.BIBLIA = {
          "que": "Dicen «next the TV» (sin to).",
          "como": "Next to va siempre junto, como una sola palabra: «nexto». Juntá las dos manos al decirlo."
         }
-       }
+       },
+       "juego": {
+        "titulo": "Juego 14 · Touch and Freeze (Tocá y congelá) — Practica: partes del cuerpo. Participan: cuerpo · todos a la vez.",
+        "pasos": [
+         {
+          "en": "Touch your head!",
+          "es": "Todos tocan la parte del cuerpo que decís."
+         },
+         {
+          "en": "Touch your nose and your ear!",
+          "es": "Combinás dos partes, con una mano en cada una."
+         },
+         {
+          "en": "Freeze!",
+          "es": "Se quedan quietos en la pose rara que les quedó. Mirás y te reís con ellos."
+         }
+        ],
+        "frase": {
+         "en": "Touch your knees!",
+         "es": "¡Tóquense las rodillas!"
+        },
+        "nota": "Versión sin competir: Sin competir: cerrás con «Touch your friend's shoulder» (hombro del compañero), todos en ronda de filas."
+       },
+       "registro": "Inglés · decir dónde está algo: in, on, under, next to: ✓ lo logra · ½ con ayuda · ○ todavía no."
       },
       {
        "id": "g3-u5-h3",
@@ -13289,7 +14715,30 @@ window.BIBLIA = {
          "que": "Dicen «In my neighbourhood have a park» (por el «tiene» o «hay»).",
          "como": "«Hay» en inglés es There's o There are. Escribí HAY = THERE'S / THERE ARE en un costado del pizarrón."
         }
-       }
+       },
+       "juego": {
+        "titulo": "Juego 15 · Invisible Ball (La pelota invisible) — Practica: categorías de vocabulario. Participan: voz · por filas en coro.",
+        "pasos": [
+         {
+          "en": "I've got an invisible ball. Catch!",
+          "es": "Hacés como que tirás una pelota a una fila. La fila la «atrapa» con las manos."
+         },
+         {
+          "en": "Colours!",
+          "es": "Decís una categoría. La fila que atrapó dice una palabra de esa categoría en coro."
+         },
+         {
+          "en": "Throw it to another row!",
+          "es": "La fila tira la pelota invisible a otra fila, que dice otra palabra."
+         }
+        ],
+        "frase": {
+         "en": "Catch the ball! Say a colour!",
+         "es": "¡Atrapen la pelota! ¡Digan un color!"
+        },
+        "nota": "Versión sin competir: Meta del grupo: cuántas palabras distintas dicen sin repetir. Anotá el número en la esquina del pizarrón y superenlo la próxima."
+       },
+       "registro": "Inglés · contar qué hay en el barrio: There's a kiosk. There are two shops: ✓ lo logra · ½ con ayuda · ○ todavía no."
       }
      ],
      "flash": [
@@ -13630,7 +15079,30 @@ window.BIBLIA = {
          "que": "Dicen «Monkeys can climbs» o «can to climb».",
          "como": "Después de can, el verbo va limpito: can climb, can swim. Nada de s ni de to."
         }
-       }
+       },
+       "juego": {
+        "titulo": "Juego 1 · Colour Statues (Estatuas de colores) — Practica: colores. Participan: cuerpo · todos a la vez.",
+        "pasos": [
+         {
+          "en": "Walk, walk, walk…",
+          "es": "Todos se paran al lado del banco y caminan en el lugar."
+         },
+         {
+          "en": "Freeze! Touch something blue!",
+          "es": "Decís un color. Se congelan tocando algo de ese color: su ropa, el banco, la cartuchera."
+         },
+         {
+          "en": "Well done! Walk again…",
+          "es": "Revisás con la mirada y repetís con otro color. Subí la velocidad."
+         }
+        ],
+        "frase": {
+         "en": "Touch something red!",
+         "es": "¡Toquen algo rojo!"
+        },
+        "nota": "Versión sin competir: Nadie queda afuera: al final contás en voz alta cuántas estatuas lo lograron («Twenty-five statues! Great!») y se proponen superar la marca."
+       },
+       "registro": "Inglés · decir qué pueden y qué no pueden hacer los animales: can / can't: ✓ lo logra · ½ con ayuda · ○ todavía no."
       },
       {
        "id": "g3-u6-h2",
@@ -13804,7 +15276,30 @@ window.BIBLIA = {
          "que": "Dicen «He running» (sin 's).",
          "como": "Siempre van dos partes: He's + running. Una mano para He's, la otra para el -ing, y se juntan."
         }
-       }
+       },
+       "juego": {
+        "titulo": "Juego 2 · Whisper, Shout (Susurro y grito) — Practica: pronunciación de cualquier palabra. Participan: voz · todos a la vez.",
+        "pasos": [
+         {
+          "en": "(susurrando) Banana…",
+          "es": "Decís una palabra de la unidad muy bajito."
+         },
+         {
+          "en": "BANANA!",
+          "es": "Ellos la repiten fuerte (sin gritar de verdad: «voz de cancha chiquita»)."
+         },
+         {
+          "en": "(fuerte) APPLE!",
+          "es": "Ahora al revés: vos fuerte, ellos en susurro. Tu mano arriba = fuerte, abajo = bajito."
+         }
+        ],
+        "frase": {
+         "en": "Say it quietly. Now say it loudly!",
+         "es": "Díganlo bajito. ¡Ahora fuerte!"
+        },
+        "nota": "Versión sin competir: Ya es cooperativo. Para cerrar, que la clase entera diga la palabra bajando la voz de a poco hasta el silencio total."
+       },
+       "registro": "Inglés · decir qué está haciendo alguien ahora: He's running. It's swimming: ✓ lo logra · ½ con ayuda · ○ todavía no."
       },
       {
        "id": "g3-u6-h3",
@@ -13963,7 +15458,30 @@ window.BIBLIA = {
          "que": "Escriben «The birds is flying».",
          "como": "Uno: is. Dos o más: are. The bird is flying; the birds are flying. Volvé al dedo y la mano abierta de agosto."
         }
-       }
+       },
+       "juego": {
+        "titulo": "Juego 3 · Robot Teacher (La seño robot) — Practica: órdenes del aula: stand up, sit down, walk, stop, turn around. Participan: voz · todos a la vez.",
+        "pasos": [
+         {
+          "en": "I'm a robot. Give me orders!",
+          "es": "Te ponés en modo robot (brazos rígidos). Solo te movés si la clase te da una orden en inglés y en coro."
+         },
+         {
+          "en": "Walk! Stop! Turn around!",
+          "es": "Escribí 4 órdenes en el pizarrón con un dibujito. La clase las grita juntas y vos obedecés."
+         },
+         {
+          "en": "Now you are robots!",
+          "es": "Cambio: ellos son robots y vos das las órdenes."
+         }
+        ],
+        "frase": {
+         "en": "Stand up! Sit down! Stop!",
+         "es": "¡Párense! ¡Siéntense! ¡Alto!"
+        },
+        "nota": "Versión sin competir: Sin ganadores: si alguien se equivoca, el robot «se descompone» y todos hacen ruido de robot roto. Se ríen y sigue."
+       },
+       "registro": "Inglés · leer y escribir una escena de la naturaleza con There's y el -ing: ✓ lo logra · ½ con ayuda · ○ todavía no."
       }
      ],
      "flash": [
@@ -14259,7 +15777,30 @@ window.BIBLIA = {
          "que": "Dicen «Let's play to the football» (como «jugar al fútbol»).",
          "como": "En inglés los juegos van sin «to» y sin «the»: Let's play football. Tachá el «to the» en el pizarrón."
         }
-       }
+       },
+       "juego": {
+        "titulo": "Juego 4 · Sleepy Lions (Leones dormidos) — Practica: escuchar una palabra clave entre otras. Participan: cuerpo y voz · todos a la vez.",
+        "pasos": [
+         {
+          "en": "Sleep, lions, sleep…",
+          "es": "Todos apoyan la cabeza en los brazos sobre el banco, ojos cerrados."
+         },
+         {
+          "en": "Red… blue… cat… YELLOW!",
+          "es": "Decís palabras de la unidad despacio. La palabra mágica es la que anunciaste (por ejemplo YELLOW)."
+         },
+         {
+          "en": "ROAR!",
+          "es": "Cuando la escuchan, se despiertan y rugen. Si se despiertan con otra palabra, se vuelven a dormir sin problema."
+         }
+        ],
+        "frase": {
+         "en": "Wake up, lions!",
+         "es": "¡Despiértense, leones!"
+        },
+        "nota": "Versión sin competir: No hay eliminados: el juego es lograr que TODA la clase ruja junta en el momento justo. Contalo como logro del grupo."
+       },
+       "registro": "Inglés · invitar a jugar y contestar: Let's play tag! — OK! / Sorry, not now: ✓ lo logra · ½ con ayuda · ○ todavía no."
       },
       {
        "id": "g3-u7-h2",
@@ -14402,7 +15943,30 @@ window.BIBLIA = {
          "que": "Dicen «I can to swim» o «I no can».",
          "como": "Can va pegado a la acción, sin to: can swim. El «no» es can't, una sola palabra."
         }
-       }
+       },
+       "juego": {
+        "titulo": "Juego 5 · Funny Voices (Voces locas) — Practica: frases modelo de la unidad. Participan: voz · todos a la vez.",
+        "pasos": [
+         {
+          "en": "Hello! I'm a mouse!",
+          "es": "Decís una frase de la unidad con voz de ratón (finita)."
+         },
+         {
+          "en": "Hello! I'm a mouse!",
+          "es": "La repiten igual, misma voz."
+         },
+         {
+          "en": "Now a giant! Now a baby! Now a robot!",
+          "es": "Cambiás de voz: gigante, bebé, robot, abuela. Siempre la misma frase."
+         }
+        ],
+        "frase": {
+         "en": "Repeat with my voice.",
+         "es": "Repitan con mi voz."
+        },
+        "nota": "Versión sin competir: Es cooperativo por naturaleza. Dejá que un chico elija la próxima voz (en castellano está bien: vos la traducís)."
+       },
+       "registro": "Inglés · contar lo que sé y no sé hacer, uniendo con but: ✓ lo logra · ½ con ayuda · ○ todavía no."
       },
       {
        "id": "g3-u7-h3",
@@ -14529,7 +16093,30 @@ window.BIBLIA = {
          "que": "Escriben «she cans» o «she can runs».",
          "como": "Can es igual para todos y la acción queda sin s: she can run. Tachá las s que sobran."
         }
-       }
+       },
+       "juego": {
+        "titulo": "Juego 6 · Thumbs Up, Thumbs Down (Pulgar arriba, pulgar abajo) — Practica: verdadero / falso oral con vocabulario. Participan: cuerpo · todos a la vez.",
+        "pasos": [
+         {
+          "en": "Look. It's a window.",
+          "es": "Señalás algo del aula y decís una frase verdadera o falsa."
+         },
+         {
+          "en": "Thumbs up or thumbs down?",
+          "es": "Todos muestran pulgar arriba (verdad) o abajo (mentira), a la vez."
+         },
+         {
+          "en": "Yes! It's a door!",
+          "es": "Corregís en voz alta las falsas y la repiten."
+         }
+        ],
+        "frase": {
+         "en": "Thumbs up if it's true!",
+         "es": "¡Pulgar arriba si es verdad!"
+        },
+        "nota": "Versión sin competir: Nadie pierde. Hacé que voten con los ojos cerrados: así cada uno contesta lo suyo sin copiar al de al lado."
+       },
+       "registro": "Inglés · leer un texto corto y contar qué pueden hacer otros: He can… She can't…: ✓ lo logra · ½ con ayuda · ○ todavía no."
       }
      ],
      "flash": [
@@ -14828,7 +16415,30 @@ window.BIBLIA = {
          "que": "Dicen «It's sun» o «It's rain».",
          "como": "Para el tiempo se agrega -y: sun → sunny, rain → rainy, wind → windy. Marcá la «y» con otro color."
         }
-       }
+       },
+       "juego": {
+        "titulo": "Juego 7 · Be an Animal! (¡Sé un animal!) — Practica: animales y acciones. Participan: cuerpo · todos a la vez.",
+        "pasos": [
+         {
+          "en": "Be a cat!",
+          "es": "Decís un animal; todos lo imitan en el lugar (movimiento y sonido)."
+         },
+         {
+          "en": "Freeze!",
+          "es": "Se congelan en la pose."
+         },
+         {
+          "en": "Be a frog! Jump!",
+          "es": "En 2.º-3.º sumás la acción: «Be a bird. Fly!», «Be a fish. Swim!»."
+         }
+        ],
+        "frase": {
+         "en": "Be a monkey! Freeze!",
+         "es": "¡Sean monos! ¡Congelados!"
+        },
+        "nota": "Versión sin competir: Sin competir: al final cada fila inventa un animal mezclado («a cat-fish!») y el resto lo imita."
+       },
+       "registro": "Inglés · preguntar y decir cómo está el tiempo: What's the weather like? It's sunny: ✓ lo logra · ½ con ayuda · ○ todavía no."
       },
       {
        "id": "g3-u8-h2",
@@ -14953,7 +16563,30 @@ window.BIBLIA = {
          "que": "Escriben los meses con minúscula o dicen «My birthday is on May».",
          "como": "Los meses van siempre con mayúscula. Con un mes solo, in: in May (on es para los días: on Monday)."
         }
-       }
+       },
+       "juego": {
+        "titulo": "Juego 8 · Clap and Stomp (Aplauso y pisotón) — Practica: números del 1 al 20. Participan: cuerpo y voz · todos a la vez.",
+        "pasos": [
+         {
+          "en": "One, two, three…",
+          "es": "Cuentan en coro del 1 al 10 (o al 20) aplaudiendo en cada número."
+         },
+         {
+          "en": "Stomp on three!",
+          "es": "Elegís un número especial: en ese, en vez de aplaudir, pisan fuerte."
+         },
+         {
+          "en": "Stomp on three and six!",
+          "es": "Agregás más números especiales. En 3.º: todos los que terminan en 5."
+         }
+        ],
+        "frase": {
+         "en": "Count with me!",
+         "es": "¡Cuenten conmigo!"
+        },
+        "nota": "Versión sin competir: Objetivo de grupo: llegar al 20 sin que nadie se equivoque. Si alguien se equivoca, se vuelve a empezar todos juntos, sin señalar."
+       },
+       "registro": "Inglés · nombrar los meses y las estaciones, y decir en qué mes es mi cumpleaños: ✓ lo logra · ½ con ayuda · ○ todavía no."
       },
       {
        "id": "g3-u8-h3",
@@ -15126,7 +16759,30 @@ window.BIBLIA = {
          "que": "Contestan con una palabra suelta («Grandpa», «Under»).",
          "como": "En el quiz la respuesta vale doble con frase entera: It's my grandpa. It's under the table."
         }
-       }
+       },
+       "juego": {
+        "titulo": "Juego 9 · Point Fast (Señalá rápido) — Practica: objetos del aula y del cuerpo. Participan: cuerpo · todos a la vez.",
+        "pasos": [
+         {
+          "en": "Point to the board!",
+          "es": "Nombrás algo del aula; todos señalan."
+         },
+         {
+          "en": "Point to the window! The door! The clock!",
+          "es": "Cada vez más rápido."
+         },
+         {
+          "en": "Point to your nose! Your ear!",
+          "es": "Mezclás aula y cuerpo para que estén atentos."
+         }
+        ],
+        "frase": {
+         "en": "Point to the door!",
+         "es": "¡Señalen la puerta!"
+        },
+        "nota": "Versión sin competir: Sin competir: de vez en cuando señalás vos algo equivocado a propósito; la clase te corrige en coro («No! The window!»)."
+       },
+       "registro": "Inglés · repasar el año con preguntas y respuestas de cada unidad: ✓ lo logra · ½ con ayuda · ○ todavía no."
       }
      ],
      "flash": [
@@ -15476,7 +17132,30 @@ window.BIBLIA = {
          "que": "Dicen «My name's is…» o saludan «Good morning» a la tarde.",
          "como": "«My name's» ya trae el «is»: tachalo en el pizarrón. Y el sol dibujado les recuerda el turno."
         }
-       }
+       },
+       "juego": {
+        "titulo": "Juego 23 · Silent Seven (El siete mudo) — Practica: números hasta 100. Participan: voz y cuerpo · todos a la vez.",
+        "pasos": [
+         {
+          "en": "Let's count to fifty.",
+          "es": "Cuentan en coro, en voz alta."
+         },
+         {
+          "en": "On seven, clap! Don't say it!",
+          "es": "En el 7, en los que terminan en 7 y en los múltiplos de 7 no dicen el número: aplauden."
+         },
+         {
+          "en": "Now count in tens!",
+          "es": "En 5.º: contar de 10 en 10 hasta 100 y después hacia atrás."
+         }
+        ],
+        "frase": {
+         "en": "Count with me. Clap on seven!",
+         "es": "Cuenten conmigo. ¡Aplaudan en el siete!"
+        },
+        "nota": "Versión sin competir: Meta de grupo: llegar al 50 sin error. Si alguien se equivoca, se arranca de nuevo todos juntos, sin señalar a nadie."
+       },
+       "registro": "Inglés · saludar según el momento, presentarse y deletrear el nombre: ✓ lo logra · ½ con ayuda · ○ todavía no."
       },
       {
        "id": "g4-h2",
@@ -15656,7 +17335,30 @@ window.BIBLIA = {
          "que": "Dicen «Math» o «I like the Maths».",
          "como": "Maths lleva s (británico). Las materias van sin «the»: «I like Maths»."
         }
-       }
+       },
+       "juego": {
+        "titulo": "Juego 24 · Opposites (Los opuestos) — Practica: adjetivos opuestos. Participan: cuerpo y voz · todos a la vez.",
+        "pasos": [
+         {
+          "en": "Big!",
+          "es": "Decís un adjetivo con gesto (brazos grandes)."
+         },
+         {
+          "en": "Small!",
+          "es": "Ellos dicen el opuesto con el gesto contrario."
+         },
+         {
+          "en": "Happy! Hot! Tall! Fast!",
+          "es": "Seguís rápido: happy/sad, hot/cold, tall/short, fast/slow, old/new."
+         }
+        ],
+        "frase": {
+         "en": "Tell me the opposite!",
+         "es": "¡Díganme el opuesto!"
+        },
+        "nota": "Versión sin competir: Sin competir: al final la clase inventa gestos nuevos para un par de opuestos y lo adoptan para todo el año."
+       },
+       "registro": "Inglés · nombrar las materias y decir cuál me gusta: ✓ lo logra · ½ con ayuda · ○ todavía no."
       },
       {
        "id": "g4-h3",
@@ -15807,7 +17509,30 @@ window.BIBLIA = {
          "que": "Dicen «There is three windows» o «There are a board».",
          "como": "Uno = is, muchos = are. Gesto de un dedo / mano abierta antes de que hablen."
         }
-       }
+       },
+       "juego": {
+        "titulo": "Juego 25 · Category Record (Récord de la categoría) — Practica: vocabulario de la unidad. Participan: voz · por filas, todos atentos.",
+        "pasos": [
+         {
+          "en": "Food! Row one, go!",
+          "es": "Decís una categoría. La fila 1 dice una palabra en coro."
+         },
+         {
+          "en": "Row two!",
+          "es": "La fila 2 dice otra, y así, sin repetir."
+         },
+         {
+          "en": "Twenty-three words! New record?",
+          "es": "Contás cuántas salieron entre todos."
+         }
+        ],
+        "frase": {
+         "en": "Say a word. Don't repeat!",
+         "es": "Digan una palabra. ¡No repitan!"
+        },
+        "nota": "Versión sin competir: Es un récord del grado contra sí mismo, no de una fila contra otra. Anotalo y en la próxima clase intentan superarlo."
+       },
+       "registro": "Inglés · describir el aula con There is (uno) y There are (varios): ✓ lo logra · ½ con ayuda · ○ todavía no."
       }
      ],
      "flash": [
@@ -16112,7 +17837,30 @@ window.BIBLIA = {
          "que": "Dicen «I have got two brother» o «I don't have got».",
          "como": "Más de uno, con s: two brotherS. Y el «no» es haven't: I haven't got a sister."
         }
-       }
+       },
+       "juego": {
+        "titulo": "Juego 26 · Day Rows (Filas de los días) — Practica: días de la semana, before / after. Participan: cuerpo · por filas.",
+        "pasos": [
+         {
+          "en": "This row is Monday. This row is Tuesday…",
+          "es": "Repartís los días entre las filas (si hay menos filas, días dobles)."
+         },
+         {
+          "en": "What day is after Tuesday?",
+          "es": "Hacés la pregunta; la fila que es ese día se para y dice «Wednesday!»."
+         },
+         {
+          "en": "What day is before Saturday?",
+          "es": "Mezclás before y after. Al final todas las filas se paran en orden de la semana."
+         }
+        ],
+        "frase": {
+         "en": "What day is after Monday?",
+         "es": "¿Qué día viene después del lunes?"
+        },
+        "nota": "Versión sin competir: Sin competir: el objetivo es que la semana salga completa y en orden, como una ola de lunes a domingo."
+       },
+       "registro": "Inglés · contar quiénes forman mi familia: I live with… / I've got… / I haven't got…: ✓ lo logra · ½ con ayuda · ○ todavía no."
       },
       {
        "id": "g4-u2-h2",
@@ -16277,7 +18025,30 @@ window.BIBLIA = {
          "que": "Dicen «She's got hair long» o «a hair curly».",
          "como": "En inglés el adjetivo va antes: long hair, curly hair. Y hair va sin «a»."
         }
-       }
+       },
+       "juego": {
+        "titulo": "Juego 27 · Guess My Animal (Adiviná mi animal) — Practica: preguntas de sí/no: Can it…? Is it…? Has it got…?. Participan: voz · todos a la vez.",
+        "pasos": [
+         {
+          "en": "I'm thinking of an animal.",
+          "es": "Pensás un animal (no lo decís). Escribí en el pizarrón: Can it…? Is it…? Has it got…?"
+         },
+         {
+          "en": "Can it fly? No, it can't.",
+          "es": "La clase te hace preguntas de sí/no, levantando la mano. Solo contestás yes o no."
+         },
+         {
+          "en": "Is it a capybara? Yes!",
+          "es": "Cuando adivinan, todos imitan al animal."
+         }
+        ],
+        "frase": {
+         "en": "Ask me a question!",
+         "es": "¡Háganme una pregunta!"
+        },
+        "nota": "Versión sin competir: Sin competir: la clase tiene que adivinar en menos de 10 preguntas, todos juntos contra «el reloj de preguntas»."
+       },
+       "registro": "Inglés · describir cómo es alguien por fuera: alto o bajo, el pelo, anteojos, barba: ✓ lo logra · ½ con ayuda · ○ todavía no."
       },
       {
        "id": "g4-u2-h3",
@@ -16397,7 +18168,30 @@ window.BIBLIA = {
          "que": "Escriben «She live in…» o «She have got».",
          "como": "Con she y he: lives y has got (la s de she). Marcala en otro color."
         }
-       }
+       },
+       "juego": {
+        "titulo": "Juego 28 · Air Drawing (Dibujar en el aire) — Practica: vocabulario de la unidad. Participan: cuerpo y voz · todos a la vez.",
+        "pasos": [
+         {
+          "en": "Watch my finger.",
+          "es": "Dibujás un objeto en el aire, grande y lento."
+         },
+         {
+          "en": "What is it?",
+          "es": "Cuando creen saber, se tocan la oreja. A la cuenta de 3, todos dicen la palabra."
+         },
+         {
+          "en": "Now you draw a sun!",
+          "es": "Al revés: decís una palabra y todos la dibujan en el aire a la vez."
+         }
+        ],
+        "frase": {
+         "en": "Draw it in the air!",
+         "es": "¡Dibújenlo en el aire!"
+        },
+        "nota": "Versión sin competir: Ya es sin competir. En parejas: uno dibuja en el aire y el otro adivina."
+       },
+       "registro": "Inglés · leer y escribir una descripción corta de una persona: ✓ lo logra · ½ con ayuda · ○ todavía no."
       }
      ],
      "flash": [
@@ -16711,7 +18505,30 @@ window.BIBLIA = {
          "que": "Dicen «zapatillas» como «shoes» o «sneakers».",
          "como": "En inglés británico, que es el que usamos acá, las zapatillas son trainers. Sneakers se entiende, pero es de Estados Unidos."
         }
-       }
+       },
+       "juego": {
+        "titulo": "Juego 16 · Stand Up If… (Parate si…) — Practica: like / have / can con información personal. Participan: cuerpo · todos a la vez.",
+        "pasos": [
+         {
+          "en": "Stand up if you like pizza!",
+          "es": "Decís una frase. Se paran los que es verdad para ellos."
+         },
+         {
+          "en": "Sit down. Stand up if you've got a dog!",
+          "es": "Se sientan y seguís con otra."
+         },
+         {
+          "en": "Your turn. Make a sentence.",
+          "es": "Un chico inventa la próxima frase «Stand up if…»."
+         }
+        ],
+        "frase": {
+         "en": "Stand up if you like football!",
+         "es": "¡Párense si les gusta el fútbol!"
+        },
+        "nota": "Versión sin competir: Ya es sin competir. Cerrá con una frase que incluya a todos («Stand up if you're in 5.º!») para terminar arriba."
+       },
+       "registro": "Inglés · decir qué tengo puesto: I'm wearing my school coat and trainers: ✓ lo logra · ½ con ayuda · ○ todavía no."
       },
       {
        "id": "g4-u3-h2",
@@ -16869,7 +18686,30 @@ window.BIBLIA = {
          "que": "Dicen «I'm feel happy» o «He feel».",
          "como": "O «I'm happy» o «I feel happy»: no las dos juntas. Y con he / she: feels."
         }
-       }
+       },
+       "juego": {
+        "titulo": "Juego 17 · Point to the Corner (Señalá el rincón) — Practica: materias, comidas o deportes favoritos. Participan: cuerpo y voz · todos a la vez.",
+        "pasos": [
+         {
+          "en": "This corner is Maths. This one is Art…",
+          "es": "Cada rincón del aula es una opción. Escribilas en el pizarrón."
+         },
+         {
+          "en": "Point to your favourite!",
+          "es": "Sin moverse del banco, todos señalan su rincón favorito a la vez."
+         },
+         {
+          "en": "Maths people, say it!",
+          "es": "Cada grupo dice en coro «My favourite subject is Maths!»."
+         }
+        ],
+        "frase": {
+         "en": "Point to your favourite subject!",
+         "es": "¡Señalen su materia favorita!"
+        },
+        "nota": "Versión sin competir: Sin competir: contás cuántos señalan cada rincón y lo escriben como mini encuesta del grado («Twelve people like PE»)."
+       },
+       "registro": "Inglés · decir cómo se siente alguien y por qué: I feel nervous because…: ✓ lo logra · ½ con ayuda · ○ todavía no."
       },
       {
        "id": "g4-u3-h3",
@@ -16996,7 +18836,30 @@ window.BIBLIA = {
          "que": "Escriben «porque» al principio de la frase sola: «Because the team is good.»",
          "como": "Because une dos partes: primero la emoción, después el motivo, en la misma oración."
         }
-       }
+       },
+       "juego": {
+        "titulo": "Juego 18 · Spelling Wave (La ola deletreada) — Practica: deletreo. Participan: cuerpo y voz · por filas.",
+        "pasos": [
+         {
+          "en": "Spell 'Monday'.",
+          "es": "Decís una palabra a una fila."
+         },
+         {
+          "en": "M! O! N!…",
+          "es": "Cada chico de la fila dice una letra y se para, como la ola de la cancha."
+         },
+         {
+          "en": "Monday!",
+          "es": "Al terminar, toda la fila dice la palabra junta y se sienta."
+         }
+        ],
+        "frase": {
+         "en": "Let's make a spelling wave!",
+         "es": "¡Hagamos una ola deletreada!"
+        },
+        "nota": "Versión sin competir: Sin competir: si una letra sale mal, la fila vuelve a empezar con ayuda de todo el grado. La meta es que todas las filas completen su ola."
+       },
+       "registro": "Inglés · leer y escribir un texto corto con ropa y emociones: I'm wearing… I feel… because…: ✓ lo logra · ½ con ayuda · ○ todavía no."
       }
      ],
      "flash": [
@@ -17291,7 +19154,30 @@ window.BIBLIA = {
          "que": "Dicen «I take mate cocido» o «I eat breakfast mate cocido».",
          "como": "Para comidas y bebidas, el inglés usa have: «I have mate cocido for breakfast». Lo que tomo y lo que como, con el mismo verbo."
         }
-       }
+       },
+       "juego": {
+        "titulo": "Juego 19 · Odd One Out (El que no va) — Practica: categorías de vocabulario. Participan: cuerpo · todos a la vez.",
+        "pasos": [
+         {
+          "en": "Listen: apple, banana, chair, pear.",
+          "es": "Decís 4 palabras; una no pertenece."
+         },
+         {
+          "en": "Show me with your fingers!",
+          "es": "Todos muestran con los dedos la posición de la que no va (1, 2, 3 o 4)."
+         },
+         {
+          "en": "Number three! A chair is not a fruit.",
+          "es": "Explicás en una frase y la repiten."
+         }
+        ],
+        "frase": {
+         "en": "Which one is different?",
+         "es": "¿Cuál es distinta?"
+        },
+        "nota": "Versión sin competir: Sin competir: alguien da una razón distinta para elegir otra palabra y, si tiene sentido, también vale."
+       },
+       "registro": "Inglés · nombrar las comidas del día: I have mate cocido for breakfast: ✓ lo logra · ½ con ayuda · ○ todavía no."
       },
       {
        "id": "g4-u4-h2",
@@ -17434,7 +19320,30 @@ window.BIBLIA = {
          "que": "Escriben «She have» o «He haves».",
          "como": "Con he y she, have se convierte en has. Ni have ni haves."
         }
-       }
+       },
+       "juego": {
+        "titulo": "Juego 20 · Mime My Day (Mimá mi día) — Practica: rutina diaria (get up, have breakfast, brush my teeth, go to school). Participan: cuerpo y voz · todos a la vez.",
+        "pasos": [
+         {
+          "en": "Seven o'clock. I get up!",
+          "es": "Decís una hora y una acción; todos la miman."
+         },
+         {
+          "en": "What am I doing?",
+          "es": "Al revés: vos mimás y ellos dicen en coro «You're having breakfast!» (o «Breakfast!»)."
+         },
+         {
+          "en": "Fast! Get up, shower, eat, run!",
+          "es": "Cerrás con toda la mañana a toda velocidad."
+         }
+        ],
+        "frase": {
+         "en": "Show me: I brush my teeth.",
+         "es": "Muéstrenme: me lavo los dientes."
+        },
+        "nota": "Versión sin competir: Sin competir: en parejas, uno mima su mañana y el otro la cuenta en voz alta."
+       },
+       "registro": "Inglés · leer sobre desayunos de distintas provincias: She has api for breakfast: ✓ lo logra · ½ con ayuda · ○ todavía no."
       },
       {
        "id": "g4-u4-h3",
@@ -17599,7 +19508,30 @@ window.BIBLIA = {
          "que": "Dicen «fifteen childrens» o «one children».",
          "como": "Child es un chico; children, varios. Children ya es plural: nunca lleva s."
         }
-       }
+       },
+       "juego": {
+        "titulo": "Juego 21 · Arm Clocks (Relojes con los brazos) — Practica: la hora (o'clock, half past). Participan: cuerpo · todos a la vez.",
+        "pasos": [
+         {
+          "en": "You are clocks!",
+          "es": "Parados, los brazos son las agujas: un brazo largo (minutos) y otro corto (hora)."
+         },
+         {
+          "en": "It's three o'clock!",
+          "es": "Decís una hora; todos la arman con los brazos."
+         },
+         {
+          "en": "What time is it?",
+          "es": "Al revés: vos ponés los brazos y ellos dicen la hora en coro."
+         }
+        ],
+        "frase": {
+         "en": "What time is it? It's nine o'clock.",
+         "es": "¿Qué hora es? Son las nueve."
+        },
+        "nota": "Versión sin competir: Sin competir: en parejas, uno arma una hora y el otro la dice. Después cambian."
+       },
+       "registro": "Inglés · hacer una encuesta y contar los resultados: Five children like pizza: ✓ lo logra · ½ con ayuda · ○ todavía no."
       }
      ],
      "flash": [
@@ -17911,7 +19843,30 @@ window.BIBLIA = {
          "que": "Dicen «I live in house» o «I live in flat» (sin a).",
          "como": "Una casa: a house; un departamento: a flat. «I live in A house», con palmada en la a."
         }
-       }
+       },
+       "juego": {
+        "titulo": "Juego 22 · Back Writing (Escritura en la espalda) — Practica: deletreo y vocabulario. Participan: cuerpo · en parejas, todos a la vez.",
+        "pasos": [
+         {
+          "en": "Sit back to back.",
+          "es": "En parejas: uno de espaldas al otro."
+         },
+         {
+          "en": "Write a letter on your friend's back.",
+          "es": "Con el dedo, uno escribe una letra (o palabra corta en 5.º) en la espalda del otro."
+         },
+         {
+          "en": "What is it? Change!",
+          "es": "El otro adivina en inglés. Después cambian de rol."
+         }
+        ],
+        "frase": {
+         "en": "Write a word on your friend's back.",
+         "es": "Escribí una palabra en la espalda de tu compañero."
+        },
+        "nota": "Versión sin competir: Ya es sin competir. Pedí que escriban con dedo suave y que pregunten «Can I?» antes de tocar."
+       },
+       "registro": "Inglés · contar dónde vivimos y cuál es nuestro lugar favorito de la casa, con because: ✓ lo logra · ½ con ayuda · ○ todavía no."
       },
       {
        "id": "g4-u5-h2",
@@ -18083,7 +20038,30 @@ window.BIBLIA = {
          "que": "Dicen «between the kiosk the park» (sin and).",
          "como": "Between siempre lleva dos cosas y un and en el medio: between A and B. Dos manos y la palabra and en el centro."
         }
-       }
+       },
+       "juego": {
+        "titulo": "Juego 23 · Silent Seven (El siete mudo) — Practica: números hasta 100. Participan: voz y cuerpo · todos a la vez.",
+        "pasos": [
+         {
+          "en": "Let's count to fifty.",
+          "es": "Cuentan en coro, en voz alta."
+         },
+         {
+          "en": "On seven, clap! Don't say it!",
+          "es": "En el 7, en los que terminan en 7 y en los múltiplos de 7 no dicen el número: aplauden."
+         },
+         {
+          "en": "Now count in tens!",
+          "es": "En 5.º: contar de 10 en 10 hasta 100 y después hacia atrás."
+         }
+        ],
+        "frase": {
+         "en": "Count with me. Clap on seven!",
+         "es": "Cuenten conmigo. ¡Aplaudan en el siete!"
+        },
+        "nota": "Versión sin competir: Meta de grupo: llegar al 50 sin error. Si alguien se equivoca, se arranca de nuevo todos juntos, sin señalar a nadie."
+       },
+       "registro": "Inglés · decir dónde está un lugar del barrio: next to, between, near: ✓ lo logra · ½ con ayuda · ○ todavía no."
       },
       {
        "id": "g4-u5-h3",
@@ -18240,7 +20218,30 @@ window.BIBLIA = {
          "que": "Dicen «Where is my glasses?».",
          "como": "Glasses, como trousers y scissors, es siempre plural en inglés: Where ARE my glasses? They're on your head!"
         }
-       }
+       },
+       "juego": {
+        "titulo": "Juego 24 · Opposites (Los opuestos) — Practica: adjetivos opuestos. Participan: cuerpo y voz · todos a la vez.",
+        "pasos": [
+         {
+          "en": "Big!",
+          "es": "Decís un adjetivo con gesto (brazos grandes)."
+         },
+         {
+          "en": "Small!",
+          "es": "Ellos dicen el opuesto con el gesto contrario."
+         },
+         {
+          "en": "Happy! Hot! Tall! Fast!",
+          "es": "Seguís rápido: happy/sad, hot/cold, tall/short, fast/slow, old/new."
+         }
+        ],
+        "frase": {
+         "en": "Tell me the opposite!",
+         "es": "¡Díganme el opuesto!"
+        },
+        "nota": "Versión sin competir: Sin competir: al final la clase inventa gestos nuevos para un par de opuestos y lo adoptan para todo el año."
+       },
+       "registro": "Inglés · preguntar y contestar dónde está algo en la casa: Where are my glasses? Are they…?: ✓ lo logra · ½ con ayuda · ○ todavía no."
       }
      ],
      "flash": [
@@ -18556,7 +20557,30 @@ window.BIBLIA = {
          "que": "Dicen «Penguins lives…» o «They eats…».",
          "como": "Con they (ellos) el verbo va sin s: they live, they eat. La s es solo para he, she, it."
         }
-       }
+       },
+       "juego": {
+        "titulo": "Juego 25 · Category Record (Récord de la categoría) — Practica: vocabulario de la unidad. Participan: voz · por filas, todos atentos.",
+        "pasos": [
+         {
+          "en": "Food! Row one, go!",
+          "es": "Decís una categoría. La fila 1 dice una palabra en coro."
+         },
+         {
+          "en": "Row two!",
+          "es": "La fila 2 dice otra, y así, sin repetir."
+         },
+         {
+          "en": "Twenty-three words! New record?",
+          "es": "Contás cuántas salieron entre todos."
+         }
+        ],
+        "frase": {
+         "en": "Say a word. Don't repeat!",
+         "es": "Digan una palabra. ¡No repitan!"
+        },
+        "nota": "Versión sin competir: Es un récord del grado contra sí mismo, no de una fila contra otra. Anotalo y en la próxima clase intentan superarlo."
+       },
+       "registro": "Inglés · decir dónde viven y qué comen los animales: They live in… They eat…: ✓ lo logra · ½ con ayuda · ○ todavía no."
       },
       {
        "id": "g4-u6-h2",
@@ -18717,7 +20741,30 @@ window.BIBLIA = {
          "que": "Dicen «It's sun» o «Is rainy» (sin It).",
          "como": "El molde es It's + palabra con y: It's sunny, it's rainy. Siempre con It's adelante."
         }
-       }
+       },
+       "juego": {
+        "titulo": "Juego 26 · Day Rows (Filas de los días) — Practica: días de la semana, before / after. Participan: cuerpo · por filas.",
+        "pasos": [
+         {
+          "en": "This row is Monday. This row is Tuesday…",
+          "es": "Repartís los días entre las filas (si hay menos filas, días dobles)."
+         },
+         {
+          "en": "What day is after Tuesday?",
+          "es": "Hacés la pregunta; la fila que es ese día se para y dice «Wednesday!»."
+         },
+         {
+          "en": "What day is before Saturday?",
+          "es": "Mezclás before y after. Al final todas las filas se paran en orden de la semana."
+         }
+        ],
+        "frase": {
+         "en": "What day is after Monday?",
+         "es": "¿Qué día viene después del lunes?"
+        },
+        "nota": "Versión sin competir: Sin competir: el objetivo es que la semana salga completa y en orden, como una ola de lunes a domingo."
+       },
+       "registro": "Inglés · preguntar y decir cómo está el tiempo: What's the weather like? It's windy: ✓ lo logra · ½ con ayuda · ○ todavía no."
       },
       {
        "id": "g4-u6-h3",
@@ -18853,7 +20900,30 @@ window.BIBLIA = {
          "que": "Escriben «They has got brown hair».",
          "como": "Con they: they've got (o they have). Nunca has. Has es solo para he, she, it."
         }
-       }
+       },
+       "juego": {
+        "titulo": "Juego 27 · Guess My Animal (Adiviná mi animal) — Practica: preguntas de sí/no: Can it…? Is it…? Has it got…?. Participan: voz · todos a la vez.",
+        "pasos": [
+         {
+          "en": "I'm thinking of an animal.",
+          "es": "Pensás un animal (no lo decís). Escribí en el pizarrón: Can it…? Is it…? Has it got…?"
+         },
+         {
+          "en": "Can it fly? No, it can't.",
+          "es": "La clase te hace preguntas de sí/no, levantando la mano. Solo contestás yes o no."
+         },
+         {
+          "en": "Is it a capybara? Yes!",
+          "es": "Cuando adivinan, todos imitan al animal."
+         }
+        ],
+        "frase": {
+         "en": "Ask me a question!",
+         "es": "¡Háganme una pregunta!"
+        },
+        "nota": "Versión sin competir: Sin competir: la clase tiene que adivinar en menos de 10 preguntas, todos juntos contra «el reloj de preguntas»."
+       },
+       "registro": "Inglés · leer y escribir un texto informativo sobre un animal: ✓ lo logra · ½ con ayuda · ○ todavía no."
       }
      ],
      "flash": [
@@ -19146,7 +21216,30 @@ window.BIBLIA = {
          "que": "Dicen «I play to the football» o «I go to swimming».",
          "como": "Play va directo: play football. Go swimming va sin «to» (es una actividad, no un lugar): go to the club, pero go swimming."
         }
-       }
+       },
+       "juego": {
+        "titulo": "Juego 28 · Air Drawing (Dibujar en el aire) — Practica: vocabulario de la unidad. Participan: cuerpo y voz · todos a la vez.",
+        "pasos": [
+         {
+          "en": "Watch my finger.",
+          "es": "Dibujás un objeto en el aire, grande y lento."
+         },
+         {
+          "en": "What is it?",
+          "es": "Cuando creen saber, se tocan la oreja. A la cuenta de 3, todos dicen la palabra."
+         },
+         {
+          "en": "Now you draw a sun!",
+          "es": "Al revés: decís una palabra y todos la dibujan en el aire a la vez."
+         }
+        ],
+        "frase": {
+         "en": "Draw it in the air!",
+         "es": "¡Dibújenlo en el aire!"
+        },
+        "nota": "Versión sin competir: Ya es sin competir. En parejas: uno dibuja en el aire y el otro adivina."
+       },
+       "registro": "Inglés · contar qué hago cada día en mi tiempo libre: On Saturdays I play football: ✓ lo logra · ½ con ayuda · ○ todavía no."
       },
       {
        "id": "g4-u7-h2",
@@ -19318,7 +21411,30 @@ window.BIBLIA = {
          "que": "Contestan «Yes, I do» a una pregunta con can.",
          "como": "Se contesta con la misma palabra de la pregunta: Can you…? → Yes, I can. Do you…? → Yes, I do."
         }
-       }
+       },
+       "juego": {
+        "titulo": "Juego 16 · Stand Up If… (Parate si…) — Practica: like / have / can con información personal. Participan: cuerpo · todos a la vez.",
+        "pasos": [
+         {
+          "en": "Stand up if you like pizza!",
+          "es": "Decís una frase. Se paran los que es verdad para ellos."
+         },
+         {
+          "en": "Sit down. Stand up if you've got a dog!",
+          "es": "Se sientan y seguís con otra."
+         },
+         {
+          "en": "Your turn. Make a sentence.",
+          "es": "Un chico inventa la próxima frase «Stand up if…»."
+         }
+        ],
+        "frase": {
+         "en": "Stand up if you like football!",
+         "es": "¡Párense si les gusta el fútbol!"
+        },
+        "nota": "Versión sin competir: Ya es sin competir. Cerrá con una frase que incluya a todos («Stand up if you're in 5.º!») para terminar arriba."
+       },
+       "registro": "Inglés · hacer una encuesta con Can you…? y contar los resultados: ✓ lo logra · ½ con ayuda · ○ todavía no."
       },
       {
        "id": "g4-u7-h3",
@@ -19455,7 +21571,30 @@ window.BIBLIA = {
          "que": "Escriben «she play» o «he go».",
          "como": "Con he y she el verbo lleva s: she plays, he goes. Que marquen la s con un círculo en sus frases."
         }
-       }
+       },
+       "juego": {
+        "titulo": "Juego 17 · Point to the Corner (Señalá el rincón) — Practica: materias, comidas o deportes favoritos. Participan: cuerpo y voz · todos a la vez.",
+        "pasos": [
+         {
+          "en": "This corner is Maths. This one is Art…",
+          "es": "Cada rincón del aula es una opción. Escribilas en el pizarrón."
+         },
+         {
+          "en": "Point to your favourite!",
+          "es": "Sin moverse del banco, todos señalan su rincón favorito a la vez."
+         },
+         {
+          "en": "Maths people, say it!",
+          "es": "Cada grupo dice en coro «My favourite subject is Maths!»."
+         }
+        ],
+        "frase": {
+         "en": "Point to your favourite subject!",
+         "es": "¡Señalen su materia favorita!"
+        },
+        "nota": "Versión sin competir: Sin competir: contás cuántos señalan cada rincón y lo escriben como mini encuesta del grado («Twelve people like PE»)."
+       },
+       "registro": "Inglés · leer y contar el tiempo libre de otra persona: He plays… She goes…: ✓ lo logra · ½ con ayuda · ○ todavía no."
       }
      ],
      "flash": [
@@ -19755,7 +21894,30 @@ window.BIBLIA = {
          "que": "Dicen «It's half past nine» para las 8:30 (como en castellano «media para las nueve»).",
          "como": "Half past mira la hora que pasó: 8:30 es half past EIGHT. Señalá el 8 del reloj."
         }
-       }
+       },
+       "juego": {
+        "titulo": "Juego 18 · Spelling Wave (La ola deletreada) — Practica: deletreo. Participan: cuerpo y voz · por filas.",
+        "pasos": [
+         {
+          "en": "Spell 'Monday'.",
+          "es": "Decís una palabra a una fila."
+         },
+         {
+          "en": "M! O! N!…",
+          "es": "Cada chico de la fila dice una letra y se para, como la ola de la cancha."
+         },
+         {
+          "en": "Monday!",
+          "es": "Al terminar, toda la fila dice la palabra junta y se sienta."
+         }
+        ],
+        "frase": {
+         "en": "Let's make a spelling wave!",
+         "es": "¡Hagamos una ola deletreada!"
+        },
+        "nota": "Versión sin competir: Sin competir: si una letra sale mal, la fila vuelve a empezar con ayuda de todo el grado. La meta es que todas las filas completen su ola."
+       },
+       "registro": "Inglés · preguntar y decir la hora en punto y y media: It's seven o'clock. It's half past eight: ✓ lo logra · ½ con ayuda · ○ todavía no."
       },
       {
        "id": "g4-u8-h2",
@@ -19879,7 +22041,30 @@ window.BIBLIA = {
          "que": "Dicen «I get up in seven» o «I wake up at the seven».",
          "como": "Para la hora, at y nada más: at seven o'clock. In es para partes del día: in the morning."
         }
-       }
+       },
+       "juego": {
+        "titulo": "Juego 19 · Odd One Out (El que no va) — Practica: categorías de vocabulario. Participan: cuerpo · todos a la vez.",
+        "pasos": [
+         {
+          "en": "Listen: apple, banana, chair, pear.",
+          "es": "Decís 4 palabras; una no pertenece."
+         },
+         {
+          "en": "Show me with your fingers!",
+          "es": "Todos muestran con los dedos la posición de la que no va (1, 2, 3 o 4)."
+         },
+         {
+          "en": "Number three! A chair is not a fruit.",
+          "es": "Explicás en una frase y la repiten."
+         }
+        ],
+        "frase": {
+         "en": "Which one is different?",
+         "es": "¿Cuál es distinta?"
+        },
+        "nota": "Versión sin competir: Sin competir: alguien da una razón distinta para elegir otra palabra y, si tiene sentido, también vale."
+       },
+       "registro": "Inglés · contar mi día con horas: I get up at seven o'clock: ✓ lo logra · ½ con ayuda · ○ todavía no."
       },
       {
        "id": "g4-u8-h3",
@@ -20044,7 +22229,30 @@ window.BIBLIA = {
          "que": "Contestan todo con «yes» o con una palabra.",
          "como": "En la entrevista de radio no se puede contestar con una palabra: el que contesta corto, vuelve a decirlo «para los oyentes»."
         }
-       }
+       },
+       "juego": {
+        "titulo": "Juego 20 · Mime My Day (Mimá mi día) — Practica: rutina diaria (get up, have breakfast, brush my teeth, go to school). Participan: cuerpo y voz · todos a la vez.",
+        "pasos": [
+         {
+          "en": "Seven o'clock. I get up!",
+          "es": "Decís una hora y una acción; todos la miman."
+         },
+         {
+          "en": "What am I doing?",
+          "es": "Al revés: vos mimás y ellos dicen en coro «You're having breakfast!» (o «Breakfast!»)."
+         },
+         {
+          "en": "Fast! Get up, shower, eat, run!",
+          "es": "Cerrás con toda la mañana a toda velocidad."
+         }
+        ],
+        "frase": {
+         "en": "Show me: I brush my teeth.",
+         "es": "Muéstrenme: me lavo los dientes."
+        },
+        "nota": "Versión sin competir: Sin competir: en parejas, uno mima su mañana y el otro la cuenta en voz alta."
+       },
+       "registro": "Inglés · repasar el año con una entrevista que junta las preguntas de todas las unidades: ✓ lo logra · ½ con ayuda · ○ todavía no."
       }
      ],
      "flash": [
@@ -20396,7 +22604,30 @@ window.BIBLIA = {
          "que": "Pronuncian Wednesday como se escribe («wed-nes-dei») y escriben los días en minúscula.",
          "como": "Wednesday suena «uénsdei» (la d no se dice). En inglés los días van siempre con mayúscula."
         }
-       }
+       },
+       "juego": {
+        "titulo": "Juego 28 · Air Drawing (Dibujar en el aire) — Practica: vocabulario de la unidad. Participan: cuerpo y voz · todos a la vez.",
+        "pasos": [
+         {
+          "en": "Watch my finger.",
+          "es": "Dibujás un objeto en el aire, grande y lento."
+         },
+         {
+          "en": "What is it?",
+          "es": "Cuando creen saber, se tocan la oreja. A la cuenta de 3, todos dicen la palabra."
+         },
+         {
+          "en": "Now you draw a sun!",
+          "es": "Al revés: decís una palabra y todos la dibujan en el aire a la vez."
+         }
+        ],
+        "frase": {
+         "en": "Draw it in the air!",
+         "es": "¡Dibújenlo en el aire!"
+        },
+        "nota": "Versión sin competir: Ya es sin competir. En parejas: uno dibuja en el aire y el otro adivina."
+       },
+       "registro": "Inglés · decir los días y qué día es hoy: ✓ lo logra · ½ con ayuda · ○ todavía no."
       },
       {
        "id": "g5-h2",
@@ -20614,7 +22845,30 @@ window.BIBLIA = {
          "que": "Dicen «In Monday» o «He have».",
          "como": "Con los días va «on» (on Monday). Con he/she, has."
         }
-       }
+       },
+       "juego": {
+        "titulo": "Juego 16 · Stand Up If… (Parate si…) — Practica: like / have / can con información personal. Participan: cuerpo · todos a la vez.",
+        "pasos": [
+         {
+          "en": "Stand up if you like pizza!",
+          "es": "Decís una frase. Se paran los que es verdad para ellos."
+         },
+         {
+          "en": "Sit down. Stand up if you've got a dog!",
+          "es": "Se sientan y seguís con otra."
+         },
+         {
+          "en": "Your turn. Make a sentence.",
+          "es": "Un chico inventa la próxima frase «Stand up if…»."
+         }
+        ],
+        "frase": {
+         "en": "Stand up if you like football!",
+         "es": "¡Párense si les gusta el fútbol!"
+        },
+        "nota": "Versión sin competir: Ya es sin competir. Cerrá con una frase que incluya a todos («Stand up if you're in 5.º!») para terminar arriba."
+       },
+       "registro": "Inglés · leer un horario y decir qué materias hay cada día (I have / he has): ✓ lo logra · ½ con ayuda · ○ todavía no."
       },
       {
        "id": "g5-h3",
@@ -20775,7 +23029,30 @@ window.BIBLIA = {
          "que": "Dicen «She like Maths» (sin s) o «She don't like».",
          "como": "Volvé a la s de color. Con she/he: likes, doesn't like."
         }
-       }
+       },
+       "juego": {
+        "titulo": "Juego 17 · Point to the Corner (Señalá el rincón) — Practica: materias, comidas o deportes favoritos. Participan: cuerpo y voz · todos a la vez.",
+        "pasos": [
+         {
+          "en": "This corner is Maths. This one is Art…",
+          "es": "Cada rincón del aula es una opción. Escribilas en el pizarrón."
+         },
+         {
+          "en": "Point to your favourite!",
+          "es": "Sin moverse del banco, todos señalan su rincón favorito a la vez."
+         },
+         {
+          "en": "Maths people, say it!",
+          "es": "Cada grupo dice en coro «My favourite subject is Maths!»."
+         }
+        ],
+        "frase": {
+         "en": "Point to your favourite subject!",
+         "es": "¡Señalen su materia favorita!"
+        },
+        "nota": "Versión sin competir: Sin competir: contás cuántos señalan cada rincón y lo escriben como mini encuesta del grado («Twelve people like PE»)."
+       },
+       "registro": "Inglés · preguntar y contar gustos: Do you like…? / She likes… / She doesn't like…: ✓ lo logra · ½ con ayuda · ○ todavía no."
       }
      ],
      "flash": [
@@ -21102,7 +23379,30 @@ window.BIBLIA = {
          "que": "Pronuncian cousin y aunt como se escriben.",
          "como": "Cousin suena «késin» y aunt suena «ant» (o «aant»). Que lo anoten en lápiz arriba de la palabra."
         }
-       }
+       },
+       "juego": {
+        "titulo": "Juego 18 · Spelling Wave (La ola deletreada) — Practica: deletreo. Participan: cuerpo y voz · por filas.",
+        "pasos": [
+         {
+          "en": "Spell 'Monday'.",
+          "es": "Decís una palabra a una fila."
+         },
+         {
+          "en": "M! O! N!…",
+          "es": "Cada chico de la fila dice una letra y se para, como la ola de la cancha."
+         },
+         {
+          "en": "Monday!",
+          "es": "Al terminar, toda la fila dice la palabra junta y se sienta."
+         }
+        ],
+        "frase": {
+         "en": "Let's make a spelling wave!",
+         "es": "¡Hagamos una ola deletreada!"
+        },
+        "nota": "Versión sin competir: Sin competir: si una letra sale mal, la fila vuelve a empezar con ayuda de todo el grado. La meta es que todas las filas completen su ola."
+       },
+       "registro": "Inglés · nombrar a la familia grande: aunt, uncle, cousin, grandparents: ✓ lo logra · ½ con ayuda · ○ todavía no."
       },
       {
        "id": "g5-u2-h2",
@@ -21263,7 +23563,30 @@ window.BIBLIA = {
          "que": "Dicen «She's very sympathetic» para decir que es simpática.",
          "como": "Sympathetic es «comprensivo». Simpático es friendly (o nice)."
         }
-       }
+       },
+       "juego": {
+        "titulo": "Juego 19 · Odd One Out (El que no va) — Practica: categorías de vocabulario. Participan: cuerpo · todos a la vez.",
+        "pasos": [
+         {
+          "en": "Listen: apple, banana, chair, pear.",
+          "es": "Decís 4 palabras; una no pertenece."
+         },
+         {
+          "en": "Show me with your fingers!",
+          "es": "Todos muestran con los dedos la posición de la que no va (1, 2, 3 o 4)."
+         },
+         {
+          "en": "Number three! A chair is not a fruit.",
+          "es": "Explicás en una frase y la repiten."
+         }
+        ],
+        "frase": {
+         "en": "Which one is different?",
+         "es": "¿Cuál es distinta?"
+        },
+        "nota": "Versión sin competir: Sin competir: alguien da una razón distinta para elegir otra palabra y, si tiene sentido, también vale."
+       },
+       "registro": "Inglés · decir cómo es alguien de carácter: friendly, funny, shy, clever, kind: ✓ lo logra · ½ con ayuda · ○ todavía no."
       },
       {
        "id": "g5-u2-h3",
@@ -21394,7 +23717,30 @@ window.BIBLIA = {
          "que": "Escriben «He has seventy-two years» o «a beard grey».",
          "como": "La edad se «es»: He's seventy-two. Y el color va antes: a grey beard."
         }
-       }
+       },
+       "juego": {
+        "titulo": "Juego 20 · Mime My Day (Mimá mi día) — Practica: rutina diaria (get up, have breakfast, brush my teeth, go to school). Participan: cuerpo y voz · todos a la vez.",
+        "pasos": [
+         {
+          "en": "Seven o'clock. I get up!",
+          "es": "Decís una hora y una acción; todos la miman."
+         },
+         {
+          "en": "What am I doing?",
+          "es": "Al revés: vos mimás y ellos dicen en coro «You're having breakfast!» (o «Breakfast!»)."
+         },
+         {
+          "en": "Fast! Get up, shower, eat, run!",
+          "es": "Cerrás con toda la mañana a toda velocidad."
+         }
+        ],
+        "frase": {
+         "en": "Show me: I brush my teeth.",
+         "es": "Muéstrenme: me lavo los dientes."
+        },
+        "nota": "Versión sin competir: Sin competir: en parejas, uno mima su mañana y el otro la cuenta en voz alta."
+       },
+       "registro": "Inglés · leer y escribir un párrafo sobre una persona: cómo es por fuera y por dentro: ✓ lo logra · ½ con ayuda · ○ todavía no."
       }
      ],
      "flash": [
@@ -21716,7 +24062,30 @@ window.BIBLIA = {
          "que": "Dicen «a jean» o «a sunglass».",
          "como": "Jeans, sunglasses y trousers siempre van en plural (como «los anteojos»). Sin «a»: «He's wearing jeans»."
         }
-       }
+       },
+       "juego": {
+        "titulo": "Juego 21 · Arm Clocks (Relojes con los brazos) — Practica: la hora (o'clock, half past). Participan: cuerpo · todos a la vez.",
+        "pasos": [
+         {
+          "en": "You are clocks!",
+          "es": "Parados, los brazos son las agujas: un brazo largo (minutos) y otro corto (hora)."
+         },
+         {
+          "en": "It's three o'clock!",
+          "es": "Decís una hora; todos la arman con los brazos."
+         },
+         {
+          "en": "What time is it?",
+          "es": "Al revés: vos ponés los brazos y ellos dicen la hora en coro."
+         }
+        ],
+        "frase": {
+         "en": "What time is it? It's nine o'clock.",
+         "es": "¿Qué hora es? Son las nueve."
+        },
+        "nota": "Versión sin competir: Sin competir: en parejas, uno arma una hora y el otro la dice. Después cambian."
+       },
+       "registro": "Inglés · describir ropa y accesorios: He's wearing a hoodie and sunglasses: ✓ lo logra · ½ con ayuda · ○ todavía no."
       },
       {
        "id": "g5-u3-h2",
@@ -21887,7 +24256,30 @@ window.BIBLIA = {
          "que": "Ponen la frecuencia al final: «I wear a cap sometimes always».",
          "como": "Una sola palabra de frecuencia y antes del verbo: «I always wear…». Con is es al revés: «She is always happy»."
         }
-       }
+       },
+       "juego": {
+        "titulo": "Juego 22 · Back Writing (Escritura en la espalda) — Practica: deletreo y vocabulario. Participan: cuerpo · en parejas, todos a la vez.",
+        "pasos": [
+         {
+          "en": "Sit back to back.",
+          "es": "En parejas: uno de espaldas al otro."
+         },
+         {
+          "en": "Write a letter on your friend's back.",
+          "es": "Con el dedo, uno escribe una letra (o palabra corta en 5.º) en la espalda del otro."
+         },
+         {
+          "en": "What is it? Change!",
+          "es": "El otro adivina en inglés. Después cambian de rol."
+         }
+        ],
+        "frase": {
+         "en": "Write a word on your friend's back.",
+         "es": "Escribí una palabra en la espalda de tu compañero."
+        },
+        "nota": "Versión sin competir: Ya es sin competir. Pedí que escriban con dedo suave y que pregunten «Can I?» antes de tocar."
+       },
+       "registro": "Inglés · hablar de hábitos con palabras de frecuencia: I always / never wear…: ✓ lo logra · ½ con ayuda · ○ todavía no."
       },
       {
        "id": "g5-u3-h3",
@@ -22038,7 +24430,30 @@ window.BIBLIA = {
          "que": "Escriben «She often feel bored» o «She feels often bored».",
          "como": "Con she: feels con s, y la frecuencia antes: «She often feels bored»."
         }
-       }
+       },
+       "juego": {
+        "titulo": "Juego 23 · Silent Seven (El siete mudo) — Practica: números hasta 100. Participan: voz y cuerpo · todos a la vez.",
+        "pasos": [
+         {
+          "en": "Let's count to fifty.",
+          "es": "Cuentan en coro, en voz alta."
+         },
+         {
+          "en": "On seven, clap! Don't say it!",
+          "es": "En el 7, en los que terminan en 7 y en los múltiplos de 7 no dicen el número: aplauden."
+         },
+         {
+          "en": "Now count in tens!",
+          "es": "En 5.º: contar de 10 en 10 hasta 100 y después hacia atrás."
+         }
+        ],
+        "frase": {
+         "en": "Count with me. Clap on seven!",
+         "es": "Cuenten conmigo. ¡Aplaudan en el siete!"
+        },
+        "nota": "Versión sin competir: Meta de grupo: llegar al 50 sin error. Si alguien se equivoca, se arranca de nuevo todos juntos, sin señalar a nadie."
+       },
+       "registro": "Inglés · combinar emociones y frecuencia: I usually feel sleepy on Monday mornings: ✓ lo logra · ½ con ayuda · ○ todavía no."
       }
      ],
      "flash": [
@@ -22389,7 +24804,30 @@ window.BIBLIA = {
          "que": "Confunden fourteen y forty, o escriben «fourty».",
          "como": "Forty no lleva u (aunque four sí). Y en el oído: fourTEEN termina fuerte; FORty arranca fuerte."
         }
-       }
+       },
+       "juego": {
+        "titulo": "Juego 24 · Opposites (Los opuestos) — Practica: adjetivos opuestos. Participan: cuerpo y voz · todos a la vez.",
+        "pasos": [
+         {
+          "en": "Big!",
+          "es": "Decís un adjetivo con gesto (brazos grandes)."
+         },
+         {
+          "en": "Small!",
+          "es": "Ellos dicen el opuesto con el gesto contrario."
+         },
+         {
+          "en": "Happy! Hot! Tall! Fast!",
+          "es": "Seguís rápido: happy/sad, hot/cold, tall/short, fast/slow, old/new."
+         }
+        ],
+        "frase": {
+         "en": "Tell me the opposite!",
+         "es": "¡Díganme el opuesto!"
+        },
+        "nota": "Versión sin competir: Sin competir: al final la clase inventa gestos nuevos para un par de opuestos y lo adoptan para todo el año."
+       },
+       "registro": "Inglés · decir precios con números hasta 100: It's thirty-five pesos: ✓ lo logra · ½ con ayuda · ○ todavía no."
       },
       {
        "id": "g5-u4-h2",
@@ -22508,7 +24946,30 @@ window.BIBLIA = {
          "que": "Preguntan «How many is an empanada?».",
          "como": "Para la plata: How much. How many es para contar cosas («How many empanadas?»)."
         }
-       }
+       },
+       "juego": {
+        "titulo": "Juego 25 · Category Record (Récord de la categoría) — Practica: vocabulario de la unidad. Participan: voz · por filas, todos atentos.",
+        "pasos": [
+         {
+          "en": "Food! Row one, go!",
+          "es": "Decís una categoría. La fila 1 dice una palabra en coro."
+         },
+         {
+          "en": "Row two!",
+          "es": "La fila 2 dice otra, y así, sin repetir."
+         },
+         {
+          "en": "Twenty-three words! New record?",
+          "es": "Contás cuántas salieron entre todos."
+         }
+        ],
+        "frase": {
+         "en": "Say a word. Don't repeat!",
+         "es": "Digan una palabra. ¡No repitan!"
+        },
+        "nota": "Versión sin competir: Es un récord del grado contra sí mismo, no de una fila contra otra. Anotalo y en la próxima clase intentan superarlo."
+       },
+       "registro": "Inglés · comprar en un puesto: How much is…? Can I have…, please? That's … pesos: ✓ lo logra · ½ con ayuda · ○ todavía no."
       },
       {
        "id": "g5-u4-h3",
@@ -22635,7 +25096,30 @@ window.BIBLIA = {
          "que": "Escriben «eighty five» sin guion o «eigthy».",
          "como": "Las decenas y las unidades van con guion (eighty-five), y eighty se escribe con «gh» después de «ei», como eight."
         }
-       }
+       },
+       "juego": {
+        "titulo": "Juego 26 · Day Rows (Filas de los días) — Practica: días de la semana, before / after. Participan: cuerpo · por filas.",
+        "pasos": [
+         {
+          "en": "This row is Monday. This row is Tuesday…",
+          "es": "Repartís los días entre las filas (si hay menos filas, días dobles)."
+         },
+         {
+          "en": "What day is after Tuesday?",
+          "es": "Hacés la pregunta; la fila que es ese día se para y dice «Wednesday!»."
+         },
+         {
+          "en": "What day is before Saturday?",
+          "es": "Mezclás before y after. Al final todas las filas se paran en orden de la semana."
+         }
+        ],
+        "frase": {
+         "en": "What day is after Monday?",
+         "es": "¿Qué día viene después del lunes?"
+        },
+        "nota": "Versión sin competir: Sin competir: el objetivo es que la semana salga completa y en orden, como una ola de lunes a domingo."
+       },
+       "registro": "Inglés · leer un relato con números y escribir un cartel con precios: ✓ lo logra · ½ con ayuda · ○ todavía no."
       }
      ],
      "flash": [
@@ -22951,7 +25435,30 @@ window.BIBLIA = {
          "que": "Preguntan «Are there a cinema?» o «Is there any shops?».",
          "como": "Uno: Is there a. Varios: Are there any. Volvé a las dos columnas del pizarrón."
         }
-       }
+       },
+       "juego": {
+        "titulo": "Juego 27 · Guess My Animal (Adiviná mi animal) — Practica: preguntas de sí/no: Can it…? Is it…? Has it got…?. Participan: voz · todos a la vez.",
+        "pasos": [
+         {
+          "en": "I'm thinking of an animal.",
+          "es": "Pensás un animal (no lo decís). Escribí en el pizarrón: Can it…? Is it…? Has it got…?"
+         },
+         {
+          "en": "Can it fly? No, it can't.",
+          "es": "La clase te hace preguntas de sí/no, levantando la mano. Solo contestás yes o no."
+         },
+         {
+          "en": "Is it a capybara? Yes!",
+          "es": "Cuando adivinan, todos imitan al animal."
+         }
+        ],
+        "frase": {
+         "en": "Ask me a question!",
+         "es": "¡Háganme una pregunta!"
+        },
+        "nota": "Versión sin competir: Sin competir: la clase tiene que adivinar en menos de 10 preguntas, todos juntos contra «el reloj de preguntas»."
+       },
+       "registro": "Inglés · preguntar qué hay en un lugar: Is there a…? Are there any…?: ✓ lo logra · ½ con ayuda · ○ todavía no."
       },
       {
        "id": "g5-u5-h2",
@@ -23128,7 +25635,30 @@ window.BIBLIA = {
          "que": "Dicen «opposite of the bakery» (por «enfrente de»).",
          "como": "Opposite va directo, sin of: opposite the bakery. Tachá el of en el pizarrón."
         }
-       }
+       },
+       "juego": {
+        "titulo": "Juego 28 · Air Drawing (Dibujar en el aire) — Practica: vocabulario de la unidad. Participan: cuerpo y voz · todos a la vez.",
+        "pasos": [
+         {
+          "en": "Watch my finger.",
+          "es": "Dibujás un objeto en el aire, grande y lento."
+         },
+         {
+          "en": "What is it?",
+          "es": "Cuando creen saber, se tocan la oreja. A la cuenta de 3, todos dicen la palabra."
+         },
+         {
+          "en": "Now you draw a sun!",
+          "es": "Al revés: decís una palabra y todos la dibujan en el aire a la vez."
+         }
+        ],
+        "frase": {
+         "en": "Draw it in the air!",
+         "es": "¡Dibújenlo en el aire!"
+        },
+        "nota": "Versión sin competir: Ya es sin competir. En parejas: uno dibuja en el aire y el otro adivina."
+       },
+       "registro": "Inglés · ubicar lugares en un mapa: next to, opposite, between: ✓ lo logra · ½ con ayuda · ○ todavía no."
       },
       {
        "id": "g5-u5-h3",
@@ -23251,7 +25781,30 @@ window.BIBLIA = {
          "que": "Escriben «My town haven't got a cinema» o «In my town no have cinema» (por «no tiene»).",
          "como": "Para lo que falta: There isn't a… / There aren't any… Y se puede juntar con or: There isn't a cinema or a shopping centre."
         }
-       }
+       },
+       "juego": {
+        "titulo": "Juego 16 · Stand Up If… (Parate si…) — Practica: like / have / can con información personal. Participan: cuerpo · todos a la vez.",
+        "pasos": [
+         {
+          "en": "Stand up if you like pizza!",
+          "es": "Decís una frase. Se paran los que es verdad para ellos."
+         },
+         {
+          "en": "Sit down. Stand up if you've got a dog!",
+          "es": "Se sientan y seguís con otra."
+         },
+         {
+          "en": "Your turn. Make a sentence.",
+          "es": "Un chico inventa la próxima frase «Stand up if…»."
+         }
+        ],
+        "frase": {
+         "en": "Stand up if you like football!",
+         "es": "¡Párense si les gusta el fútbol!"
+        },
+        "nota": "Versión sin competir: Ya es sin competir. Cerrá con una frase que incluya a todos («Stand up if you're in 5.º!») para terminar arriba."
+       },
+       "registro": "Inglés · leer y escribir sobre un pueblo o ciudad: lo que hay y lo que no hay: ✓ lo logra · ½ con ayuda · ○ todavía no."
       }
      ],
      "flash": [
@@ -23568,7 +26121,30 @@ window.BIBLIA = {
          "que": "Dicen «more big» o «biger that».",
          "como": "Cortos: -er, nunca more. Big duplica la g. Y para comparar va than, no that."
         }
-       }
+       },
+       "juego": {
+        "titulo": "Juego 17 · Point to the Corner (Señalá el rincón) — Practica: materias, comidas o deportes favoritos. Participan: cuerpo y voz · todos a la vez.",
+        "pasos": [
+         {
+          "en": "This corner is Maths. This one is Art…",
+          "es": "Cada rincón del aula es una opción. Escribilas en el pizarrón."
+         },
+         {
+          "en": "Point to your favourite!",
+          "es": "Sin moverse del banco, todos señalan su rincón favorito a la vez."
+         },
+         {
+          "en": "Maths people, say it!",
+          "es": "Cada grupo dice en coro «My favourite subject is Maths!»."
+         }
+        ],
+        "frase": {
+         "en": "Point to your favourite subject!",
+         "es": "¡Señalen su materia favorita!"
+        },
+        "nota": "Versión sin competir: Sin competir: contás cuántos señalan cada rincón y lo escriben como mini encuesta del grado («Twelve people like PE»)."
+       },
+       "registro": "Inglés · comparar animales: bigger than, faster than, heavier than: ✓ lo logra · ½ con ayuda · ○ todavía no."
       },
       {
        "id": "g5-u6-h2",
@@ -23723,7 +26299,30 @@ window.BIBLIA = {
          "que": "Dicen «Yesterday is sunny» o «We was at home».",
          "como": "Para el pasado: I, he, she, it → was; we, you, they → were. Volvé a las dos columnas."
         }
-       }
+       },
+       "juego": {
+        "titulo": "Juego 18 · Spelling Wave (La ola deletreada) — Practica: deletreo. Participan: cuerpo y voz · por filas.",
+        "pasos": [
+         {
+          "en": "Spell 'Monday'.",
+          "es": "Decís una palabra a una fila."
+         },
+         {
+          "en": "M! O! N!…",
+          "es": "Cada chico de la fila dice una letra y se para, como la ola de la cancha."
+         },
+         {
+          "en": "Monday!",
+          "es": "Al terminar, toda la fila dice la palabra junta y se sienta."
+         }
+        ],
+        "frase": {
+         "en": "Let's make a spelling wave!",
+         "es": "¡Hagamos una ola deletreada!"
+        },
+        "nota": "Versión sin competir: Sin competir: si una letra sale mal, la fila vuelve a empezar con ayuda de todo el grado. La meta es que todas las filas completen su ola."
+       },
+       "registro": "Inglés · contar cómo estuvo el tiempo: It was sunny. We were at home: ✓ lo logra · ½ con ayuda · ○ todavía no."
       },
       {
        "id": "g5-u6-h3",
@@ -23846,7 +26445,30 @@ window.BIBLIA = {
          "que": "Escriben «There was a lot of animals».",
          "como": "Varios animales: There WERE. Uno: There WAS a snake. Volvé a los dos colores."
         }
-       }
+       },
+       "juego": {
+        "titulo": "Juego 19 · Odd One Out (El que no va) — Practica: categorías de vocabulario. Participan: cuerpo · todos a la vez.",
+        "pasos": [
+         {
+          "en": "Listen: apple, banana, chair, pear.",
+          "es": "Decís 4 palabras; una no pertenece."
+         },
+         {
+          "en": "Show me with your fingers!",
+          "es": "Todos muestran con los dedos la posición de la que no va (1, 2, 3 o 4)."
+         },
+         {
+          "en": "Number three! A chair is not a fruit.",
+          "es": "Explicás en una frase y la repiten."
+         }
+        ],
+        "frase": {
+         "en": "Which one is different?",
+         "es": "¿Cuál es distinta?"
+        },
+        "nota": "Versión sin competir: Sin competir: alguien da una razón distinta para elegir otra palabra y, si tiene sentido, también vale."
+       },
+       "registro": "Inglés · leer y escribir sobre una salida en pasado con was / were y comparativos: ✓ lo logra · ½ con ayuda · ○ todavía no."
       }
      ],
      "flash": [
@@ -24152,7 +26774,30 @@ window.BIBLIA = {
          "que": "Ponen la palabra al final como en castellano: «I play football always».",
          "como": "Always, usually, often, sometimes y never van antes del verbo: I always play. Las de «a week» sí van al final: I play twice a week."
         }
-       }
+       },
+       "juego": {
+        "titulo": "Juego 20 · Mime My Day (Mimá mi día) — Practica: rutina diaria (get up, have breakfast, brush my teeth, go to school). Participan: cuerpo y voz · todos a la vez.",
+        "pasos": [
+         {
+          "en": "Seven o'clock. I get up!",
+          "es": "Decís una hora y una acción; todos la miman."
+         },
+         {
+          "en": "What am I doing?",
+          "es": "Al revés: vos mimás y ellos dicen en coro «You're having breakfast!» (o «Breakfast!»)."
+         },
+         {
+          "en": "Fast! Get up, shower, eat, run!",
+          "es": "Cerrás con toda la mañana a toda velocidad."
+         }
+        ],
+        "frase": {
+         "en": "Show me: I brush my teeth.",
+         "es": "Muéstrenme: me lavo los dientes."
+        },
+        "nota": "Versión sin competir: Sin competir: en parejas, uno mima su mañana y el otro la cuenta en voz alta."
+       },
+       "registro": "Inglés · preguntar y contar cada cuánto hago algo: How often…? Twice a week. I sometimes…: ✓ lo logra · ½ con ayuda · ○ todavía no."
       },
       {
        "id": "g5-u7-h2",
@@ -24276,7 +26921,30 @@ window.BIBLIA = {
          "que": "Escriben «She always play» o «She plays always».",
          "como": "Con she el verbo lleva s aunque haya una palabra en el medio: she always playS. Y la palabra de frecuencia va antes del verbo."
         }
-       }
+       },
+       "juego": {
+        "titulo": "Juego 21 · Arm Clocks (Relojes con los brazos) — Practica: la hora (o'clock, half past). Participan: cuerpo · todos a la vez.",
+        "pasos": [
+         {
+          "en": "You are clocks!",
+          "es": "Parados, los brazos son las agujas: un brazo largo (minutos) y otro corto (hora)."
+         },
+         {
+          "en": "It's three o'clock!",
+          "es": "Decís una hora; todos la arman con los brazos."
+         },
+         {
+          "en": "What time is it?",
+          "es": "Al revés: vos ponés los brazos y ellos dicen la hora en coro."
+         }
+        ],
+        "frase": {
+         "en": "What time is it? It's nine o'clock.",
+         "es": "¿Qué hora es? Son las nueve."
+        },
+        "nota": "Versión sin competir: Sin competir: en parejas, uno arma una hora y el otro la dice. Después cambian."
+       },
+       "registro": "Inglés · contar el tiempo libre de otra persona: She always plays hockey. He never watches TV: ✓ lo logra · ½ con ayuda · ○ todavía no."
       },
       {
        "id": "g5-u7-h3",
@@ -24412,7 +27080,30 @@ window.BIBLIA = {
          "que": "Dicen «My hobby is collect stickers» o «dance».",
          "como": "Después de «My hobby is» la acción va con -ing: collecting, dancing, drawing."
         }
-       }
+       },
+       "juego": {
+        "titulo": "Juego 22 · Back Writing (Escritura en la espalda) — Practica: deletreo y vocabulario. Participan: cuerpo · en parejas, todos a la vez.",
+        "pasos": [
+         {
+          "en": "Sit back to back.",
+          "es": "En parejas: uno de espaldas al otro."
+         },
+         {
+          "en": "Write a letter on your friend's back.",
+          "es": "Con el dedo, uno escribe una letra (o palabra corta en 5.º) en la espalda del otro."
+         },
+         {
+          "en": "What is it? Change!",
+          "es": "El otro adivina en inglés. Después cambian de rol."
+         }
+        ],
+        "frase": {
+         "en": "Write a word on your friend's back.",
+         "es": "Escribí una palabra en la espalda de tu compañero."
+        },
+        "nota": "Versión sin competir: Ya es sin competir. Pedí que escriban con dedo suave y que pregunten «Can I?» antes de tocar."
+       },
+       "registro": "Inglés · leer y escribir sobre un pasatiempo: qué, cada cuánto, dónde y con quién: ✓ lo logra · ½ con ayuda · ○ todavía no."
       }
      ],
      "flash": [
@@ -24708,7 +27399,30 @@ window.BIBLIA = {
          "que": "Dicen «quarter to seven» para las 7:45.",
          "como": "Quarter to mira la hora que viene: 7:45 → quarter to EIGHT. Como en castellano «las ocho menos cuarto»."
         }
-       }
+       },
+       "juego": {
+        "titulo": "Juego 23 · Silent Seven (El siete mudo) — Practica: números hasta 100. Participan: voz y cuerpo · todos a la vez.",
+        "pasos": [
+         {
+          "en": "Let's count to fifty.",
+          "es": "Cuentan en coro, en voz alta."
+         },
+         {
+          "en": "On seven, clap! Don't say it!",
+          "es": "En el 7, en los que terminan en 7 y en los múltiplos de 7 no dicen el número: aplauden."
+         },
+         {
+          "en": "Now count in tens!",
+          "es": "En 5.º: contar de 10 en 10 hasta 100 y después hacia atrás."
+         }
+        ],
+        "frase": {
+         "en": "Count with me. Clap on seven!",
+         "es": "Cuenten conmigo. ¡Aplaudan en el siete!"
+        },
+        "nota": "Versión sin competir: Meta de grupo: llegar al 50 sin error. Si alguien se equivoca, se arranca de nuevo todos juntos, sin señalar a nadie."
+       },
+       "registro": "Inglés · decir la hora con quarter past y quarter to, y contar una rutina: ✓ lo logra · ½ con ayuda · ○ todavía no."
       },
       {
        "id": "g5-u8-h2",
@@ -24879,7 +27593,30 @@ window.BIBLIA = {
          "que": "Dicen «the twenty of June» o «in the 9th of July».",
          "como": "Para fechas, número ordinal (twentieth, ninth) y on: on the ninth of July."
         }
-       }
+       },
+       "juego": {
+        "titulo": "Juego 24 · Opposites (Los opuestos) — Practica: adjetivos opuestos. Participan: cuerpo y voz · todos a la vez.",
+        "pasos": [
+         {
+          "en": "Big!",
+          "es": "Decís un adjetivo con gesto (brazos grandes)."
+         },
+         {
+          "en": "Small!",
+          "es": "Ellos dicen el opuesto con el gesto contrario."
+         },
+         {
+          "en": "Happy! Hot! Tall! Fast!",
+          "es": "Seguís rápido: happy/sad, hot/cold, tall/short, fast/slow, old/new."
+         }
+        ],
+        "frase": {
+         "en": "Tell me the opposite!",
+         "es": "¡Díganme el opuesto!"
+        },
+        "nota": "Versión sin competir: Sin competir: al final la clase inventa gestos nuevos para un par de opuestos y lo adoptan para todo el año."
+       },
+       "registro": "Inglés · decir fechas con números ordinales: Flag Day is on the twentieth of June: ✓ lo logra · ½ con ayuda · ○ todavía no."
       },
       {
        "id": "g5-u8-h3",
@@ -25010,7 +27747,30 @@ window.BIBLIA = {
          "que": "Escriben «we was» o «the experiments was».",
          "como": "Más de uno, were: we were, they were, the experiments were. Que marquen el sujeto y miren si es uno o más."
         }
-       }
+       },
+       "juego": {
+        "titulo": "Juego 25 · Category Record (Récord de la categoría) — Practica: vocabulario de la unidad. Participan: voz · por filas, todos atentos.",
+        "pasos": [
+         {
+          "en": "Food! Row one, go!",
+          "es": "Decís una categoría. La fila 1 dice una palabra en coro."
+         },
+         {
+          "en": "Row two!",
+          "es": "La fila 2 dice otra, y así, sin repetir."
+         },
+         {
+          "en": "Twenty-three words! New record?",
+          "es": "Contás cuántas salieron entre todos."
+         }
+        ],
+        "frase": {
+         "en": "Say a word. Don't repeat!",
+         "es": "Digan una palabra. ¡No repitan!"
+        },
+        "nota": "Versión sin competir: Es un récord del grado contra sí mismo, no de una fila contra otra. Anotalo y en la próxima clase intentan superarlo."
+       },
+       "registro": "Inglés · repasar el año contando cómo fue: This year was great. The experiments were amazing: ✓ lo logra · ½ con ayuda · ○ todavía no."
       }
      ],
      "flash": [
@@ -25370,7 +28130,30 @@ window.BIBLIA = {
          "que": "Dicen «I have eleven years» (pasado del castellano).",
          "como": "En inglés la edad se «es»: I'm eleven. Escribilo en un cartel."
         }
-       }
+       },
+       "juego": {
+        "titulo": "Juego 35 · Describe It (Describilo) — Practica: describir sin nombrar (comparativos, can, has got). Participan: voz · todos a la vez.",
+        "pasos": [
+         {
+          "en": "It's an animal. It's bigger than a horse. It's grey.",
+          "es": "Describís algo sin decir qué es."
+         },
+         {
+          "en": "Is it an elephant?",
+          "es": "Levantan la mano para adivinar con pregunta completa."
+         },
+         {
+          "en": "Your turn. Describe a food.",
+          "es": "Un chico (o una fila, en grupo) describe otra cosa."
+         }
+        ],
+        "frase": {
+         "en": "Describe it. Don't say the word!",
+         "es": "Descríbanlo. ¡No digan la palabra!"
+        },
+        "nota": "Versión sin competir: Sin competir: en parejas, uno describe y el otro adivina. Cambian cada 1 minuto."
+       },
+       "registro": "Inglés · leer y escribir una presentación personal: ✓ lo logra · ½ con ayuda · ○ todavía no."
       },
       {
        "id": "g6-h2",
@@ -25503,7 +28286,30 @@ window.BIBLIA = {
          "que": "Dicen «Where is Lisa and Sam?» o «He's in library» (sin the).",
          "como": "Dos personas = are. Y los lugares de la escuela van con the: in the library."
         }
-       }
+       },
+       "juego": {
+        "titulo": "Juego 36 · Who's Wearing…? (¿Quién tiene puesto…?) — Practica: ropa y colores, presente continuo. Participan: voz · todos a la vez.",
+        "pasos": [
+         {
+          "en": "This person is wearing a green jumper and black trainers.",
+          "es": "Describís la ropa de alguien del aula (SOLO la ropa, nunca el cuerpo)."
+         },
+         {
+          "en": "Is it Lucía?",
+          "es": "Adivinan con pregunta completa."
+         },
+         {
+          "en": "Yes! Now you describe someone.",
+          "es": "El que adivinó describe a otro compañero."
+         }
+        ],
+        "frase": {
+         "en": "Who's wearing a red jumper?",
+         "es": "¿Quién tiene puesto un buzo rojo?"
+        },
+        "nota": "Versión sin competir: Sin competir: describís a todo el grado como grupo («Twenty people are wearing a school coat!») y cuentan entre todos."
+       },
+       "registro": "Inglés · nombrar los lugares de la escuela y decir dónde está alguien: ✓ lo logra · ½ con ayuda · ○ todavía no."
       },
       {
        "id": "g6-h3",
@@ -25661,7 +28467,30 @@ window.BIBLIA = {
          "que": "Preguntan «Where you live?» (sin do).",
          "como": "Las preguntas con live, like y have llevan do: «Where do you live?». Golpe en el do."
         }
-       }
+       },
+       "juego": {
+        "titulo": "Juego 37 · Five-Second Lists (Listas de 5 segundos) — Practica: vocabulario rápido. Participan: voz · en parejas, todos a la vez.",
+        "pasos": [
+         {
+          "en": "Three sports! Five seconds! Go!",
+          "es": "Decís una categoría y un número. Contás 5 en voz alta."
+         },
+         {
+          "en": "Football, tennis, hockey!",
+          "es": "En parejas, uno dice las palabras antes de que termines de contar."
+         },
+         {
+          "en": "Change! Three fruits!",
+          "es": "Cambia el que habla. Seguís con otra categoría."
+         }
+        ],
+        "frase": {
+         "en": "Tell your partner three…",
+         "es": "Decile a tu compañero tres…"
+        },
+        "nota": "Versión sin competir: Sin competir: si no llegan en 5 segundos, tienen 10. Lo que importa es decirlas, no ganar."
+       },
+       "registro": "Inglés · hacer las preguntas para conocer a alguien: ✓ lo logra · ½ con ayuda · ○ todavía no."
       }
      ],
      "flash": [
@@ -25968,7 +28797,30 @@ window.BIBLIA = {
          "que": "Dicen «the brother of Abril» o escriben «Abrils brother».",
          "como": "El 's va pegado al dueño: Abril's brother. «The brother of Abril» se entiende, pero en inglés no se dice así."
         }
-       }
+       },
+       "juego": {
+        "titulo": "Juego 38 · Agree or Disagree (De acuerdo o no) — Practica: opiniones, because. Participan: cuerpo y voz · todos a la vez.",
+        "pasos": [
+         {
+          "en": "Homework is fun.",
+          "es": "Decís una frase para opinar."
+         },
+         {
+          "en": "Agree? Stand up. Disagree? Stay sitting.",
+          "es": "Todos eligen a la vez."
+         },
+         {
+          "en": "Why? Because…",
+          "es": "Dos chicos de cada lado dan su razón con «I agree / I disagree because…»."
+         }
+        ],
+        "frase": {
+         "en": "Do you agree or disagree?",
+         "es": "¿Están de acuerdo o no?"
+        },
+        "nota": "Versión sin competir: Ya es sin competir. Elegí frases que no lastimen a nadie (comida, deportes, escuela, música)."
+       },
+       "registro": "Inglés · hablar de la familia con 's: Abril's brother, my brother's name: ✓ lo logra · ½ con ayuda · ○ todavía no."
       },
       {
        "id": "g6-u2-h2",
@@ -26127,7 +28979,30 @@ window.BIBLIA = {
          "que": "Contestan «What's she like?» con «She likes pizza».",
          "como": "What's she like? no pregunta qué le gusta: pregunta cómo es. Se contesta con She's + adjetivo."
         }
-       }
+       },
+       "juego": {
+        "titulo": "Juego 39 · Mime the Plan (Mimá el plan) — Practica: going to (planes del finde). Participan: cuerpo y voz · en parejas, todos a la vez.",
+        "pasos": [
+         {
+          "en": "This weekend I'm going to…",
+          "es": "Mimás lo que vas a hacer el fin de semana."
+         },
+         {
+          "en": "You're going to swim!",
+          "es": "La clase adivina en coro con la frase completa."
+         },
+         {
+          "en": "Now in pairs.",
+          "es": "En parejas: uno mima su plan y el otro lo adivina con «You're going to…»."
+         }
+        ],
+        "frase": {
+         "en": "What are you going to do this weekend?",
+         "es": "¿Qué vas a hacer este fin de semana?"
+        },
+        "nota": "Versión sin competir: Ya es sin competir. Cerrá con 2 chicos que cuenten el plan de su compañero al grado."
+       },
+       "registro": "Inglés · preguntar y describir a alguien: What does she look like? / What's she like?: ✓ lo logra · ½ con ayuda · ○ todavía no."
       },
       {
        "id": "g6-u2-h3",
@@ -26250,7 +29125,30 @@ window.BIBLIA = {
          "que": "Escriben «Her best friend name is…» (sin 's) o «She has sixteen years».",
          "como": "El nombre de alguien: friend's name. Y la edad se «es»: she's sixteen."
         }
-       }
+       },
+       "juego": {
+        "titulo": "Juego 40 · Question Tennis (Tenis de preguntas) — Practica: hacer preguntas personales. Participan: voz · en parejas, todos a la vez.",
+        "pasos": [
+         {
+          "en": "Where do you live?",
+          "es": "Modelás con un chico: solo se puede contestar con otra pregunta, como un peloteo."
+         },
+         {
+          "en": "Why do you want to know? / Do you live near here?",
+          "es": "La pareja sigue el peloteo de preguntas el mayor tiempo posible."
+         },
+         {
+          "en": "How many questions? Count them!",
+          "es": "Al minuto, cada pareja dice cuántas preguntas se hicieron."
+         }
+        ],
+        "frase": {
+         "en": "Answer with a question!",
+         "es": "¡Contestá con una pregunta!"
+        },
+        "nota": "Versión sin competir: Sin competir: la pareja suma sus preguntas como equipo. La clase entera suma todas y ve el total del grado."
+       },
+       "registro": "Inglés · escribir un párrafo sobre una persona con 's, aspecto y carácter: ✓ lo logra · ½ con ayuda · ○ todavía no."
       }
      ],
      "flash": [
@@ -26543,7 +29441,30 @@ window.BIBLIA = {
          "que": "Dicen «I have pain of head» o «My head hurts me».",
          "como": "En inglés se «tiene» el dolor: I've got a headache. Una palabra sola, sin «of»."
         }
-       }
+       },
+       "juego": {
+        "titulo": "Juego 29 · Find the Fib (Encontrá la mentira) — Practica: pasado simple o información personal. Participan: voz y cuerpo · todos a la vez.",
+        "pasos": [
+         {
+          "en": "Three sentences. One is not true.",
+          "es": "Decís 3 frases sobre vos (por ejemplo «Last summer I went to Bariloche. I ate a snake. I visited my grandma.»)."
+         },
+         {
+          "en": "Show me 1, 2 or 3!",
+          "es": "Todos muestran con los dedos cuál es la mentira, a la vez."
+         },
+         {
+          "en": "Number two! I didn't eat a snake!",
+          "es": "Revelás con la forma negativa y la repiten."
+         }
+        ],
+        "frase": {
+         "en": "Which one is not true?",
+         "es": "¿Cuál no es verdad?"
+        },
+        "nota": "Versión sin competir: Sin competir: en parejas, cada uno dice 3 frases y el otro adivina. Nadie suma puntos."
+       },
+       "registro": "Inglés · preguntar y decir qué le pasa a alguien: What's the matter? I've got a headache: ✓ lo logra · ½ con ayuda · ○ todavía no."
       },
       {
        "id": "g6-u3-h2",
@@ -26694,7 +29615,30 @@ window.BIBLIA = {
          "que": "Usan so y because al revés («It's cold because pack gloves»).",
          "como": "Volvé a las flechas: because + motivo (it's cold); so + lo que hago (pack gloves)."
         }
-       }
+       },
+       "juego": {
+        "titulo": "Juego 30 · Three Words (Tres palabras) — Practica: pasado simple, hacer oraciones. Participan: voz · en parejas, todos a la vez.",
+        "pasos": [
+         {
+          "en": "Weekend: football, pizza, cousins.",
+          "es": "Decís 3 palabras sobre tu fin de semana."
+         },
+         {
+          "en": "You played football. You ate pizza…",
+          "es": "La clase arma oraciones con esas palabras en pasado, en coro."
+         },
+         {
+          "en": "Now in pairs.",
+          "es": "En parejas: uno dice 3 palabras de su finde y el otro arma las oraciones."
+         }
+        ],
+        "frase": {
+         "en": "Tell me three words about your weekend.",
+         "es": "Decime tres palabras sobre tu fin de semana."
+        },
+        "nota": "Versión sin competir: Ya es sin competir. Variante para el grupo: cada fila elige 3 palabras y otra fila arma la historia."
+       },
+       "registro": "Inglés · elegir ropa según el clima y dar el motivo con so y because: ✓ lo logra · ½ con ayuda · ○ todavía no."
       },
       {
        "id": "g6-u3-h3",
@@ -26818,7 +29762,30 @@ window.BIBLIA = {
          "que": "Escriben «I had got a cough» o «I feeled».",
          "como": "En pasado, «I've got» pasa a «I had» (sin got). Feel es irregular: felt."
         }
-       }
+       },
+       "juego": {
+        "titulo": "Juego 31 · Word Chain (Cadena de palabras) — Practica: vocabulario y ortografía. Participan: voz · por filas.",
+        "pasos": [
+         {
+          "en": "Apple!",
+          "es": "Decís una palabra."
+         },
+         {
+          "en": "Elephant!",
+          "es": "La primera fila dice una palabra que empieza con la última letra de la tuya (apple → elephant)."
+         },
+         {
+          "en": "Tiger! Rain! …",
+          "es": "Sigue la próxima fila. Anotás las palabras en el pizarrón."
+         }
+        ],
+        "frase": {
+         "en": "Start with the last letter.",
+         "es": "Empiecen con la última letra."
+        },
+        "nota": "Versión sin competir: Meta del grado: armar la cadena más larga posible. Si una fila se traba, cualquier compañero puede ayudar."
+       },
+       "registro": "Inglés · leer un diario en pasado sobre un problema de salud y la ropa: ✓ lo logra · ½ con ayuda · ○ todavía no."
       }
      ],
      "flash": [
@@ -27140,7 +30107,30 @@ window.BIBLIA = {
          "que": "Dicen «How many milk?» o «two milks».",
          "como": "La leche no se cuenta: How much milk? Si querés contarla, contá el envase: two cups of milk, two bottles of milk."
         }
-       }
+       },
+       "juego": {
+        "titulo": "Juego 32 · Would You Rather? (¿Qué preferís?) — Practica: I'd rather… because…, opiniones. Participan: cuerpo y voz · todos a la vez.",
+        "pasos": [
+         {
+          "en": "Would you rather be a bird or a fish?",
+          "es": "Hacés la pregunta con dos opciones. Escribí «I'd rather… because…» en el pizarrón."
+         },
+         {
+          "en": "Bird, point left. Fish, point right!",
+          "es": "Todos señalan su opción a la vez."
+         },
+         {
+          "en": "Why?",
+          "es": "Dos o tres chicos dicen su razón: «I'd rather be a bird because I love flying.»"
+         }
+        ],
+        "frase": {
+         "en": "Would you rather…? Why?",
+         "es": "¿Qué preferirías…? ¿Por qué?"
+        },
+        "nota": "Versión sin competir: Ya es sin competir. Que un chico invente la próxima pregunta."
+       },
+       "registro": "Inglés · hablar de ingredientes y cantidades: How many eggs? How much milk? We need…: ✓ lo logra · ½ con ayuda · ○ todavía no."
       },
       {
        "id": "g6-u4-h2",
@@ -27271,7 +30261,30 @@ window.BIBLIA = {
          "que": "Escriben «First, you must to break the eggs».",
          "como": "En las recetas, el verbo va solo al principio: «Break the eggs». Sin you y sin to."
         }
-       }
+       },
+       "juego": {
+        "titulo": "Juego 33 · Verb Beat (El ritmo de los verbos) — Practica: pasado de verbos regulares e irregulares. Participan: cuerpo y voz · todos a la vez.",
+        "pasos": [
+         {
+          "en": "Play!",
+          "es": "Decís un verbo en presente."
+         },
+         {
+          "en": "Played! (clap)",
+          "es": "Contestan el pasado en coro: si es -ed, aplauden; si es especial, pisan fuerte."
+         },
+         {
+          "en": "Go! … Went! (stomp)",
+          "es": "Mezclás regulares e irregulares cada vez más rápido."
+         }
+        ],
+        "frase": {
+         "en": "What's the past of 'go'?",
+         "es": "¿Cuál es el pasado de «go»?"
+        },
+        "nota": "Versión sin competir: Sin competir: al final arman entre todos una frase con los 3 últimos verbos que salieron."
+       },
+       "registro": "Inglés · dar instrucciones de una receta con verbos de cocina y conectores: ✓ lo logra · ½ con ayuda · ○ todavía no."
       },
       {
        "id": "g6-u4-h3",
@@ -27448,7 +30461,30 @@ window.BIBLIA = {
          "que": "Dicen «a bottle of juices» o «a kilo apples».",
          "como": "Después de of no se pone plural en lo que no se cuenta (juice), y el of no se saltea: a kilo of apples."
         }
-       }
+       },
+       "juego": {
+        "titulo": "Juego 34 · Turn Left! (¡Doblá a la izquierda!) — Practica: indicaciones: turn left / right, go straight on, stop. Participan: cuerpo · todos a la vez.",
+        "pasos": [
+         {
+          "en": "Stand up next to your chair.",
+          "es": "Todos parados al lado de su banco."
+         },
+         {
+          "en": "Turn left! Turn right! Go straight on… Stop!",
+          "es": "Das indicaciones; giran en el lugar y dan un paso adelante en «go straight on»."
+         },
+         {
+          "en": "Turn around! Stop!",
+          "es": "Sumás «turn around» y aceleras. Ojo con el espacio: un paso como máximo."
+         }
+        ],
+        "frase": {
+         "en": "Go straight on and turn left.",
+         "es": "Sigan derecho y doblen a la izquierda."
+        },
+        "nota": "Versión sin competir: Sin competir: el que se equivoca de lado no sale, sigue. Al final un chico da las indicaciones y vos las seguís."
+       },
+       "registro": "Inglés · planear compras con cantidades: How many empanadas do we need? We need fifty-six: ✓ lo logra · ½ con ayuda · ○ todavía no."
       }
      ],
      "flash": [
@@ -27766,7 +30802,30 @@ window.BIBLIA = {
          "que": "Dicen «library» para la librería donde se compran libros.",
          "como": "Falso amigo: library es biblioteca (se piden libros). La librería es bookshop. Dibujá un libro con signo $ y otro sin."
         }
-       }
+       },
+       "juego": {
+        "titulo": "Juego 35 · Describe It (Describilo) — Practica: describir sin nombrar (comparativos, can, has got). Participan: voz · todos a la vez.",
+        "pasos": [
+         {
+          "en": "It's an animal. It's bigger than a horse. It's grey.",
+          "es": "Describís algo sin decir qué es."
+         },
+         {
+          "en": "Is it an elephant?",
+          "es": "Levantan la mano para adivinar con pregunta completa."
+         },
+         {
+          "en": "Your turn. Describe a food.",
+          "es": "Un chico (o una fila, en grupo) describe otra cosa."
+         }
+        ],
+        "frase": {
+         "en": "Describe it. Don't say the word!",
+         "es": "Descríbanlo. ¡No digan la palabra!"
+        },
+        "nota": "Versión sin competir: Sin competir: en parejas, uno describe y el otro adivina. Cambian cada 1 minuto."
+       },
+       "registro": "Inglés · nombrar lugares de la ciudad y para qué sirven: You can buy bread at the bakery: ✓ lo logra · ½ con ayuda · ○ todavía no."
       },
       {
        "id": "g6-u5-h2",
@@ -27921,7 +30980,30 @@ window.BIBLIA = {
          "que": "Confunden left y right, o dicen «go right» por seguir derecho.",
          "como": "Right es derecha, pero «derecho» (sin doblar) es straight on. Mano izquierda con el pulgar estirado forma una L: L de left."
         }
-       }
+       },
+       "juego": {
+        "titulo": "Juego 36 · Who's Wearing…? (¿Quién tiene puesto…?) — Practica: ropa y colores, presente continuo. Participan: voz · todos a la vez.",
+        "pasos": [
+         {
+          "en": "This person is wearing a green jumper and black trainers.",
+          "es": "Describís la ropa de alguien del aula (SOLO la ropa, nunca el cuerpo)."
+         },
+         {
+          "en": "Is it Lucía?",
+          "es": "Adivinan con pregunta completa."
+         },
+         {
+          "en": "Yes! Now you describe someone.",
+          "es": "El que adivinó describe a otro compañero."
+         }
+        ],
+        "frase": {
+         "en": "Who's wearing a red jumper?",
+         "es": "¿Quién tiene puesto un buzo rojo?"
+        },
+        "nota": "Versión sin competir: Sin competir: describís a todo el grado como grupo («Twenty people are wearing a school coat!») y cuentan entre todos."
+       },
+       "registro": "Inglés · pedir y dar indicaciones: How do I get to…? Go straight on. Turn left: ✓ lo logra · ½ con ayuda · ○ todavía no."
       },
       {
        "id": "g6-u5-h3",
@@ -28035,7 +31117,30 @@ window.BIBLIA = {
          "que": "Escriben «Turn to the left in the pharmacy».",
          "como": "Más corto: Turn left at the pharmacy. Sin to the y con at para el lugar donde se dobla."
         }
-       }
+       },
+       "juego": {
+        "titulo": "Juego 37 · Five-Second Lists (Listas de 5 segundos) — Practica: vocabulario rápido. Participan: voz · en parejas, todos a la vez.",
+        "pasos": [
+         {
+          "en": "Three sports! Five seconds! Go!",
+          "es": "Decís una categoría y un número. Contás 5 en voz alta."
+         },
+         {
+          "en": "Football, tennis, hockey!",
+          "es": "En parejas, uno dice las palabras antes de que termines de contar."
+         },
+         {
+          "en": "Change! Three fruits!",
+          "es": "Cambia el que habla. Seguís con otra categoría."
+         }
+        ],
+        "frase": {
+         "en": "Tell your partner three…",
+         "es": "Decile a tu compañero tres…"
+        },
+        "nota": "Versión sin competir: Sin competir: si no llegan en 5 segundos, tienen 10. Lo que importa es decirlas, no ganar."
+       },
+       "registro": "Inglés · leer y escribir indicaciones en un mensaje: ✓ lo logra · ½ con ayuda · ○ todavía no."
       }
      ],
      "flash": [
@@ -28361,7 +31466,30 @@ window.BIBLIA = {
          "que": "Dicen «Yesterday it rain» o «I play football yesterday».",
          "como": "Si pasó (yesterday, last weekend), el verbo lleva -ed. Una palmada fuerte en la ed."
         }
-       }
+       },
+       "juego": {
+        "titulo": "Juego 38 · Agree or Disagree (De acuerdo o no) — Practica: opiniones, because. Participan: cuerpo y voz · todos a la vez.",
+        "pasos": [
+         {
+          "en": "Homework is fun.",
+          "es": "Decís una frase para opinar."
+         },
+         {
+          "en": "Agree? Stand up. Disagree? Stay sitting.",
+          "es": "Todos eligen a la vez."
+         },
+         {
+          "en": "Why? Because…",
+          "es": "Dos chicos de cada lado dan su razón con «I agree / I disagree because…»."
+         }
+        ],
+        "frase": {
+         "en": "Do you agree or disagree?",
+         "es": "¿Están de acuerdo o no?"
+        },
+        "nota": "Versión sin competir: Ya es sin competir. Elegí frases que no lastimen a nadie (comida, deportes, escuela, música)."
+       },
+       "registro": "Inglés · contar el fin de semana con el pasado regular: it rained, we played: ✓ lo logra · ½ con ayuda · ○ todavía no."
       },
       {
        "id": "g6-u6-h2",
@@ -28551,7 +31679,30 @@ window.BIBLIA = {
          "que": "Pronuncian «walk-ed» y «watch-ed» con la e.",
          "como": "Walked suena «uokt», en una sola sílaba. La e se escribe pero no suena, salvo después de t o d."
         }
-       }
+       },
+       "juego": {
+        "titulo": "Juego 39 · Mime the Plan (Mimá el plan) — Practica: going to (planes del finde). Participan: cuerpo y voz · en parejas, todos a la vez.",
+        "pasos": [
+         {
+          "en": "This weekend I'm going to…",
+          "es": "Mimás lo que vas a hacer el fin de semana."
+         },
+         {
+          "en": "You're going to swim!",
+          "es": "La clase adivina en coro con la frase completa."
+         },
+         {
+          "en": "Now in pairs.",
+          "es": "En parejas: uno mima su plan y el otro lo adivina con «You're going to…»."
+         }
+        ],
+        "frase": {
+         "en": "What are you going to do this weekend?",
+         "es": "¿Qué vas a hacer este fin de semana?"
+        },
+        "nota": "Versión sin competir: Ya es sin competir. Cerrá con 2 chicos que cuenten el plan de su compañero al grado."
+       },
+       "registro": "Inglés · contar una salida en pasado y pronunciar bien la -ed: ✓ lo logra · ½ con ayuda · ○ todavía no."
       },
       {
        "id": "g6-u6-h3",
@@ -28665,7 +31816,30 @@ window.BIBLIA = {
          "que": "Escriben «we dryed» o «we stoped».",
          "como": "Consonante + y → ied (dried, hurried). Corto con vocal + consonante duplica (stopped, dripped). Volvé a las tres reglas."
         }
-       }
+       },
+       "juego": {
+        "titulo": "Juego 40 · Question Tennis (Tenis de preguntas) — Practica: hacer preguntas personales. Participan: voz · en parejas, todos a la vez.",
+        "pasos": [
+         {
+          "en": "Where do you live?",
+          "es": "Modelás con un chico: solo se puede contestar con otra pregunta, como un peloteo."
+         },
+         {
+          "en": "Why do you want to know? / Do you live near here?",
+          "es": "La pareja sigue el peloteo de preguntas el mayor tiempo posible."
+         },
+         {
+          "en": "How many questions? Count them!",
+          "es": "Al minuto, cada pareja dice cuántas preguntas se hicieron."
+         }
+        ],
+        "frase": {
+         "en": "Answer with a question!",
+         "es": "¡Contestá con una pregunta!"
+        },
+        "nota": "Versión sin competir: Sin competir: la pareja suma sus preguntas como equipo. La clase entera suma todas y ve el total del grado."
+       },
+       "registro": "Inglés · leer y escribir un relato en pasado con conectores de orden: ✓ lo logra · ½ con ayuda · ○ todavía no."
       }
      ],
      "flash": [
@@ -28962,7 +32136,30 @@ window.BIBLIA = {
          "que": "Pronuncian la e de -ed en todos: «play-ed», «watch-ed».",
          "como": "La e suena solo después de t o d: visit-ed, paint-ed. En los demás es una consonante pegada: playd, watcht."
         }
-       }
+       },
+       "juego": {
+        "titulo": "Juego 29 · Find the Fib (Encontrá la mentira) — Practica: pasado simple o información personal. Participan: voz y cuerpo · todos a la vez.",
+        "pasos": [
+         {
+          "en": "Three sentences. One is not true.",
+          "es": "Decís 3 frases sobre vos (por ejemplo «Last summer I went to Bariloche. I ate a snake. I visited my grandma.»)."
+         },
+         {
+          "en": "Show me 1, 2 or 3!",
+          "es": "Todos muestran con los dedos cuál es la mentira, a la vez."
+         },
+         {
+          "en": "Number two! I didn't eat a snake!",
+          "es": "Revelás con la forma negativa y la repiten."
+         }
+        ],
+        "frase": {
+         "en": "Which one is not true?",
+         "es": "¿Cuál no es verdad?"
+        },
+        "nota": "Versión sin competir: Sin competir: en parejas, cada uno dice 3 frases y el otro adivina. Nadie suma puntos."
+       },
+       "registro": "Inglés · contar el fin de semana en pasado: I played, I watched, I visited: ✓ lo logra · ½ con ayuda · ○ todavía no."
       },
       {
        "id": "g6-u7-h2",
@@ -29132,7 +32329,30 @@ window.BIBLIA = {
          "que": "Preguntan «Did you played…?» o «Did you went…?».",
          "como": "Did ya marca el pasado: el verbo vuelve a su forma base. Did you GO, did you PLAY. Tachá la -ed en el pizarrón."
         }
-       }
+       },
+       "juego": {
+        "titulo": "Juego 30 · Three Words (Tres palabras) — Practica: pasado simple, hacer oraciones. Participan: voz · en parejas, todos a la vez.",
+        "pasos": [
+         {
+          "en": "Weekend: football, pizza, cousins.",
+          "es": "Decís 3 palabras sobre tu fin de semana."
+         },
+         {
+          "en": "You played football. You ate pizza…",
+          "es": "La clase arma oraciones con esas palabras en pasado, en coro."
+         },
+         {
+          "en": "Now in pairs.",
+          "es": "En parejas: uno dice 3 palabras de su finde y el otro arma las oraciones."
+         }
+        ],
+        "frase": {
+         "en": "Tell me three words about your weekend.",
+         "es": "Decime tres palabras sobre tu fin de semana."
+        },
+        "nota": "Versión sin competir: Ya es sin competir. Variante para el grupo: cada fila elige 3 palabras y otra fila arma la historia."
+       },
+       "registro": "Inglés · preguntar en pasado y contestar corto: Did you…? Yes, I did. / No, I didn't: ✓ lo logra · ½ con ayuda · ○ todavía no."
       },
       {
        "id": "g6-u7-h3",
@@ -29259,7 +32479,30 @@ window.BIBLIA = {
          "que": "Escriben «We didn't went» o «We not watched».",
          "como": "Didn't + verbo base: didn't go, didn't watch. El «no» en pasado siempre es didn't."
         }
-       }
+       },
+       "juego": {
+        "titulo": "Juego 31 · Word Chain (Cadena de palabras) — Practica: vocabulario y ortografía. Participan: voz · por filas.",
+        "pasos": [
+         {
+          "en": "Apple!",
+          "es": "Decís una palabra."
+         },
+         {
+          "en": "Elephant!",
+          "es": "La primera fila dice una palabra que empieza con la última letra de la tuya (apple → elephant)."
+         },
+         {
+          "en": "Tiger! Rain! …",
+          "es": "Sigue la próxima fila. Anotás las palabras en el pizarrón."
+         }
+        ],
+        "frase": {
+         "en": "Start with the last letter.",
+         "es": "Empiecen con la última letra."
+        },
+        "nota": "Versión sin competir: Meta del grado: armar la cadena más larga posible. Si una fila se traba, cualquier compañero puede ayudar."
+       },
+       "registro": "Inglés · leer y escribir un relato en pasado con frases negativas: We didn't go…: ✓ lo logra · ½ con ayuda · ○ todavía no."
       }
      ],
      "flash": [
@@ -29592,7 +32835,30 @@ window.BIBLIA = {
          "que": "Dicen «the thirty-one of July» o «in the third of January».",
          "como": "En la fecha va el ordinal (thirty-first) y on: on the third of January. In queda para el mes solo: in January."
         }
-       }
+       },
+       "juego": {
+        "titulo": "Juego 32 · Would You Rather? (¿Qué preferís?) — Practica: I'd rather… because…, opiniones. Participan: cuerpo y voz · todos a la vez.",
+        "pasos": [
+         {
+          "en": "Would you rather be a bird or a fish?",
+          "es": "Hacés la pregunta con dos opciones. Escribí «I'd rather… because…» en el pizarrón."
+         },
+         {
+          "en": "Bird, point left. Fish, point right!",
+          "es": "Todos señalan su opción a la vez."
+         },
+         {
+          "en": "Why?",
+          "es": "Dos o tres chicos dicen su razón: «I'd rather be a bird because I love flying.»"
+         }
+        ],
+        "frase": {
+         "en": "Would you rather…? Why?",
+         "es": "¿Qué preferirías…? ¿Por qué?"
+        },
+        "nota": "Versión sin competir: Ya es sin competir. Que un chico invente la próxima pregunta."
+       },
+       "registro": "Inglés · preguntar y decir cumpleaños con fecha completa: It's on the third of January: ✓ lo logra · ½ con ayuda · ○ todavía no."
       },
       {
        "id": "g6-u8-h2",
@@ -29725,7 +32991,30 @@ window.BIBLIA = {
          "que": "Dicen «I born in 2015» o «I am born».",
          "como": "Nacer se dice con was: I WAS born. Y el año de a dos: twenty fifteen."
         }
-       }
+       },
+       "juego": {
+        "titulo": "Juego 33 · Verb Beat (El ritmo de los verbos) — Practica: pasado de verbos regulares e irregulares. Participan: cuerpo y voz · todos a la vez.",
+        "pasos": [
+         {
+          "en": "Play!",
+          "es": "Decís un verbo en presente."
+         },
+         {
+          "en": "Played! (clap)",
+          "es": "Contestan el pasado en coro: si es -ed, aplauden; si es especial, pisan fuerte."
+         },
+         {
+          "en": "Go! … Went! (stomp)",
+          "es": "Mezclás regulares e irregulares cada vez más rápido."
+         }
+        ],
+        "frase": {
+         "en": "What's the past of 'go'?",
+         "es": "¿Cuál es el pasado de «go»?"
+        },
+        "nota": "Versión sin competir: Sin competir: al final arman entre todos una frase con los 3 últimos verbos que salieron."
+       },
+       "registro": "Inglés · contar momentos de la vida en pasado: I was born in…, When I was six, I learned…: ✓ lo logra · ½ con ayuda · ○ todavía no."
       },
       {
        "id": "g6-u8-h3",
@@ -29857,7 +33146,30 @@ window.BIBLIA = {
          "que": "Escriben «My best moment is when we go to the river».",
          "como": "Si ya pasó, va en pasado: was, went. Que revisen cada verbo con la pregunta «¿ya pasó?»."
         }
-       }
+       },
+       "juego": {
+        "titulo": "Juego 34 · Turn Left! (¡Doblá a la izquierda!) — Practica: indicaciones: turn left / right, go straight on, stop. Participan: cuerpo · todos a la vez.",
+        "pasos": [
+         {
+          "en": "Stand up next to your chair.",
+          "es": "Todos parados al lado de su banco."
+         },
+         {
+          "en": "Turn left! Turn right! Go straight on… Stop!",
+          "es": "Das indicaciones; giran en el lugar y dan un paso adelante en «go straight on»."
+         },
+         {
+          "en": "Turn around! Stop!",
+          "es": "Sumás «turn around» y aceleras. Ojo con el espacio: un paso como máximo."
+         }
+        ],
+        "frase": {
+         "en": "Go straight on and turn left.",
+         "es": "Sigan derecho y doblen a la izquierda."
+        },
+        "nota": "Versión sin competir: Sin competir: el que se equivoca de lado no sale, sigue. Al final un chico da las indicaciones y vos las seguís."
+       },
+       "registro": "Inglés · repasar el año escribiendo para un anuario: mejores momentos en pasado, fechas y planes: ✓ lo logra · ½ con ayuda · ○ todavía no."
       }
      ],
      "flash": [
@@ -30218,7 +33530,30 @@ window.BIBLIA = {
          "que": "Dicen «because is fun» (sin it).",
          "como": "Después de because va sujeto + verbo: because IT is fun / because I like…"
         }
-       }
+       },
+       "juego": {
+        "titulo": "Juego 40 · Question Tennis (Tenis de preguntas) — Practica: hacer preguntas personales. Participan: voz · en parejas, todos a la vez.",
+        "pasos": [
+         {
+          "en": "Where do you live?",
+          "es": "Modelás con un chico: solo se puede contestar con otra pregunta, como un peloteo."
+         },
+         {
+          "en": "Why do you want to know? / Do you live near here?",
+          "es": "La pareja sigue el peloteo de preguntas el mayor tiempo posible."
+         },
+         {
+          "en": "How many questions? Count them!",
+          "es": "Al minuto, cada pareja dice cuántas preguntas se hicieron."
+         }
+        ],
+        "frase": {
+         "en": "Answer with a question!",
+         "es": "¡Contestá con una pregunta!"
+        },
+        "nota": "Versión sin competir: Sin competir: la pareja suma sus preguntas como equipo. La clase entera suma todas y ve el total del grado."
+       },
+       "registro": "Inglés · presentarse con más detalle y dar razones con because: ✓ lo logra · ½ con ayuda · ○ todavía no."
       },
       {
        "id": "g7-h2",
@@ -30374,7 +33709,30 @@ window.BIBLIA = {
          "que": "Dicen «I goed», «I swimmed».",
          "como": "Señalá la tabla del rincón sin decir nada: que se corrijan solos."
         }
-       }
+       },
+       "juego": {
+        "titulo": "Juego 29 · Find the Fib (Encontrá la mentira) — Practica: pasado simple o información personal. Participan: voz y cuerpo · todos a la vez.",
+        "pasos": [
+         {
+          "en": "Three sentences. One is not true.",
+          "es": "Decís 3 frases sobre vos (por ejemplo «Last summer I went to Bariloche. I ate a snake. I visited my grandma.»)."
+         },
+         {
+          "en": "Show me 1, 2 or 3!",
+          "es": "Todos muestran con los dedos cuál es la mentira, a la vez."
+         },
+         {
+          "en": "Number two! I didn't eat a snake!",
+          "es": "Revelás con la forma negativa y la repiten."
+         }
+        ],
+        "frase": {
+         "en": "Which one is not true?",
+         "es": "¿Cuál no es verdad?"
+        },
+        "nota": "Versión sin competir: Sin competir: en parejas, cada uno dice 3 frases y el otro adivina. Nadie suma puntos."
+       },
+       "registro": "Inglés · entender un relato de vacaciones en pasado (verbos irregulares): ✓ lo logra · ½ con ayuda · ○ todavía no."
       },
       {
        "id": "g7-h3",
@@ -30501,7 +33859,30 @@ window.BIBLIA = {
          "que": "Empiezan en pasado y siguen en presente («Then I play football»).",
          "como": "Que subrayen todos los verbos: cada uno tiene que terminar en -ed o estar en la tabla de irregulares."
         }
-       }
+       },
+       "juego": {
+        "titulo": "Juego 30 · Three Words (Tres palabras) — Practica: pasado simple, hacer oraciones. Participan: voz · en parejas, todos a la vez.",
+        "pasos": [
+         {
+          "en": "Weekend: football, pizza, cousins.",
+          "es": "Decís 3 palabras sobre tu fin de semana."
+         },
+         {
+          "en": "You played football. You ate pizza…",
+          "es": "La clase arma oraciones con esas palabras en pasado, en coro."
+         },
+         {
+          "en": "Now in pairs.",
+          "es": "En parejas: uno dice 3 palabras de su finde y el otro arma las oraciones."
+         }
+        ],
+        "frase": {
+         "en": "Tell me three words about your weekend.",
+         "es": "Decime tres palabras sobre tu fin de semana."
+        },
+        "nota": "Versión sin competir: Ya es sin competir. Variante para el grupo: cada fila elige 3 palabras y otra fila arma la historia."
+       },
+       "registro": "Inglés · escribir un relato corto en pasado con conectores de orden: ✓ lo logra · ½ con ayuda · ○ todavía no."
       }
      ],
      "flash": [
@@ -30807,7 +34188,30 @@ window.BIBLIA = {
          "que": "Dicen «more tall» o «taller that».",
          "como": "Adjetivos cortos: -er, nunca more. Y la comparación va con than (no that)."
         }
-       }
+       },
+       "juego": {
+        "titulo": "Juego 31 · Word Chain (Cadena de palabras) — Practica: vocabulario y ortografía. Participan: voz · por filas.",
+        "pasos": [
+         {
+          "en": "Apple!",
+          "es": "Decís una palabra."
+         },
+         {
+          "en": "Elephant!",
+          "es": "La primera fila dice una palabra que empieza con la última letra de la tuya (apple → elephant)."
+         },
+         {
+          "en": "Tiger! Rain! …",
+          "es": "Sigue la próxima fila. Anotás las palabras en el pizarrón."
+         }
+        ],
+        "frase": {
+         "en": "Start with the last letter.",
+         "es": "Empiecen con la última letra."
+        },
+        "nota": "Versión sin competir: Meta del grado: armar la cadena más larga posible. Si una fila se traba, cualquier compañero puede ayudar."
+       },
+       "registro": "Inglés · comparar personas: older than, taller than, funnier than: ✓ lo logra · ½ con ayuda · ○ todavía no."
       },
       {
        "id": "g7-u2-h2",
@@ -30964,7 +34368,30 @@ window.BIBLIA = {
          "que": "Dicen «the most tall» o «the taller».",
          "como": "Cortos: the + -est. «The most» es solo para adjetivos largos (the most beautiful)."
         }
-       }
+       },
+       "juego": {
+        "titulo": "Juego 32 · Would You Rather? (¿Qué preferís?) — Practica: I'd rather… because…, opiniones. Participan: cuerpo y voz · todos a la vez.",
+        "pasos": [
+         {
+          "en": "Would you rather be a bird or a fish?",
+          "es": "Hacés la pregunta con dos opciones. Escribí «I'd rather… because…» en el pizarrón."
+         },
+         {
+          "en": "Bird, point left. Fish, point right!",
+          "es": "Todos señalan su opción a la vez."
+         },
+         {
+          "en": "Why?",
+          "es": "Dos o tres chicos dicen su razón: «I'd rather be a bird because I love flying.»"
+         }
+        ],
+        "frase": {
+         "en": "Would you rather…? Why?",
+         "es": "¿Qué preferirías…? ¿Por qué?"
+        },
+        "nota": "Versión sin competir: Ya es sin competir. Que un chico invente la próxima pregunta."
+       },
+       "registro": "Inglés · decir quién es el más… de un grupo: the tallest, the oldest, the funniest: ✓ lo logra · ½ con ayuda · ○ todavía no."
       },
       {
        "id": "g7-u2-h3",
@@ -31087,7 +34514,30 @@ window.BIBLIA = {
          "que": "Escriben «more good» o «the more strong».",
          "como": "Good → better → the best. Strong es corto: stronger, the strongest."
         }
-       }
+       },
+       "juego": {
+        "titulo": "Juego 33 · Verb Beat (El ritmo de los verbos) — Practica: pasado de verbos regulares e irregulares. Participan: cuerpo y voz · todos a la vez.",
+        "pasos": [
+         {
+          "en": "Play!",
+          "es": "Decís un verbo en presente."
+         },
+         {
+          "en": "Played! (clap)",
+          "es": "Contestan el pasado en coro: si es -ed, aplauden; si es especial, pisan fuerte."
+         },
+         {
+          "en": "Go! … Went! (stomp)",
+          "es": "Mezclás regulares e irregulares cada vez más rápido."
+         }
+        ],
+        "frase": {
+         "en": "What's the past of 'go'?",
+         "es": "¿Cuál es el pasado de «go»?"
+        },
+        "nota": "Versión sin competir: Sin competir: al final arman entre todos una frase con los 3 últimos verbos que salieron."
+       },
+       "registro": "Inglés · escribir un texto sobre la familia con comparativos y superlativos: ✓ lo logra · ½ con ayuda · ○ todavía no."
       }
      ],
      "flash": [
@@ -31346,7 +34796,30 @@ window.BIBLIA = {
          "que": "Escriben «You should to rest» o «You don't should».",
          "como": "Should no lleva to y la negación es shouldn't: «You should rest. You shouldn't run»."
         }
-       }
+       },
+       "juego": {
+        "titulo": "Juego 34 · Turn Left! (¡Doblá a la izquierda!) — Practica: indicaciones: turn left / right, go straight on, stop. Participan: cuerpo · todos a la vez.",
+        "pasos": [
+         {
+          "en": "Stand up next to your chair.",
+          "es": "Todos parados al lado de su banco."
+         },
+         {
+          "en": "Turn left! Turn right! Go straight on… Stop!",
+          "es": "Das indicaciones; giran en el lugar y dan un paso adelante en «go straight on»."
+         },
+         {
+          "en": "Turn around! Stop!",
+          "es": "Sumás «turn around» y aceleras. Ojo con el espacio: un paso como máximo."
+         }
+        ],
+        "frase": {
+         "en": "Go straight on and turn left.",
+         "es": "Sigan derecho y doblen a la izquierda."
+        },
+        "nota": "Versión sin competir: Sin competir: el que se equivoca de lado no sale, sigue. Al final un chico da las indicaciones y vos las seguís."
+       },
+       "registro": "Inglés · dar consejos con should y shouldn't: ✓ lo logra · ½ con ayuda · ○ todavía no."
       },
       {
        "id": "g7-u3-h2",
@@ -31465,7 +34938,30 @@ window.BIBLIA = {
          "que": "Escriben «He should joins» (con s).",
          "como": "Después de should el verbo nunca cambia: he should join, she should talk."
         }
-       }
+       },
+       "juego": {
+        "titulo": "Juego 35 · Describe It (Describilo) — Practica: describir sin nombrar (comparativos, can, has got). Participan: voz · todos a la vez.",
+        "pasos": [
+         {
+          "en": "It's an animal. It's bigger than a horse. It's grey.",
+          "es": "Describís algo sin decir qué es."
+         },
+         {
+          "en": "Is it an elephant?",
+          "es": "Levantan la mano para adivinar con pregunta completa."
+         },
+         {
+          "en": "Your turn. Describe a food.",
+          "es": "Un chico (o una fila, en grupo) describe otra cosa."
+         }
+        ],
+        "frase": {
+         "en": "Describe it. Don't say the word!",
+         "es": "Descríbanlo. ¡No digan la palabra!"
+        },
+        "nota": "Versión sin competir: Sin competir: en parejas, uno describe y el otro adivina. Cambian cada 1 minuto."
+       },
+       "registro": "Inglés · leer y escribir una respuesta con consejos para una revista: ✓ lo logra · ½ con ayuda · ○ todavía no."
       },
       {
        "id": "g7-u3-h3",
@@ -31621,7 +35117,30 @@ window.BIBLIA = {
          "que": "Escriben «You should wearing» o «You should wear a gloves».",
          "como": "Should + verbo base (wear). Y gloves, sunglasses y boots son plurales: sin «a»."
         }
-       }
+       },
+       "juego": {
+        "titulo": "Juego 36 · Who's Wearing…? (¿Quién tiene puesto…?) — Practica: ropa y colores, presente continuo. Participan: voz · todos a la vez.",
+        "pasos": [
+         {
+          "en": "This person is wearing a green jumper and black trainers.",
+          "es": "Describís la ropa de alguien del aula (SOLO la ropa, nunca el cuerpo)."
+         },
+         {
+          "en": "Is it Lucía?",
+          "es": "Adivinan con pregunta completa."
+         },
+         {
+          "en": "Yes! Now you describe someone.",
+          "es": "El que adivinó describe a otro compañero."
+         }
+        ],
+        "frase": {
+         "en": "Who's wearing a red jumper?",
+         "es": "¿Quién tiene puesto un buzo rojo?"
+        },
+        "nota": "Versión sin competir: Sin competir: describís a todo el grado como grupo («Twenty people are wearing a school coat!») y cuentan entre todos."
+       },
+       "registro": "Inglés · leer y escribir una guía de ropa con should / shouldn't y motivos: ✓ lo logra · ½ con ayuda · ○ todavía no."
       }
      ],
      "flash": [
@@ -31933,7 +35452,30 @@ window.BIBLIA = {
          "que": "Escriben «I eated» o «I drinked».",
          "como": "Señalá la tabla del rincón sin decir nada: que se corrijan solos."
         }
-       }
+       },
+       "juego": {
+        "titulo": "Juego 37 · Five-Second Lists (Listas de 5 segundos) — Practica: vocabulario rápido. Participan: voz · en parejas, todos a la vez.",
+        "pasos": [
+         {
+          "en": "Three sports! Five seconds! Go!",
+          "es": "Decís una categoría y un número. Contás 5 en voz alta."
+         },
+         {
+          "en": "Football, tennis, hockey!",
+          "es": "En parejas, uno dice las palabras antes de que termines de contar."
+         },
+         {
+          "en": "Change! Three fruits!",
+          "es": "Cambia el que habla. Seguís con otra categoría."
+         }
+        ],
+        "frase": {
+         "en": "Tell your partner three…",
+         "es": "Decile a tu compañero tres…"
+        },
+        "nota": "Versión sin competir: Sin competir: si no llegan en 5 segundos, tienen 10. Lo que importa es decirlas, no ganar."
+       },
+       "registro": "Inglés · contar qué se comió en pasado: I had toast. I drank hot chocolate: ✓ lo logra · ½ con ayuda · ○ todavía no."
       },
       {
        "id": "g7-u4-h2",
@@ -32090,7 +35632,30 @@ window.BIBLIA = {
          "que": "Dicen «We going to cook» o «We're going to cooking».",
          "como": "Las tres partes: we're + going to + verbo base. Que lo marquen con tres dedos."
         }
-       }
+       },
+       "juego": {
+        "titulo": "Juego 38 · Agree or Disagree (De acuerdo o no) — Practica: opiniones, because. Participan: cuerpo y voz · todos a la vez.",
+        "pasos": [
+         {
+          "en": "Homework is fun.",
+          "es": "Decís una frase para opinar."
+         },
+         {
+          "en": "Agree? Stand up. Disagree? Stay sitting.",
+          "es": "Todos eligen a la vez."
+         },
+         {
+          "en": "Why? Because…",
+          "es": "Dos chicos de cada lado dan su razón con «I agree / I disagree because…»."
+         }
+        ],
+        "frase": {
+         "en": "Do you agree or disagree?",
+         "es": "¿Están de acuerdo o no?"
+        },
+        "nota": "Versión sin competir: Ya es sin competir. Elegí frases que no lastimen a nadie (comida, deportes, escuela, música)."
+       },
+       "registro": "Inglés · hablar de planes con going to: We're going to cook locro: ✓ lo logra · ½ con ayuda · ○ todavía no."
       },
       {
        "id": "g7-u4-h3",
@@ -32214,7 +35779,30 @@ window.BIBLIA = {
          "que": "Mezclan: «Last month I'm going to make…» o «Next weekend I made…».",
          "como": "Las palabras de tiempo mandan: last / yesterday → pasado; next / tomorrow → going to. Que subrayen la palabra de tiempo antes de elegir el verbo."
         }
-       }
+       },
+       "juego": {
+        "titulo": "Juego 39 · Mime the Plan (Mimá el plan) — Practica: going to (planes del finde). Participan: cuerpo y voz · en parejas, todos a la vez.",
+        "pasos": [
+         {
+          "en": "This weekend I'm going to…",
+          "es": "Mimás lo que vas a hacer el fin de semana."
+         },
+         {
+          "en": "You're going to swim!",
+          "es": "La clase adivina en coro con la frase completa."
+         },
+         {
+          "en": "Now in pairs.",
+          "es": "En parejas: uno mima su plan y el otro lo adivina con «You're going to…»."
+         }
+        ],
+        "frase": {
+         "en": "What are you going to do this weekend?",
+         "es": "¿Qué vas a hacer este fin de semana?"
+        },
+        "nota": "Versión sin competir: Ya es sin competir. Cerrá con 2 chicos que cuenten el plan de su compañero al grado."
+       },
+       "registro": "Inglés · combinar pasado y going to en un texto sobre comida: ✓ lo logra · ½ con ayuda · ○ todavía no."
       }
      ],
      "flash": [
@@ -32495,7 +36083,30 @@ window.BIBLIA = {
          "que": "Dicen «I going to visit» o «I'm going to visiting».",
          "como": "Son tres piezas: I'm + going to + verbo limpio. Ni falta el am ni va -ing al final."
         }
-       }
+       },
+       "juego": {
+        "titulo": "Juego 40 · Question Tennis (Tenis de preguntas) — Practica: hacer preguntas personales. Participan: voz · en parejas, todos a la vez.",
+        "pasos": [
+         {
+          "en": "Where do you live?",
+          "es": "Modelás con un chico: solo se puede contestar con otra pregunta, como un peloteo."
+         },
+         {
+          "en": "Why do you want to know? / Do you live near here?",
+          "es": "La pareja sigue el peloteo de preguntas el mayor tiempo posible."
+         },
+         {
+          "en": "How many questions? Count them!",
+          "es": "Al minuto, cada pareja dice cuántas preguntas se hicieron."
+         }
+        ],
+        "frase": {
+         "en": "Answer with a question!",
+         "es": "¡Contestá con una pregunta!"
+        },
+        "nota": "Versión sin competir: Sin competir: la pareja suma sus preguntas como equipo. La clase entera suma todas y ve el total del grado."
+       },
+       "registro": "Inglés · contar planes con going to: We're going to visit… I'm not going to…: ✓ lo logra · ½ con ayuda · ○ todavía no."
       },
       {
        "id": "g7-u5-h2",
@@ -32651,7 +36262,30 @@ window.BIBLIA = {
          "que": "Dicen «Go along this avenue until the traffic lights you get».",
          "como": "El orden en inglés es: until + you get to + lugar. Escribilo en tres cajitas y que lo armen."
         }
-       }
+       },
+       "juego": {
+        "titulo": "Juego 29 · Find the Fib (Encontrá la mentira) — Practica: pasado simple o información personal. Participan: voz y cuerpo · todos a la vez.",
+        "pasos": [
+         {
+          "en": "Three sentences. One is not true.",
+          "es": "Decís 3 frases sobre vos (por ejemplo «Last summer I went to Bariloche. I ate a snake. I visited my grandma.»)."
+         },
+         {
+          "en": "Show me 1, 2 or 3!",
+          "es": "Todos muestran con los dedos cuál es la mentira, a la vez."
+         },
+         {
+          "en": "Number two! I didn't eat a snake!",
+          "es": "Revelás con la forma negativa y la repiten."
+         }
+        ],
+        "frase": {
+         "en": "Which one is not true?",
+         "es": "¿Cuál no es verdad?"
+        },
+        "nota": "Versión sin competir: Sin competir: en parejas, cada uno dice 3 frases y el otro adivina. Nadie suma puntos."
+       },
+       "registro": "Inglés · pedir y dar indicaciones completas en la ciudad: ✓ lo logra · ½ con ayuda · ○ todavía no."
       },
       {
        "id": "g7-u5-h3",
@@ -32774,7 +36408,30 @@ window.BIBLIA = {
          "que": "Escriben «You should to visit» o «the most old».",
          "como": "Después de should, verbo limpio: you should visit. Old es corto: the oldest (the most es solo para los largos)."
         }
-       }
+       },
+       "juego": {
+        "titulo": "Juego 30 · Three Words (Tres palabras) — Practica: pasado simple, hacer oraciones. Participan: voz · en parejas, todos a la vez.",
+        "pasos": [
+         {
+          "en": "Weekend: football, pizza, cousins.",
+          "es": "Decís 3 palabras sobre tu fin de semana."
+         },
+         {
+          "en": "You played football. You ate pizza…",
+          "es": "La clase arma oraciones con esas palabras en pasado, en coro."
+         },
+         {
+          "en": "Now in pairs.",
+          "es": "En parejas: uno dice 3 palabras de su finde y el otro arma las oraciones."
+         }
+        ],
+        "frase": {
+         "en": "Tell me three words about your weekend.",
+         "es": "Decime tres palabras sobre tu fin de semana."
+        },
+        "nota": "Versión sin competir: Ya es sin competir. Variante para el grupo: cada fila elige 3 palabras y otra fila arma la historia."
+       },
+       "registro": "Inglés · leer y escribir una guía turística usando todo lo del año: superlativos, should y going to: ✓ lo logra · ½ con ayuda · ○ todavía no."
       }
      ],
      "flash": [
@@ -33061,7 +36718,30 @@ window.BIBLIA = {
          "que": "Dicen «one of the biggest bird» (en singular).",
          "como": "One of the… habla de un grupo: el sustantivo va en plural. One of the biggest BIRDS."
         }
-       }
+       },
+       "juego": {
+        "titulo": "Juego 31 · Word Chain (Cadena de palabras) — Practica: vocabulario y ortografía. Participan: voz · por filas.",
+        "pasos": [
+         {
+          "en": "Apple!",
+          "es": "Decís una palabra."
+         },
+         {
+          "en": "Elephant!",
+          "es": "La primera fila dice una palabra que empieza con la última letra de la tuya (apple → elephant)."
+         },
+         {
+          "en": "Tiger! Rain! …",
+          "es": "Sigue la próxima fila. Anotás las palabras en el pizarrón."
+         }
+        ],
+        "frase": {
+         "en": "Start with the last letter.",
+         "es": "Empiecen con la última letra."
+        },
+        "nota": "Versión sin competir: Meta del grado: armar la cadena más larga posible. Si una fila se traba, cualquier compañero puede ayudar."
+       },
+       "registro": "Inglés · hablar de récords de animales con superlativos y one of the…: ✓ lo logra · ½ con ayuda · ○ todavía no."
       },
       {
        "id": "g7-u6-h2",
@@ -33203,7 +36883,30 @@ window.BIBLIA = {
          "que": "Dicen «We should to recycle» o «We don't should».",
          "como": "Should no lleva to ni do: we should recycle; negativo: we shouldn't (should + not)."
         }
-       }
+       },
+       "juego": {
+        "titulo": "Juego 32 · Would You Rather? (¿Qué preferís?) — Practica: I'd rather… because…, opiniones. Participan: cuerpo y voz · todos a la vez.",
+        "pasos": [
+         {
+          "en": "Would you rather be a bird or a fish?",
+          "es": "Hacés la pregunta con dos opciones. Escribí «I'd rather… because…» en el pizarrón."
+         },
+         {
+          "en": "Bird, point left. Fish, point right!",
+          "es": "Todos señalan su opción a la vez."
+         },
+         {
+          "en": "Why?",
+          "es": "Dos o tres chicos dicen su razón: «I'd rather be a bird because I love flying.»"
+         }
+        ],
+        "frase": {
+         "en": "Would you rather…? Why?",
+         "es": "¿Qué preferirías…? ¿Por qué?"
+        },
+        "nota": "Versión sin competir: Ya es sin competir. Que un chico invente la próxima pregunta."
+       },
+       "registro": "Inglés · proponer acciones para cuidar el ambiente: We should… We shouldn't…: ✓ lo logra · ½ con ayuda · ○ todavía no."
       },
       {
        "id": "g7-u6-h3",
@@ -33323,7 +37026,30 @@ window.BIBLIA = {
          "que": "Escriben «The plastic is one of the most big problem».",
          "como": "Big es corto: the biggest. Y one of the… pide plural: one of the biggest problems."
         }
-       }
+       },
+       "juego": {
+        "titulo": "Juego 33 · Verb Beat (El ritmo de los verbos) — Practica: pasado de verbos regulares e irregulares. Participan: cuerpo y voz · todos a la vez.",
+        "pasos": [
+         {
+          "en": "Play!",
+          "es": "Decís un verbo en presente."
+         },
+         {
+          "en": "Played! (clap)",
+          "es": "Contestan el pasado en coro: si es -ed, aplauden; si es especial, pisan fuerte."
+         },
+         {
+          "en": "Go! … Went! (stomp)",
+          "es": "Mezclás regulares e irregulares cada vez más rápido."
+         }
+        ],
+        "frase": {
+         "en": "What's the past of 'go'?",
+         "es": "¿Cuál es el pasado de «go»?"
+        },
+        "nota": "Versión sin competir: Sin competir: al final arman entre todos una frase con los 3 últimos verbos que salieron."
+       },
+       "registro": "Inglés · leer un texto informativo y escribir un afiche con superlativos y should: ✓ lo logra · ½ con ayuda · ○ todavía no."
       }
      ],
      "flash": [
@@ -33608,7 +37334,30 @@ window.BIBLIA = {
          "que": "Dicen «I love dance» o «I don't mind to cook».",
          "como": "Después de love, like, don't mind y hate, la acción va con -ing: I love dancing, I don't mind cooking."
         }
-       }
+       },
+       "juego": {
+        "titulo": "Juego 34 · Turn Left! (¡Doblá a la izquierda!) — Practica: indicaciones: turn left / right, go straight on, stop. Participan: cuerpo · todos a la vez.",
+        "pasos": [
+         {
+          "en": "Stand up next to your chair.",
+          "es": "Todos parados al lado de su banco."
+         },
+         {
+          "en": "Turn left! Turn right! Go straight on… Stop!",
+          "es": "Das indicaciones; giran en el lugar y dan un paso adelante en «go straight on»."
+         },
+         {
+          "en": "Turn around! Stop!",
+          "es": "Sumás «turn around» y aceleras. Ojo con el espacio: un paso como máximo."
+         }
+        ],
+        "frase": {
+         "en": "Go straight on and turn left.",
+         "es": "Sigan derecho y doblen a la izquierda."
+        },
+        "nota": "Versión sin competir: Sin competir: el que se equivoca de lado no sale, sigue. Al final un chico da las indicaciones y vos las seguís."
+       },
+       "registro": "Inglés · decir qué me encanta, me gusta, no me molesta y odio hacer: love / like / don't mind / hate + -ing: ✓ lo logra · ½ con ayuda · ○ todavía no."
       },
       {
        "id": "g7-u7-h2",
@@ -33732,7 +37481,30 @@ window.BIBLIA = {
          "que": "Dicen «I going to play» o «I'm going to playing».",
          "como": "Faltan las dos patas: am / is / are adelante y el verbo base atrás. I'M going to PLAY."
         }
-       }
+       },
+       "juego": {
+        "titulo": "Juego 35 · Describe It (Describilo) — Practica: describir sin nombrar (comparativos, can, has got). Participan: voz · todos a la vez.",
+        "pasos": [
+         {
+          "en": "It's an animal. It's bigger than a horse. It's grey.",
+          "es": "Describís algo sin decir qué es."
+         },
+         {
+          "en": "Is it an elephant?",
+          "es": "Levantan la mano para adivinar con pregunta completa."
+         },
+         {
+          "en": "Your turn. Describe a food.",
+          "es": "Un chico (o una fila, en grupo) describe otra cosa."
+         }
+        ],
+        "frase": {
+         "en": "Describe it. Don't say the word!",
+         "es": "Descríbanlo. ¡No digan la palabra!"
+        },
+        "nota": "Versión sin competir: Sin competir: en parejas, uno describe y el otro adivina. Cambian cada 1 minuto."
+       },
+       "registro": "Inglés · contar planes del fin de semana con going to y combinar para encontrarse: ✓ lo logra · ½ con ayuda · ○ todavía no."
       },
       {
        "id": "g7-u7-h3",
@@ -33858,7 +37630,30 @@ window.BIBLIA = {
          "que": "Escriben «You can to borrow» o «You can borrowing».",
          "como": "Can va pegado al verbo base, sin to y sin -ing: you can borrow. Lo de -ing es solo para love, like, hate."
         }
-       }
+       },
+       "juego": {
+        "titulo": "Juego 36 · Who's Wearing…? (¿Quién tiene puesto…?) — Practica: ropa y colores, presente continuo. Participan: voz · todos a la vez.",
+        "pasos": [
+         {
+          "en": "This person is wearing a green jumper and black trainers.",
+          "es": "Describís la ropa de alguien del aula (SOLO la ropa, nunca el cuerpo)."
+         },
+         {
+          "en": "Is it Lucía?",
+          "es": "Adivinan con pregunta completa."
+         },
+         {
+          "en": "Yes! Now you describe someone.",
+          "es": "El que adivinó describe a otro compañero."
+         }
+        ],
+        "frase": {
+         "en": "Who's wearing a red jumper?",
+         "es": "¿Quién tiene puesto un buzo rojo?"
+        },
+        "nota": "Versión sin competir: Sin competir: describís a todo el grado como grupo («Twenty people are wearing a school coat!») y cuentan entre todos."
+       },
+       "registro": "Inglés · leer un artículo con ideas y escribir propuestas propias con You can… y going to: ✓ lo logra · ½ con ayuda · ○ todavía no."
       }
      ],
      "flash": [
@@ -34162,7 +37957,30 @@ window.BIBLIA = {
          "que": "Escriben «writed», «drawed», «winned».",
          "como": "Son irregulares: wrote, drew, won. Que los busquen en la tabla antes de escribir y los marquen con un asterisco."
         }
-       }
+       },
+       "juego": {
+        "titulo": "Juego 37 · Five-Second Lists (Listas de 5 segundos) — Practica: vocabulario rápido. Participan: voz · en parejas, todos a la vez.",
+        "pasos": [
+         {
+          "en": "Three sports! Five seconds! Go!",
+          "es": "Decís una categoría y un número. Contás 5 en voz alta."
+         },
+         {
+          "en": "Football, tennis, hockey!",
+          "es": "En parejas, uno dice las palabras antes de que termines de contar."
+         },
+         {
+          "en": "Change! Three fruits!",
+          "es": "Cambia el que habla. Seguís con otra categoría."
+         }
+        ],
+        "frase": {
+         "en": "Tell your partner three…",
+         "es": "Decile a tu compañero tres…"
+        },
+        "nota": "Versión sin competir: Sin competir: si no llegan en 5 segundos, tienen 10. Lo que importa es decirlas, no ganar."
+       },
+       "registro": "Inglés · repasar el pasado simple contando el año: In March we met… In June we cooked…: ✓ lo logra · ½ con ayuda · ○ todavía no."
       },
       {
        "id": "g7-u8-h2",
@@ -34293,7 +38111,30 @@ window.BIBLIA = {
          "que": "Mezclan will y going to al azar, o escriben «I'm going to started».",
          "como": "Para planes que ya decidiste: going to + verbo base (start, nunca started)."
         }
-       }
+       },
+       "juego": {
+        "titulo": "Juego 38 · Agree or Disagree (De acuerdo o no) — Practica: opiniones, because. Participan: cuerpo y voz · todos a la vez.",
+        "pasos": [
+         {
+          "en": "Homework is fun.",
+          "es": "Decís una frase para opinar."
+         },
+         {
+          "en": "Agree? Stand up. Disagree? Stay sitting.",
+          "es": "Todos eligen a la vez."
+         },
+         {
+          "en": "Why? Because…",
+          "es": "Dos chicos de cada lado dan su razón con «I agree / I disagree because…»."
+         }
+        ],
+        "frase": {
+         "en": "Do you agree or disagree?",
+         "es": "¿Están de acuerdo o no?"
+        },
+        "nota": "Versión sin competir: Ya es sin competir. Elegí frases que no lastimen a nadie (comida, deportes, escuela, música)."
+       },
+       "registro": "Inglés · contar planes para el año que viene con going to: ✓ lo logra · ½ con ayuda · ○ todavía no."
       },
       {
        "id": "g7-u8-h3",
@@ -34425,7 +38266,30 @@ window.BIBLIA = {
          "que": "Escriben «you should to listen» o «the most big».",
          "como": "Should va con el verbo base, sin to: you should listen. Big es corto: the biggest (the most es para los largos: the most exciting)."
         }
-       }
+       },
+       "juego": {
+        "titulo": "Juego 39 · Mime the Plan (Mimá el plan) — Practica: going to (planes del finde). Participan: cuerpo y voz · en parejas, todos a la vez.",
+        "pasos": [
+         {
+          "en": "This weekend I'm going to…",
+          "es": "Mimás lo que vas a hacer el fin de semana."
+         },
+         {
+          "en": "You're going to swim!",
+          "es": "La clase adivina en coro con la frase completa."
+         },
+         {
+          "en": "Now in pairs.",
+          "es": "En parejas: uno mima su plan y el otro lo adivina con «You're going to…»."
+         }
+        ],
+        "frase": {
+         "en": "What are you going to do this weekend?",
+         "es": "¿Qué vas a hacer este fin de semana?"
+        },
+        "nota": "Versión sin competir: Ya es sin competir. Cerrá con 2 chicos que cuenten el plan de su compañero al grado."
+       },
+       "registro": "Inglés · repasar toda la gramática de 7.º en un discurso de despedida: pasado, superlativos, should y going to: ✓ lo logra · ½ con ayuda · ○ todavía no."
       }
      ],
      "flash": [
@@ -43183,6 +47047,706 @@ window.BIBLIA = {
       }
      ]
     }
+   ]
+  }
+ ],
+ "carteles": [
+  {
+   "tipo": "rutina",
+   "titulo": "Our English class",
+   "items": [
+    [
+     "ear",
+     "Hello!",
+     "Juego para arrancar"
+    ],
+    [
+     "eye",
+     "Show",
+     "Miramos y escuchamos"
+    ],
+    [
+     "pencil",
+     "Play",
+     "Hacemos la hoja"
+    ],
+    [
+     "happy",
+     "Bye!",
+     "¿Qué aprendimos?"
+    ]
+   ]
+  },
+  {
+   "tipo": "frases",
+   "titulo": "Classroom language",
+   "items": [
+    [
+     "Listen!",
+     "Escuchen"
+    ],
+    [
+     "Look!",
+     "Miren"
+    ],
+    [
+     "Stand up, please.",
+     "Párense, por favor"
+    ],
+    [
+     "Sit down, please.",
+     "Siéntense, por favor"
+    ],
+    [
+     "Be quiet, please.",
+     "Silencio, por favor"
+    ],
+    [
+     "Raise your hand.",
+     "Levanten la mano"
+    ]
+   ]
+  },
+  {
+   "tipo": "frases",
+   "titulo": "Classroom language",
+   "items": [
+    [
+     "Can I go to the toilet, please?",
+     "¿Puedo ir al baño?"
+    ],
+    [
+     "Can you repeat, please?",
+     "¿Podés repetir?"
+    ],
+    [
+     "How do you say … in English?",
+     "¿Cómo se dice … en inglés?"
+    ],
+    [
+     "I don't understand.",
+     "No entiendo"
+    ],
+    [
+     "Work in pairs.",
+     "Trabajen de a dos"
+    ],
+    [
+     "Well done!",
+     "¡Muy bien!"
+    ]
+   ]
+  },
+  {
+   "tipo": "letras",
+   "titulo": "The alphabet",
+   "items": [
+    "A",
+    "B",
+    "C",
+    "D",
+    "E",
+    "F",
+    "G",
+    "H",
+    "I",
+    "J",
+    "K",
+    "L",
+    "M",
+    "N",
+    "O",
+    "P",
+    "Q",
+    "R",
+    "S",
+    "T",
+    "U",
+    "V",
+    "W",
+    "X",
+    "Y",
+    "Z"
+   ]
+  },
+  {
+   "tipo": "letras",
+   "titulo": "Numbers 1-20",
+   "items": [
+    "1 one",
+    "2 two",
+    "3 three",
+    "4 four",
+    "5 five",
+    "6 six",
+    "7 seven",
+    "8 eight",
+    "9 nine",
+    "10 ten",
+    "11 eleven",
+    "12 twelve",
+    "13 thirteen",
+    "14 fourteen",
+    "15 fifteen",
+    "16 sixteen",
+    "17 seventeen",
+    "18 eighteen",
+    "19 nineteen",
+    "20 twenty"
+   ]
+  },
+  {
+   "tipo": "letras",
+   "titulo": "Days of the week",
+   "items": [
+    "Monday",
+    "Tuesday",
+    "Wednesday",
+    "Thursday",
+    "Friday",
+    "Saturday",
+    "Sunday"
+   ]
+  },
+  {
+   "tipo": "letras",
+   "titulo": "Months of the year",
+   "items": [
+    "January",
+    "February",
+    "March",
+    "April",
+    "May",
+    "June",
+    "July",
+    "August",
+    "September",
+    "October",
+    "November",
+    "December"
+   ]
+  },
+  {
+   "tipo": "letras",
+   "titulo": "Colours",
+   "items": [
+    "red",
+    "blue",
+    "yellow",
+    "green",
+    "orange",
+    "purple",
+    "pink",
+    "brown",
+    "black",
+    "white",
+    "grey"
+   ]
+  },
+  {
+   "tipo": "dibujos",
+   "titulo": "What's the weather like?",
+   "items": [
+    [
+     "sun",
+     "sunny"
+    ],
+    [
+     "rain",
+     "rainy"
+    ],
+    [
+     "cloud",
+     "cloudy"
+    ],
+    [
+     "wind",
+     "windy"
+    ],
+    [
+     "snow",
+     "snowy"
+    ]
+   ]
+  },
+  {
+   "tipo": "dibujos",
+   "titulo": "How do you feel?",
+   "items": [
+    [
+     "happy",
+     "happy"
+    ],
+    [
+     "sad",
+     "sad"
+    ],
+    [
+     "tired",
+     "tired"
+    ],
+    [
+     "angry",
+     "angry"
+    ],
+    [
+     "scared",
+     "scared"
+    ],
+    [
+     "hungry",
+     "hungry"
+    ]
+   ]
+  },
+  {
+   "tipo": "cumple",
+   "titulo": "Our birthdays",
+   "items": [
+    "January",
+    "February",
+    "March",
+    "April",
+    "May",
+    "June",
+    "July",
+    "August",
+    "September",
+    "October",
+    "November",
+    "December"
+   ]
+  },
+  {
+   "tipo": "dibujos",
+   "titulo": "Marzo · Hello, school!",
+   "items": [
+    [
+     "balloon",
+     "balloon"
+    ],
+    [
+     "pencil",
+     "pencil"
+    ],
+    [
+     "book",
+     "book"
+    ],
+    [
+     "bag",
+     "bag"
+    ],
+    [
+     "crayon",
+     "crayon"
+    ],
+    [
+     "rubber",
+     "rubber"
+    ],
+    [
+     "ruler",
+     "ruler"
+    ],
+    [
+     "boy",
+     "boy"
+    ],
+    [
+     "school",
+     "school"
+    ],
+    [
+     "sad",
+     "sad"
+    ],
+    [
+     "girl",
+     "girl"
+    ],
+    [
+     "happy",
+     "happy"
+    ]
+   ]
+  },
+  {
+   "tipo": "dibujos",
+   "titulo": "Abril · Me and my family",
+   "items": [
+    [
+     "mum",
+     "mum"
+    ],
+    [
+     "dad",
+     "dad"
+    ],
+    [
+     "grandma",
+     "grandma"
+    ],
+    [
+     "grandpa",
+     "grandpa"
+    ],
+    [
+     "boy",
+     "boy"
+    ],
+    [
+     "girl",
+     "girl"
+    ],
+    [
+     "head",
+     "head"
+    ],
+    [
+     "eye",
+     "eye"
+    ],
+    [
+     "nose",
+     "nose"
+    ],
+    [
+     "mouth",
+     "mouth"
+    ],
+    [
+     "ear",
+     "ear"
+    ],
+    [
+     "hand",
+     "hand"
+    ]
+   ]
+  },
+  {
+   "tipo": "dibujos",
+   "titulo": "Mayo · What I wear and how I feel",
+   "items": [
+    [
+     "tshirt",
+     "T-shirt"
+    ],
+    [
+     "hat",
+     "hat"
+    ],
+    [
+     "dress",
+     "dress"
+    ],
+    [
+     "shoes",
+     "shoes"
+    ],
+    [
+     "socks",
+     "socks"
+    ],
+    [
+     "trousers",
+     "trousers"
+    ],
+    [
+     "happy",
+     "happy"
+    ],
+    [
+     "sad",
+     "sad"
+    ],
+    [
+     "tired",
+     "tired"
+    ],
+    [
+     "hungry",
+     "hungry"
+    ],
+    [
+     "boy",
+     "boy"
+    ],
+    [
+     "bed",
+     "bed"
+    ]
+   ]
+  },
+  {
+   "tipo": "dibujos",
+   "titulo": "Junio · Food!",
+   "items": [
+    [
+     "apple",
+     "apple"
+    ],
+    [
+     "banana",
+     "banana"
+    ],
+    [
+     "orange",
+     "orange"
+    ],
+    [
+     "pear",
+     "pear"
+    ],
+    [
+     "grapes",
+     "grapes"
+    ],
+    [
+     "bread",
+     "bread"
+    ],
+    [
+     "milk",
+     "milk"
+    ],
+    [
+     "girl",
+     "girl"
+    ],
+    [
+     "hungry",
+     "hungry"
+    ],
+    [
+     "grandma",
+     "grandma"
+    ],
+    [
+     "happy",
+     "happy"
+    ],
+    [
+     "carrot",
+     "carrot"
+    ]
+   ]
+  },
+  {
+   "tipo": "dibujos",
+   "titulo": "Agosto · My home, my town",
+   "items": [
+    [
+     "house",
+     "house"
+    ],
+    [
+     "kitchen",
+     "kitchen"
+    ],
+    [
+     "bed",
+     "bed"
+    ],
+    [
+     "bath",
+     "bath"
+    ],
+    [
+     "table",
+     "table"
+    ],
+    [
+     "teddy",
+     "teddy"
+    ],
+    [
+     "ball",
+     "ball"
+    ],
+    [
+     "cat",
+     "cat"
+    ],
+    [
+     "book",
+     "book"
+    ],
+    [
+     "box",
+     "box"
+    ],
+    [
+     "girl",
+     "girl"
+    ],
+    [
+     "tired",
+     "tired"
+    ]
+   ]
+  },
+  {
+   "tipo": "dibujos",
+   "titulo": "Septiembre · Animals and nature",
+   "items": [
+    [
+     "cat",
+     "cat"
+    ],
+    [
+     "dog",
+     "dog"
+    ],
+    [
+     "bird",
+     "bird"
+    ],
+    [
+     "horse",
+     "horse"
+    ],
+    [
+     "fish",
+     "fish"
+    ],
+    [
+     "rabbit",
+     "rabbit"
+    ],
+    [
+     "sun",
+     "sun"
+    ],
+    [
+     "duck",
+     "duck"
+    ],
+    [
+     "rain",
+     "rain"
+    ],
+    [
+     "happy",
+     "happy"
+    ],
+    [
+     "cow",
+     "cow"
+    ],
+    [
+     "sheep",
+     "sheep"
+    ]
+   ]
+  },
+  {
+   "tipo": "dibujos",
+   "titulo": "Octubre · Free time",
+   "items": [
+    [
+     "ball",
+     "ball"
+    ],
+    [
+     "car",
+     "car"
+    ],
+    [
+     "teddy",
+     "teddy"
+    ],
+    [
+     "doll",
+     "doll"
+    ],
+    [
+     "kite",
+     "kite"
+    ],
+    [
+     "jump",
+     "jump"
+    ],
+    [
+     "run",
+     "run"
+    ],
+    [
+     "swim",
+     "swim"
+    ],
+    [
+     "boy",
+     "boy"
+    ],
+    [
+     "tree",
+     "tree"
+    ],
+    [
+     "sad",
+     "sad"
+    ],
+    [
+     "girl",
+     "girl"
+    ]
+   ]
+  },
+  {
+   "tipo": "dibujos",
+   "titulo": "Noviembre · My day, my year",
+   "items": [
+    [
+     "sun",
+     "sun"
+    ],
+    [
+     "moon",
+     "moon"
+    ],
+    [
+     "balloon",
+     "balloon"
+    ],
+    [
+     "star",
+     "star"
+    ],
+    [
+     "ball",
+     "ball"
+    ],
+    [
+     "kite",
+     "kite"
+    ],
+    [
+     "cake",
+     "cake"
+    ],
+    [
+     "teddy",
+     "teddy"
+    ],
+    [
+     "car",
+     "car"
+    ],
+    [
+     "doll",
+     "doll"
+    ],
+    [
+     "pencil",
+     "pencil"
+    ],
+    [
+     "grandma",
+     "grandma"
+    ]
    ]
   }
  ]
