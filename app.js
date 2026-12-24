@@ -369,11 +369,17 @@
       case 'frase': return '<div class="frase-aula"><b>' + esc(b.en) + '</b><span>' + esc(b.es) + '</span></div>';
       case 'lineas': return bloque({ t: 'lineas', n: b.n, prompt: b.prompt });
       case 'nota': return '<div class="nota-bonus">' + esc(b.txt) + '</div>';
+      case 'diploma': return '<div class="diploma"><div class="dp-ic">' + window.icono(b.ic || 'star', 'grande') + '</div><h3>' + esc(b.titulo) + '</h3><p class="dp-entrega">' + esc(b.entrega) + '</p><div class="dp-nombre"></div><p class="dp-motivo">' + esc(b.motivo) + '</p>' +
+        '<div class="dp-pie"><span>' + esc(b.firma || 'Teacher') + '</span><span>' + esc(b.fecha || 'Date') + '</span></div></div>';
+      case 'tarjetas': return '<div class="tarjetas-premio">' + b.items.map(function (x) { return '<div>' + window.icono(x.ic || 'star', 'grande') + '<b>' + esc(x.en) + '</b>' + (x.es ? '<span>' + esc(x.es) + '</span>' : '') + '</div>'; }).join('') + '</div>';
+      case 'dibujos': return '<div class="dibujos-extra n' + b.items.length + '">' + b.items.map(function (x) { return '<div>' + window.icono(x.ic, 'grande') + (x.en ? '<b>' + esc(x.en) + '</b>' : '') + '</div>'; }).join('') + '</div>';
+      case 'audio': return '<div class="audio-extra"><audio controls preload="none" src="' + urlAudio(b.id) + '"></audio><div class="hp-qr">' + qrSVG(urlAudio(b.id)) + '<small>Listen<br>Escuchá</small></div>' + (b.titulo ? '<b>' + esc(b.titulo) + '</b>' : '') + '</div>';
     }
     return '';
   }
   function seccionPapel(bo, s) {
-    return '<article class="hoja-papel bonus-papel"><div class="hp-titulo"><h2>' + esc(s.titulo) + '</h2></div>' + s.bloques.map(bloqueBonus).join('') +
+    var soloDiploma = s.bloques.every(function (b) { return b.t === 'diploma'; });
+    return '<article class="hoja-papel bonus-papel' + (soloDiploma ? ' papel-diploma' : '') + '">' + (soloDiploma ? '' : '<div class="hp-titulo"><h2>' + esc(s.titulo) + '</h2></div>') + s.bloques.map(bloqueBonus).join('') +
       '<footer class="hp-pie">La Biblia del Teacher 2027 · ' + esc(bo.titulo) + '</footer></article>';
   }
   function pantallaBonus(id) {
@@ -393,6 +399,23 @@
         s.bloques.map(bloqueBonus).join('') + (s.imprimible ? '<button class="boton chico" data-s="' + i + '">' + ICO.imprimir + ' Imprimir esta hoja</button>' : '') + '</div></details>';
     });
     $app.innerHTML = h2 + '</main>';
+    [].forEach.call(document.querySelectorAll('[data-s]'), function (b) { b.onclick = function () { imprimir([seccionPapel(bo, bo.secciones[+b.dataset.s])]); }; });
+    var bt = document.getElementById('btnImpTodo'); if (bt) bt.onclick = function () { imprimir(imps.map(function (s) { return seccionPapel(bo, s); })); };
+  }
+
+  /* ------------------------------------------------ productos aparte (bumps y post-compra): solo con el link de compra */
+  function pantallaExtra(id) {
+    var bo = (B.extras || []).filter(function (x) { return x.id === id; })[0];
+    if (!bo) return inicio();
+    var imps = bo.secciones.filter(function (s) { return s.imprimible; });
+    var h = barra(esc(bo.titulo), '#/', esc(bo.bajada)) + '<main class="contenido">' +
+      (imps.length ? '<div class="acciones"><button class="boton" id="btnImpTodo">' + ICO.imprimir + ' Imprimir todas las hojas (' + imps.length + ')</button></div>' : '') +
+      '<p class="nota">Guardá este link en favoritos: es tu acceso a este material.</p>';
+    bo.secciones.forEach(function (s, i) {
+      h += '<details class="plan-grado bonus-sec"' + (i === 0 ? ' open' : '') + '><summary>' + esc(s.titulo) + (s.imprimible ? ' · para imprimir' : '') + '</summary><div class="bonus-cuerpo">' +
+        s.bloques.map(bloqueBonus).join('') + (s.imprimible ? '<button class="boton chico" data-s="' + i + '">' + ICO.imprimir + ' Imprimir esta hoja</button>' : '') + '</div></details>';
+    });
+    $app.innerHTML = h + '</main>';
     [].forEach.call(document.querySelectorAll('[data-s]'), function (b) { b.onclick = function () { imprimir([seccionPapel(bo, bo.secciones[+b.dataset.s])]); }; });
     var bt = document.getElementById('btnImpTodo'); if (bt) bt.onclick = function () { imprimir(imps.map(function (s) { return seccionPapel(bo, s); })); };
   }
@@ -487,6 +510,7 @@
     if (p[0] === 'g' && /^u\d+$/.test(p[2] || '')) return pantallaUnidad(+p[1], +p[2].slice(1));
     if (p[0] === 'bonus') return pantallaBonus(p[1]);
     if (p[0] === 'carteles') return pantallaCarteles();
+    if (p[0] === 'extra') return pantallaExtra(p[1]);
     if (p[0] === 'g') return pantallaGrado(+p[1]);
     if (p[0] === 'plan') return pantallaPlan();
     if (p[0] === 'secundaria') return pantallaSecundaria();

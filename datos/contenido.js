@@ -47749,5 +47749,11711 @@ window.BIBLIA = {
     ]
    ]
   }
+ ],
+ "extras": [
+  {
+   "id": "esi",
+   "titulo": "ESI en Inglés · 1.º a 7.º",
+   "bajada": "La ESI que Dirección te pide en la planificación, lista para dar en inglés: 15 clases paso a paso, 15 hojas para imprimir y las frases para tu planificación, por ciclo y por eje.",
+   "secciones": [
+    {
+     "titulo": "Cómo usar este material",
+     "imprimible": false,
+     "bloques": [
+      {
+       "t": "p",
+       "txt": "La Ley 26.150 dice que la Educación Sexual Integral se enseña en todas las escuelas y en todas las áreas. Inglés también. La buena noticia: la mitad del trabajo ya la estás haciendo. Cuando das el cuerpo, los sentimientos, la familia, la ropa, los juguetes o los trabajos, estás a un paso de la ESI. Este material te da ese paso, armado."
+      },
+      {
+       "t": "p",
+       "txt": "Está ordenado por ciclo (1.º a 3.º, 4.º y 5.º, 6.º y 7.º) y por los 5 ejes de los Lineamientos Curriculares de ESI. Cada eje trae una clase paso a paso (lo que decís en inglés y lo que hacés) y una hoja para el alumno que entra en un A4."
+      },
+      {
+       "t": "tabla",
+       "cab": [
+        "Eje",
+        "1.º a 3.º",
+        "4.º y 5.º",
+        "6.º y 7.º"
+       ],
+       "filas": [
+        [
+         "Cuidar el cuerpo y la salud",
+         "Partes del cuerpo e higiene",
+         "Hábitos saludables",
+         "Crecemos y nos cuidamos"
+        ],
+        [
+         "Valorar la afectividad",
+         "Nombrar emociones y pedir ayuda",
+         "Por qué me siento así y cómo me calmo",
+         "Amistad y respeto"
+        ],
+        [
+         "Respetar la diversidad",
+         "Familias diferentes",
+         "Somos distintos y está bien",
+         "Stop: eso no está bien (discriminación y burlas)"
+        ],
+        [
+         "Ejercer nuestros derechos",
+         "Mi cuerpo es mío: puedo decir no y contarle a un adulto",
+         "Los derechos del niño",
+         "Me cuido también en internet"
+        ],
+        [
+         "Perspectiva de género",
+         "Juguetes para todos",
+         "Trabajos para todos",
+         "En casa todos ayudamos"
+        ]
+       ]
+      },
+      {
+       "t": "lista",
+       "items": [
+        "Cada clase se engancha con una unidad que ya das en la App: no es una clase «aparte», es tu unidad con mirada ESI.",
+        "Duración: una clase de 40 a 60 minutos. Si tenés menos tiempo, hacé los pasos de la clase en dos encuentros.",
+        "El inglés es el del grado: no se suma vocabulario difícil. Lo que no se puede decir en inglés se conversa en castellano, y está bien.",
+        "Las hojas son para todos: se pueden resolver dibujando, uniendo o escribiendo, según el grado."
+       ]
+      },
+      {
+       "t": "nota",
+       "txt": "Antes de empezar, contale a la maestra de grado y al equipo directivo qué vas a trabajar y cuándo. La ESI se trabaja en equipo: tu clase de inglés se suma a lo que ya hace la escuela, no la reemplaza."
+      }
+     ]
+    },
+    {
+     "titulo": "Para tu planificación: frases listas para copiar",
+     "imprimible": false,
+     "bloques": [
+      {
+       "t": "p",
+       "txt": "Copiá y pegá en tu planificación anual, en el apartado de ESI o de contenidos transversales. Ajustá el grado y la unidad."
+      },
+      {
+       "t": "tabla",
+       "cab": [
+        "Eje",
+        "Frase para la planificación"
+       ],
+       "filas": [
+        [
+         "General",
+         "En el marco de la Ley 26.150 y los Lineamientos Curriculares de ESI, el espacio de Inglés aborda contenidos de Educación Sexual Integral de manera transversal, integrados a las unidades del año y adecuados a la edad del grupo."
+        ],
+        [
+         "Cuidar el cuerpo y la salud",
+         "Reconocimiento y denominación en inglés de las partes externas del cuerpo y de hábitos de higiene y cuidado personal (I wash my hands, I brush my teeth), promoviendo el cuidado de sí y de los demás."
+        ],
+        [
+         "Valorar la afectividad",
+         "Expresión de emociones y sentimientos en inglés (I feel happy / sad / angry / scared) y de formas de pedir ayuda, valorando la escucha y el respeto por lo que sienten los otros."
+        ],
+        [
+         "Respetar la diversidad",
+         "Reconocimiento y valoración de las diferentes configuraciones familiares, características personales y culturas a través de descripciones y presentaciones en inglés."
+        ],
+        [
+         "Ejercer nuestros derechos",
+         "Conocimiento de los derechos de niños y niñas y de frases de autocuidado en inglés (My body is mine. I can say no. I tell a trusted adult), favoreciendo la identificación de adultos de confianza."
+        ],
+        [
+         "Perspectiva de género",
+         "Revisión de estereotipos de género en juguetes, juegos, trabajos y tareas del hogar a partir del vocabulario de cada unidad (Anyone can be a pilot. Everybody helps at home)."
+        ],
+        [
+         "Evaluación",
+         "Se valorará la participación respetuosa, la escucha y el uso de las expresiones trabajadas, sin calificar opiniones ni experiencias personales."
+        ]
+       ]
+      },
+      {
+       "t": "nota",
+       "txt": "Ojo con la última fila: en ESI no se ponen notas sobre lo que un chico siente, cuenta o cómo es su familia. Se evalúa el inglés y el respeto en el trabajo con otros."
+      }
+     ]
+    },
+    {
+     "titulo": "1.º a 3.º · Cuidar el cuerpo · Clase: My body, I take care of it",
+     "imprimible": false,
+     "bloques": [
+      {
+       "t": "p",
+       "txt": "Se engancha con la Unidad 2 (cuerpo y familia). Objetivo: nombrar partes del cuerpo y decir cómo lo cuidamos."
+      },
+      {
+       "t": "pasos",
+       "items": [
+        {
+         "en": "Hello! Touch your head! Touch your nose!",
+         "es": "Calentamiento con el juego de siempre: tocar las partes que nombrás. Sumá mouth, eyes, ears, hands, arms, legs."
+        },
+        {
+         "en": "This is my body. I take care of my body.",
+         "es": "Dibujás un chico sencillo en el pizarrón y rotulás las partes con el grupo."
+        },
+        {
+         "en": "I wash my hands. I brush my teeth. I have a bath.",
+         "es": "Mostrás cada hábito con un gesto. El grupo lo repite y lo hace con mímica."
+        },
+        {
+         "en": "When do you wash your hands? Before lunch!",
+         "es": "Preguntás cuándo. Aceptás respuestas en castellano y las devolvés en inglés: «Yes! Before lunch, after the toilet»."
+        },
+        {
+         "en": "I sleep. I eat fruit. I drink water.",
+         "es": "Sumás tres hábitos más. Juego: decís un hábito, si es de cuidado se paran; si no («I eat ten alfajores!»), se quedan sentados y se ríen."
+        },
+        {
+         "en": "Now, the worksheet. Match and colour.",
+         "es": "Hoja del alumno. En 1.º la hacen uniendo; en 3.º escriben la palabra."
+        },
+        {
+         "en": "Bye! I take care of my body!",
+         "es": "Cierre en coro con la frase de la clase."
+        }
+       ]
+      },
+      {
+       "t": "frase",
+       "en": "I take care of my body.",
+       "es": "Yo cuido mi cuerpo."
+      },
+      {
+       "t": "frase",
+       "en": "I wash my hands before lunch.",
+       "es": "Me lavo las manos antes de comer."
+      }
+     ]
+    },
+    {
+     "titulo": "Imprimible · 1.º a 3.º · I take care of my body",
+     "imprimible": true,
+     "bloques": [
+      {
+       "t": "p",
+       "txt": "Name: ______________________   Date: __________"
+      },
+      {
+       "t": "p",
+       "txt": "1. Look and say. Colour the body parts. · Mirá, decí y pintá."
+      },
+      {
+       "t": "dibujos",
+       "items": [
+        {
+         "ic": "head",
+         "en": "head"
+        },
+        {
+         "ic": "eye",
+         "en": "eyes"
+        },
+        {
+         "ic": "nose",
+         "en": "nose"
+        },
+        {
+         "ic": "mouth",
+         "en": "mouth"
+        },
+        {
+         "ic": "ear",
+         "en": "ears"
+        },
+        {
+         "ic": "hand",
+         "en": "hands"
+        },
+        {
+         "ic": "arm",
+         "en": "arms"
+        },
+        {
+         "ic": "leg",
+         "en": "legs"
+        }
+       ]
+      },
+      {
+       "t": "p",
+       "txt": "2. How do I take care of my body? Tick. · ¿Cómo cuido mi cuerpo? Marcá."
+      },
+      {
+       "t": "tabla",
+       "cab": [
+        "I take care of my body",
+        "Yes",
+        "Not yet"
+       ],
+       "filas": [
+        [
+         "I wash my hands.",
+         "☐",
+         "☐"
+        ],
+        [
+         "I brush my teeth.",
+         "☐",
+         "☐"
+        ],
+        [
+         "I have a bath.",
+         "☐",
+         "☐"
+        ],
+        [
+         "I eat fruit.",
+         "☐",
+         "☐"
+        ],
+        [
+         "I drink water.",
+         "☐",
+         "☐"
+        ],
+        [
+         "I sleep at night.",
+         "☐",
+         "☐"
+        ]
+       ]
+      },
+      {
+       "t": "lineas",
+       "n": 2,
+       "prompt": "3. Draw or write: I take care of my body. I ______________"
+      }
+     ]
+    },
+    {
+     "titulo": "1.º a 3.º · Valorar la afectividad · Clase: How do you feel?",
+     "imprimible": false,
+     "bloques": [
+      {
+       "t": "p",
+       "txt": "Se engancha con la Unidad 3 (ropa y cómo me siento). Objetivo: nombrar emociones y saber que cuando algo nos pasa, se lo podemos contar a alguien."
+      },
+      {
+       "t": "pasos",
+       "items": [
+        {
+         "en": "Look at my face. I'm happy!",
+         "es": "Mostrás cada emoción con la cara y el cuerpo: happy, sad, angry, scared, tired. El grupo la copia."
+        },
+        {
+         "en": "Show me happy! Show me scared!",
+         "es": "Juego del espejo: decís la emoción y todos la ponen en la cara."
+        },
+        {
+         "en": "All feelings are OK.",
+         "es": "Explicás en castellano: todas las emociones están bien, nadie se reta por sentirse triste o enojado. Lo que importa es qué hacemos con lo que sentimos."
+        },
+        {
+         "en": "I'm sad. What can I do? I can talk to my teacher.",
+         "es": "Pensás en voz alta frente al grupo. Escribís en el pizarrón: talk to my teacher · talk to my family · ask for help."
+        },
+        {
+         "en": "How do you feel today?",
+         "es": "Ronda voluntaria: cada uno señala una carita del pizarrón. Nadie está obligado a contar por qué."
+        },
+        {
+         "en": "Worksheet: draw your face today.",
+         "es": "Hoja del alumno."
+        },
+        {
+         "en": "Bye! If I feel sad, I ask for help!",
+         "es": "Cierre en coro."
+        }
+       ]
+      },
+      {
+       "t": "frase",
+       "en": "How do you feel? I feel happy.",
+       "es": "¿Cómo te sentís? Me siento contento."
+      },
+      {
+       "t": "frase",
+       "en": "I'm sad. Can you help me, please?",
+       "es": "Estoy triste. ¿Me podés ayudar, por favor?"
+      },
+      {
+       "t": "nota",
+       "txt": "Si un chico elige una carita triste o asustada, no lo expongas frente al grupo. Acercate después, en un momento tranquilo, y preguntale si quiere contarte algo. Si cuenta algo que te preocupa, mirá la sección «Si un chico cuenta algo»."
+      }
+     ]
+    },
+    {
+     "titulo": "Imprimible · 1.º a 3.º · How do I feel?",
+     "imprimible": true,
+     "bloques": [
+      {
+       "t": "p",
+       "txt": "Name: ______________________   Date: __________"
+      },
+      {
+       "t": "p",
+       "txt": "1. Look and say. · Mirá y decí."
+      },
+      {
+       "t": "dibujos",
+       "items": [
+        {
+         "ic": "happy",
+         "en": "happy"
+        },
+        {
+         "ic": "sad",
+         "en": "sad"
+        },
+        {
+         "ic": "angry",
+         "en": "angry"
+        },
+        {
+         "ic": "scared",
+         "en": "scared"
+        },
+        {
+         "ic": "tired",
+         "en": "tired"
+        }
+       ]
+      },
+      {
+       "t": "p",
+       "txt": "2. Today I feel… Draw your face. · Hoy me siento… Dibujá tu cara."
+      },
+      {
+       "t": "lineas",
+       "n": 4,
+       "prompt": "Today I feel ______________"
+      },
+      {
+       "t": "p",
+       "txt": "3. When I'm sad, I can… Colour. · Cuando estoy triste, puedo… Pintá."
+      },
+      {
+       "t": "tabla",
+       "cab": [
+        "I can…",
+        "Puedo…",
+        "Colour"
+       ],
+       "filas": [
+        [
+         "talk to my teacher.",
+         "hablar con mi maestra.",
+         "☐"
+        ],
+        [
+         "talk to my family.",
+         "hablar con mi familia.",
+         "☐"
+        ],
+        [
+         "ask a friend for help.",
+         "pedirle ayuda a un amigo.",
+         "☐"
+        ],
+        [
+         "take a deep breath.",
+         "respirar hondo.",
+         "☐"
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "titulo": "1.º a 3.º · Respetar la diversidad · Clase: All families are special",
+     "imprimible": false,
+     "bloques": [
+      {
+       "t": "p",
+       "txt": "Se engancha con la Unidad 2 (familia). Objetivo: mostrar que hay muchas formas de ser familia y que todas valen."
+      },
+      {
+       "t": "pasos",
+       "items": [
+        {
+         "en": "This is a family. And this is a family too!",
+         "es": "Dibujás en el pizarrón 4 familias distintas con monigotes: mamá, papá y dos hijos; una abuela con un nieto; una mamá sola con una beba; dos papás o dos mamás con un hijo; una familia grande con tíos y primos."
+        },
+        {
+         "en": "How many people? Let's count!",
+         "es": "Cuentan en inglés las personas de cada familia: one, two, three…"
+        },
+        {
+         "en": "Families are different. All families are special.",
+         "es": "Frase central. La repiten en coro. Explicás en castellano: familia es la gente que nos cuida y nos quiere."
+        },
+        {
+         "en": "Who lives with you?",
+         "es": "Pregunta abierta y voluntaria. Si alguien no quiere contar, está perfecto."
+        },
+        {
+         "en": "Draw your family. This is my…",
+         "es": "Hoja del alumno: cada uno dibuja a su familia como es (puede incluir mascotas)."
+        },
+        {
+         "en": "This is my family!",
+         "es": "Quien quiere, muestra su dibujo y dice una frase. Todos aplauden."
+        }
+       ]
+      },
+      {
+       "t": "frase",
+       "en": "Families are different. All families are special.",
+       "es": "Las familias son distintas. Todas las familias son especiales."
+      },
+      {
+       "t": "nota",
+       "txt": "Evitá consignas del tipo «dibujá a tu mamá y a tu papá». Siempre «dibujá a las personas que viven con vos» o «a tu familia». Así nadie queda afuera."
+      }
+     ]
+    },
+    {
+     "titulo": "Imprimible · 1.º a 3.º · My family",
+     "imprimible": true,
+     "bloques": [
+      {
+       "t": "p",
+       "txt": "Name: ______________________   Date: __________"
+      },
+      {
+       "t": "p",
+       "txt": "1. Look and say. · Mirá y decí."
+      },
+      {
+       "t": "dibujos",
+       "items": [
+        {
+         "ic": "mum",
+         "en": "mum"
+        },
+        {
+         "ic": "dad",
+         "en": "dad"
+        },
+        {
+         "ic": "grandma",
+         "en": "grandma"
+        },
+        {
+         "ic": "grandpa",
+         "en": "grandpa"
+        },
+        {
+         "ic": "baby",
+         "en": "baby"
+        },
+        {
+         "ic": "boy",
+         "en": "brother"
+        },
+        {
+         "ic": "girl",
+         "en": "sister"
+        },
+        {
+         "ic": "dog",
+         "en": "pet"
+        }
+       ]
+      },
+      {
+       "t": "p",
+       "txt": "2. Draw your family. · Dibujá a tu familia."
+      },
+      {
+       "t": "lineas",
+       "n": 6,
+       "prompt": "This is my family. · Esta es mi familia."
+      },
+      {
+       "t": "p",
+       "txt": "3. Count and write. · Contá y escribí."
+      },
+      {
+       "t": "lineas",
+       "n": 1,
+       "prompt": "In my family there are ______ people."
+      },
+      {
+       "t": "nota",
+       "txt": "Families are different. All families are special."
+      }
+     ]
+    },
+    {
+     "titulo": "1.º a 3.º · Ejercer nuestros derechos · Clase: My body is mine",
+     "imprimible": false,
+     "bloques": [
+      {
+       "t": "p",
+       "txt": "Objetivo: tres frases de autocuidado que los chicos puedan recordar. My body is mine. I can say no. I tell a trusted adult. Se trabaja con tono tranquilo y alegre, nunca con miedo."
+      },
+      {
+       "t": "pasos",
+       "items": [
+        {
+         "en": "This is my body. My body is mine!",
+         "es": "Repasás partes del cuerpo y decís la frase con las manos en el pecho. El grupo la repite."
+        },
+        {
+         "en": "I can say NO! Say it with me: NO!",
+         "es": "Practican un «NO» firme, con la mano abierta adelante (Stop!). Explicás: si algo nos hace sentir mal, incómodos o con miedo, podemos decir que no."
+        },
+        {
+         "en": "Who is a trusted adult?",
+         "es": "Explicás en castellano: un adulto de confianza es alguien grande que nos cuida y nos escucha. Ejemplos: alguien de la familia, la maestra, la directora."
+        },
+        {
+         "en": "Show me your hand. Five fingers, five trusted adults!",
+         "es": "Cada chico calca su mano en la hoja y en cada dedo dibuja o escribe a un adulto de confianza (familia, escuela, otros)."
+        },
+        {
+         "en": "No secrets that make us feel bad.",
+         "es": "Diferenciás sorpresas (un regalo de cumpleaños, que después se cuenta) de secretos que nos hacen sentir mal: esos se cuentan siempre a un adulto de confianza."
+        },
+        {
+         "en": "My body is mine. I can say no. I tell a trusted adult.",
+         "es": "Cierre: las tres frases en coro, con un gesto para cada una."
+        }
+       ]
+      },
+      {
+       "t": "frase",
+       "en": "My body is mine.",
+       "es": "Mi cuerpo es mío."
+      },
+      {
+       "t": "frase",
+       "en": "I can say no.",
+       "es": "Puedo decir que no."
+      },
+      {
+       "t": "frase",
+       "en": "I tell a trusted adult.",
+       "es": "Se lo cuento a un adulto de confianza."
+      },
+      {
+       "t": "nota",
+       "txt": "Esta clase conviene charlarla antes con la maestra de grado o el equipo de orientación: muchas escuelas ya trabajan estas frases y es bueno usar las mismas palabras. Nunca pidas a los chicos que cuenten experiencias frente al grupo."
+      }
+     ]
+    },
+    {
+     "titulo": "Imprimible · 1.º a 3.º · My trusted adults",
+     "imprimible": true,
+     "bloques": [
+      {
+       "t": "p",
+       "txt": "Name: ______________________   Date: __________"
+      },
+      {
+       "t": "p",
+       "txt": "1. Say and colour. · Decí y pintá."
+      },
+      {
+       "t": "tabla",
+       "cab": [
+        "",
+        "In English",
+        "En castellano"
+       ],
+       "filas": [
+        [
+         "1",
+         "My body is mine.",
+         "Mi cuerpo es mío."
+        ],
+        [
+         "2",
+         "I can say NO.",
+         "Puedo decir que NO."
+        ],
+        [
+         "3",
+         "I tell a trusted adult.",
+         "Se lo cuento a un adulto de confianza."
+        ]
+       ]
+      },
+      {
+       "t": "p",
+       "txt": "2. Draw your hand. On each finger, draw or write a trusted adult. · Calcá tu mano. En cada dedo, dibujá o escribí a un adulto de confianza."
+      },
+      {
+       "t": "dibujos",
+       "items": [
+        {
+         "ic": "hand",
+         "en": "my hand"
+        }
+       ]
+      },
+      {
+       "t": "lineas",
+       "n": 5,
+       "prompt": "My trusted adults: ______________________"
+      },
+      {
+       "t": "nota",
+       "txt": "Surprises are fun and we tell them later. Secrets that make me feel bad, I tell a trusted adult. · Las sorpresas se cuentan después. Los secretos que me hacen sentir mal, se los cuento a un adulto de confianza."
+      }
+     ]
+    },
+    {
+     "titulo": "1.º a 3.º · Perspectiva de género · Clase: Toys for everyone",
+     "imprimible": false,
+     "bloques": [
+      {
+       "t": "p",
+       "txt": "Se engancha con la Unidad 7 (juguetes y tiempo libre). Objetivo: que todos pueden jugar a todo."
+      },
+      {
+       "t": "pasos",
+       "items": [
+        {
+         "en": "What's this? It's a ball! It's a doll!",
+         "es": "Presentás los juguetes con flashcards o dibujos: ball, doll, car, kite, teddy, bike."
+        },
+        {
+         "en": "Who can play with a ball? Boys? Girls?",
+         "es": "Preguntás con cara de duda. Esperás. Seguramente alguien dice «¡todos!»."
+        },
+        {
+         "en": "Everybody! Boys and girls can play with a ball.",
+         "es": "Frase central. Repetís con cada juguete: «Who can play with a doll? Everybody!»."
+        },
+        {
+         "en": "Stand up if you like cars! Stand up if you like dolls!",
+         "es": "Juego de pararse: se ve que a nenas y nenes les gustan juguetes de todo tipo."
+        },
+        {
+         "en": "Worksheet: colour your favourite toys.",
+         "es": "Hoja del alumno."
+        },
+        {
+         "en": "Toys are for everyone!",
+         "es": "Cierre en coro."
+        }
+       ]
+      },
+      {
+       "t": "frase",
+       "en": "Who can play? Everybody!",
+       "es": "¿Quién puede jugar? ¡Todos!"
+      },
+      {
+       "t": "frase",
+       "en": "Toys are for everyone.",
+       "es": "Los juguetes son para todos."
+      },
+      {
+       "t": "nota",
+       "txt": "Mirá también tus propios ejemplos durante el año: que no siempre sea el nene el que juega a la pelota y la nena la que tiene la muñeca en tus oraciones y dibujos."
+      }
+     ]
+    },
+    {
+     "titulo": "Imprimible · 1.º a 3.º · Toys for everyone",
+     "imprimible": true,
+     "bloques": [
+      {
+       "t": "p",
+       "txt": "Name: ______________________   Date: __________"
+      },
+      {
+       "t": "p",
+       "txt": "1. Look and say. · Mirá y decí."
+      },
+      {
+       "t": "dibujos",
+       "items": [
+        {
+         "ic": "ball",
+         "en": "ball"
+        },
+        {
+         "ic": "doll",
+         "en": "doll"
+        },
+        {
+         "ic": "car",
+         "en": "car"
+        },
+        {
+         "ic": "kite",
+         "en": "kite"
+        },
+        {
+         "ic": "teddy",
+         "en": "teddy"
+        },
+        {
+         "ic": "bike",
+         "en": "bike"
+        }
+       ]
+      },
+      {
+       "t": "p",
+       "txt": "2. Who can play? Tick. · ¿Quién puede jugar? Marcá."
+      },
+      {
+       "t": "tabla",
+       "cab": [
+        "Toy",
+        "Boys",
+        "Girls",
+        "Everybody"
+       ],
+       "filas": [
+        [
+         "ball",
+         "☐",
+         "☐",
+         "☐"
+        ],
+        [
+         "doll",
+         "☐",
+         "☐",
+         "☐"
+        ],
+        [
+         "car",
+         "☐",
+         "☐",
+         "☐"
+        ],
+        [
+         "kite",
+         "☐",
+         "☐",
+         "☐"
+        ],
+        [
+         "teddy",
+         "☐",
+         "☐",
+         "☐"
+        ]
+       ]
+      },
+      {
+       "t": "lineas",
+       "n": 2,
+       "prompt": "3. My favourite toy is ______________"
+      }
+     ]
+    },
+    {
+     "titulo": "4.º y 5.º · Cuidar el cuerpo · Clase: Healthy habits",
+     "imprimible": false,
+     "bloques": [
+      {
+       "t": "p",
+       "txt": "Se engancha con las unidades de rutina diaria y comida (U4 y U8). Objetivo: hablar de hábitos que cuidan el cuerpo usando always, sometimes, never."
+      },
+      {
+       "t": "pasos",
+       "items": [
+        {
+         "en": "What do you do every day to take care of your body?",
+         "es": "Lluvia de ideas en el pizarrón. Pasás al inglés lo que dicen: sleep, eat fruit, drink water, brush teeth, do sport, wash hands."
+        },
+        {
+         "en": "I always brush my teeth. I sometimes eat sweets. I never…",
+         "es": "Dibujás una escala: always (100 %), sometimes, never. Das ejemplos tuyos."
+        },
+        {
+         "en": "How often do you…? I always / sometimes / never…",
+         "es": "En parejas se hacen preguntas con la hoja del alumno."
+        },
+        {
+         "en": "Our bodies need sleep, water, food and movement.",
+         "es": "Frase de cierre del bloque: cuatro cosas que el cuerpo necesita."
+        },
+        {
+         "en": "Write one healthy habit you want to start.",
+         "es": "Cada uno escribe un hábito que quiere sumar. Sin juzgar lo que comen o hacen en casa."
+        },
+        {
+         "en": "Bye! Drink water and move your body!",
+         "es": "Cierre."
+        }
+       ]
+      },
+      {
+       "t": "frase",
+       "en": "How often do you brush your teeth? I always brush my teeth.",
+       "es": "¿Cada cuánto te lavás los dientes? Siempre."
+      },
+      {
+       "t": "nota",
+       "txt": "Cuidado con comentar el cuerpo, el peso o la comida de un chico, aunque sea en broma. Hablamos de hábitos, nunca de cómo es el cuerpo de nadie."
+      }
+     ]
+    },
+    {
+     "titulo": "Imprimible · 4.º y 5.º · My healthy habits",
+     "imprimible": true,
+     "bloques": [
+      {
+       "t": "p",
+       "txt": "Name: ______________________   Date: __________"
+      },
+      {
+       "t": "p",
+       "txt": "1. Tick for you. Then ask a partner. · Marcá lo tuyo. Después preguntale a un compañero."
+      },
+      {
+       "t": "tabla",
+       "cab": [
+        "How often do you…?",
+        "always",
+        "sometimes",
+        "never",
+        "My partner"
+       ],
+       "filas": [
+        [
+         "brush your teeth after meals",
+         "☐",
+         "☐",
+         "☐",
+         ""
+        ],
+        [
+         "wash your hands before lunch",
+         "☐",
+         "☐",
+         "☐",
+         ""
+        ],
+        [
+         "drink water",
+         "☐",
+         "☐",
+         "☐",
+         ""
+        ],
+        [
+         "eat fruit or vegetables",
+         "☐",
+         "☐",
+         "☐",
+         ""
+        ],
+        [
+         "play or do sport",
+         "☐",
+         "☐",
+         "☐",
+         ""
+        ],
+        [
+         "sleep nine hours or more",
+         "☐",
+         "☐",
+         "☐",
+         ""
+        ],
+        [
+         "have a bath or a shower",
+         "☐",
+         "☐",
+         "☐",
+         ""
+        ]
+       ]
+      },
+      {
+       "t": "dibujos",
+       "items": [
+        {
+         "ic": "water",
+         "en": "water"
+        },
+        {
+         "ic": "apple",
+         "en": "fruit"
+        },
+        {
+         "ic": "run",
+         "en": "move"
+        },
+        {
+         "ic": "bed",
+         "en": "sleep"
+        }
+       ]
+      },
+      {
+       "t": "lineas",
+       "n": 2,
+       "prompt": "2. A new healthy habit for me: I want to ______________________"
+      }
+     ]
+    },
+    {
+     "titulo": "4.º y 5.º · Valorar la afectividad · Clase: I feel… because…",
+     "imprimible": false,
+     "bloques": [
+      {
+       "t": "p",
+       "txt": "Se engancha con la Unidad 3 (I feel… because…). Objetivo: poner en palabras por qué nos sentimos así y conocer formas de calmarnos."
+      },
+      {
+       "t": "pasos",
+       "items": [
+        {
+         "en": "I feel happy because it's Friday!",
+         "es": "Modelás frases con because. Sumás emociones: happy, sad, angry, scared, worried, excited, nervous."
+        },
+        {
+         "en": "Lucía feels nervous because she has a test. What can she do?",
+         "es": "Contás situaciones cortas de chicos inventados (Lucía, Thiago, Valen). El grupo propone qué pueden hacer."
+        },
+        {
+         "en": "When I'm angry, I can… breathe, count to ten, talk to someone.",
+         "es": "Armás en el pizarrón la «caja de calma»: breathe, count to ten, drink water, draw, walk, talk to a friend, talk to an adult."
+        },
+        {
+         "en": "Let's breathe together. In… and out…",
+         "es": "Practican una respiración lenta, contando hasta cuatro al inhalar y al exhalar."
+        },
+        {
+         "en": "Complete the sentences in your worksheet.",
+         "es": "Hoja del alumno. Cada uno elige qué contar; puede inventar."
+        },
+        {
+         "en": "Feelings are OK. What we do with them is important.",
+         "es": "Cierre."
+        }
+       ]
+      },
+      {
+       "t": "frase",
+       "en": "I feel nervous because I have a test.",
+       "es": "Me siento nervioso porque tengo una prueba."
+      },
+      {
+       "t": "frase",
+       "en": "When I'm angry, I count to ten.",
+       "es": "Cuando estoy enojado, cuento hasta diez."
+      },
+      {
+       "t": "nota",
+       "txt": "Estas son estrategias simples de aula para cualquier chico, no un tratamiento. Si notás que un chico está triste o angustiado de forma sostenida, compartilo con la maestra de grado y el equipo de orientación."
+      }
+     ]
+    },
+    {
+     "titulo": "Imprimible · 4.º y 5.º · My feelings",
+     "imprimible": true,
+     "bloques": [
+      {
+       "t": "p",
+       "txt": "Name: ______________________   Date: __________"
+      },
+      {
+       "t": "dibujos",
+       "items": [
+        {
+         "ic": "happy",
+         "en": "happy"
+        },
+        {
+         "ic": "sad",
+         "en": "sad"
+        },
+        {
+         "ic": "angry",
+         "en": "angry"
+        },
+        {
+         "ic": "scared",
+         "en": "scared"
+        },
+        {
+         "ic": "tired",
+         "en": "tired"
+        }
+       ]
+      },
+      {
+       "t": "p",
+       "txt": "1. Complete. You can write real or invented ideas. · Completá. Pueden ser ideas reales o inventadas."
+      },
+      {
+       "t": "lineas",
+       "n": 4,
+       "prompt": "I feel happy because ______ · I feel sad because ______ · I feel angry because ______ · I feel nervous because ______"
+      },
+      {
+       "t": "p",
+       "txt": "2. My calm box. Tick what helps you. · Mi caja de calma. Marcá lo que te ayuda."
+      },
+      {
+       "t": "tabla",
+       "cab": [
+        "When I feel bad, I can…",
+        "Tick"
+       ],
+       "filas": [
+        [
+         "breathe slowly",
+         "☐"
+        ],
+        [
+         "count to ten",
+         "☐"
+        ],
+        [
+         "drink some water",
+         "☐"
+        ],
+        [
+         "draw or colour",
+         "☐"
+        ],
+        [
+         "talk to a friend",
+         "☐"
+        ],
+        [
+         "talk to a trusted adult",
+         "☐"
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "titulo": "4.º y 5.º · Respetar la diversidad · Clase: We are different and that's OK",
+     "imprimible": false,
+     "bloques": [
+      {
+       "t": "p",
+       "txt": "Se engancha con la Unidad 2 (apariencia y personalidad). Objetivo: descubrir que somos distintos en muchas cosas y parecidos en otras."
+      },
+      {
+       "t": "pasos",
+       "items": [
+        {
+         "en": "I've got brown hair. I like football. I can draw.",
+         "es": "Te presentás con tres datos: cómo sos, qué te gusta, qué sabés hacer."
+        },
+        {
+         "en": "Find someone who… Go!",
+         "es": "Juego «Find someone who» con la hoja: recorren el aula preguntando y escriben un nombre en cada fila."
+        },
+        {
+         "en": "Look! Martina likes football and Benja likes dancing.",
+         "es": "Puesta en común: mostrás que los gustos no dependen de ser nene o nena, ni de cómo es cada uno."
+        },
+        {
+         "en": "What's the same? What's different?",
+         "es": "Comparan con su compañero: escriben una cosa en común y una diferente."
+        },
+        {
+         "en": "We are different and that's OK.",
+         "es": "Frase central. Charla breve en castellano: qué aburrido sería si todos fuéramos iguales."
+        },
+        {
+         "en": "Bye! Different is OK!",
+         "es": "Cierre."
+        }
+       ]
+      },
+      {
+       "t": "frase",
+       "en": "We are different and that's OK.",
+       "es": "Somos distintos y está bien."
+      },
+      {
+       "t": "frase",
+       "en": "Have you got glasses? Do you like singing?",
+       "es": "¿Usás anteojos? ¿Te gusta cantar?"
+      }
+     ]
+    },
+    {
+     "titulo": "Imprimible · 4.º y 5.º · Find someone who…",
+     "imprimible": true,
+     "bloques": [
+      {
+       "t": "p",
+       "txt": "Name: ______________________   Date: __________"
+      },
+      {
+       "t": "p",
+       "txt": "1. Walk and ask. Write a name. · Caminá, preguntá y escribí un nombre."
+      },
+      {
+       "t": "tabla",
+       "cab": [
+        "Find someone who…",
+        "Question",
+        "Name"
+       ],
+       "filas": [
+        [
+         "has got glasses",
+         "Have you got glasses?",
+         ""
+        ],
+        [
+         "likes football",
+         "Do you like football?",
+         ""
+        ],
+        [
+         "likes dancing",
+         "Do you like dancing?",
+         ""
+        ],
+        [
+         "can speak another language",
+         "Can you speak another language?",
+         ""
+        ],
+        [
+         "has got a pet",
+         "Have you got a pet?",
+         ""
+        ],
+        [
+         "has got family in another country",
+         "Have you got family in another country?",
+         ""
+        ],
+        [
+         "likes cooking",
+         "Do you like cooking?",
+         ""
+        ],
+        [
+         "can play an instrument",
+         "Can you play an instrument?",
+         ""
+        ]
+       ]
+      },
+      {
+       "t": "lineas",
+       "n": 2,
+       "prompt": "2. My partner and I: We are the same because ______ · We are different because ______"
+      },
+      {
+       "t": "nota",
+       "txt": "We are different and that's OK."
+      }
+     ]
+    },
+    {
+     "titulo": "4.º y 5.º · Ejercer nuestros derechos · Clase: Children's rights",
+     "imprimible": false,
+     "bloques": [
+      {
+       "t": "p",
+       "txt": "Ideal para la semana del 20 de noviembre (Día de los Derechos del Niño). Objetivo: conocer algunos derechos de la Convención sobre los Derechos del Niño y saber que hay adultos que tienen que cuidarlos."
+      },
+      {
+       "t": "pasos",
+       "items": [
+        {
+         "en": "Children have rights. A right is something every child has.",
+         "es": "Explicás en castellano qué es un derecho: algo que todos los chicos tienen, sin importar dónde viven o cómo son."
+        },
+        {
+         "en": "I have the right to play. I have the right to go to school.",
+         "es": "Presentás 8 derechos con dibujos rápidos en el pizarrón (los de la hoja)."
+        },
+        {
+         "en": "Match the right and the picture.",
+         "es": "En la hoja unen cada derecho con su dibujo."
+        },
+        {
+         "en": "Who takes care of our rights? Our families, the school, the government.",
+         "es": "Charla breve: los adultos y el Estado tienen que cuidar estos derechos."
+        },
+        {
+         "en": "Which right is the most important for you? Why?",
+         "es": "Votación a mano alzada; cada uno dice el suyo con «For me…»."
+        },
+        {
+         "en": "Every child has rights!",
+         "es": "Cierre en coro."
+        }
+       ]
+      },
+      {
+       "t": "frase",
+       "en": "I have the right to play.",
+       "es": "Tengo derecho a jugar."
+      },
+      {
+       "t": "frase",
+       "en": "Every child has rights.",
+       "es": "Todos los chicos tienen derechos."
+      }
+     ]
+    },
+    {
+     "titulo": "Imprimible · 4.º y 5.º · My rights",
+     "imprimible": true,
+     "bloques": [
+      {
+       "t": "p",
+       "txt": "Name: ______________________   Date: __________"
+      },
+      {
+       "t": "p",
+       "txt": "1. Read. Write the number of the picture. · Leé y escribí el número del dibujo."
+      },
+      {
+       "t": "dibujos",
+       "items": [
+        {
+         "ic": "ball",
+         "en": "1"
+        },
+        {
+         "ic": "school",
+         "en": "2"
+        },
+        {
+         "ic": "hospital",
+         "en": "3"
+        },
+        {
+         "ic": "house",
+         "en": "4"
+        },
+        {
+         "ic": "apple",
+         "en": "5"
+        },
+        {
+         "ic": "heart",
+         "en": "6"
+        },
+        {
+         "ic": "mouth",
+         "en": "7"
+        },
+        {
+         "ic": "star",
+         "en": "8"
+        }
+       ]
+      },
+      {
+       "t": "tabla",
+       "cab": [
+        "I have the right…",
+        "Number"
+       ],
+       "filas": [
+        [
+         "to go to school.",
+         ""
+        ],
+        [
+         "to play and rest.",
+         ""
+        ],
+        [
+         "to be healthy and see a doctor.",
+         ""
+        ],
+        [
+         "to have a home.",
+         ""
+        ],
+        [
+         "to eat good food.",
+         ""
+        ],
+        [
+         "to be loved and cared for.",
+         ""
+        ],
+        [
+         "to say what I think and be heard.",
+         ""
+        ],
+        [
+         "to have a name and be me.",
+         ""
+        ]
+       ]
+      },
+      {
+       "t": "lineas",
+       "n": 2,
+       "prompt": "2. For me, the most important right is ______ because ______"
+      }
+     ]
+    },
+    {
+     "titulo": "4.º y 5.º · Perspectiva de género · Clase: Jobs for everyone",
+     "imprimible": false,
+     "bloques": [
+      {
+       "t": "p",
+       "txt": "Se engancha con la Unidad 5 (lugares del barrio). Objetivo: revisar la idea de que hay trabajos «de varones» y «de mujeres»."
+      },
+      {
+       "t": "pasos",
+       "items": [
+        {
+         "en": "Close your eyes. Imagine a pilot. Is it a man or a woman?",
+         "es": "Hacés imaginar varios trabajos: pilot, nurse, firefighter, teacher, cook, doctor, mechanic, dancer. Anotás en el pizarrón qué imaginó la mayoría."
+        },
+        {
+         "en": "Look! This is Sofía. She's a pilot. This is Mateo. He's a nurse.",
+         "es": "Mostrás ejemplos que rompen la idea (dibujos o fotos). Ojalá también de gente real del barrio o de la escuela."
+        },
+        {
+         "en": "Anyone can be a pilot!",
+         "es": "Frase central. Repetís con cada trabajo."
+        },
+        {
+         "en": "What do you want to be? I want to be a…",
+         "es": "Cada uno dice o escribe qué le gustaría ser."
+        },
+        {
+         "en": "Worksheet: read and complete.",
+         "es": "Hoja del alumno."
+        },
+        {
+         "en": "Bye! Anyone can be anything!",
+         "es": "Cierre."
+        }
+       ]
+      },
+      {
+       "t": "frase",
+       "en": "She's a pilot. He's a nurse.",
+       "es": "Ella es piloto. Él es enfermero."
+      },
+      {
+       "t": "frase",
+       "en": "Anyone can be a firefighter.",
+       "es": "Cualquier persona puede ser bombero."
+      }
+     ]
+    },
+    {
+     "titulo": "Imprimible · 4.º y 5.º · Jobs for everyone",
+     "imprimible": true,
+     "bloques": [
+      {
+       "t": "p",
+       "txt": "Name: ______________________   Date: __________"
+      },
+      {
+       "t": "dibujos",
+       "items": [
+        {
+         "ic": "plane",
+         "en": "pilot"
+        },
+        {
+         "ic": "hospital",
+         "en": "nurse"
+        },
+        {
+         "ic": "kitchen",
+         "en": "cook"
+        },
+        {
+         "ic": "school",
+         "en": "teacher"
+        },
+        {
+         "ic": "car",
+         "en": "mechanic"
+        },
+        {
+         "ic": "music",
+         "en": "dancer"
+        }
+       ]
+      },
+      {
+       "t": "p",
+       "txt": "1. Read and complete with he or she. · Leé y completá con he o she."
+      },
+      {
+       "t": "tabla",
+       "cab": [
+        "Person",
+        "Sentence"
+       ],
+       "filas": [
+        [
+         "Sofía",
+         "______ is a pilot."
+        ],
+        [
+         "Mateo",
+         "______ is a nurse."
+        ],
+        [
+         "Martina",
+         "______ is a mechanic."
+        ],
+        [
+         "Thiago",
+         "______ is a dancer."
+        ],
+        [
+         "Juli (a girl)",
+         "______ is a firefighter."
+        ],
+        [
+         "Benja",
+         "______ is a cook."
+        ]
+       ]
+      },
+      {
+       "t": "p",
+       "txt": "2. True or false? Anyone can be a pilot. ☐ True ☐ False"
+      },
+      {
+       "t": "lineas",
+       "n": 2,
+       "prompt": "3. When I grow up, I want to be a ______________ because ______________"
+      }
+     ]
+    },
+    {
+     "titulo": "6.º y 7.º · Cuidar el cuerpo · Clase: Growing up and taking care",
+     "imprimible": false,
+     "bloques": [
+      {
+       "t": "p",
+       "txt": "Se engancha con la Unidad 3 (salud: What's the matter? You should…). Objetivo: hablar de que el cuerpo crece y cambia a ritmos distintos, y de cómo cuidarlo. Sin entrar en detalles: lo específico de los cambios de la pubertad lo trabaja la maestra de grado o el equipo de la escuela."
+      },
+      {
+       "t": "pasos",
+       "items": [
+        {
+         "en": "Look at this photo of me when I was six. I was small!",
+         "es": "Opcional: mostrás o describís cómo eras de chica. Comparan cómo eran ellos en 1.º."
+        },
+        {
+         "en": "We grow and change. Everybody grows at their own time.",
+         "es": "Frase central. Explicás en castellano: todos crecemos, pero cada uno a su tiempo, y está bien."
+        },
+        {
+         "en": "To grow healthy, you should sleep well, eat well, move…",
+         "es": "Usás should para armar consejos en el pizarrón: sleep, eat, drink water, move, wash, rest from screens."
+        },
+        {
+         "en": "Our body is private. We respect other people's bodies too.",
+         "es": "Charla breve: no se hacen comentarios ni bromas sobre el cuerpo de otros. Privacidad en el baño y el vestuario."
+        },
+        {
+         "en": "Write advice for a friend.",
+         "es": "Hoja del alumno: escriben consejos con should / shouldn't."
+        },
+        {
+         "en": "Bye! Take care of your body and respect others!",
+         "es": "Cierre."
+        }
+       ]
+      },
+      {
+       "t": "frase",
+       "en": "Everybody grows at their own time.",
+       "es": "Cada uno crece a su tiempo."
+      },
+      {
+       "t": "frase",
+       "en": "You should sleep nine hours. You shouldn't use screens before bed.",
+       "es": "Deberías dormir nueve horas. No deberías usar pantallas antes de dormir."
+      },
+      {
+       "t": "nota",
+       "txt": "Si surgen preguntas sobre los cambios del cuerpo, respondé con naturalidad y en pocas palabras, y decí que lo van a trabajar más con su maestra. Coordiná antes con ella qué se está viendo en el grado."
+      }
+     ]
+    },
+    {
+     "titulo": "Imprimible · 6.º y 7.º · Growing up healthy",
+     "imprimible": true,
+     "bloques": [
+      {
+       "t": "p",
+       "txt": "Name: ______________________   Date: __________"
+      },
+      {
+       "t": "p",
+       "txt": "1. Match. Write the letter. · Uní. Escribí la letra."
+      },
+      {
+       "t": "tabla",
+       "cab": [
+        "Problem",
+        "Advice",
+        "Letter"
+       ],
+       "filas": [
+        [
+         "1. I'm always tired.",
+         "a. You should drink water.",
+         ""
+        ],
+        [
+         "2. I'm thirsty after football.",
+         "b. You should go to bed early.",
+         ""
+        ],
+        [
+         "3. I feel bad when someone laughs at my body.",
+         "c. You should talk to a trusted adult.",
+         ""
+        ],
+        [
+         "4. I play video games until midnight.",
+         "d. You shouldn't use screens before bed.",
+         ""
+        ],
+        [
+         "5. I feel stressed before tests.",
+         "e. You should take a deep breath and study a bit every day.",
+         ""
+        ]
+       ]
+      },
+      {
+       "t": "p",
+       "txt": "2. Complete with should or shouldn't. · Completá con should o shouldn't."
+      },
+      {
+       "t": "lineas",
+       "n": 3,
+       "prompt": "You ______ wash your hands. · You ______ make jokes about other people's bodies. · You ______ eat fruit."
+      },
+      {
+       "t": "lineas",
+       "n": 2,
+       "prompt": "3. My advice to grow healthy: You should ______________"
+      },
+      {
+       "t": "nota",
+       "txt": "Everybody grows at their own time. · Cada uno crece a su tiempo."
+      }
+     ]
+    },
+    {
+     "titulo": "6.º y 7.º · Valorar la afectividad · Clase: What makes a good friend?",
+     "imprimible": false,
+     "bloques": [
+      {
+       "t": "p",
+       "txt": "Se engancha con la Unidad 2 (personalidad y comparativos). Objetivo: pensar qué hace a una buena amistad y practicar cómo decir que no a algo que no queremos hacer."
+      },
+      {
+       "t": "pasos",
+       "items": [
+        {
+         "en": "A good friend is kind, honest and…",
+         "es": "Lluvia de adjetivos: kind, honest, funny, helpful, patient, respectful. Los anotás en el pizarrón."
+        },
+        {
+         "en": "A good friend listens to you. A good friend doesn't laugh at you.",
+         "es": "Armás con el grupo frases con does / doesn't."
+        },
+        {
+         "en": "Let's make a friendship recipe!",
+         "es": "En grupos de 4 escriben la «receta de la amistad» en la hoja: ingredientes y pasos."
+        },
+        {
+         "en": "Your friend says: «Let's take Juli's pencil case.» What do you say?",
+         "es": "Situaciones de presión entre pares. Practican respuestas: «No, thanks.» «I don't want to.» «That's not OK.»"
+        },
+        {
+         "en": "A good friend respects your NO.",
+         "es": "Frase central: en una amistad sana, el otro respeta cuando decís que no."
+        },
+        {
+         "en": "Read your recipe to the class.",
+         "es": "Cada grupo lee su receta. Se pueden colgar en el aula."
+        }
+       ]
+      },
+      {
+       "t": "frase",
+       "en": "No, thanks. I don't want to.",
+       "es": "No, gracias. No quiero."
+      },
+      {
+       "t": "frase",
+       "en": "A good friend respects your no.",
+       "es": "Un buen amigo respeta tu no."
+      }
+     ]
+    },
+    {
+     "titulo": "Imprimible · 6.º y 7.º · A friendship recipe",
+     "imprimible": true,
+     "bloques": [
+      {
+       "t": "p",
+       "txt": "Names: ______________________________   Date: __________"
+      },
+      {
+       "t": "p",
+       "txt": "1. Ingredients. Choose and write five. · Ingredientes. Elegí y escribí cinco."
+      },
+      {
+       "t": "p",
+       "txt": "kind · honest · funny · helpful · patient · respectful · generous · a good listener"
+      },
+      {
+       "t": "lineas",
+       "n": 3,
+       "prompt": "Ingredients: a cup of ______, two spoons of ______, a pinch of ______ …"
+      },
+      {
+       "t": "p",
+       "txt": "2. Method. Complete. · Pasos. Completá."
+      },
+      {
+       "t": "lineas",
+       "n": 3,
+       "prompt": "First, ______. Then, ______. Finally, ______."
+      },
+      {
+       "t": "p",
+       "txt": "3. What do you say? Tick the best answer. · ¿Qué decís? Marcá la mejor respuesta."
+      },
+      {
+       "t": "tabla",
+       "cab": [
+        "Your friend says…",
+        "You say…"
+       ],
+       "filas": [
+        [
+         "«Let's laugh at the new boy.»",
+         "☐ OK!  ☐ No. That's not OK."
+        ],
+        [
+         "«Give me your homework to copy.»",
+         "☐ No, thanks.  ☐ Sure, take it."
+        ],
+        [
+         "«Don't play with Martina.»",
+         "☐ OK.  ☐ I want to play with everybody."
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "titulo": "6.º y 7.º · Respetar la diversidad · Clase: Stop! That's not OK",
+     "imprimible": false,
+     "bloques": [
+      {
+       "t": "p",
+       "txt": "Objetivo: reconocer burlas, apodos que lastiman y exclusiones, y saber qué hacer cuando las vemos. Se trabaja con situaciones inventadas, nunca con casos del grado."
+      },
+      {
+       "t": "pasos",
+       "items": [
+        {
+         "en": "Read the stories. Is it OK or not OK?",
+         "es": "En la hoja hay situaciones cortas con chicos inventados. Deciden si está bien o no."
+        },
+        {
+         "en": "Why is it not OK? Because it hurts.",
+         "es": "Puesta en común con because. Se aceptan razones en castellano y se devuelven en inglés."
+        },
+        {
+         "en": "What can you do? You can say «Stop!». You can help. You can tell an adult.",
+         "es": "Armás la escalera de acción: decir algo, acompañar a quien la pasa mal, contarle a un adulto."
+        },
+        {
+         "en": "Telling an adult is not «being a snitch». It's helping.",
+         "es": "Charla en castellano: avisar cuando alguien la pasa mal no es «buchonear», es cuidar."
+        },
+        {
+         "en": "Write a class rule in English.",
+         "es": "Cada grupo escribe una regla de convivencia: «In our class, we…»."
+        },
+        {
+         "en": "In our class, everybody is welcome.",
+         "es": "Cierre: arman un cartel con todas las reglas."
+        }
+       ]
+      },
+      {
+       "t": "frase",
+       "en": "Stop! That's not OK.",
+       "es": "¡Pará! Eso no está bien."
+      },
+      {
+       "t": "frase",
+       "en": "Are you OK? Do you want to play with us?",
+       "es": "¿Estás bien? ¿Querés jugar con nosotros?"
+      },
+      {
+       "t": "nota",
+       "txt": "Si durante la clase aparece una situación real del grado, no la resuelvas frente a todos: cortá con calma, seguí con la actividad y después hablalo con la maestra de grado y el equipo directivo."
+      }
+     ]
+    },
+    {
+     "titulo": "Imprimible · 6.º y 7.º · OK or not OK?",
+     "imprimible": true,
+     "bloques": [
+      {
+       "t": "p",
+       "txt": "Name: ______________________   Date: __________"
+      },
+      {
+       "t": "p",
+       "txt": "1. Read. Tick OK or not OK. · Leé. Marcá si está bien o no."
+      },
+      {
+       "t": "tabla",
+       "cab": [
+        "Situation",
+        "OK",
+        "Not OK"
+       ],
+       "filas": [
+        [
+         "Thiago laughs at Valen's accent every day.",
+         "☐",
+         "☐"
+        ],
+        [
+         "Lucía asks the new girl to sit with her.",
+         "☐",
+         "☐"
+        ],
+        [
+         "A group doesn't let Benja play because he wears glasses.",
+         "☐",
+         "☐"
+        ],
+        [
+         "Martina says «Stop! That's not OK.» to a friend.",
+         "☐",
+         "☐"
+        ],
+        [
+         "Some students send a mean photo of a classmate.",
+         "☐",
+         "☐"
+        ],
+        [
+         "Juli tells the teacher that a classmate is sad.",
+         "☐",
+         "☐"
+        ]
+       ]
+      },
+      {
+       "t": "p",
+       "txt": "2. What can you do? Complete. · ¿Qué podés hacer? Completá."
+      },
+      {
+       "t": "lineas",
+       "n": 3,
+       "prompt": "I can say ______. I can help by ______. I can tell ______."
+      },
+      {
+       "t": "lineas",
+       "n": 2,
+       "prompt": "3. Our class rule: In our class, we ______________________"
+      }
+     ]
+    },
+    {
+     "titulo": "6.º y 7.º · Ejercer nuestros derechos · Clase: Safe online",
+     "imprimible": false,
+     "bloques": [
+      {
+       "t": "p",
+       "txt": "Objetivo: cuidar la privacidad y saber que también en internet tenemos derecho a decir que no y a pedir ayuda. Muchos chicos de esta edad ya usan celular, juegos en línea o grupos de mensajes."
+      },
+      {
+       "t": "pasos",
+       "items": [
+        {
+         "en": "Do you use a phone? Do you play online games?",
+         "es": "Encuesta rápida a mano alzada, sin juzgar."
+        },
+        {
+         "en": "Personal information: name, address, school, photos, password.",
+         "es": "Repasás qué es información personal (se engancha con la U1 de 6.º y 7.º)."
+        },
+        {
+         "en": "I don't share my password. I don't share my address.",
+         "es": "Arman en el pizarrón la lista de cosas que no se comparten con desconocidos."
+        },
+        {
+         "en": "Ask before you take a photo. Ask before you share a photo.",
+         "es": "Respeto por la imagen de los demás: antes de sacar o mandar una foto de alguien, se pregunta."
+        },
+        {
+         "en": "If something online makes you feel bad, stop, don't answer and tell a trusted adult.",
+         "es": "Frase central de la clase. Se repite en coro."
+        },
+        {
+         "en": "Worksheet: safe or not safe?",
+         "es": "Hoja del alumno."
+        }
+       ]
+      },
+      {
+       "t": "frase",
+       "en": "Stop. Don't answer. Tell a trusted adult.",
+       "es": "Pará. No respondas. Contale a un adulto de confianza."
+      },
+      {
+       "t": "frase",
+       "en": "Can I take a photo of you?",
+       "es": "¿Te puedo sacar una foto?"
+      }
+     ]
+    },
+    {
+     "titulo": "Imprimible · 6.º y 7.º · Safe online",
+     "imprimible": true,
+     "bloques": [
+      {
+       "t": "p",
+       "txt": "Name: ______________________   Date: __________"
+      },
+      {
+       "t": "p",
+       "txt": "1. Safe or not safe? Tick. · ¿Seguro o no seguro? Marcá."
+      },
+      {
+       "t": "tabla",
+       "cab": [
+        "Online, I…",
+        "Safe",
+        "Not safe"
+       ],
+       "filas": [
+        [
+         "share my password with a friend.",
+         "☐",
+         "☐"
+        ],
+        [
+         "ask before I post a photo of a friend.",
+         "☐",
+         "☐"
+        ],
+        [
+         "tell a stranger my address.",
+         "☐",
+         "☐"
+        ],
+        [
+         "block someone who sends mean messages.",
+         "☐",
+         "☐"
+        ],
+        [
+         "send photos to someone I don't know.",
+         "☐",
+         "☐"
+        ],
+        [
+         "tell a trusted adult when something makes me feel bad.",
+         "☐",
+         "☐"
+        ],
+        [
+         "keep secrets that a stranger asks me to keep.",
+         "☐",
+         "☐"
+        ]
+       ]
+      },
+      {
+       "t": "p",
+       "txt": "2. Complete the rule. · Completá la regla."
+      },
+      {
+       "t": "lineas",
+       "n": 1,
+       "prompt": "If something online makes me feel bad: S______. Don't a______. Tell a t______ a______."
+      },
+      {
+       "t": "lineas",
+       "n": 2,
+       "prompt": "3. My trusted adults are: ______________________"
+      }
+     ]
+    },
+    {
+     "titulo": "6.º y 7.º · Perspectiva de género · Clase: At home, everybody helps",
+     "imprimible": false,
+     "bloques": [
+      {
+       "t": "p",
+       "txt": "Se engancha con la Unidad 8 (rutina) y con frecuencia (always, sometimes, never). Objetivo: mirar quién hace las tareas de la casa y pensar si están repartidas."
+      },
+      {
+       "t": "pasos",
+       "items": [
+        {
+         "en": "Who cooks at home? Who washes the dishes?",
+         "es": "Presentás tareas: cook, wash the dishes, clean, do the shopping, take care of the baby, fix things, make the bed, take out the rubbish."
+        },
+        {
+         "en": "Let's do a survey.",
+         "es": "En la hoja, cada uno marca quién hace cada tarea en su casa (sin nombres: «an adult», «me», «everybody»)."
+        },
+        {
+         "en": "In 15 homes, everybody cooks. In 3 homes, only one person cleans.",
+         "es": "Juntan resultados en el pizarrón con números. Practican oraciones con the most / more than."
+        },
+        {
+         "en": "Is it fair? Why? Why not?",
+         "es": "Charla en castellano: ¿las tareas se reparten? ¿Hay tareas «de mujeres» y «de varones»?"
+        },
+        {
+         "en": "At home, everybody can help.",
+         "es": "Frase central. Cada uno escribe una tarea que puede hacer esta semana."
+        },
+        {
+         "en": "Next class: tell us how it went!",
+         "es": "Seguimiento opcional en la clase siguiente."
+        }
+       ]
+      },
+      {
+       "t": "frase",
+       "en": "Who cooks at home? Everybody cooks.",
+       "es": "¿Quién cocina en casa? Todos cocinamos."
+      },
+      {
+       "t": "frase",
+       "en": "This week I'm going to wash the dishes.",
+       "es": "Esta semana voy a lavar los platos."
+      },
+      {
+       "t": "nota",
+       "txt": "Cuidado: la encuesta no es para juzgar a ninguna familia. Cada casa se organiza como puede. Se mira el total del grado, nunca una casa en particular."
+      }
+     ]
+    },
+    {
+     "titulo": "Imprimible · 6.º y 7.º · Home survey",
+     "imprimible": true,
+     "bloques": [
+      {
+       "t": "p",
+       "txt": "Name: ______________________   Date: __________"
+      },
+      {
+       "t": "p",
+       "txt": "1. Who does it at home? Tick. · ¿Quién lo hace en tu casa? Marcá."
+      },
+      {
+       "t": "tabla",
+       "cab": [
+        "Task",
+        "One adult",
+        "Two or more adults",
+        "Me",
+        "Everybody"
+       ],
+       "filas": [
+        [
+         "cook",
+         "☐",
+         "☐",
+         "☐",
+         "☐"
+        ],
+        [
+         "wash the dishes",
+         "☐",
+         "☐",
+         "☐",
+         "☐"
+        ],
+        [
+         "clean the house",
+         "☐",
+         "☐",
+         "☐",
+         "☐"
+        ],
+        [
+         "do the shopping",
+         "☐",
+         "☐",
+         "☐",
+         "☐"
+        ],
+        [
+         "fix things",
+         "☐",
+         "☐",
+         "☐",
+         "☐"
+        ],
+        [
+         "make the bed",
+         "☐",
+         "☐",
+         "☐",
+         "☐"
+        ],
+        [
+         "take out the rubbish",
+         "☐",
+         "☐",
+         "☐",
+         "☐"
+        ],
+        [
+         "take care of younger children",
+         "☐",
+         "☐",
+         "☐",
+         "☐"
+        ]
+       ]
+      },
+      {
+       "t": "p",
+       "txt": "2. True or false? Cooking is only for women. ☐ True ☐ False · Fixing things is only for men. ☐ True ☐ False"
+      },
+      {
+       "t": "lineas",
+       "n": 2,
+       "prompt": "3. This week I'm going to help with ______________________"
+      }
+     ]
+    },
+    {
+     "titulo": "Fechas ESI del calendario",
+     "imprimible": false,
+     "bloques": [
+      {
+       "t": "p",
+       "txt": "Fechas del año escolar donde la ESI tiene un lugar natural. Para cada una, una actividad corta en inglés (10 a 15 minutos) que podés sumar a la unidad que estés dando."
+      },
+      {
+       "t": "tabla",
+       "cab": [
+        "Fecha",
+        "Qué se recuerda",
+        "Actividad corta en inglés"
+       ],
+       "filas": [
+        [
+         "8 de marzo",
+         "Día Internacional de la Mujer",
+         "«Women I admire»: cada uno dibuja a una mujer que admira (de su familia, del barrio o famosa) y escribe «She is… She can…»."
+        ],
+        [
+         "21 de marzo",
+         "Día Internacional de la Eliminación de la Discriminación Racial",
+         "«We are different and that's OK»: dibujo colectivo de manos de todos los colores con el nombre de cada uno."
+        ],
+        [
+         "7 de abril",
+         "Día Mundial de la Salud",
+         "Repaso de «Healthy habits»: cada chico dice un hábito con «I always…»."
+        ],
+        [
+         "20 de julio",
+         "Día del Amigo (si cae en el receso, hacelo a la vuelta)",
+         "Tarjeta para un compañero: «You are a good friend because you are…»."
+        ],
+        [
+         "11 de octubre",
+         "Día Internacional de la Niña",
+         "«Girls can…»: lluvia de ideas en el pizarrón y frase en coro «Girls can be anything!»."
+        ],
+        [
+         "12 de octubre",
+         "Día del Respeto a la Diversidad Cultural",
+         "Saludos del mundo: «Hello» en otras lenguas, incluidas lenguas originarias si hay familias del grado que las hablan y quieren compartirlas."
+        ],
+        [
+         "19 de noviembre",
+         "Día Mundial para la Prevención del Abuso contra Niños, Niñas y Adolescentes",
+         "Repaso de las tres frases: «My body is mine. I can say no. I tell a trusted adult.» con la mano de adultos de confianza."
+        ],
+        [
+         "20 de noviembre",
+         "Día Internacional de los Derechos del Niño",
+         "Clase «Children's rights» (4.º y 5.º) o, en 1.º a 3.º, «I have the right to play»: cada uno dibuja su derecho favorito."
+        ],
+        [
+         "3 de diciembre",
+         "Día Internacional de las Personas con Discapacidad",
+         "«We can all play»: juego adaptado en el patio donde todos participan, con consignas en inglés."
+        ],
+        [
+         "Una vez al año",
+         "Jornada «Educar en Igualdad» (Ley 27.234): la fecha la fija cada jurisdicción",
+         "Clase de perspectiva de género del ciclo («Toys / Jobs for everyone», «At home, everybody helps»)."
+        ]
+       ]
+      },
+      {
+       "t": "nota",
+       "txt": "Antes de usar una fecha, mirá el calendario escolar de tu provincia: algunas jornadas tienen fecha propia en cada jurisdicción y la escuela puede tener su propio plan para ese día."
+      }
+     ]
+    },
+    {
+     "titulo": "Si un chico cuenta algo",
+     "imprimible": false,
+     "bloques": [
+      {
+       "t": "p",
+       "txt": "Cuando se trabaja ESI, a veces un chico se anima a contar algo que le pasa. Que lo haga en tu clase quiere decir que confía en vos. No tenés que resolverlo sola, pero sí saber qué hacer en ese momento."
+      },
+      {
+       "t": "lista",
+       "items": [
+        "Escuchá con calma, sin mostrar enojo ni sorpresa. Creele.",
+        "No le hagas muchas preguntas ni le pidas detalles: con lo que cuenta alcanza.",
+        "Decile que hizo bien en contarlo y que no es su culpa.",
+        "No le prometas guardar el secreto. Decile con cariño que vas a contárselo a alguien que lo puede ayudar.",
+        "Buscá un lugar tranquilo para seguir la charla, fuera de la vista del grupo.",
+        "Anotá lo que dijo con sus palabras, con fecha y hora, apenas puedas.",
+        "Avisale ese mismo día al equipo directivo o al equipo de orientación, y seguí el protocolo de tu escuela y tu jurisdicción.",
+        "No lo comentes con otros docentes, familias ni en grupos de mensajes. Solo con quien corresponde."
+       ]
+      },
+      {
+       "t": "frase",
+       "en": "Thank you for telling me. It's not your fault.",
+       "es": "Gracias por contarme. No es tu culpa. (Si el chico habla en castellano, respondé en castellano.)"
+      },
+      {
+       "t": "nota",
+       "txt": "Tu rol es escuchar y avisar, no investigar ni hablar con la familia por tu cuenta. Las decisiones las toma el equipo de la escuela según su protocolo. Si no sabés cuál es el protocolo de tu escuela, preguntalo a principio de año: es parte de trabajar ESI."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "evaluaciones",
+   "titulo": "Evaluaciones y Boletín 2027",
+   "bajada": "Las 3 pruebas del año de cada grado, con clave, rúbricas, evaluación oral y planilla de notas: cerrás el trimestre sin armar nada.",
+   "secciones": [
+    {
+     "titulo": "Cómo usar las pruebas",
+     "imprimible": false,
+     "bloques": [
+      {
+       "t": "p",
+       "txt": "Cada grado tiene 3 pruebas, una por trimestre, y cada una evalúa exactamente lo que el grupo trabajó en la app: 1.º trimestre = unidades 1 a 3 (marzo a mayo), 2.º trimestre = unidades 4 a 6 (junio a septiembre), 3.º trimestre = unidades 7 y 8 (octubre y noviembre). Mismo vocabulario, mismas frases, mismos dibujos. Nada que no hayan visto."
+      },
+      {
+       "t": "p",
+       "txt": "Cada prueba entra en una hoja A4 y tiene justo después su clave con las respuestas, el guion del audio y cómo pasar los puntos a una nota. La clave no se imprime con la prueba: la tenés en el celu mientras corregís."
+      },
+      {
+       "t": "tabla",
+       "cab": [
+        "Cuándo",
+        "Qué tomás",
+        "Cuánto tarda"
+       ],
+       "filas": [
+        [
+         "Última semana de mayo",
+         "Prueba 1 + evaluación oral",
+         "1.º: 30 min · 2.º y 3.º: 40 min"
+        ],
+        [
+         "Mitad de septiembre",
+         "Prueba 2 + evaluación oral",
+         "Igual"
+        ],
+        [
+         "Mitad de noviembre",
+         "Prueba 3 + evaluación oral",
+         "Igual (antes de los actos de fin de año)"
+        ],
+        [
+         "Oral",
+         "5 minutos por chico, mientras el resto hace una hoja de la unidad",
+         "2 o 3 clases para todo el grupo"
+        ]
+       ]
+      },
+      {
+       "t": "p",
+       "txt": "Cómo tomarla, paso a paso:"
+      },
+      {
+       "t": "lista",
+       "items": [
+        "Antes: repasá 10 minutos con las flashcards de esas unidades. No es trampa: es lo que hace que muestren lo que saben.",
+        "Leé cada consigna en voz alta, en castellano, y hacé el primer ítem en el pizarrón como ejemplo. En 1.º, consigna por consigna: todos juntos.",
+        "Los ejercicios de escuchar van primero. Poné el audio (o leé el guion vos) dos veces, despacio.",
+        "En 1.º el que no sabe leer una palabra puede preguntarte «¿qué dice acá?»: lo que medís es inglés, no lectoescritura en castellano.",
+        "Al terminar, que den vuelta la hoja y dibujen algo de la unidad que más les gustó. Así nadie apura a nadie."
+       ]
+      },
+      {
+       "t": "p",
+       "txt": "Adaptar sin armar otra prueba:"
+      },
+      {
+       "t": "lista",
+       "items": [
+        "Chicos que necesitan más apoyo: tachá un ítem de cada ejercicio antes de fotocopiar y corregí sobre el total que quedó.",
+        "Dificultad para escribir: que te dicten la respuesta y la escribís vos, o que rodeen en vez de copiar.",
+        "Baja visión: imprimí en A3 o ampliá al 140 %.",
+        "Chicos que llegaron a mitad de año: tomales solo los ejercicios de escuchar y la evaluación oral.",
+        "Los que terminan rápido: la consigna de escribir admite más líneas en el dorso."
+       ]
+      },
+      {
+       "t": "p",
+       "txt": "Corregir rápido (un grupo de 30 en 20 minutos):"
+      },
+      {
+       "t": "lista",
+       "items": [
+        "Corregí ejercicio por ejercicio, no prueba por prueba: todas las hojas en el ejercicio 1, después todas en el 2. Te aprendés la clave y vas el doble de rápido.",
+        "Anotá los puntos de cada ejercicio en el margen y el total arriba. Nada de cruces rojas: un tilde en lo bien y nada en lo que falta.",
+        "Separá las hojas en 3 pilas según la nota (Logrado, En proceso, Con ayuda). La pila de «Con ayuda» te dice a quién mirar en la próxima unidad.",
+        "Pasá los totales a la planilla de notas del grupo y listo el trimestre."
+       ]
+      },
+      {
+       "t": "nota",
+       "txt": "Para el boletín: con el nivel de cada eje de la planilla, copiá las frases del Bonus 4 · Frases para el Boletín por Eje, que ya tenés en la app. Las pruebas y la rúbrica usan los mismos 3 niveles, así que pasan directo."
+      },
+      {
+       "t": "p",
+       "txt": "Preguntas para la evaluación oral de 5 minutos (una de cada fila del trimestre que toca):"
+      },
+      {
+       "t": "tabla",
+       "cab": [
+        "Grado",
+        "1.º trimestre",
+        "2.º trimestre",
+        "3.º trimestre"
+       ],
+       "filas": [
+        [
+         "1.º",
+         "What's your name? · What colour is it? · Touch your nose!",
+         "Do you like apples? · Where's teddy? · Is it sunny?",
+         "What's this? (juguete) · Can you jump? · How old are you?"
+        ],
+        [
+         "2.º",
+         "How many pencils? · Who's this? · Are you happy?",
+         "Do you like carrots? · Where's the cat? · Can it fly?",
+         "Can you swim? · What day is it? · How old are you?"
+        ],
+        [
+         "3.º",
+         "How do you spell your name? · Who's this? · What's he wearing?",
+         "What do you like? · Where's the TV? · What's it doing?",
+         "What can you do? · What's the weather like? · When's your birthday?"
+        ],
+        [
+         "4.º",
+         "What's your favourite subject? · Describe your family. · How do you feel?",
+         "What do you have for breakfast? · Where's the bank? · Where do penguins live?",
+         "What do you do on Saturdays? · What time do you get up?"
+        ],
+        [
+         "5.º",
+         "What day is it today? · Describe your cousin. · How often do you…?",
+         "How much is it? · Is there a park in your town? · Compare two animals.",
+         "What does she always do? · What time do you have lunch?"
+        ],
+        [
+         "6.º",
+         "Where do you live? · Who's your best friend? · What's the matter?",
+         "How do I get to the school? · What did the weather do yesterday?",
+         "What did you do last weekend? · When's your birthday?"
+        ],
+        [
+         "7.º",
+         "Tell me about your holidays. · Who's the tallest in your family?",
+         "What should I do? I've got a cold. · What are you going to cook?",
+         "What are you going to do this weekend? · What did you do this year?"
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "titulo": "Evaluación oral en 5 minutos · guía y planilla",
+     "imprimible": true,
+     "bloques": [
+      {
+       "t": "p",
+       "txt": "Un chico por vez en tu escritorio, el resto hace una hoja de la unidad. 4 momentos de 0 a 3 puntos (0 no lo hace · 1 con mucha ayuda · 2 con un empujoncito · 3 solo). Total 12."
+      },
+      {
+       "t": "lista",
+       "items": [
+        "1. Nombra (1 min): mostrale 3 flashcards del trimestre. «What's this?»",
+        "2. Contesta (2 min): 3 preguntas del trimestre (están en «Cómo usar las pruebas»).",
+        "3. Cuenta (1 min): «Tell me about…» su familia, su casa, su día. En 1.º: hacé 3 órdenes (Touch your nose!).",
+        "4. Se le entiende (todo el rato): pronunciación y ritmo, no acento perfecto."
+       ]
+      },
+      {
+       "t": "lineas",
+       "n": 1,
+       "prompt": "Grade: ________   Term: ________   Date: ________"
+      },
+      {
+       "t": "tabla",
+       "cab": [
+        "Name",
+        "1 Nombra /3",
+        "2 Contesta /3",
+        "3 Cuenta /3",
+        "4 Se entiende /3",
+        "Total /12"
+       ],
+       "filas": [
+        [
+         "1.",
+         "",
+         "",
+         "",
+         "",
+         ""
+        ],
+        [
+         "2.",
+         "",
+         "",
+         "",
+         "",
+         ""
+        ],
+        [
+         "3.",
+         "",
+         "",
+         "",
+         "",
+         ""
+        ],
+        [
+         "4.",
+         "",
+         "",
+         "",
+         "",
+         ""
+        ],
+        [
+         "5.",
+         "",
+         "",
+         "",
+         "",
+         ""
+        ],
+        [
+         "6.",
+         "",
+         "",
+         "",
+         "",
+         ""
+        ],
+        [
+         "7.",
+         "",
+         "",
+         "",
+         "",
+         ""
+        ],
+        [
+         "8.",
+         "",
+         "",
+         "",
+         "",
+         ""
+        ],
+        [
+         "9.",
+         "",
+         "",
+         "",
+         "",
+         ""
+        ],
+        [
+         "10.",
+         "",
+         "",
+         "",
+         "",
+         ""
+        ]
+       ]
+      },
+      {
+       "t": "nota",
+       "txt": "10 a 12 Logrado · 6 a 9 En proceso · 0 a 5 Con ayuda. Para 30 chicos imprimí 3 hojas."
+      }
+     ]
+    },
+    {
+     "titulo": "Rúbrica por eje · 1.º a 3.º grado",
+     "imprimible": true,
+     "bloques": [
+      {
+       "t": "p",
+       "txt": "Mirá lo que el chico HACE en las pruebas, el oral y las clases del trimestre. Elegí la columna que más se parece."
+      },
+      {
+       "t": "tabla",
+       "cab": [
+        "Eje",
+        "Logrado",
+        "En proceso",
+        "Con ayuda"
+       ],
+       "filas": [
+        [
+         "Comprensión oral",
+         "Entiende consignas y palabras del trimestre a la primera.",
+         "Entiende con gesto o segunda escucha.",
+         "Entiende si le mostrás el dibujo o el objeto."
+        ],
+        [
+         "Lectura",
+         "Reconoce las palabras escritas y las une con su dibujo.",
+         "Reconoce la mitad, o con la primera letra.",
+         "Lee si se la leés primero."
+        ],
+        [
+         "Producción oral",
+         "Nombra y contesta con palabra o frase corta.",
+         "Contesta con una palabra si lo ayudás a arrancar.",
+         "Repite después de vos."
+        ],
+        [
+         "Escritura",
+         "Copia o completa palabras y frases cortas sin errores que cambien el sentido.",
+         "Copia con algunas letras cambiadas.",
+         "Copia letra por letra con modelo al lado."
+        ],
+        [
+         "Reflexión sobre la lengua",
+         "Nota diferencias entre cómo se escribe y cómo se dice (A = «ei»).",
+         "Las nota cuando se las señalás.",
+         "Todavía lee el inglés como castellano."
+        ],
+        [
+         "Reflexión intercultural",
+         "Compara saludos, comidas o juegos de acá y de otros lugares.",
+         "Lo hace con una pregunta tuya.",
+         "Escucha y participa del intercambio."
+        ],
+        [
+         "Actitud y participación",
+         "Participa, se anima a hablar y ayuda.",
+         "Participa cuando se lo pedís.",
+         "Participa en coro o con un compañero."
+        ]
+       ]
+      },
+      {
+       "t": "nota",
+       "txt": "Las frases para el boletín de cada casillero están en el Bonus 4 · Frases para el Boletín por Eje."
+      }
+     ]
+    },
+    {
+     "titulo": "Rúbrica por eje · 4.º a 7.º grado",
+     "imprimible": true,
+     "bloques": [
+      {
+       "t": "p",
+       "txt": "Mirá lo que el chico HACE en las pruebas, el oral y las clases del trimestre. Elegí la columna que más se parece."
+      },
+      {
+       "t": "tabla",
+       "cab": [
+        "Eje",
+        "Logrado",
+        "En proceso",
+        "Con ayuda"
+       ],
+       "filas": [
+        [
+         "Comprensión oral",
+         "Saca la información pedida de un audio o diálogo corto.",
+         "Saca la mitad, o con segunda escucha.",
+         "Entiende palabras sueltas con apoyo de imagen."
+        ],
+        [
+         "Lectura",
+         "Entiende un texto corto y contesta verdadero/falso o preguntas.",
+         "Entiende la idea general, falla en detalles.",
+         "Lee con un glosario o con tu lectura primero."
+        ],
+        [
+         "Producción oral",
+         "Pregunta y contesta con frases completas del trimestre.",
+         "Contesta con frases cortas o con una pausa larga.",
+         "Contesta con palabras sueltas o repitiendo un modelo."
+        ],
+        [
+         "Escritura",
+         "Escribe 4 o más frases propias con el modelo del trimestre.",
+         "Escribe 2 o 3 frases, con errores que no cortan el sentido.",
+         "Completa frases con banco de palabras."
+        ],
+        [
+         "Reflexión sobre la lengua",
+         "Usa y explica la estructura (pasado, -er, should).",
+         "La usa bien en ejercicios guiados.",
+         "La reconoce, todavía no la usa."
+        ],
+        [
+         "Reflexión intercultural",
+         "Compara costumbres y da su opinión con respeto.",
+         "Compara con una pregunta guía.",
+         "Participa del intercambio escuchando."
+        ],
+        [
+         "Actitud y participación",
+         "Participa, trabaja en pareja y se corrige solo.",
+         "Participa cuando se lo pedís.",
+         "Necesita que lo acompañes para arrancar."
+        ]
+       ]
+      },
+      {
+       "t": "nota",
+       "txt": "Las frases para el boletín de cada casillero están en el Bonus 4 · Frases para el Boletín por Eje."
+      }
+     ]
+    },
+    {
+     "titulo": "Planilla de notas del grupo por trimestre",
+     "imprimible": true,
+     "bloques": [
+      {
+       "t": "lineas",
+       "n": 1,
+       "prompt": "School: ______________   Grade: ______   Term: ______"
+      },
+      {
+       "t": "p",
+       "txt": "Prueba y oral en puntos. En cada eje anotá L (Logrado), P (En proceso) o A (Con ayuda). El nivel del trimestre es el que más se repite."
+      },
+      {
+       "t": "tabla",
+       "cab": [
+        "Name",
+        "Prueba",
+        "Oral /12",
+        "Escucha",
+        "Lectura",
+        "Habla",
+        "Escritura",
+        "Actitud",
+        "Nivel"
+       ],
+       "filas": [
+        [
+         "1.",
+         "",
+         "",
+         "",
+         "",
+         "",
+         "",
+         "",
+         ""
+        ],
+        [
+         "2.",
+         "",
+         "",
+         "",
+         "",
+         "",
+         "",
+         "",
+         ""
+        ],
+        [
+         "3.",
+         "",
+         "",
+         "",
+         "",
+         "",
+         "",
+         "",
+         ""
+        ],
+        [
+         "4.",
+         "",
+         "",
+         "",
+         "",
+         "",
+         "",
+         "",
+         ""
+        ],
+        [
+         "5.",
+         "",
+         "",
+         "",
+         "",
+         "",
+         "",
+         "",
+         ""
+        ],
+        [
+         "6.",
+         "",
+         "",
+         "",
+         "",
+         "",
+         "",
+         "",
+         ""
+        ],
+        [
+         "7.",
+         "",
+         "",
+         "",
+         "",
+         "",
+         "",
+         "",
+         ""
+        ],
+        [
+         "8.",
+         "",
+         "",
+         "",
+         "",
+         "",
+         "",
+         "",
+         ""
+        ],
+        [
+         "9.",
+         "",
+         "",
+         "",
+         "",
+         "",
+         "",
+         "",
+         ""
+        ],
+        [
+         "10.",
+         "",
+         "",
+         "",
+         "",
+         "",
+         "",
+         "",
+         ""
+        ],
+        [
+         "11.",
+         "",
+         "",
+         "",
+         "",
+         "",
+         "",
+         "",
+         ""
+        ],
+        [
+         "12.",
+         "",
+         "",
+         "",
+         "",
+         "",
+         "",
+         "",
+         ""
+        ]
+       ]
+      },
+      {
+       "t": "nota",
+       "txt": "Para 30 chicos imprimí 3 hojas. Habla = producción oral; reflexión sobre la lengua e intercultural van en el comentario del boletín."
+      }
+     ]
+    },
+    {
+     "titulo": "Autoevaluación · I can…",
+     "imprimible": true,
+     "bloques": [
+      {
+       "t": "lineas",
+       "n": 1,
+       "prompt": "Name: ____________________   Date: __________"
+      },
+      {
+       "t": "p",
+       "txt": "Marcá con una X la carita que va. · Tick. (En 1.º y 2.º, leé vos cada frase en voz alta.)"
+      },
+      {
+       "t": "dibujos",
+       "items": [
+        {
+         "ic": "happy",
+         "en": "YES!"
+        },
+        {
+         "ic": "tired",
+         "en": "A LITTLE"
+        },
+        {
+         "ic": "sad",
+         "en": "NOT YET"
+        }
+       ]
+      },
+      {
+       "t": "tabla",
+       "cab": [
+        "I can…",
+        "YES!",
+        "A LITTLE",
+        "NOT YET"
+       ],
+       "filas": [
+        [
+         "I can understand my teacher.",
+         "",
+         "",
+         ""
+        ],
+        [
+         "I can say the new words.",
+         "",
+         "",
+         ""
+        ],
+        [
+         "I can answer questions in English.",
+         "",
+         "",
+         ""
+        ],
+        [
+         "I can read the new words.",
+         "",
+         "",
+         ""
+        ],
+        [
+         "I can write the new words.",
+         "",
+         "",
+         ""
+        ],
+        [
+         "I can sing the songs and play the games.",
+         "",
+         "",
+         ""
+        ],
+        [
+         "I can ______________________",
+         "",
+         "",
+         ""
+        ],
+        [
+         "I can ______________________",
+         "",
+         "",
+         ""
+        ]
+       ]
+      },
+      {
+       "t": "lineas",
+       "n": 1,
+       "prompt": "My favourite word this term: ______________"
+      },
+      {
+       "t": "nota",
+       "txt": "Las dos filas en blanco las completás con algo del trimestre (I can count to 20, I can talk about my family). Guardala con la prueba: a las familias les encanta verla."
+      }
+     ]
+    },
+    {
+     "titulo": "1.º grado · Prueba 1 · 1.º trimestre · marzo a mayo",
+     "imprimible": true,
+     "bloques": [
+      {
+       "t": "lineas",
+       "n": 1,
+       "prompt": "Name: ________________________   Date: ____________"
+      },
+      {
+       "t": "p",
+       "txt": "1. Escuchá y rodeá 4 dibujos. · Listen and circle. (4 puntos)"
+      },
+      {
+       "t": "dibujos",
+       "items": [
+        {
+         "ic": "pencil"
+        },
+        {
+         "ic": "mum"
+        },
+        {
+         "ic": "nose"
+        },
+        {
+         "ic": "hat"
+        },
+        {
+         "ic": "ruler"
+        },
+        {
+         "ic": "grandpa"
+        }
+       ]
+      },
+      {
+       "t": "p",
+       "txt": "2. Escuchá y pintá. · Listen and colour. (3 puntos)"
+      },
+      {
+       "t": "dibujos",
+       "items": [
+        {
+         "ic": "bag"
+        },
+        {
+         "ic": "tshirt"
+        },
+        {
+         "ic": "socks"
+        }
+       ]
+      },
+      {
+       "t": "p",
+       "txt": "3. Mirá el dibujo y rodeá la palabra. · Look and circle. (3 puntos)"
+      },
+      {
+       "t": "dibujos",
+       "items": [
+        {
+         "ic": "happy",
+         "en": "1"
+        },
+        {
+         "ic": "sad",
+         "en": "2"
+        },
+        {
+         "ic": "tired",
+         "en": "3"
+        }
+       ]
+      },
+      {
+       "t": "tabla",
+       "cab": [
+        "",
+        "Rodeá · Circle",
+        ""
+       ],
+       "filas": [
+        [
+         "1",
+         "HAPPY",
+         "SAD"
+        ],
+        [
+         "2",
+         "HUNGRY",
+         "SAD"
+        ],
+        [
+         "3",
+         "HAPPY",
+         "TIRED"
+        ]
+       ]
+      },
+      {
+       "t": "lineas",
+       "n": 1,
+       "prompt": "4. Copiá. · Copy. (2 puntos)      HELLO      GOODBYE"
+      }
+     ]
+    },
+    {
+     "titulo": "1.º grado · Clave y nota de la prueba 1",
+     "imprimible": false,
+     "bloques": [
+      {
+       "t": "audio",
+       "id": "evaluaciones-g1-p1",
+       "titulo": "1.º grado · Prueba 1 · ejercicios para escuchar",
+       "guion": "Exercise one. Listen and circle. Number one. A pencil. Circle the pencil. Number two. A nose. Circle the nose. Number three. A hat. Circle the hat. Number four. Grandpa. Circle grandpa. Exercise two. Listen and colour. Colour the bag red. The bag is red. Colour the T-shirt blue. The T-shirt is blue. Colour the socks yellow. The socks are yellow. Well done!"
+      },
+      {
+       "t": "p",
+       "txt": "Pasalo dos veces. Si no tenés parlante, leelo vos despacio, dos veces: Exercise one. Listen and circle. Number one. A pencil. Circle the pencil. Number two. A nose. Circle the nose. Number three. A hat. Circle the hat. Number four. Grandpa. Circle grandpa. Exercise two. Listen and colour. Colour the bag red. The bag is red. Colour the T-shirt blue. The T-shirt is blue. Colour the socks yellow. The socks are yellow. Well done!"
+      },
+      {
+       "t": "tabla",
+       "cab": [
+        "Ejercicio",
+        "Respuesta",
+        "Puntos",
+        "Eje"
+       ],
+       "filas": [
+        [
+         "1",
+         "Rodean: lápiz, nariz, sombrero, abuelo (no rodean a mamá ni la regla).",
+         "4",
+         "Comprensión oral"
+        ],
+        [
+         "2",
+         "Mochila roja · remera azul · medias amarillas.",
+         "3",
+         "Comprensión oral"
+        ],
+        [
+         "3",
+         "1 HAPPY · 2 SAD · 3 TIRED",
+         "3",
+         "Lectura"
+        ],
+        [
+         "4",
+         "HELLO y GOODBYE copiados. 1 punto cada una; una letra espejada no resta.",
+         "2",
+         "Escritura"
+        ]
+       ]
+      },
+      {
+       "t": "nota",
+       "txt": "Total: 12 puntos. 10 a 12 = Logrado · 6 a 9 = En proceso · 0 a 5 = Con ayuda. Si tu escuela pide número: puntos × 10 ÷ 12, redondeado."
+      },
+      {
+       "t": "p",
+       "txt": "La parte oral (nombrar, contestar, hablar) se toma aparte con la evaluación oral de 5 minutos. En el oral de este trimestre: que diga su nombre (Hello! I'm…), un color y que toque 3 partes de la cara."
+      }
+     ]
+    },
+    {
+     "titulo": "1.º grado · Prueba 2 · 2.º trimestre · junio a septiembre",
+     "imprimible": true,
+     "bloques": [
+      {
+       "t": "lineas",
+       "n": 1,
+       "prompt": "Name: ________________________   Date: ____________"
+      },
+      {
+       "t": "p",
+       "txt": "1. Escuchá y rodeá 4 dibujos. · Listen and circle. (4 puntos)"
+      },
+      {
+       "t": "dibujos",
+       "items": [
+        {
+         "ic": "grapes"
+        },
+        {
+         "ic": "cat"
+        },
+        {
+         "ic": "bed"
+        },
+        {
+         "ic": "bread"
+        },
+        {
+         "ic": "fish"
+        },
+        {
+         "ic": "milk"
+        }
+       ]
+      },
+      {
+       "t": "p",
+       "txt": "2. Escuchá y pintá. · Listen and colour. (3 puntos)"
+      },
+      {
+       "t": "dibujos",
+       "items": [
+        {
+         "ic": "apple"
+        },
+        {
+         "ic": "banana"
+        },
+        {
+         "ic": "pear"
+        }
+       ]
+      },
+      {
+       "t": "p",
+       "txt": "3. Mirá el dibujo y rodeá la palabra. · Look and circle. (3 puntos)"
+      },
+      {
+       "t": "dibujos",
+       "items": [
+        {
+         "ic": "dog",
+         "en": "1"
+        },
+        {
+         "ic": "sun",
+         "en": "2"
+        },
+        {
+         "ic": "rain",
+         "en": "3"
+        }
+       ]
+      },
+      {
+       "t": "tabla",
+       "cab": [
+        "",
+        "Rodeá · Circle",
+        ""
+       ],
+       "filas": [
+        [
+         "1",
+         "CAT",
+         "DOG"
+        ],
+        [
+         "2",
+         "SUNNY",
+         "RAINY"
+        ],
+        [
+         "3",
+         "SUNNY",
+         "RAINY"
+        ]
+       ]
+      },
+      {
+       "t": "p",
+       "txt": "4. Escuchá: ¿dónde está el osito? Rodeá. · Where's teddy? (2 puntos)"
+      },
+      {
+       "t": "tabla",
+       "cab": [
+        "",
+        "Rodeá · Circle",
+        ""
+       ],
+       "filas": [
+        [
+         "1. teddy · box",
+         "IN",
+         "ON"
+        ],
+        [
+         "2. teddy · bed",
+         "IN",
+         "ON"
+        ]
+       ]
+      },
+      {
+       "t": "lineas",
+       "n": 1,
+       "prompt": "5. Copiá. · Copy. (2 puntos)      I LIKE APPLES. YUM!"
+      }
+     ]
+    },
+    {
+     "titulo": "1.º grado · Clave y nota de la prueba 2",
+     "imprimible": false,
+     "bloques": [
+      {
+       "t": "audio",
+       "id": "evaluaciones-g1-p2",
+       "titulo": "1.º grado · Prueba 2 · ejercicios para escuchar",
+       "guion": "Exercise one. Listen and circle. Number one. Grapes. Circle the grapes. Number two. A fish. Circle the fish. Number three. A bed. Circle the bed. Number four. Milk. Circle the milk. Exercise two. Listen and colour. Colour the apple red. The apple is red. Colour the banana yellow. The banana is yellow. Colour the pear green. The pear is green. Exercise four. Where's teddy? Number one. Where's teddy? In the box. Teddy is in the box. Number two. Where's teddy? On the bed. Teddy is on the bed. Well done!"
+      },
+      {
+       "t": "p",
+       "txt": "Pasalo dos veces. Si no tenés parlante, leelo vos despacio, dos veces: Exercise one. Listen and circle. Number one. Grapes. Circle the grapes. Number two. A fish. Circle the fish. Number three. A bed. Circle the bed. Number four. Milk. Circle the milk. Exercise two. Listen and colour. Colour the apple red. The apple is red. Colour the banana yellow. The banana is yellow. Colour the pear green. The pear is green. Exercise four. Where's teddy? Number one. Where's teddy? In the box. Teddy is in the box. Number two. Where's teddy? On the bed. Teddy is on the bed. Well done!"
+      },
+      {
+       "t": "tabla",
+       "cab": [
+        "Ejercicio",
+        "Respuesta",
+        "Puntos",
+        "Eje"
+       ],
+       "filas": [
+        [
+         "1",
+         "Rodean: uvas, pez, cama, leche (no el gato ni el pan).",
+         "4",
+         "Comprensión oral"
+        ],
+        [
+         "2",
+         "Manzana roja · banana amarilla · pera verde.",
+         "3",
+         "Comprensión oral"
+        ],
+        [
+         "3",
+         "1 DOG · 2 SUNNY · 3 RAINY",
+         "3",
+         "Lectura"
+        ],
+        [
+         "4",
+         "1 IN · 2 ON",
+         "2",
+         "Comprensión oral"
+        ],
+        [
+         "5",
+         "La frase copiada. 2 si está completa; 1 si le falta una palabra.",
+         "2",
+         "Escritura"
+        ]
+       ]
+      },
+      {
+       "t": "nota",
+       "txt": "Total: 14 puntos. 12 a 14 = Logrado · 7 a 11 = En proceso · 0 a 6 = Con ayuda. Si tu escuela pide número: puntos × 10 ÷ 14, redondeado."
+      },
+      {
+       "t": "p",
+       "txt": "La parte oral (nombrar, contestar, hablar) se toma aparte con la evaluación oral de 5 minutos. En el oral: Do you like apples? (Yes! / Yum!), que nombre 3 animales de las flashcards y que diga si está soleado o lluvioso mirando por la ventana."
+      }
+     ]
+    },
+    {
+     "titulo": "1.º grado · Prueba 3 · 3.º trimestre · octubre y noviembre",
+     "imprimible": true,
+     "bloques": [
+      {
+       "t": "lineas",
+       "n": 1,
+       "prompt": "Name: ________________________   Date: ____________"
+      },
+      {
+       "t": "p",
+       "txt": "1. Escuchá y rodeá 4 dibujos. · Listen and circle. (4 puntos)"
+      },
+      {
+       "t": "dibujos",
+       "items": [
+        {
+         "ic": "ball"
+        },
+        {
+         "ic": "doll"
+        },
+        {
+         "ic": "kite"
+        },
+        {
+         "ic": "car"
+        },
+        {
+         "ic": "cake"
+        },
+        {
+         "ic": "moon"
+        }
+       ]
+      },
+      {
+       "t": "p",
+       "txt": "2. Escuchá y pintá. · Listen and colour. (3 puntos)"
+      },
+      {
+       "t": "dibujos",
+       "items": [
+        {
+         "ic": "balloon"
+        },
+        {
+         "ic": "ball"
+        },
+        {
+         "ic": "car"
+        }
+       ]
+      },
+      {
+       "t": "p",
+       "txt": "3. Mirá el dibujo y rodeá la palabra. · Look and circle. (3 puntos)"
+      },
+      {
+       "t": "dibujos",
+       "items": [
+        {
+         "ic": "jump",
+         "en": "1"
+        },
+        {
+         "ic": "swim",
+         "en": "2"
+        },
+        {
+         "ic": "run",
+         "en": "3"
+        }
+       ]
+      },
+      {
+       "t": "tabla",
+       "cab": [
+        "",
+        "Rodeá · Circle",
+        ""
+       ],
+       "filas": [
+        [
+         "1",
+         "JUMP",
+         "RUN"
+        ],
+        [
+         "2",
+         "JUMP",
+         "SWIM"
+        ],
+        [
+         "3",
+         "SWIM",
+         "RUN"
+        ]
+       ]
+      },
+      {
+       "t": "p",
+       "txt": "4. How old are you? Escribí tu edad con número. · I'M ______ !   (1 punto)"
+      },
+      {
+       "t": "lineas",
+       "n": 1,
+       "prompt": "5. Copiá. · Copy. (2 puntos)      HAPPY BIRTHDAY!"
+      }
+     ]
+    },
+    {
+     "titulo": "1.º grado · Clave y nota de la prueba 3",
+     "imprimible": false,
+     "bloques": [
+      {
+       "t": "audio",
+       "id": "evaluaciones-g1-p3",
+       "titulo": "1.º grado · Prueba 3 · ejercicios para escuchar",
+       "guion": "Exercise one. Listen and circle. Number one. A kite. Circle the kite. Number two. A doll. Circle the doll. Number three. A cake. Circle the cake. Number four. The moon. Circle the moon. Exercise two. Listen and colour. Colour the balloon red. The balloon is red. Colour the ball blue. The ball is blue. Colour the car green. The car is green. Well done!"
+      },
+      {
+       "t": "p",
+       "txt": "Pasalo dos veces. Si no tenés parlante, leelo vos despacio, dos veces: Exercise one. Listen and circle. Number one. A kite. Circle the kite. Number two. A doll. Circle the doll. Number three. A cake. Circle the cake. Number four. The moon. Circle the moon. Exercise two. Listen and colour. Colour the balloon red. The balloon is red. Colour the ball blue. The ball is blue. Colour the car green. The car is green. Well done!"
+      },
+      {
+       "t": "tabla",
+       "cab": [
+        "Ejercicio",
+        "Respuesta",
+        "Puntos",
+        "Eje"
+       ],
+       "filas": [
+        [
+         "1",
+         "Rodean: barrilete, muñeca, torta, luna (no la pelota ni el auto).",
+         "4",
+         "Comprensión oral"
+        ],
+        [
+         "2",
+         "Globo rojo · pelota azul · auto verde.",
+         "3",
+         "Comprensión oral"
+        ],
+        [
+         "3",
+         "1 JUMP · 2 SWIM · 3 RUN",
+         "3",
+         "Lectura"
+        ],
+        [
+         "4",
+         "Su edad en número (6 o 7).",
+         "1",
+         "Escritura"
+        ],
+        [
+         "5",
+         "HAPPY BIRTHDAY! copiado. 2 completo; 1 si falta una palabra.",
+         "2",
+         "Escritura"
+        ]
+       ]
+      },
+      {
+       "t": "nota",
+       "txt": "Total: 13 puntos. 11 a 13 = Logrado · 7 a 10 = En proceso · 0 a 6 = Con ayuda. Si tu escuela pide número: puntos × 10 ÷ 13, redondeado."
+      },
+      {
+       "t": "p",
+       "txt": "La parte oral (nombrar, contestar, hablar) se toma aparte con la evaluación oral de 5 minutos. En el oral: que nombre 3 juguetes, que conteste Can you jump? saltando (Yes!) y que salude con Good morning! o Good night! según la flashcard."
+      }
+     ]
+    },
+    {
+     "titulo": "2.º grado · Prueba 1 · 1.º trimestre · marzo a mayo",
+     "imprimible": true,
+     "bloques": [
+      {
+       "t": "lineas",
+       "n": 1,
+       "prompt": "Name: ________________________   Date: ____________"
+      },
+      {
+       "t": "p",
+       "txt": "1. Escuchá y pintá. · Listen and colour. (3 puntos)"
+      },
+      {
+       "t": "dibujos",
+       "items": [
+        {
+         "ic": "jacket"
+        },
+        {
+         "ic": "boots"
+        },
+        {
+         "ic": "scarf"
+        }
+       ]
+      },
+      {
+       "t": "p",
+       "txt": "2. Escuchá: How many? Rodeá el número. · Listen and circle. (3 puntos)"
+      },
+      {
+       "t": "tabla",
+       "cab": [
+        "",
+        "Rodeá · Circle",
+        "",
+        ""
+       ],
+       "filas": [
+        [
+         "pencils",
+         "3",
+         "7",
+         "9"
+        ],
+        [
+         "books",
+         "2",
+         "6",
+         "10"
+        ],
+        [
+         "crayons",
+         "4",
+         "5",
+         "8"
+        ]
+       ]
+      },
+      {
+       "t": "p",
+       "txt": "3. Mirá los dibujos y escribí el número al lado de cada palabra. · Look and write the number. (6 puntos)"
+      },
+      {
+       "t": "dibujos",
+       "items": [
+        {
+         "ic": "arm",
+         "en": "1"
+        },
+        {
+         "ic": "leg",
+         "en": "2"
+        },
+        {
+         "ic": "eye",
+         "en": "3"
+        },
+        {
+         "ic": "happy",
+         "en": "4"
+        },
+        {
+         "ic": "angry",
+         "en": "5"
+        },
+        {
+         "ic": "tired",
+         "en": "6"
+        }
+       ]
+      },
+      {
+       "t": "tabla",
+       "cab": [
+        "Word",
+        "N.º",
+        "Word",
+        "N.º"
+       ],
+       "filas": [
+        [
+         "LEG",
+         "",
+         "HAPPY",
+         ""
+        ],
+        [
+         "EYE",
+         "",
+         "TIRED",
+         ""
+        ],
+        [
+         "ARM",
+         "",
+         "ANGRY",
+         ""
+        ]
+       ]
+      },
+      {
+       "t": "lineas",
+       "n": 2,
+       "prompt": "4. Completá. · Complete. (2 puntos)   This is my ____________ .   I've got two ____________ ."
+      }
+     ]
+    },
+    {
+     "titulo": "2.º grado · Clave y nota de la prueba 1",
+     "imprimible": false,
+     "bloques": [
+      {
+       "t": "audio",
+       "id": "evaluaciones-g2-p1",
+       "titulo": "2.º grado · Prueba 1 · ejercicios para escuchar",
+       "guion": "Exercise one. Listen and colour. Colour the jacket purple. The jacket is purple. Colour the boots brown. The boots are brown. Colour the scarf orange. The scarf is orange. Exercise two. How many? Number one. How many pencils? Seven. Seven pencils. Number two. How many books? Ten. Ten books. Number three. How many crayons? Four. Four crayons. Well done!"
+      },
+      {
+       "t": "p",
+       "txt": "Pasalo dos veces. Si no tenés parlante, leelo vos despacio, dos veces: Exercise one. Listen and colour. Colour the jacket purple. The jacket is purple. Colour the boots brown. The boots are brown. Colour the scarf orange. The scarf is orange. Exercise two. How many? Number one. How many pencils? Seven. Seven pencils. Number two. How many books? Ten. Ten books. Number three. How many crayons? Four. Four crayons. Well done!"
+      },
+      {
+       "t": "tabla",
+       "cab": [
+        "Ejercicio",
+        "Respuesta",
+        "Puntos",
+        "Eje"
+       ],
+       "filas": [
+        [
+         "1",
+         "Campera violeta · botas marrones · bufanda naranja.",
+         "3",
+         "Comprensión oral"
+        ],
+        [
+         "2",
+         "pencils 7 · books 10 · crayons 4",
+         "3",
+         "Comprensión oral"
+        ],
+        [
+         "3",
+         "LEG 2 · HAPPY 4 · EYE 3 · TIRED 6 · ARM 1 · ANGRY 5",
+         "6",
+         "Lectura"
+        ],
+        [
+         "4",
+         "Un familiar (mum, dad, brother, sister, grandma, grandpa) y una parte del cuerpo en plural (eyes, ears, arms, legs, hands). 1 punto cada una.",
+         "2",
+         "Escritura"
+        ]
+       ]
+      },
+      {
+       "t": "nota",
+       "txt": "Total: 14 puntos. 12 a 14 = Logrado · 7 a 11 = En proceso · 0 a 6 = Con ayuda. Si tu escuela pide número: puntos × 10 ÷ 14, redondeado."
+      },
+      {
+       "t": "p",
+       "txt": "La parte oral (nombrar, contestar, hablar) se toma aparte con la evaluación oral de 5 minutos. En el oral: How many fingers? (contar hasta 10), Who's this? con la flashcard de la familia y Are you happy? (Yes, I am. / No, I'm not.)."
+      }
+     ]
+    },
+    {
+     "titulo": "2.º grado · Prueba 2 · 2.º trimestre · junio a septiembre",
+     "imprimible": true,
+     "bloques": [
+      {
+       "t": "lineas",
+       "n": 1,
+       "prompt": "Name: ________________________   Date: ____________"
+      },
+      {
+       "t": "p",
+       "txt": "1. Escuchá y rodeá 4 dibujos. · Listen and circle. (4 puntos)"
+      },
+      {
+       "t": "dibujos",
+       "items": [
+        {
+         "ic": "carrot"
+        },
+        {
+         "ic": "cheese"
+        },
+        {
+         "ic": "sofa"
+        },
+        {
+         "ic": "sheep"
+        },
+        {
+         "ic": "lion"
+        },
+        {
+         "ic": "egg"
+        }
+       ]
+      },
+      {
+       "t": "p",
+       "txt": "2. Escuchá a Sofi. ¿Le gusta? Rodeá YES o NO. · Listen and circle. (3 puntos)"
+      },
+      {
+       "t": "tabla",
+       "cab": [
+        "Sofi likes…",
+        "Rodeá · Circle",
+        ""
+       ],
+       "filas": [
+        [
+         "carrots",
+         "YES",
+         "NO"
+        ],
+        [
+         "tomatoes",
+         "YES",
+         "NO"
+        ],
+        [
+         "cheese",
+         "YES",
+         "NO"
+        ]
+       ]
+      },
+      {
+       "t": "p",
+       "txt": "3. Escuchá: ¿dónde está el gato? Rodeá. · Where's the cat? (3 puntos)"
+      },
+      {
+       "t": "tabla",
+       "cab": [
+        "The cat is…",
+        "Rodeá · Circle",
+        "",
+        ""
+       ],
+       "filas": [
+        [
+         "1. … the table.",
+         "IN",
+         "ON",
+         "UNDER"
+        ],
+        [
+         "2. … the bed.",
+         "IN",
+         "ON",
+         "UNDER"
+        ],
+        [
+         "3. … the box.",
+         "IN",
+         "ON",
+         "UNDER"
+        ]
+       ]
+      },
+      {
+       "t": "p",
+       "txt": "4. Leé y rodeá la respuesta. · Read and circle. (4 puntos)"
+      },
+      {
+       "t": "tabla",
+       "cab": [
+        "",
+        "Rodeá · Circle",
+        ""
+       ],
+       "filas": [
+        [
+         "Can a bird fly?",
+         "Yes, it can.",
+         "No, it can't."
+        ],
+        [
+         "Can a cow fly?",
+         "Yes, it can.",
+         "No, it can't."
+        ],
+        [
+         "Can a fish swim?",
+         "Yes, it can.",
+         "No, it can't."
+        ],
+        [
+         "Can a horse run?",
+         "Yes, it can.",
+         "No, it can't."
+        ]
+       ]
+      },
+      {
+       "t": "lineas",
+       "n": 2,
+       "prompt": "5. Completá. · Complete. (2 puntos)   I like ____________ .   I don't like ____________ ."
+      }
+     ]
+    },
+    {
+     "titulo": "2.º grado · Clave y nota de la prueba 2",
+     "imprimible": false,
+     "bloques": [
+      {
+       "t": "audio",
+       "id": "evaluaciones-g2-p2",
+       "titulo": "2.º grado · Prueba 2 · ejercicios para escuchar",
+       "guion": "Exercise one. Listen and circle. Number one. A carrot. Circle the carrot. Number two. A sofa. Circle the sofa. Number three. A lion. Circle the lion. Number four. An egg. Circle the egg. Exercise two. Hi! I'm Sofi. Do I like carrots? Yes, I do! I like carrots. Do I like tomatoes? No, I don't. I don't like tomatoes. Do I like cheese? Yes, I do. Yum! Exercise three. Where's the cat? Number one. It's under the table. Number two. It's on the bed. Number three. It's in the box. Well done!"
+      },
+      {
+       "t": "p",
+       "txt": "Pasalo dos veces. Si no tenés parlante, leelo vos despacio, dos veces: Exercise one. Listen and circle. Number one. A carrot. Circle the carrot. Number two. A sofa. Circle the sofa. Number three. A lion. Circle the lion. Number four. An egg. Circle the egg. Exercise two. Hi! I'm Sofi. Do I like carrots? Yes, I do! I like carrots. Do I like tomatoes? No, I don't. I don't like tomatoes. Do I like cheese? Yes, I do. Yum! Exercise three. Where's the cat? Number one. It's under the table. Number two. It's on the bed. Number three. It's in the box. Well done!"
+      },
+      {
+       "t": "tabla",
+       "cab": [
+        "Ejercicio",
+        "Respuesta",
+        "Puntos",
+        "Eje"
+       ],
+       "filas": [
+        [
+         "1",
+         "Rodean: zanahoria, sillón, león, huevo (no el queso ni la oveja).",
+         "4",
+         "Comprensión oral"
+        ],
+        [
+         "2",
+         "carrots YES · tomatoes NO · cheese YES",
+         "3",
+         "Comprensión oral"
+        ],
+        [
+         "3",
+         "1 UNDER · 2 ON · 3 IN",
+         "3",
+         "Comprensión oral"
+        ],
+        [
+         "4",
+         "Yes, it can · No, it can't · Yes, it can · Yes, it can",
+         "4",
+         "Lectura"
+        ],
+        [
+         "5",
+         "Dos comidas o bebidas que vimos (vale cualquiera bien escrita o con una letra cambiada). 1 punto cada una.",
+         "2",
+         "Escritura"
+        ]
+       ]
+      },
+      {
+       "t": "nota",
+       "txt": "Total: 16 puntos. 13 a 16 = Logrado · 8 a 12 = En proceso · 0 a 7 = Con ayuda. Si tu escuela pide número: puntos × 10 ÷ 16, redondeado."
+      },
+      {
+       "t": "p",
+       "txt": "La parte oral (nombrar, contestar, hablar) se toma aparte con la evaluación oral de 5 minutos. En el oral: Do you like carrots? (Yes, I do. / No, I don't.), Where's the cat? con la lámina de la casa y It's big o It's small con flashcards de animales."
+      }
+     ]
+    },
+    {
+     "titulo": "2.º grado · Prueba 3 · 3.º trimestre · octubre y noviembre",
+     "imprimible": true,
+     "bloques": [
+      {
+       "t": "lineas",
+       "n": 1,
+       "prompt": "Name: ________________________   Date: ____________"
+      },
+      {
+       "t": "p",
+       "txt": "1. Escuchá y pintá. · Listen and colour. (3 puntos)"
+      },
+      {
+       "t": "dibujos",
+       "items": [
+        {
+         "ic": "kite"
+        },
+        {
+         "ic": "doll"
+        },
+        {
+         "ic": "ball"
+        }
+       ]
+      },
+      {
+       "t": "p",
+       "txt": "2. Escuchá y rodeá el número. · Listen and circle. (4 puntos)"
+      },
+      {
+       "t": "tabla",
+       "cab": [
+        "",
+        "Rodeá · Circle",
+        "",
+        ""
+       ],
+       "filas": [
+        [
+         "1",
+         "12",
+         "15",
+         "20"
+        ],
+        [
+         "2",
+         "13",
+         "17",
+         "19"
+        ],
+        [
+         "3",
+         "11",
+         "18",
+         "20"
+        ],
+        [
+         "4",
+         "14",
+         "16",
+         "18"
+        ]
+       ]
+      },
+      {
+       "t": "p",
+       "txt": "3. Mirá el dibujo y rodeá la frase. · Look and circle. (3 puntos)"
+      },
+      {
+       "t": "dibujos",
+       "items": [
+        {
+         "ic": "climb",
+         "en": "1"
+        },
+        {
+         "ic": "bike",
+         "en": "2"
+        },
+        {
+         "ic": "skip",
+         "en": "3"
+        }
+       ]
+      },
+      {
+       "t": "tabla",
+       "cab": [
+        "",
+        "Rodeá · Circle",
+        ""
+       ],
+       "filas": [
+        [
+         "1",
+         "I can climb.",
+         "I can swim."
+        ],
+        [
+         "2",
+         "I can jump.",
+         "I can ride a bike."
+        ],
+        [
+         "3",
+         "I can skip.",
+         "I can run."
+        ]
+       ]
+      },
+      {
+       "t": "p",
+       "txt": "4. Completá los días que faltan. · Complete. (3 puntos)      Friday · Sunday · Tuesday"
+      },
+      {
+       "t": "p",
+       "txt": "Monday  →  ______________  →  Wednesday  →  Thursday  →  ______________  →  Saturday  →  ______________"
+      },
+      {
+       "t": "lineas",
+       "n": 2,
+       "prompt": "5. Contestá. · Answer. (2 puntos)   How old are you? I'm ________ .   Can you swim? Yes, I can. / No, I can't."
+      }
+     ]
+    },
+    {
+     "titulo": "2.º grado · Clave y nota de la prueba 3",
+     "imprimible": false,
+     "bloques": [
+      {
+       "t": "audio",
+       "id": "evaluaciones-g2-p3",
+       "titulo": "2.º grado · Prueba 3 · ejercicios para escuchar",
+       "guion": "Exercise one. Listen and colour. Colour the kite red. The kite is red. Colour the doll yellow. The doll is yellow. Colour the ball blue. The ball is blue. Exercise two. Listen and circle the number. Number one. Fifteen. Number two. Thirteen. Number three. Twenty. Number four. Eighteen. Well done!"
+      },
+      {
+       "t": "p",
+       "txt": "Pasalo dos veces. Si no tenés parlante, leelo vos despacio, dos veces: Exercise one. Listen and colour. Colour the kite red. The kite is red. Colour the doll yellow. The doll is yellow. Colour the ball blue. The ball is blue. Exercise two. Listen and circle the number. Number one. Fifteen. Number two. Thirteen. Number three. Twenty. Number four. Eighteen. Well done!"
+      },
+      {
+       "t": "tabla",
+       "cab": [
+        "Ejercicio",
+        "Respuesta",
+        "Puntos",
+        "Eje"
+       ],
+       "filas": [
+        [
+         "1",
+         "Barrilete rojo · muñeca amarilla · pelota azul.",
+         "3",
+         "Comprensión oral"
+        ],
+        [
+         "2",
+         "1 15 · 2 13 · 3 20 · 4 18",
+         "4",
+         "Comprensión oral"
+        ],
+        [
+         "3",
+         "1 I can climb. · 2 I can ride a bike. · 3 I can skip.",
+         "3",
+         "Lectura"
+        ],
+        [
+         "4",
+         "Tuesday · Friday · Sunday (una letra cambiada no resta).",
+         "3",
+         "Escritura"
+        ],
+        [
+         "5",
+         "Su edad (número o palabra) y copia la respuesta que es verdad para él. 1 punto cada una.",
+         "2",
+         "Escritura"
+        ]
+       ]
+      },
+      {
+       "t": "nota",
+       "txt": "Total: 15 puntos. 12 a 15 = Logrado · 8 a 11 = En proceso · 0 a 7 = Con ayuda. Si tu escuela pide número: puntos × 10 ÷ 15, redondeado."
+      },
+      {
+       "t": "p",
+       "txt": "La parte oral (nombrar, contestar, hablar) se toma aparte con la evaluación oral de 5 minutos. En el oral: Can you jump? / Can you skip? (que conteste Yes, I can o No, I can't), What day is it today? y que cuente del 11 al 20."
+      }
+     ]
+    },
+    {
+     "titulo": "3.º grado · Prueba 1 · 1.º trimestre · marzo a mayo",
+     "imprimible": true,
+     "bloques": [
+      {
+       "t": "lineas",
+       "n": 1,
+       "prompt": "Name: ________________________   Date: ____________"
+      },
+      {
+       "t": "p",
+       "txt": "1. Escuchá a Male y escribí el número. · Listen and write the number. (3 puntos)"
+      },
+      {
+       "t": "tabla",
+       "cab": [
+        "In Male's classroom there are…",
+        "How many? (número)"
+       ],
+       "filas": [
+        [
+         "chairs",
+         ""
+        ],
+        [
+         "desks",
+         ""
+        ],
+        [
+         "pencils",
+         ""
+        ]
+       ]
+      },
+      {
+       "t": "lineas",
+       "n": 1,
+       "prompt": "2. Escuchá cómo se deletrea y escribí la palabra. · Listen and write. (3 puntos)   1. ________   2. ________   3. ________"
+      },
+      {
+       "t": "p",
+       "txt": "3. Mirá el dibujo y rodeá la frase. · Look and circle. (3 puntos)"
+      },
+      {
+       "t": "dibujos",
+       "items": [
+        {
+         "ic": "glasses",
+         "en": "1"
+        },
+        {
+         "ic": "scared",
+         "en": "2"
+        },
+        {
+         "ic": "jacket",
+         "en": "3"
+        }
+       ]
+      },
+      {
+       "t": "tabla",
+       "cab": [
+        "",
+        "Rodeá · Circle",
+        ""
+       ],
+       "filas": [
+        [
+         "1",
+         "He's got glasses.",
+         "He's got a dog."
+        ],
+        [
+         "2",
+         "She's happy.",
+         "She's scared."
+        ],
+        [
+         "3",
+         "He's wearing a jacket.",
+         "He's wearing a skirt."
+        ]
+       ]
+      },
+      {
+       "t": "p",
+       "txt": "4. Leé y rodeá T (verdadero) o F (falso). · Read: true or false? (4 puntos)"
+      },
+      {
+       "t": "p",
+       "txt": "This is my grandpa, Rubén. He's tall. He's got short hair and glasses. He's wearing a blue jumper. He's happy because it's my birthday!"
+      },
+      {
+       "t": "tabla",
+       "cab": [
+        "",
+        "",
+        ""
+       ],
+       "filas": [
+        [
+         "1. Rubén is short.",
+         "T",
+         "F"
+        ],
+        [
+         "2. He's got glasses.",
+         "T",
+         "F"
+        ],
+        [
+         "3. He's wearing a red jumper.",
+         "T",
+         "F"
+        ],
+        [
+         "4. He's happy.",
+         "T",
+         "F"
+        ]
+       ]
+      },
+      {
+       "t": "lineas",
+       "n": 2,
+       "prompt": "5. Escribí sobre alguien de tu familia. · Write. (2 puntos)   This is my… He's / She's… He's got / She's got…"
+      }
+     ]
+    },
+    {
+     "titulo": "3.º grado · Clave y nota de la prueba 1",
+     "imprimible": false,
+     "bloques": [
+      {
+       "t": "audio",
+       "id": "evaluaciones-g3-p1",
+       "titulo": "3.º grado · Prueba 1 · ejercicios para escuchar",
+       "guion": "Exercise one. Hi! I'm Male. This is my classroom. There are eighteen chairs. Eighteen. There are twelve desks. Twelve. And there are fourteen pencils on my desk. Fourteen. Exercise two. Listen and write the word. Number one. D, O, O, R. Door. Number two. C, L, O, C, K. Clock. Number three. C, H, A, I, R. Chair. Well done!"
+      },
+      {
+       "t": "p",
+       "txt": "Pasalo dos veces. Si no tenés parlante, leelo vos despacio, dos veces: Exercise one. Hi! I'm Male. This is my classroom. There are eighteen chairs. Eighteen. There are twelve desks. Twelve. And there are fourteen pencils on my desk. Fourteen. Exercise two. Listen and write the word. Number one. D, O, O, R. Door. Number two. C, L, O, C, K. Clock. Number three. C, H, A, I, R. Chair. Well done!"
+      },
+      {
+       "t": "tabla",
+       "cab": [
+        "Ejercicio",
+        "Respuesta",
+        "Puntos",
+        "Eje"
+       ],
+       "filas": [
+        [
+         "1",
+         "chairs 18 · desks 12 · pencils 14",
+         "3",
+         "Comprensión oral"
+        ],
+        [
+         "2",
+         "1 DOOR · 2 CLOCK · 3 CHAIR (una letra cambiada: medio punto)",
+         "3",
+         "Comprensión oral"
+        ],
+        [
+         "3",
+         "1 He's got glasses. · 2 She's scared. · 3 He's wearing a jacket.",
+         "3",
+         "Lectura"
+        ],
+        [
+         "4",
+         "1 F · 2 T · 3 F · 4 T",
+         "4",
+         "Lectura"
+        ],
+        [
+         "5",
+         "Dos frases propias con un familiar y tall/short, glasses, long/short hair o ropa. 1 punto por frase que se entiende.",
+         "2",
+         "Escritura"
+        ]
+       ]
+      },
+      {
+       "t": "nota",
+       "txt": "Total: 15 puntos. 12 a 15 = Logrado · 8 a 11 = En proceso · 0 a 7 = Con ayuda. Si tu escuela pide número: puntos × 10 ÷ 15, redondeado."
+      },
+      {
+       "t": "p",
+       "txt": "La parte oral (nombrar, contestar, hablar) se toma aparte con la evaluación oral de 5 minutos. En el oral: How do you spell your name?, Who's this? con la flashcard de la familia y What's he wearing? mirando a un compañero."
+      }
+     ]
+    },
+    {
+     "titulo": "3.º grado · Prueba 2 · 2.º trimestre · junio a septiembre",
+     "imprimible": true,
+     "bloques": [
+      {
+       "t": "lineas",
+       "n": 1,
+       "prompt": "Name: ________________________   Date: ____________"
+      },
+      {
+       "t": "p",
+       "txt": "1. Escuchá a Ana. ¿Le gusta? Rodeá YES o NO. · Listen and circle. (3 puntos)"
+      },
+      {
+       "t": "tabla",
+       "cab": [
+        "Ana likes…",
+        "Rodeá · Circle",
+        ""
+       ],
+       "filas": [
+        [
+         "empanadas",
+         "YES",
+         "NO"
+        ],
+        [
+         "tomatoes",
+         "YES",
+         "NO"
+        ],
+        [
+         "milanesas",
+         "YES",
+         "NO"
+        ]
+       ]
+      },
+      {
+       "t": "p",
+       "txt": "2. Escuchá y rodeá dónde está. · Listen and circle. (2 puntos)"
+      },
+      {
+       "t": "tabla",
+       "cab": [
+        "",
+        "Rodeá · Circle",
+        "",
+        "",
+        ""
+       ],
+       "filas": [
+        [
+         "1. The cat is … the sofa.",
+         "IN",
+         "ON",
+         "UNDER",
+         "NEXT TO"
+        ],
+        [
+         "2. The ball is … the bed.",
+         "IN",
+         "ON",
+         "UNDER",
+         "NEXT TO"
+        ]
+       ]
+      },
+      {
+       "t": "p",
+       "txt": "3. ¿Qué está haciendo? Escribí con el banco. · What's he doing? (3 puntos)      climbing · running · swimming"
+      },
+      {
+       "t": "dibujos",
+       "items": [
+        {
+         "ic": "swim",
+         "en": "1"
+        },
+        {
+         "ic": "run",
+         "en": "2"
+        },
+        {
+         "ic": "climb",
+         "en": "3"
+        }
+       ]
+      },
+      {
+       "t": "lineas",
+       "n": 1,
+       "prompt": "1. He's ______________ .    2. He's ______________ .    3. He's ______________ ."
+      },
+      {
+       "t": "p",
+       "txt": "4. Completá con el banco. · Complete. (4 puntos)      please · There's · There are · can't"
+      },
+      {
+       "t": "tabla",
+       "cab": [
+        "",
+        "Complete"
+       ],
+       "filas": [
+        [
+         "1",
+         "Can I have an apple, ____________ ?"
+        ],
+        [
+         "2",
+         "____________ a sofa in the living room."
+        ],
+        [
+         "3",
+         "____________ two beds in my bedroom."
+        ],
+        [
+         "4",
+         "Fish ____________ walk."
+        ]
+       ]
+      },
+      {
+       "t": "lineas",
+       "n": 2,
+       "prompt": "5. Escribí sobre vos. · Write. (2 puntos)   In my neighbourhood there's a ____________ .   I like ____________ ."
+      }
+     ]
+    },
+    {
+     "titulo": "3.º grado · Clave y nota de la prueba 2",
+     "imprimible": false,
+     "bloques": [
+      {
+       "t": "audio",
+       "id": "evaluaciones-g3-p2",
+       "titulo": "3.º grado · Prueba 2 · ejercicios para escuchar",
+       "guion": "Exercise one. Hi! I'm Ana. I like empanadas. Yum! I don't like tomatoes. And I like milanesas with potatoes! Exercise two. Listen and circle. Number one. Where's the cat? The cat is next to the sofa. Number two. Where's the ball? The ball is under the bed. Well done!"
+      },
+      {
+       "t": "p",
+       "txt": "Pasalo dos veces. Si no tenés parlante, leelo vos despacio, dos veces: Exercise one. Hi! I'm Ana. I like empanadas. Yum! I don't like tomatoes. And I like milanesas with potatoes! Exercise two. Listen and circle. Number one. Where's the cat? The cat is next to the sofa. Number two. Where's the ball? The ball is under the bed. Well done!"
+      },
+      {
+       "t": "tabla",
+       "cab": [
+        "Ejercicio",
+        "Respuesta",
+        "Puntos",
+        "Eje"
+       ],
+       "filas": [
+        [
+         "1",
+         "empanadas YES · tomatoes NO · milanesas YES",
+         "3",
+         "Comprensión oral"
+        ],
+        [
+         "2",
+         "1 NEXT TO · 2 UNDER",
+         "2",
+         "Comprensión oral"
+        ],
+        [
+         "3",
+         "1 swimming · 2 running · 3 climbing",
+         "3",
+         "Escritura"
+        ],
+        [
+         "4",
+         "1 please · 2 There's · 3 There are · 4 can't",
+         "4",
+         "Lectura y reflexión sobre la lengua"
+        ],
+        [
+         "5",
+         "Un lugar del barrio (kiosk, park, shop, supermarket, bus stop) y una comida. 1 punto cada una.",
+         "2",
+         "Escritura"
+        ]
+       ]
+      },
+      {
+       "t": "nota",
+       "txt": "Total: 14 puntos. 12 a 14 = Logrado · 7 a 11 = En proceso · 0 a 6 = Con ayuda. Si tu escuela pide número: puntos × 10 ÷ 14, redondeado."
+      },
+      {
+       "t": "p",
+       "txt": "La parte oral (nombrar, contestar, hablar) se toma aparte con la evaluación oral de 5 minutos. En el oral: Can I have…, please? con flashcards de comida (vos contestás Here you are!), Where's the TV? con la lámina de la casa y What's it doing? con un animal."
+      }
+     ]
+    },
+    {
+     "titulo": "3.º grado · Prueba 3 · 3.º trimestre · octubre y noviembre",
+     "imprimible": true,
+     "bloques": [
+      {
+       "t": "lineas",
+       "n": 1,
+       "prompt": "Name: ________________________   Date: ____________"
+      },
+      {
+       "t": "p",
+       "txt": "1. Escuchá: ¿cómo está el tiempo? Rodeá. · Listen and circle. (3 puntos)"
+      },
+      {
+       "t": "tabla",
+       "cab": [
+        "",
+        "Rodeá · Circle",
+        "",
+        ""
+       ],
+       "filas": [
+        [
+         "Monday",
+         "sunny",
+         "rainy",
+         "windy"
+        ],
+        [
+         "Tuesday",
+         "cloudy",
+         "snowy",
+         "hot"
+        ],
+        [
+         "Wednesday",
+         "cold",
+         "rainy",
+         "windy"
+        ]
+       ]
+      },
+      {
+       "t": "p",
+       "txt": "2. Escuchá a Lucía. Rodeá CAN o CAN'T. · Listen and circle. (4 puntos)"
+      },
+      {
+       "t": "tabla",
+       "cab": [
+        "Lucía…",
+        "Rodeá · Circle",
+        ""
+       ],
+       "filas": [
+        [
+         "swim",
+         "CAN",
+         "CAN'T"
+        ],
+        [
+         "skate",
+         "CAN",
+         "CAN'T"
+        ],
+        [
+         "ride a bike",
+         "CAN",
+         "CAN'T"
+        ],
+        [
+         "play the guitar",
+         "CAN",
+         "CAN'T"
+        ]
+       ]
+      },
+      {
+       "t": "p",
+       "txt": "3. Mirá y escribí el tiempo. · Look and write. (3 puntos)      snowy · sunny · windy"
+      },
+      {
+       "t": "dibujos",
+       "items": [
+        {
+         "ic": "snow",
+         "en": "1"
+        },
+        {
+         "ic": "wind",
+         "en": "2"
+        },
+        {
+         "ic": "sun",
+         "en": "3"
+        }
+       ]
+      },
+      {
+       "t": "lineas",
+       "n": 1,
+       "prompt": "1. It's ______________ .    2. It's ______________ .    3. It's ______________ ."
+      },
+      {
+       "t": "p",
+       "txt": "4. Completá con el banco. · Complete. (4 puntos)      summer · winter · birthday · but"
+      },
+      {
+       "t": "tabla",
+       "cab": [
+        "",
+        "Complete"
+       ],
+       "filas": [
+        [
+         "1",
+         "My ____________ is in July."
+        ],
+        [
+         "2",
+         "In ____________ it's cold."
+        ],
+        [
+         "3",
+         "In ____________ it's hot. Let's swim!"
+        ],
+        [
+         "4",
+         "I can swim, ____________ I can't skate."
+        ]
+       ]
+      },
+      {
+       "t": "lineas",
+       "n": 2,
+       "prompt": "5. Escribí sobre vos. · Write. (2 puntos)   My birthday is in ________ .   I can ________ , but I can't ________ ."
+      }
+     ]
+    },
+    {
+     "titulo": "3.º grado · Clave y nota de la prueba 3",
+     "imprimible": false,
+     "bloques": [
+      {
+       "t": "audio",
+       "id": "evaluaciones-g3-p3",
+       "titulo": "3.º grado · Prueba 3 · ejercicios para escuchar",
+       "guion": "Exercise one. What's the weather like? On Monday it's windy. Windy. On Tuesday it's cloudy. Cloudy. On Wednesday it's rainy. Rainy. Exercise two. Hi! I'm Lucía. I can swim, but I can't skate. I can ride a bike. I can't play the guitar. Well done!"
+      },
+      {
+       "t": "p",
+       "txt": "Pasalo dos veces. Si no tenés parlante, leelo vos despacio, dos veces: Exercise one. What's the weather like? On Monday it's windy. Windy. On Tuesday it's cloudy. Cloudy. On Wednesday it's rainy. Rainy. Exercise two. Hi! I'm Lucía. I can swim, but I can't skate. I can ride a bike. I can't play the guitar. Well done!"
+      },
+      {
+       "t": "tabla",
+       "cab": [
+        "Ejercicio",
+        "Respuesta",
+        "Puntos",
+        "Eje"
+       ],
+       "filas": [
+        [
+         "1",
+         "Monday windy · Tuesday cloudy · Wednesday rainy",
+         "3",
+         "Comprensión oral"
+        ],
+        [
+         "2",
+         "swim CAN · skate CAN'T · ride a bike CAN · play the guitar CAN'T",
+         "4",
+         "Comprensión oral"
+        ],
+        [
+         "3",
+         "1 snowy · 2 windy · 3 sunny",
+         "3",
+         "Escritura"
+        ],
+        [
+         "4",
+         "1 birthday · 2 winter · 3 summer · 4 but",
+         "4",
+         "Lectura y reflexión intercultural"
+        ],
+        [
+         "5",
+         "Su mes de cumpleaños y una frase con can y can't. 1 punto cada parte.",
+         "2",
+         "Escritura"
+        ]
+       ]
+      },
+      {
+       "t": "nota",
+       "txt": "Total: 16 puntos. 13 a 16 = Logrado · 8 a 12 = En proceso · 0 a 7 = Con ayuda. Si tu escuela pide número: puntos × 10 ÷ 16, redondeado."
+      },
+      {
+       "t": "p",
+       "txt": "La parte oral (nombrar, contestar, hablar) se toma aparte con la evaluación oral de 5 minutos. Charlalo después de corregir: acá en julio es invierno, pero en Inglaterra es verano. Es la reflexión intercultural del trimestre. En el oral: What's the weather like today?, When's your birthday? y What can you do?"
+      }
+     ]
+    },
+    {
+     "titulo": "4.º grado · 1.er trimestre · English Test (Units 1-3)",
+     "imprimible": true,
+     "bloques": [
+      {
+       "t": "lineas",
+       "n": 1,
+       "prompt": "Name and date:"
+      },
+      {
+       "t": "p",
+       "txt": "1. Read and write T (true) or F (false). · Leé y escribí T (verdadero) o F (falso)."
+      },
+      {
+       "t": "p",
+       "txt": "Hi! I'm Lucía and I'm in fourth grade in Salta. My favourite subject is Science. In my classroom there are twenty desks and there is a big clock. I live with my mum, my dad and my sister Emma. Emma is tall and she's got long curly hair. Today I'm wearing my school coat and trainers. I feel happy because it's Friday!"
+      },
+      {
+       "t": "tabla",
+       "cab": [
+        "",
+        "T / F"
+       ],
+       "filas": [
+        [
+         "a) Lucía's favourite subject is Maths.",
+         ""
+        ],
+        [
+         "b) There is a clock in her classroom.",
+         ""
+        ],
+        [
+         "c) Emma has got short straight hair.",
+         ""
+        ],
+        [
+         "d) Lucía feels happy today.",
+         ""
+        ]
+       ]
+      },
+      {
+       "t": "p",
+       "txt": "2. Complete with the words. · Completá con las palabras: got · wearing · because · There"
+      },
+      {
+       "t": "lista",
+       "items": [
+        "a) I've ________ two cousins.",
+        "b) He's ________ a tracksuit and a cap.",
+        "c) I feel nervous ________ I've got a test.",
+        "d) ________ are six windows in my classroom."
+       ]
+      },
+      {
+       "t": "p",
+       "txt": "3. Put the words in order. · Ordená las palabras y escribí la oración."
+      },
+      {
+       "t": "lista",
+       "items": [
+        "subject / favourite / is / My / Art  →  ______________________________",
+        "got / sister / haven't / I / a  →  ______________________________",
+        "long / got / She's / hair / dark  →  ______________________________"
+       ]
+      },
+      {
+       "t": "lineas",
+       "n": 3,
+       "prompt": "4. Write 3 sentences about you. · Escribí 3 oraciones: tu materia favorita, tu familia y cómo te sentís hoy (y por qué). Start: «My favourite subject is…»"
+      }
+     ]
+    },
+    {
+     "titulo": "4.º grado · 1.er trimestre · Clave y nota",
+     "imprimible": false,
+     "bloques": [
+      {
+       "t": "tabla",
+       "cab": [
+        "Ejercicio",
+        "Respuestas"
+       ],
+       "filas": [
+        [
+         "1. T / F",
+         "1) F · 2) T · 3) F · 4) T"
+        ],
+        [
+         "2. Complete",
+         "a) got · b) wearing · c) because · d) There"
+        ],
+        [
+         "3a. Order",
+         "My favourite subject is Art."
+        ],
+        [
+         "3b. Order",
+         "I haven't got a sister."
+        ],
+        [
+         "3c. Order",
+         "She's got long dark hair."
+        ],
+        [
+         "4. Write (modelo)",
+         "My favourite subject is PE. I live with my mum and my grandpa. I feel tired because I've got a test."
+        ]
+       ]
+      },
+      {
+       "t": "lista",
+       "items": [
+        "Ej. 1 · Verdadero o falso: 1 punto por respuesta (4 puntos).",
+        "Ej. 2 · Completar: 1 punto por palabra bien puesta (4 puntos). Si la palabra es correcta pero tiene un error menor de ortografía, vale igual.",
+        "Ej. 3 · Ordenar: 2 puntos por oración (6 puntos). 1 punto si el orden está bien pero falta la mayúscula, el signo final o copió mal una palabra.",
+        "Ej. 4 · Escribir: 2 puntos por oración (6 puntos). 1 punto si usa la estructura pedida y 1 punto si se entiende y usa vocabulario de las unidades. La ortografía no resta si se entiende."
+       ]
+      },
+      {
+       "t": "tabla",
+       "cab": [
+        "Puntos (sobre 20)",
+        "Nota (1 a 10)",
+        "Nivel para la planilla"
+       ],
+       "filas": [
+        [
+         "19-20",
+         "10",
+         "Logrado"
+        ],
+        [
+         "17-18",
+         "9",
+         "Logrado"
+        ],
+        [
+         "15-16",
+         "8",
+         "Logrado"
+        ],
+        [
+         "13-14",
+         "7",
+         "En proceso"
+        ],
+        [
+         "12",
+         "6",
+         "En proceso"
+        ],
+        [
+         "8-11",
+         "4-5",
+         "Con ayuda"
+        ],
+        [
+         "0-7",
+         "1-3",
+         "Con ayuda"
+        ]
+       ]
+      },
+      {
+       "t": "nota",
+       "txt": "Evalúa lo de marzo a mayo: saludos y materias (U1), familia y apariencia (U2), ropa y sentimientos con because (U3). Error típico: «I have got» sin contraer o «She have got»: si se entiende, en el ej. 4 no resta."
+      }
+     ]
+    },
+    {
+     "titulo": "4.º grado · 2.º trimestre · English Test (Units 4-6)",
+     "imprimible": true,
+     "bloques": [
+      {
+       "t": "lineas",
+       "n": 1,
+       "prompt": "Name and date:"
+      },
+      {
+       "t": "p",
+       "txt": "1. Read and write T (true) or F (false). · Leé y escribí T (verdadero) o F (falso)."
+      },
+      {
+       "t": "p",
+       "txt": "Hi! I'm Tomás. I live in a flat in Ushuaia. My favourite room is the kitchen because my dad cooks milanesas! I have mate cocido and toast for breakfast. The library is next to my school. In Ushuaia it's cold and snowy in winter. Penguins live by the sea here. They eat fish. I love penguins!"
+      },
+      {
+       "t": "tabla",
+       "cab": [
+        "",
+        "T / F"
+       ],
+       "filas": [
+        [
+         "a) Tomás lives in a house.",
+         ""
+        ],
+        [
+         "b) He has mate cocido for breakfast.",
+         ""
+        ],
+        [
+         "c) The library is next to the park.",
+         ""
+        ],
+        [
+         "d) Penguins eat fish.",
+         ""
+        ]
+       ]
+      },
+      {
+       "t": "p",
+       "txt": "2. Complete with the words. · Completá con las palabras: next to · live · Do · for"
+      },
+      {
+       "t": "lista",
+       "items": [
+        "a) I have cereal and milk ________ breakfast.",
+        "b) ________ you like salad? No, I don't.",
+        "c) The kiosk is ________ the supermarket.",
+        "d) Monkeys ________ in the jungle."
+       ]
+      },
+      {
+       "t": "p",
+       "txt": "3. Put the words in order. · Ordená las palabras y escribí la oración."
+      },
+      {
+       "t": "lista",
+       "items": [
+        "bedroom / My / room / favourite / is / my  →  ______________________________",
+        "like / don't / I / soup  →  ______________________________",
+        "the / Llamas / in / live / mountains  →  ______________________________"
+       ]
+      },
+      {
+       "t": "lineas",
+       "n": 3,
+       "prompt": "4. Write 3 sentences. · Escribí 3 oraciones: qué desayunás, dónde vivís y un animal (dónde vive y qué come). Start: «I have … for breakfast.»"
+      }
+     ]
+    },
+    {
+     "titulo": "4.º grado · 2.º trimestre · Clave y nota",
+     "imprimible": false,
+     "bloques": [
+      {
+       "t": "tabla",
+       "cab": [
+        "Ejercicio",
+        "Respuestas"
+       ],
+       "filas": [
+        [
+         "1. T / F",
+         "1) F · 2) T · 3) F · 4) T"
+        ],
+        [
+         "2. Complete",
+         "a) for · b) Do · c) next to · d) live"
+        ],
+        [
+         "3a. Order",
+         "My favourite room is my bedroom."
+        ],
+        [
+         "3b. Order",
+         "I don't like soup."
+        ],
+        [
+         "3c. Order",
+         "Llamas live in the mountains."
+        ],
+        [
+         "4. Write (modelo)",
+         "I have toast and milky coffee for breakfast. I live in a house in Paraná. Capybaras live by the river. They eat grass."
+        ]
+       ]
+      },
+      {
+       "t": "lista",
+       "items": [
+        "Ej. 1 · Verdadero o falso: 1 punto por respuesta (4 puntos).",
+        "Ej. 2 · Completar: 1 punto por palabra bien puesta (4 puntos). Si la palabra es correcta pero tiene un error menor de ortografía, vale igual.",
+        "Ej. 3 · Ordenar: 2 puntos por oración (6 puntos). 1 punto si el orden está bien pero falta la mayúscula, el signo final o copió mal una palabra.",
+        "Ej. 4 · Escribir: 2 puntos por oración (6 puntos). 1 punto si usa la estructura pedida y 1 punto si se entiende y usa vocabulario de las unidades. La ortografía no resta si se entiende."
+       ]
+      },
+      {
+       "t": "tabla",
+       "cab": [
+        "Puntos (sobre 20)",
+        "Nota (1 a 10)",
+        "Nivel para la planilla"
+       ],
+       "filas": [
+        [
+         "19-20",
+         "10",
+         "Logrado"
+        ],
+        [
+         "17-18",
+         "9",
+         "Logrado"
+        ],
+        [
+         "15-16",
+         "8",
+         "Logrado"
+        ],
+        [
+         "13-14",
+         "7",
+         "En proceso"
+        ],
+        [
+         "12",
+         "6",
+         "En proceso"
+        ],
+        [
+         "8-11",
+         "4-5",
+         "Con ayuda"
+        ],
+        [
+         "0-7",
+         "1-3",
+         "Con ayuda"
+        ]
+       ]
+      },
+      {
+       "t": "nota",
+       "txt": "Evalúa junio a septiembre: comidas (U4), casa y barrio con preposiciones (U5), animales, hábitat y clima (U6). Error típico: «Penguins lives». Si la profe lo trabajó, en el ej. 4 puede marcarlo sin restar."
+      }
+     ]
+    },
+    {
+     "titulo": "4.º grado · 3.er trimestre · English Test (Units 7-8)",
+     "imprimible": true,
+     "bloques": [
+      {
+       "t": "lineas",
+       "n": 1,
+       "prompt": "Name and date:"
+      },
+      {
+       "t": "p",
+       "txt": "1. Read and write T (true) or F (false). · Leé y escribí T (verdadero) o F (falso)."
+      },
+      {
+       "t": "p",
+       "txt": "Hi! I'm Valentín and I live in Córdoba. I get up at seven o'clock and I go to school. After school I do my homework. I play football on Mondays and I go to the club on Saturdays. My sister Juli plays volleyball. She can skate, but I can't! We have dinner at half past eight and I go to bed at ten o'clock."
+      },
+      {
+       "t": "tabla",
+       "cab": [
+        "",
+        "T / F"
+       ],
+       "filas": [
+        [
+         "a) Valentín gets up at eight o'clock.",
+         ""
+        ],
+        [
+         "b) He goes to the club on Saturdays.",
+         ""
+        ],
+        [
+         "c) Juli can skate.",
+         ""
+        ],
+        [
+         "d) They have dinner at nine o'clock.",
+         ""
+        ]
+       ]
+      },
+      {
+       "t": "p",
+       "txt": "2. Complete with the words. · Completá con las palabras: plays · at · Can · go"
+      },
+      {
+       "t": "lista",
+       "items": [
+        "a) I get up ________ seven o'clock.",
+        "b) She ________ basketball after school.",
+        "c) ________ you ride a bike? Yes, I can.",
+        "d) I ________ to bed at half past nine."
+       ]
+      },
+      {
+       "t": "p",
+       "txt": "3. Put the words in order. · Ordená las palabras y escribí la oración."
+      },
+      {
+       "t": "lista",
+       "items": [
+        "is / What / it / time  →  ______________________________",
+        "TV / on / watch / I / Sundays  →  ______________________________",
+        "do / homework / I / my / in the afternoon  →  ______________________________"
+       ]
+      },
+      {
+       "t": "lineas",
+       "n": 3,
+       "prompt": "4. Write 3 sentences about your day. · Escribí 3 oraciones: a qué hora te levantás, qué hacés después de la escuela y algo que sabés hacer (I can…). Start: «I get up at…»"
+      }
+     ]
+    },
+    {
+     "titulo": "4.º grado · 3.er trimestre · Clave y nota",
+     "imprimible": false,
+     "bloques": [
+      {
+       "t": "tabla",
+       "cab": [
+        "Ejercicio",
+        "Respuestas"
+       ],
+       "filas": [
+        [
+         "1. T / F",
+         "1) F · 2) T · 3) T · 4) F"
+        ],
+        [
+         "2. Complete",
+         "a) at · b) plays · c) Can · d) go"
+        ],
+        [
+         "3a. Order",
+         "What time is it?"
+        ],
+        [
+         "3b. Order",
+         "I watch TV on Sundays."
+        ],
+        [
+         "3c. Order",
+         "I do my homework in the afternoon."
+        ],
+        [
+         "4. Write (modelo)",
+         "I get up at half past seven. After school I play basketball. I can ride a bike."
+        ]
+       ]
+      },
+      {
+       "t": "lista",
+       "items": [
+        "Ej. 1 · Verdadero o falso: 1 punto por respuesta (4 puntos).",
+        "Ej. 2 · Completar: 1 punto por palabra bien puesta (4 puntos). Si la palabra es correcta pero tiene un error menor de ortografía, vale igual.",
+        "Ej. 3 · Ordenar: 2 puntos por oración (6 puntos). 1 punto si el orden está bien pero falta la mayúscula, el signo final o copió mal una palabra.",
+        "Ej. 4 · Escribir: 2 puntos por oración (6 puntos). 1 punto si usa la estructura pedida y 1 punto si se entiende y usa vocabulario de las unidades. La ortografía no resta si se entiende."
+       ]
+      },
+      {
+       "t": "tabla",
+       "cab": [
+        "Puntos (sobre 20)",
+        "Nota (1 a 10)",
+        "Nivel para la planilla"
+       ],
+       "filas": [
+        [
+         "19-20",
+         "10",
+         "Logrado"
+        ],
+        [
+         "17-18",
+         "9",
+         "Logrado"
+        ],
+        [
+         "15-16",
+         "8",
+         "Logrado"
+        ],
+        [
+         "13-14",
+         "7",
+         "En proceso"
+        ],
+        [
+         "12",
+         "6",
+         "En proceso"
+        ],
+        [
+         "8-11",
+         "4-5",
+         "Con ayuda"
+        ],
+        [
+         "0-7",
+         "1-3",
+         "Con ayuda"
+        ]
+       ]
+      },
+      {
+       "t": "nota",
+       "txt": "Evalúa octubre y noviembre: tiempo libre con on + día y can (U7), la hora y la rutina (U8). Error típico: olvidar la -s en «She play». En el ej. 2 la respuesta es «plays»: sin -s no suma."
+      }
+     ]
+    },
+    {
+     "titulo": "5.º grado · 1.er trimestre · English Test (Units 1-3)",
+     "imprimible": true,
+     "bloques": [
+      {
+       "t": "lineas",
+       "n": 1,
+       "prompt": "Name and date:"
+      },
+      {
+       "t": "p",
+       "txt": "1. Read and write T (true) or F (false). · Leé y escribí T (verdadero) o F (falso)."
+      },
+      {
+       "t": "p",
+       "txt": "Hi! I'm Camila and I live in La Plata. On Monday I have Maths and English. I like English, but I don't like Maths. My cousin Nico is twelve. He's friendly and funny, but he's a bit noisy! He always wears a hoodie and sunglasses. I usually feel excited on Fridays because I have Art."
+      },
+      {
+       "t": "tabla",
+       "cab": [
+        "",
+        "T / F"
+       ],
+       "filas": [
+        [
+         "a) Camila has English on Monday.",
+         ""
+        ],
+        [
+         "b) She likes Maths.",
+         ""
+        ],
+        [
+         "c) Nico is shy.",
+         ""
+        ],
+        [
+         "d) Camila usually feels excited on Fridays.",
+         ""
+        ]
+       ]
+      },
+      {
+       "t": "p",
+       "txt": "2. Complete with the words. · Completá con las palabras: doesn't · aunt · never · wearing"
+      },
+      {
+       "t": "lista",
+       "items": [
+        "a) My mum's sister is my ________ .",
+        "b) He likes PE, but he ________ like Music.",
+        "c) She's ________ jeans and a cap.",
+        "d) I ________ wear a tie. I don't like ties!"
+       ]
+      },
+      {
+       "t": "p",
+       "txt": "3. Put the words in order. · Ordená las palabras y escribí la oración."
+      },
+      {
+       "t": "lista",
+       "items": [
+        "is / today / What / it / day  →  ______________________________",
+        "kind / grandma / and / My / is / clever  →  ______________________________",
+        "watch / usually / I / a / wear  →  ______________________________"
+       ]
+      },
+      {
+       "t": "lineas",
+       "n": 3,
+       "prompt": "4. Write 3 sentences. · Escribí 3 oraciones: un día y qué materia tenés, alguien de tu familia y cómo es, y qué ropa usás siempre o nunca. Start: «On Tuesday I have…»"
+      }
+     ]
+    },
+    {
+     "titulo": "5.º grado · 1.er trimestre · Clave y nota",
+     "imprimible": false,
+     "bloques": [
+      {
+       "t": "tabla",
+       "cab": [
+        "Ejercicio",
+        "Respuestas"
+       ],
+       "filas": [
+        [
+         "1. T / F",
+         "1) T · 2) F · 3) F · 4) T"
+        ],
+        [
+         "2. Complete",
+         "a) aunt · b) doesn't · c) wearing · d) never"
+        ],
+        [
+         "3a. Order",
+         "What day is it today?"
+        ],
+        [
+         "3b. Order",
+         "My grandma is kind and clever."
+        ],
+        [
+         "3c. Order",
+         "I usually wear a watch."
+        ],
+        [
+         "4. Write (modelo)",
+         "On Tuesday I have Science and PE. My uncle is funny and kind. I never wear a cap."
+        ]
+       ]
+      },
+      {
+       "t": "lista",
+       "items": [
+        "Ej. 1 · Verdadero o falso: 1 punto por respuesta (4 puntos).",
+        "Ej. 2 · Completar: 1 punto por palabra bien puesta (4 puntos). Si la palabra es correcta pero tiene un error menor de ortografía, vale igual.",
+        "Ej. 3 · Ordenar: 2 puntos por oración (6 puntos). 1 punto si el orden está bien pero falta la mayúscula, el signo final o copió mal una palabra.",
+        "Ej. 4 · Escribir: 2 puntos por oración (6 puntos). 1 punto si usa la estructura pedida y 1 punto si se entiende y usa vocabulario de las unidades. La ortografía no resta si se entiende."
+       ]
+      },
+      {
+       "t": "tabla",
+       "cab": [
+        "Puntos (sobre 20)",
+        "Nota (1 a 10)",
+        "Nivel para la planilla"
+       ],
+       "filas": [
+        [
+         "19-20",
+         "10",
+         "Logrado"
+        ],
+        [
+         "17-18",
+         "9",
+         "Logrado"
+        ],
+        [
+         "15-16",
+         "8",
+         "Logrado"
+        ],
+        [
+         "13-14",
+         "7",
+         "En proceso"
+        ],
+        [
+         "12",
+         "6",
+         "En proceso"
+        ],
+        [
+         "8-11",
+         "4-5",
+         "Con ayuda"
+        ],
+        [
+         "0-7",
+         "1-3",
+         "Con ayuda"
+        ]
+       ]
+      },
+      {
+       "t": "nota",
+       "txt": "Evalúa marzo a mayo: días y horario escolar (U1), familia y personalidad (U2), ropa y frecuencia (U3). Error típico: el adverbio después del verbo («I wear always»). En el ej. 3 eso es 1 punto, no 2."
+      }
+     ]
+    },
+    {
+     "titulo": "5.º grado · 2.º trimestre · English Test (Units 4-6)",
+     "imprimible": true,
+     "bloques": [
+      {
+       "t": "lineas",
+       "n": 1,
+       "prompt": "Name and date:"
+      },
+      {
+       "t": "p",
+       "txt": "1. Read and write T (true) or F (false). · Leé y escribí T (verdadero) o F (falso)."
+      },
+      {
+       "t": "p",
+       "txt": "Hi! I'm Joaquín and I live in Chascomús. There's a big bakery in my town. It's opposite the square, next to the pharmacy. An empanada is forty pesos and an alfajor is thirty pesos. Yesterday it was cold and rainy, and the streets were wet. There were a lot of capybaras near the lake! A capybara is bigger than a frog."
+      },
+      {
+       "t": "tabla",
+       "cab": [
+        "",
+        "T / F"
+       ],
+       "filas": [
+        [
+         "a) The bakery is opposite the square.",
+         ""
+        ],
+        [
+         "b) An alfajor is forty pesos.",
+         ""
+        ],
+        [
+         "c) Yesterday it was sunny.",
+         ""
+        ],
+        [
+         "d) Two empanadas are eighty pesos.",
+         ""
+        ]
+       ]
+      },
+      {
+       "t": "p",
+       "txt": "2. Complete with the words. · Completá con las palabras: much · there · were · than"
+      },
+      {
+       "t": "lista",
+       "items": [
+        "a) How ________ is a pastelito? It's twenty-five pesos.",
+        "b) Is ________ a cinema in your town? Yes, there is.",
+        "c) A giraffe is taller ________ a horse.",
+        "d) There ________ a lot of animals at the farm."
+       ]
+      },
+      {
+       "t": "p",
+       "txt": "3. Put the words in order. · Ordená las palabras y escribí la oración."
+      },
+      {
+       "t": "lista",
+       "items": [
+        "have / Can / lemonade / I / a / please  →  ______________________________",
+        "library / bookshop / is / next to / the / The  →  ______________________________",
+        "faster / is / A / horse / cow / a / than  →  ______________________________"
+       ]
+      },
+      {
+       "t": "lineas",
+       "n": 3,
+       "prompt": "4. Write 3 sentences. · Escribí 3 oraciones: qué hay en tu barrio (There is / There are), dónde queda un lugar y una comparación entre dos animales. Start: «In my town there is…»"
+      }
+     ]
+    },
+    {
+     "titulo": "5.º grado · 2.º trimestre · Clave y nota",
+     "imprimible": false,
+     "bloques": [
+      {
+       "t": "tabla",
+       "cab": [
+        "Ejercicio",
+        "Respuestas"
+       ],
+       "filas": [
+        [
+         "1. T / F",
+         "1) T · 2) F · 3) F · 4) T"
+        ],
+        [
+         "2. Complete",
+         "a) much · b) there · c) than · d) were"
+        ],
+        [
+         "3a. Order",
+         "Can I have a lemonade, please?"
+        ],
+        [
+         "3b. Order",
+         "The library is next to the bookshop."
+        ],
+        [
+         "3c. Order",
+         "A horse is faster than a cow."
+        ],
+        [
+         "4. Write (modelo)",
+         "In my town there is a swimming pool. The pharmacy is opposite the bakery. An elephant is bigger than a cow."
+        ]
+       ]
+      },
+      {
+       "t": "lista",
+       "items": [
+        "Ej. 1 · Verdadero o falso: 1 punto por respuesta (4 puntos).",
+        "Ej. 2 · Completar: 1 punto por palabra bien puesta (4 puntos). Si la palabra es correcta pero tiene un error menor de ortografía, vale igual.",
+        "Ej. 3 · Ordenar: 2 puntos por oración (6 puntos). 1 punto si el orden está bien pero falta la mayúscula, el signo final o copió mal una palabra.",
+        "Ej. 4 · Escribir: 2 puntos por oración (6 puntos). 1 punto si usa la estructura pedida y 1 punto si se entiende y usa vocabulario de las unidades. La ortografía no resta si se entiende."
+       ]
+      },
+      {
+       "t": "tabla",
+       "cab": [
+        "Puntos (sobre 20)",
+        "Nota (1 a 10)",
+        "Nivel para la planilla"
+       ],
+       "filas": [
+        [
+         "19-20",
+         "10",
+         "Logrado"
+        ],
+        [
+         "17-18",
+         "9",
+         "Logrado"
+        ],
+        [
+         "15-16",
+         "8",
+         "Logrado"
+        ],
+        [
+         "13-14",
+         "7",
+         "En proceso"
+        ],
+        [
+         "12",
+         "6",
+         "En proceso"
+        ],
+        [
+         "8-11",
+         "4-5",
+         "Con ayuda"
+        ],
+        [
+         "0-7",
+         "1-3",
+         "Con ayuda"
+        ]
+       ]
+      },
+      {
+       "t": "nota",
+       "txt": "Evalúa junio a septiembre: precios y pedidos (U4), lugares del barrio (U5), comparativos y was/were (U6). La d) del ej. 1 pide sumar 40 + 40: si la profe prefiere, puede leer el texto en voz alta antes."
+      }
+     ]
+    },
+    {
+     "titulo": "5.º grado · 3.er trimestre · English Test (Units 7-8)",
+     "imprimible": true,
+     "bloques": [
+      {
+       "t": "lineas",
+       "n": 1,
+       "prompt": "Name and date:"
+      },
+      {
+       "t": "p",
+       "txt": "1. Read and write T (true) or F (false). · Leé y escribí T (verdadero) o F (falso)."
+      },
+      {
+       "t": "p",
+       "txt": "Hi! I'm Sofi. I get up at quarter past seven and I catch the bus at quarter to eight. I play hockey twice a week and I read every day. My brother Lucas always plays video games, but he never helps at home! My birthday is on the twenty-first of May. Flag Day is on the twentieth of June. This year was great!"
+      },
+      {
+       "t": "tabla",
+       "cab": [
+        "",
+        "T / F"
+       ],
+       "filas": [
+        [
+         "a) Sofi gets up at half past seven.",
+         ""
+        ],
+        [
+         "b) She plays hockey twice a week.",
+         ""
+        ],
+        [
+         "c) Lucas always helps at home.",
+         ""
+        ],
+        [
+         "d) Sofi's birthday is on the twenty-first of May.",
+         ""
+        ]
+       ]
+      },
+      {
+       "t": "p",
+       "txt": "2. Complete with the words. · Completá con las palabras: often · quarter · once · catch"
+      },
+      {
+       "t": "lista",
+       "items": [
+        "a) How ________ do you play chess?",
+        "b) I dance ________ a week, on Saturdays.",
+        "c) It's ________ past nine.",
+        "d) I ________ the bus at eight o'clock."
+       ]
+      },
+      {
+       "t": "p",
+       "txt": "3. Put the words in order. · Ordená las palabras y escribí la oración."
+      },
+      {
+       "t": "lista",
+       "items": [
+        "brush / I / teeth / my / always  →  ______________________________",
+        "sometimes / stickers / She / swaps  →  ______________________________",
+        "Day / is / Flag / on / of / the / June / twentieth  →  ______________________________"
+       ]
+      },
+      {
+       "t": "lineas",
+       "n": 3,
+       "prompt": "4. Write 3 sentences. · Escribí 3 oraciones: a qué hora te levantás, algo que hacés siempre o una vez por semana, y la fecha de tu cumpleaños. Start: «I get up at…»"
+      }
+     ]
+    },
+    {
+     "titulo": "5.º grado · 3.er trimestre · Clave y nota",
+     "imprimible": false,
+     "bloques": [
+      {
+       "t": "tabla",
+       "cab": [
+        "Ejercicio",
+        "Respuestas"
+       ],
+       "filas": [
+        [
+         "1. T / F",
+         "1) F · 2) T · 3) F · 4) T"
+        ],
+        [
+         "2. Complete",
+         "a) often · b) once · c) quarter · d) catch"
+        ],
+        [
+         "3a. Order",
+         "I always brush my teeth."
+        ],
+        [
+         "3b. Order",
+         "She sometimes swaps stickers."
+        ],
+        [
+         "3c. Order",
+         "Flag Day is on the twentieth of June."
+        ],
+        [
+         "4. Write (modelo)",
+         "I get up at quarter past seven. I play chess once a week. My birthday is on the third of October."
+        ]
+       ]
+      },
+      {
+       "t": "lista",
+       "items": [
+        "Ej. 1 · Verdadero o falso: 1 punto por respuesta (4 puntos).",
+        "Ej. 2 · Completar: 1 punto por palabra bien puesta (4 puntos). Si la palabra es correcta pero tiene un error menor de ortografía, vale igual.",
+        "Ej. 3 · Ordenar: 2 puntos por oración (6 puntos). 1 punto si el orden está bien pero falta la mayúscula, el signo final o copió mal una palabra.",
+        "Ej. 4 · Escribir: 2 puntos por oración (6 puntos). 1 punto si usa la estructura pedida y 1 punto si se entiende y usa vocabulario de las unidades. La ortografía no resta si se entiende."
+       ]
+      },
+      {
+       "t": "tabla",
+       "cab": [
+        "Puntos (sobre 20)",
+        "Nota (1 a 10)",
+        "Nivel para la planilla"
+       ],
+       "filas": [
+        [
+         "19-20",
+         "10",
+         "Logrado"
+        ],
+        [
+         "17-18",
+         "9",
+         "Logrado"
+        ],
+        [
+         "15-16",
+         "8",
+         "Logrado"
+        ],
+        [
+         "13-14",
+         "7",
+         "En proceso"
+        ],
+        [
+         "12",
+         "6",
+         "En proceso"
+        ],
+        [
+         "8-11",
+         "4-5",
+         "Con ayuda"
+        ],
+        [
+         "0-7",
+         "1-3",
+         "Con ayuda"
+        ]
+       ]
+      },
+      {
+       "t": "nota",
+       "txt": "Evalúa octubre y noviembre: frecuencia y hobbies (U7), la hora con quarter, rutina y fechas (U8). Error típico: fechas con número cardinal («the twenty of June»): 1 punto, no 2."
+      }
+     ]
+    },
+    {
+     "titulo": "6.º grado · 1.er trimestre · English Test (Units 1-3)",
+     "imprimible": true,
+     "bloques": [
+      {
+       "t": "lineas",
+       "n": 1,
+       "prompt": "Name and date:"
+      },
+      {
+       "t": "p",
+       "txt": "1. Read and write T (true) or F (false). · Leé y escribí T (verdadero) o F (falso)."
+      },
+      {
+       "t": "p",
+       "txt": "Hi! My name is Abril. I'm eleven years old and I live in Neuquén. My brother Facu is thirteen. He's tall and sporty, and he's got curly hair and brown eyes. Facu's best friend is Lauti. Yesterday I didn't feel well. I had a sore throat and a temperature, so I didn't go to school. Today I feel better!"
+      },
+      {
+       "t": "tabla",
+       "cab": [
+        "",
+        "T / F"
+       ],
+       "filas": [
+        [
+         "a) Abril is twelve years old.",
+         ""
+        ],
+        [
+         "b) Facu has got curly hair.",
+         ""
+        ],
+        [
+         "c) Lauti is Abril's brother.",
+         ""
+        ],
+        [
+         "d) Abril had a sore throat yesterday.",
+         ""
+        ]
+       ]
+      },
+      {
+       "t": "p",
+       "txt": "2. Complete with the words. · Completá con las palabras: matter · Where · 's · so"
+      },
+      {
+       "t": "lista",
+       "items": [
+        "a) What's the ________ ? — I've got a headache.",
+        "b) ________ do you live? — I live in Salta.",
+        "c) Sofía is Tomi ________ sister.",
+        "d) It's cold, ________ wear a woolly hat."
+       ]
+      },
+      {
+       "t": "p",
+       "txt": "3. Put the words in order. · Ordená las palabras y escribí la oración."
+      },
+      {
+       "t": "lista",
+       "items": [
+        "He's / the / computer room / in  →  ______________________________",
+        "like / does / What / look / she  →  ______________________________",
+        "got / stomach ache / I've / a  →  ______________________________"
+       ]
+      },
+      {
+       "t": "lineas",
+       "n": 3,
+       "prompt": "4. Write 3 sentences. · Escribí 3 oraciones: presentate (nombre, edad, dónde vivís), describí a alguien de tu familia y contá qué te duele cuando te enfermás. Start: «My name is… I'm… years old.»"
+      }
+     ]
+    },
+    {
+     "titulo": "6.º grado · 1.er trimestre · Clave y nota",
+     "imprimible": false,
+     "bloques": [
+      {
+       "t": "tabla",
+       "cab": [
+        "Ejercicio",
+        "Respuestas"
+       ],
+       "filas": [
+        [
+         "1. T / F",
+         "1) F · 2) T · 3) F · 4) T"
+        ],
+        [
+         "2. Complete",
+         "a) matter · b) Where · c) 's (Tomi's) · d) so"
+        ],
+        [
+         "3a. Order",
+         "He's in the computer room."
+        ],
+        [
+         "3b. Order",
+         "What does she look like?"
+        ],
+        [
+         "3c. Order",
+         "I've got a stomach ache."
+        ],
+        [
+         "4. Write (modelo)",
+         "My name is Tiago. I'm eleven years old and I live in Rawson. My cousin is short and funny. When I'm ill, I've got a cough."
+        ]
+       ]
+      },
+      {
+       "t": "lista",
+       "items": [
+        "Ej. 1 · Verdadero o falso: 1 punto por respuesta (4 puntos).",
+        "Ej. 2 · Completar: 1 punto por palabra bien puesta (4 puntos). Si la palabra es correcta pero tiene un error menor de ortografía, vale igual.",
+        "Ej. 3 · Ordenar: 2 puntos por oración (6 puntos). 1 punto si el orden está bien pero falta la mayúscula, el signo final o copió mal una palabra.",
+        "Ej. 4 · Escribir: 2 puntos por oración (6 puntos). 1 punto si usa la estructura pedida y 1 punto si se entiende y usa vocabulario de las unidades. La ortografía no resta si se entiende."
+       ]
+      },
+      {
+       "t": "tabla",
+       "cab": [
+        "Puntos (sobre 20)",
+        "Nota (1 a 10)",
+        "Nivel para la planilla"
+       ],
+       "filas": [
+        [
+         "19-20",
+         "10",
+         "Logrado"
+        ],
+        [
+         "17-18",
+         "9",
+         "Logrado"
+        ],
+        [
+         "15-16",
+         "8",
+         "Logrado"
+        ],
+        [
+         "13-14",
+         "7",
+         "En proceso"
+        ],
+        [
+         "12",
+         "6",
+         "En proceso"
+        ],
+        [
+         "8-11",
+         "4-5",
+         "Con ayuda"
+        ],
+        [
+         "0-7",
+         "1-3",
+         "Con ayuda"
+        ]
+       ]
+      },
+      {
+       "t": "nota",
+       "txt": "Evalúa marzo a mayo: datos personales y lugares de la escuela (U1), familia con 's (U2), salud y ropa con so / because (U3). Error típico: «the brother of Facu». Vale si se entiende, pero en el ej. 2 c) la respuesta es 's."
+      }
+     ]
+    },
+    {
+     "titulo": "6.º grado · 2.º trimestre · English Test (Units 4-6)",
+     "imprimible": true,
+     "bloques": [
+      {
+       "t": "lineas",
+       "n": 1,
+       "prompt": "Name and date:"
+      },
+      {
+       "t": "p",
+       "txt": "1. Read and write T (true) or F (false). · Leé y escribí T (verdadero) o F (falso)."
+      },
+      {
+       "t": "p",
+       "txt": "On Saturday it rained, so my grandma and I cooked pancakes. We needed two eggs, a cup of flour and a little milk. First, we mixed the eggs and the flour. Then, we added the milk. Finally, we cooked the pancakes in a pan. On Sunday it was sunny. We walked to the square and we watched the birds."
+      },
+      {
+       "t": "tabla",
+       "cab": [
+        "",
+        "T / F"
+       ],
+       "filas": [
+        [
+         "a) On Saturday it was sunny.",
+         ""
+        ],
+        [
+         "b) They needed two eggs.",
+         ""
+        ],
+        [
+         "c) First, they added the milk.",
+         ""
+        ],
+        [
+         "d) On Sunday they watched the birds.",
+         ""
+        ]
+       ]
+      },
+      {
+       "t": "p",
+       "txt": "2. Complete with the words. · Completá con las palabras: many · much · Turn · cup"
+      },
+      {
+       "t": "lista",
+       "items": [
+        "a) How ________ eggs do we need?",
+        "b) How ________ milk do we need?",
+        "c) We need a ________ of sugar.",
+        "d) Go straight on. ________ left at the bank."
+       ]
+      },
+      {
+       "t": "p",
+       "txt": "3. Put the words in order. · Ordená las palabras y escribí la oración."
+      },
+      {
+       "t": "lista",
+       "items": [
+        "bread / You / buy / at / can / the bakery  →  ______________________________",
+        "on / the / It's / right / opposite / the square  →  ______________________________",
+        "the / climbed / We / hill  →  ______________________________"
+       ]
+      },
+      {
+       "t": "lineas",
+       "n": 3,
+       "prompt": "4. Write 3 sentences. · Escribí 3 oraciones: cómo llegar de la escuela a un lugar del barrio (2 oraciones) y qué hiciste un día de lluvia (en pasado). Start: «Go straight on…»"
+      }
+     ]
+    },
+    {
+     "titulo": "6.º grado · 2.º trimestre · Clave y nota",
+     "imprimible": false,
+     "bloques": [
+      {
+       "t": "tabla",
+       "cab": [
+        "Ejercicio",
+        "Respuestas"
+       ],
+       "filas": [
+        [
+         "1. T / F",
+         "1) F · 2) T · 3) F · 4) T"
+        ],
+        [
+         "2. Complete",
+         "a) many · b) much · c) cup · d) Turn"
+        ],
+        [
+         "3a. Order",
+         "You can buy bread at the bakery."
+        ],
+        [
+         "3b. Order",
+         "It's on the right, opposite the square."
+        ],
+        [
+         "3c. Order",
+         "We climbed the hill."
+        ],
+        [
+         "4. Write (modelo)",
+         "Go straight on and turn right at the square. The library is on the left. Last Sunday it rained and I stayed at home."
+        ]
+       ]
+      },
+      {
+       "t": "lista",
+       "items": [
+        "Ej. 1 · Verdadero o falso: 1 punto por respuesta (4 puntos).",
+        "Ej. 2 · Completar: 1 punto por palabra bien puesta (4 puntos). Si la palabra es correcta pero tiene un error menor de ortografía, vale igual.",
+        "Ej. 3 · Ordenar: 2 puntos por oración (6 puntos). 1 punto si el orden está bien pero falta la mayúscula, el signo final o copió mal una palabra.",
+        "Ej. 4 · Escribir: 2 puntos por oración (6 puntos). 1 punto si usa la estructura pedida y 1 punto si se entiende y usa vocabulario de las unidades. La ortografía no resta si se entiende."
+       ]
+      },
+      {
+       "t": "tabla",
+       "cab": [
+        "Puntos (sobre 20)",
+        "Nota (1 a 10)",
+        "Nivel para la planilla"
+       ],
+       "filas": [
+        [
+         "19-20",
+         "10",
+         "Logrado"
+        ],
+        [
+         "17-18",
+         "9",
+         "Logrado"
+        ],
+        [
+         "15-16",
+         "8",
+         "Logrado"
+        ],
+        [
+         "13-14",
+         "7",
+         "En proceso"
+        ],
+        [
+         "12",
+         "6",
+         "En proceso"
+        ],
+        [
+         "8-11",
+         "4-5",
+         "Con ayuda"
+        ],
+        [
+         "0-7",
+         "1-3",
+         "Con ayuda"
+        ]
+       ]
+      },
+      {
+       "t": "nota",
+       "txt": "Evalúa junio a septiembre: recetas y cantidades (U4), indicaciones en el barrio (U5), pasado regular, clima y naturaleza (U6). En el ej. 4, la oración en pasado tiene que terminar en -ed (stayed, played, watched)."
+      }
+     ]
+    },
+    {
+     "titulo": "6.º grado · 3.er trimestre · English Test (Units 7-8)",
+     "imprimible": true,
+     "bloques": [
+      {
+       "t": "lineas",
+       "n": 1,
+       "prompt": "Name and date:"
+      },
+      {
+       "t": "p",
+       "txt": "1. Read and write T (true) or F (false). · Leé y escribí T (verdadero) o F (falso)."
+      },
+      {
+       "t": "p",
+       "txt": "Hi! I'm Nahuel. I was born in 2015, in Neuquén. My birthday is on the third of January. When I was eight, I learned to ride a bike. Last weekend I went to the plaza with my cousins. We played volleyball and we ate ice cream. We didn't watch TV! My best moment this year was the school trip."
+      },
+      {
+       "t": "tabla",
+       "cab": [
+        "",
+        "T / F"
+       ],
+       "filas": [
+        [
+         "a) Nahuel's birthday is in January.",
+         ""
+        ],
+        [
+         "b) He learned to ride a bike when he was ten.",
+         ""
+        ],
+        [
+         "c) Last weekend he watched TV.",
+         ""
+        ],
+        [
+         "d) He went to the plaza with his cousins.",
+         ""
+        ]
+       ]
+      },
+      {
+       "t": "p",
+       "txt": "2. Complete with the words. · Completá con las palabras: Did · didn't · born · went"
+      },
+      {
+       "t": "lista",
+       "items": [
+        "a) I was ________ in 2016.",
+        "b) ________ you go to the club? — Yes, I did.",
+        "c) We ________ play football. It rained.",
+        "d) Last Saturday I ________ to my grandma's house."
+       ]
+      },
+      {
+       "t": "p",
+       "txt": "3. Put the words in order. · Ordená las palabras y escribí la oración."
+      },
+      {
+       "t": "lista",
+       "items": [
+        "birthday / When's / your  →  ______________________________",
+        "on / It's / of / the / March / fifth  →  ______________________________",
+        "a / made / We / cake / last Sunday  →  ______________________________"
+       ]
+      },
+      {
+       "t": "lineas",
+       "n": 3,
+       "prompt": "4. Write 3 sentences. · Escribí 3 oraciones: cuándo es tu cumpleaños, qué hiciste el fin de semana pasado y algo que aprendiste de más chico (When I was…). Start: «My birthday is on…»"
+      }
+     ]
+    },
+    {
+     "titulo": "6.º grado · 3.er trimestre · Clave y nota",
+     "imprimible": false,
+     "bloques": [
+      {
+       "t": "tabla",
+       "cab": [
+        "Ejercicio",
+        "Respuestas"
+       ],
+       "filas": [
+        [
+         "1. T / F",
+         "1) T · 2) F · 3) F · 4) T"
+        ],
+        [
+         "2. Complete",
+         "a) born · b) Did · c) didn't · d) went"
+        ],
+        [
+         "3a. Order",
+         "When's your birthday?"
+        ],
+        [
+         "3b. Order",
+         "It's on the fifth of March."
+        ],
+        [
+         "3c. Order",
+         "We made a cake last Sunday."
+        ],
+        [
+         "4. Write (modelo)",
+         "My birthday is on the twelfth of August. Last weekend I visited my grandpa. When I was seven, I learned to swim."
+        ]
+       ]
+      },
+      {
+       "t": "lista",
+       "items": [
+        "Ej. 1 · Verdadero o falso: 1 punto por respuesta (4 puntos).",
+        "Ej. 2 · Completar: 1 punto por palabra bien puesta (4 puntos). Si la palabra es correcta pero tiene un error menor de ortografía, vale igual.",
+        "Ej. 3 · Ordenar: 2 puntos por oración (6 puntos). 1 punto si el orden está bien pero falta la mayúscula, el signo final o copió mal una palabra.",
+        "Ej. 4 · Escribir: 2 puntos por oración (6 puntos). 1 punto si usa la estructura pedida y 1 punto si se entiende y usa vocabulario de las unidades. La ortografía no resta si se entiende."
+       ]
+      },
+      {
+       "t": "tabla",
+       "cab": [
+        "Puntos (sobre 20)",
+        "Nota (1 a 10)",
+        "Nivel para la planilla"
+       ],
+       "filas": [
+        [
+         "19-20",
+         "10",
+         "Logrado"
+        ],
+        [
+         "17-18",
+         "9",
+         "Logrado"
+        ],
+        [
+         "15-16",
+         "8",
+         "Logrado"
+        ],
+        [
+         "13-14",
+         "7",
+         "En proceso"
+        ],
+        [
+         "12",
+         "6",
+         "En proceso"
+        ],
+        [
+         "8-11",
+         "4-5",
+         "Con ayuda"
+        ],
+        [
+         "0-7",
+         "1-3",
+         "Con ayuda"
+        ]
+       ]
+      },
+      {
+       "t": "nota",
+       "txt": "Evalúa octubre y noviembre: fin de semana en pasado con did / didn't (U7), fechas, ordinales y momentos de la vida (U8). Error típico: «I didn't went». En el ej. 4 vale 1 punto si la idea se entiende."
+      }
+     ]
+    },
+    {
+     "titulo": "7.º grado · 1.er trimestre · English Test (Units 1-3)",
+     "imprimible": true,
+     "bloques": [
+      {
+       "t": "lineas",
+       "n": 1,
+       "prompt": "Name and date:"
+      },
+      {
+       "t": "p",
+       "txt": "1. Read and write T (true) or F (false). · Leé y escribí T (verdadero) o F (falso)."
+      },
+      {
+       "t": "p",
+       "txt": "Hi! I'm Pilar and I'm twelve. In the summer holidays I went to Bariloche with my family. First, we went by bus. Then, we stayed in a cabin by the lake. My brother Ciro is younger than me, but he's taller than me! My dad is the funniest in my family. On the last day Ciro had a cold. Mum said: «You should stay in bed.»"
+      },
+      {
+       "t": "tabla",
+       "cab": [
+        "",
+        "T / F"
+       ],
+       "filas": [
+        [
+         "a) Pilar went to Bariloche by plane.",
+         ""
+        ],
+        [
+         "b) Ciro is older than Pilar.",
+         ""
+        ],
+        [
+         "c) Her dad is the funniest in the family.",
+         ""
+        ],
+        [
+         "d) Ciro had a cold on the last day.",
+         ""
+        ]
+       ]
+      },
+      {
+       "t": "p",
+       "txt": "2. Complete with the words. · Completá con las palabras: better · should · swam · the tallest"
+      },
+      {
+       "t": "lista",
+       "items": [
+        "a) Last summer I ________ in the sea.",
+        "b) My grandpa is ________ in my family.",
+        "c) It's cold. You ________ wear layers.",
+        "d) Today I feel ________ than yesterday."
+       ]
+      },
+      {
+       "t": "p",
+       "txt": "3. Put the words in order. · Ordená las palabras y escribí la oración."
+      },
+      {
+       "t": "lista",
+       "items": [
+        "shouldn't / You / for hours / play / video games  →  ______________________________",
+        "is / than / My / older / sister / me  →  ______________________________",
+        "First / to / we / the beach / went  →  ______________________________"
+       ]
+      },
+      {
+       "t": "lineas",
+       "n": 3,
+       "prompt": "4. Write 3 sentences about your holidays. · Escribí 3 oraciones sobre tus vacaciones con First, Then y Finally (en pasado). Start: «First, I went…»"
+      }
+     ]
+    },
+    {
+     "titulo": "7.º grado · 1.er trimestre · Clave y nota",
+     "imprimible": false,
+     "bloques": [
+      {
+       "t": "tabla",
+       "cab": [
+        "Ejercicio",
+        "Respuestas"
+       ],
+       "filas": [
+        [
+         "1. T / F",
+         "1) F · 2) F · 3) T · 4) T"
+        ],
+        [
+         "2. Complete",
+         "a) swam · b) the tallest · c) should · d) better"
+        ],
+        [
+         "3a. Order",
+         "You shouldn't play video games for hours."
+        ],
+        [
+         "3b. Order",
+         "My sister is older than me."
+        ],
+        [
+         "3c. Order",
+         "First, we went to the beach."
+        ],
+        [
+         "4. Write (modelo)",
+         "First, I went to Córdoba by bus. Then, I swam in the river. Finally, I ate an asado with my cousins."
+        ]
+       ]
+      },
+      {
+       "t": "lista",
+       "items": [
+        "Ej. 1 · Verdadero o falso: 1 punto por respuesta (4 puntos).",
+        "Ej. 2 · Completar: 1 punto por palabra bien puesta (4 puntos). Si la palabra es correcta pero tiene un error menor de ortografía, vale igual.",
+        "Ej. 3 · Ordenar: 2 puntos por oración (6 puntos). 1 punto si el orden está bien pero falta la mayúscula, el signo final o copió mal una palabra.",
+        "Ej. 4 · Escribir: 2 puntos por oración (6 puntos). 1 punto si usa la estructura pedida y 1 punto si se entiende y usa vocabulario de las unidades. La ortografía no resta si se entiende."
+       ]
+      },
+      {
+       "t": "tabla",
+       "cab": [
+        "Puntos (sobre 20)",
+        "Nota (1 a 10)",
+        "Nivel para la planilla"
+       ],
+       "filas": [
+        [
+         "19-20",
+         "10",
+         "Logrado"
+        ],
+        [
+         "17-18",
+         "9",
+         "Logrado"
+        ],
+        [
+         "15-16",
+         "8",
+         "Logrado"
+        ],
+        [
+         "13-14",
+         "7",
+         "En proceso"
+        ],
+        [
+         "12",
+         "6",
+         "En proceso"
+        ],
+        [
+         "8-11",
+         "4-5",
+         "Con ayuda"
+        ],
+        [
+         "0-7",
+         "1-3",
+         "Con ayuda"
+        ]
+       ]
+      },
+      {
+       "t": "nota",
+       "txt": "Evalúa marzo a mayo: vacaciones en pasado irregular con conectores (U1), comparativos y superlativos (U2), salud y consejos con should (U3). Error típico: «more tall» o «the most tall»: 1 punto, no 2."
+      }
+     ]
+    },
+    {
+     "titulo": "7.º grado · 2.º trimestre · English Test (Units 4-6)",
+     "imprimible": true,
+     "bloques": [
+      {
+       "t": "lineas",
+       "n": 1,
+       "prompt": "Name and date:"
+      },
+      {
+       "t": "p",
+       "txt": "1. Read and write T (true) or F (false). · Leé y escribí T (verdadero) o F (falso)."
+      },
+      {
+       "t": "p",
+       "txt": "Hi! I'm Benja and I live in Rosario. Last month we made ñoquis at school. Next Friday we're going to cook locro for the winter fair. Then we're going to visit the Flag Monument. Go along the avenue until you get to the river. You can't miss it! The Andean condor is one of the biggest birds in the world. We should protect it."
+      },
+      {
+       "t": "tabla",
+       "cab": [
+        "",
+        "T / F"
+       ],
+       "filas": [
+        [
+         "a) Last month they made ñoquis.",
+         ""
+        ],
+        [
+         "b) They're going to cook asado for the fair.",
+         ""
+        ],
+        [
+         "c) The Flag Monument is near the river.",
+         ""
+        ],
+        [
+         "d) The Andean condor is one of the smallest birds.",
+         ""
+        ]
+       ]
+      },
+      {
+       "t": "p",
+       "txt": "2. Complete with the words. · Completá con las palabras: going · drank · biggest · shouldn't"
+      },
+      {
+       "t": "lista",
+       "items": [
+        "a) Yesterday I ________ hot chocolate.",
+        "b) We're ________ to visit Mendoza in July.",
+        "c) The blue whale is the ________ animal in the world.",
+        "d) We ________ waste water."
+       ]
+      },
+      {
+       "t": "p",
+       "txt": "3. Put the words in order. · Ordená las palabras y escribí la oración."
+      },
+      {
+       "t": "lista",
+       "items": [
+        "second / the / Take / street / on / left / the  →  ______________________________",
+        "to / I'm / make / going / bizcochitos  →  ______________________________",
+        "recycle / should / plastic / We  →  ______________________________"
+       ]
+      },
+      {
+       "t": "lineas",
+       "n": 3,
+       "prompt": "4. Write 3 sentences. · Escribí 3 oraciones: qué comiste ayer, qué vas a cocinar o visitar pronto (going to) y qué deberíamos hacer por el ambiente (should). Start: «Yesterday I ate…»"
+      }
+     ]
+    },
+    {
+     "titulo": "7.º grado · 2.º trimestre · Clave y nota",
+     "imprimible": false,
+     "bloques": [
+      {
+       "t": "tabla",
+       "cab": [
+        "Ejercicio",
+        "Respuestas"
+       ],
+       "filas": [
+        [
+         "1. T / F",
+         "1) T · 2) F · 3) T · 4) F"
+        ],
+        [
+         "2. Complete",
+         "a) drank · b) going · c) biggest · d) shouldn't"
+        ],
+        [
+         "3a. Order",
+         "Take the second street on the left."
+        ],
+        [
+         "3b. Order",
+         "I'm going to make bizcochitos."
+        ],
+        [
+         "3c. Order",
+         "We should recycle plastic."
+        ],
+        [
+         "4. Write (modelo)",
+         "Yesterday I ate milanesa with salad. Next weekend I'm going to visit my aunt in Rosario. We should turn off the lights."
+        ]
+       ]
+      },
+      {
+       "t": "lista",
+       "items": [
+        "Ej. 1 · Verdadero o falso: 1 punto por respuesta (4 puntos).",
+        "Ej. 2 · Completar: 1 punto por palabra bien puesta (4 puntos). Si la palabra es correcta pero tiene un error menor de ortografía, vale igual.",
+        "Ej. 3 · Ordenar: 2 puntos por oración (6 puntos). 1 punto si el orden está bien pero falta la mayúscula, el signo final o copió mal una palabra.",
+        "Ej. 4 · Escribir: 2 puntos por oración (6 puntos). 1 punto si usa la estructura pedida y 1 punto si se entiende y usa vocabulario de las unidades. La ortografía no resta si se entiende."
+       ]
+      },
+      {
+       "t": "tabla",
+       "cab": [
+        "Puntos (sobre 20)",
+        "Nota (1 a 10)",
+        "Nivel para la planilla"
+       ],
+       "filas": [
+        [
+         "19-20",
+         "10",
+         "Logrado"
+        ],
+        [
+         "17-18",
+         "9",
+         "Logrado"
+        ],
+        [
+         "15-16",
+         "8",
+         "Logrado"
+        ],
+        [
+         "13-14",
+         "7",
+         "En proceso"
+        ],
+        [
+         "12",
+         "6",
+         "En proceso"
+        ],
+        [
+         "8-11",
+         "4-5",
+         "Con ayuda"
+        ],
+        [
+         "0-7",
+         "1-3",
+         "Con ayuda"
+        ]
+       ]
+      },
+      {
+       "t": "nota",
+       "txt": "Evalúa junio a septiembre: comida en pasado y going to (U4), recorridos y planes en la ciudad (U5), superlativos y ambiente (U6). Error típico: «I'm going to cooking». En el ej. 3 b) eso es 1 punto."
+      }
+     ]
+    },
+    {
+     "titulo": "7.º grado · 3.er trimestre · English Test (Units 7-8)",
+     "imprimible": true,
+     "bloques": [
+      {
+       "t": "lineas",
+       "n": 1,
+       "prompt": "Name and date:"
+      },
+      {
+       "t": "p",
+       "txt": "1. Read and write T (true) or F (false). · Leé y escribí T (verdadero) o F (falso)."
+      },
+      {
+       "t": "p",
+       "txt": "Hi! I'm Lola and I'm in seventh grade in Tucumán. I love dancing and I really like drawing, but I hate getting up early! This weekend I'm going to dance in the murga. This year was great. We went to a talent show and we learned a lot. Next year I'm going to start secondary school. I'm going to miss my teachers!"
+      },
+      {
+       "t": "tabla",
+       "cab": [
+        "",
+        "T / F"
+       ],
+       "filas": [
+        [
+         "a) Lola loves getting up early.",
+         ""
+        ],
+        [
+         "b) She's going to dance in the murga this weekend.",
+         ""
+        ],
+        [
+         "c) Next year she's going to start secondary school.",
+         ""
+        ],
+        [
+         "d) She isn't going to miss her teachers.",
+         ""
+        ]
+       ]
+      },
+      {
+       "t": "p",
+       "txt": "2. Complete with the words. · Completá con las palabras: mind · going · learned · should"
+      },
+      {
+       "t": "lista",
+       "items": [
+        "a) I don't ________ cooking. It's OK.",
+        "b) What are you ________ to do this weekend?",
+        "c) This year we ________ about the environment.",
+        "d) You ________ join the school band. It's fun!"
+       ]
+      },
+      {
+       "t": "p",
+       "txt": "3. Put the words in order. · Ordená las palabras y escribí la oración."
+      },
+      {
+       "t": "lista",
+       "items": [
+        "tidying / I / my / hate / room  →  ______________________________",
+        "not / I'm / to / going / play / in the tournament  →  ______________________________",
+        "was / It / best / of / the / day / the year  →  ______________________________"
+       ]
+      },
+      {
+       "t": "lineas",
+       "n": 3,
+       "prompt": "4. Write 3 sentences. · Escribí 3 oraciones: algo que amás u odiás hacer (+ -ing), tu mejor recuerdo del año (pasado) y un plan para el año que viene (going to). Start: «I love…»"
+      }
+     ]
+    },
+    {
+     "titulo": "7.º grado · 3.er trimestre · Clave y nota",
+     "imprimible": false,
+     "bloques": [
+      {
+       "t": "tabla",
+       "cab": [
+        "Ejercicio",
+        "Respuestas"
+       ],
+       "filas": [
+        [
+         "1. T / F",
+         "1) F · 2) T · 3) T · 4) F"
+        ],
+        [
+         "2. Complete",
+         "a) mind · b) going · c) learned · d) should"
+        ],
+        [
+         "3a. Order",
+         "I hate tidying my room."
+        ],
+        [
+         "3b. Order",
+         "I'm not going to play in the tournament."
+        ],
+        [
+         "3c. Order",
+         "It was the best day of the year."
+        ],
+        [
+         "4. Write (modelo)",
+         "I love skating. The best day of the year was the trip to the museum. Next year I'm going to join the school band."
+        ]
+       ]
+      },
+      {
+       "t": "lista",
+       "items": [
+        "Ej. 1 · Verdadero o falso: 1 punto por respuesta (4 puntos).",
+        "Ej. 2 · Completar: 1 punto por palabra bien puesta (4 puntos). Si la palabra es correcta pero tiene un error menor de ortografía, vale igual.",
+        "Ej. 3 · Ordenar: 2 puntos por oración (6 puntos). 1 punto si el orden está bien pero falta la mayúscula, el signo final o copió mal una palabra.",
+        "Ej. 4 · Escribir: 2 puntos por oración (6 puntos). 1 punto si usa la estructura pedida y 1 punto si se entiende y usa vocabulario de las unidades. La ortografía no resta si se entiende."
+       ]
+      },
+      {
+       "t": "tabla",
+       "cab": [
+        "Puntos (sobre 20)",
+        "Nota (1 a 10)",
+        "Nivel para la planilla"
+       ],
+       "filas": [
+        [
+         "19-20",
+         "10",
+         "Logrado"
+        ],
+        [
+         "17-18",
+         "9",
+         "Logrado"
+        ],
+        [
+         "15-16",
+         "8",
+         "Logrado"
+        ],
+        [
+         "13-14",
+         "7",
+         "En proceso"
+        ],
+        [
+         "12",
+         "6",
+         "En proceso"
+        ],
+        [
+         "8-11",
+         "4-5",
+         "Con ayuda"
+        ],
+        [
+         "0-7",
+         "1-3",
+         "Con ayuda"
+        ]
+       ]
+      },
+      {
+       "t": "nota",
+       "txt": "Evalúa octubre y noviembre: gustos con -ing y planes con going to (U7), repaso del año y el paso a secundaria (U8). Es la última prueba de primaria: si la profe quiere, el ej. 4 puede ir en la carpeta como recuerdo."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "kids",
+   "titulo": "Kids Exams: Starters, Movers y Flyers",
+   "bajada": "Simulacros originales, audios, vocabulario y planillas para preparar a tu grupo para Starters, Movers y Flyers sin improvisar en todo el año.",
+   "secciones": [
+    {
+     "titulo": "Cómo usar este material",
+     "imprimible": false,
+     "bloques": [
+      {
+       "t": "nota",
+       "txt": "Material de práctica independiente. Starters, Movers y Flyers son exámenes de Cambridge English; este material no es oficial ni está avalado por Cambridge."
+      },
+      {
+       "t": "p",
+       "txt": "Acá tenés todo para preparar al grupo para los tres exámenes para chicos: un módulo por nivel (Starters, Movers y Flyers), cada uno con vocabulario por temas, simulacros de Reading & Writing, un Listening con audio, tarjetas de Speaking, la clave de respuestas y una planilla para seguir al grupo."
+      },
+      {
+       "t": "pasos",
+       "items": [
+        {
+         "en": "1. Choose the level",
+         "es": "Mirá la tabla de niveles y elegí el módulo que corresponde a tu grupo. Si dudás entre dos, arrancá por el más bajo: un chico que se siente seguro rinde mejor."
+        },
+        {
+         "en": "2. Vocabulary first",
+         "es": "Empezá por las hojas de vocabulario. Usalas como warm-up de 10 minutos durante varias clases antes de tomar un simulacro."
+        },
+        {
+         "en": "3. Practice, not exam",
+         "es": "El primer simulacro hacelo en clase, en parejas y con ayuda. El segundo, más cerca del examen, en silencio y con tiempo."
+        },
+        {
+         "en": "4. Listen twice",
+         "es": "En los audios cada ítem se repite dos veces, como en el examen. Proyectá el reproductor o escaneá el QR de la hoja impresa."
+        },
+        {
+         "en": "5. Track the group",
+         "es": "Completá la planilla de seguimiento después de cada simulacro. Así ves qué habilidad reforzar y qué contarle a la familia."
+        }
+       ]
+      },
+      {
+       "t": "p",
+       "txt": "Todas las hojas con botón Imprimir entran en una A4 en blanco y negro. Las secciones sin botón son para vos: guías, claves y planificación."
+      }
+     ]
+    },
+    {
+     "titulo": "Qué nivel le corresponde a cada grupo",
+     "imprimible": false,
+     "bloques": [
+      {
+       "t": "p",
+       "txt": "Los tres exámenes no tienen una edad obligatoria: lo que manda es cuánto inglés maneja el grupo. Esta tabla es una guía aproximada para colegios bilingües e institutos de Argentina."
+      },
+      {
+       "t": "tabla",
+       "cab": [
+        "Examen",
+        "Edad aproximada",
+        "Años de inglés (aprox.)",
+        "Nivel de referencia"
+       ],
+       "filas": [
+        [
+         "Starters",
+         "6 a 8 años (1.º a 3.º grado)",
+         "1 a 2 años",
+         "Pre-A1: palabras sueltas y frases muy cortas"
+        ],
+        [
+         "Movers",
+         "8 a 10 años (3.º a 5.º grado)",
+         "2 a 4 años",
+         "A1: oraciones simples, presente y pasado básico"
+        ],
+        [
+         "Flyers",
+         "9 a 12 años (4.º a 7.º grado)",
+         "3 a 5 años",
+         "A2: textos cortos, cuentan experiencias"
+        ]
+       ]
+      },
+      {
+       "t": "lista",
+       "items": [
+        "En colegio bilingüe con muchas horas semanales, el grupo suele avanzar un nivel antes que en un instituto con dos horas por semana.",
+        "Una prueba rápida: si el grupo entiende las instrucciones del simulacro sin traducción y contesta más de la mitad sola, está en el nivel justo.",
+        "Si en el primer simulacro el grupo resuelve casi todo sin errores, probá el nivel siguiente.",
+        "No hay aprobado ni desaprobado: cada chico recibe un resultado por habilidad. Eso hace que rendir sea una experiencia positiva y conviene contárselo así al grupo."
+       ]
+      },
+      {
+       "t": "nota",
+       "txt": "Los datos de formato, fechas y requisitos los publica Cambridge English y pueden cambiar. Antes de inscribir, chequeá la información actualizada con el centro examinador de tu zona."
+      }
+     ]
+    },
+    {
+     "titulo": "Plan de preparación mes a mes (marzo a noviembre)",
+     "imprimible": false,
+     "bloques": [
+      {
+       "t": "p",
+       "txt": "Pensado para un grupo que rinde a fin de año. Si la fecha es antes, comprimí julio y agosto en un solo mes. Con 15 a 20 minutos por clase alcanza: no hace falta dejar de lado la planificación del grado."
+      },
+      {
+       "t": "tabla",
+       "cab": [
+        "Mes",
+        "Foco",
+        "Qué hacés en clase"
+       ],
+       "filas": [
+        [
+         "Marzo",
+         "Diagnóstico",
+         "Elegí el nivel. Juegos con vocabulario de animales, colores y números."
+        ],
+        [
+         "Abril",
+         "Vocabulario I",
+         "Hojas de vocabulario 1 y 2. Bingo y memotest con las palabras."
+        ],
+        [
+         "Mayo",
+         "Vocabulario II",
+         "Hoja de vocabulario 3. Tarjetas de Speaking: preguntas personales."
+        ],
+        [
+         "Junio",
+         "Reading & Writing",
+         "Simulacro 1 en parejas, una hoja por semana. Corrección en voz alta."
+        ],
+        [
+         "Julio",
+         "Listening",
+         "Audios de práctica en clase. Cortá y repetí: primero oír, después marcar."
+        ],
+        [
+         "Agosto",
+         "Speaking",
+         "Hoja Look and talk en parejas. Rutina de saludo y despedida en inglés."
+        ],
+        [
+         "Septiembre",
+         "Simulacro completo",
+         "Simulacro 2 de Reading & Writing en silencio y con tiempo."
+        ],
+        [
+         "Octubre",
+         "Repaso dirigido",
+         "Volvé a la habilidad más floja según la planilla de seguimiento."
+        ],
+        [
+         "Noviembre",
+         "Examen",
+         "Ensayo general del Speaking y del Listening. Charla con las familias."
+        ]
+       ]
+      },
+      {
+       "t": "nota",
+       "txt": "Cada mes cerralo anotando en la planilla de seguimiento. Lo que no se mide no se puede reforzar."
+      }
+     ]
+    },
+    {
+     "titulo": "Cómo preparar a la familia",
+     "imprimible": false,
+     "bloques": [
+      {
+       "t": "p",
+       "txt": "Una familia tranquila es un chico tranquilo. Contales temprano qué es el examen, qué se espera y cómo pueden ayudar sin presionar."
+      },
+      {
+       "t": "lista",
+       "items": [
+        "Reunión o nota en marzo: qué examen, para qué sirve y cuándo se rinde (aproximadamente).",
+        "Aclarales que no se aprueba ni se desaprueba: cada chico recibe un resultado por habilidad.",
+        "En casa alcanza con 10 minutos: canciones, dibujos animados en inglés y nombrar cosas de la casa.",
+        "Pediles que no corrijan cada error: lo importante es que el chico se anime a hablar.",
+        "Mandá a casa las hojas de vocabulario ya trabajadas para repasar jugando.",
+        "Antes del examen: dormir bien, desayunar y llegar con tiempo. Lápiz, goma y lápices de colores."
+       ]
+      },
+      {
+       "t": "p",
+       "txt": "Texto modelo para el cuaderno de comunicaciones: «Querida familia: este año el grupo se prepara para un examen internacional de inglés para chicos. Es una experiencia linda y sin aplazos: cada chico recibe un resultado por habilidad. En casa pueden ayudar repasando las hojas de vocabulario que les mandamos, jugando y sin presión. Ante cualquier duda, estoy a disposición. Saludos, la profe.»"
+      }
+     ]
+    },
+    {
+     "titulo": "Nota de independencia",
+     "imprimible": false,
+     "bloques": [
+      {
+       "t": "nota",
+       "txt": "Material de práctica independiente. Starters, Movers y Flyers son exámenes de Cambridge English; este material no es oficial ni está avalado por Cambridge."
+      },
+      {
+       "t": "p",
+       "txt": "Todas las actividades, textos, audios y listas de palabras de este producto son originales y fueron escritos para practicar el estilo de tareas de estos exámenes. No reproducen ítems, imágenes ni listas oficiales. Para el formato vigente, las listas oficiales de vocabulario y los materiales de muestra, consultá el sitio de Cambridge English o tu centro examinador."
+      }
+     ]
+    },
+    {
+     "titulo": "Starters · el examen en pocas palabras",
+     "imprimible": false,
+     "bloques": [
+      {
+       "t": "p",
+       "txt": "Starters es el primer escalón de los exámenes de Cambridge English para chicos. Evalúa un inglés de nivel pre-A1: reconocer palabras de temas cercanos (animales, comida, ropa, familia, escuela, casa), entender frases muy cortas y contestar con una palabra o una oración simple."
+      },
+      {
+       "t": "tabla",
+       "cab": [
+        "Habilidad",
+        "Qué hace el chico (en general)"
+       ],
+       "filas": [
+        [
+         "Listening",
+         "Escucha frases cortas y dice qué dibujo es, escribe un nombre o un número, marca la opción correcta. Cada parte se oye dos veces."
+        ],
+        [
+         "Reading & Writing",
+         "Une palabras con dibujos, dice si una oración es verdadera, ordena letras, completa un texto corto y contesta preguntas de un cuento con una o dos palabras."
+        ],
+        [
+         "Speaking",
+         "Charla corta con un examinador a partir de dibujos: señalar, nombrar cosas y contestar preguntas personales simples."
+        ]
+       ]
+      },
+      {
+       "t": "lista",
+       "items": [
+        "Listening y Reading & Writing duran alrededor de 20 minutos cada uno; el Speaking es una charla de pocos minutos.",
+        "No se aprueba ni se desaprueba: el resultado sale por habilidad, con una escala visual pensada para chicos.",
+        "Se usan lápiz y lápices de colores: en algunas tareas se pide pintar o dibujar.",
+        "La cantidad de partes y los tiempos exactos pueden cambiar: confirmalos con tu centro examinador."
+       ]
+      },
+      {
+       "t": "nota",
+       "txt": "Material de práctica independiente. Starters, Movers y Flyers son exámenes de Cambridge English; este material no es oficial ni está avalado por Cambridge."
+      },
+      {
+       "t": "p",
+       "txt": "En este módulo: 3 hojas de vocabulario, 2 simulacros de Reading & Writing (3 hojas cada uno), 1 Listening con 3 audios, Speaking con tarjetas y hoja de dibujos, la clave de respuestas y la planilla del grupo."
+      }
+     ]
+    },
+    {
+     "titulo": "Starters · Vocabulary 1 · Animals, colours and numbers",
+     "imprimible": true,
+     "bloques": [
+      {
+       "t": "p",
+       "txt": "Name: ____________________   Date: ____________"
+      },
+      {
+       "t": "p",
+       "txt": "A. Look and say the animals."
+      },
+      {
+       "t": "dibujos",
+       "items": [
+        {
+         "ic": "cat",
+         "en": "cat"
+        },
+        {
+         "ic": "dog",
+         "en": "dog"
+        },
+        {
+         "ic": "fish",
+         "en": "fish"
+        },
+        {
+         "ic": "bird",
+         "en": "bird"
+        },
+        {
+         "ic": "horse",
+         "en": "horse"
+        },
+        {
+         "ic": "duck",
+         "en": "duck"
+        },
+        {
+         "ic": "frog",
+         "en": "frog"
+        },
+        {
+         "ic": "monkey",
+         "en": "monkey"
+        },
+        {
+         "ic": "elephant",
+         "en": "elephant"
+        }
+       ]
+      },
+      {
+       "t": "p",
+       "txt": "B. Read and colour."
+      },
+      {
+       "t": "lista",
+       "items": [
+        "Colour the frog green.",
+        "Colour the fish orange.",
+        "Colour the bird blue.",
+        "Colour the duck yellow.",
+        "Colour the horse brown."
+       ]
+      },
+      {
+       "t": "p",
+       "txt": "C. Count and write."
+      },
+      {
+       "t": "tabla",
+       "cab": [
+        "1",
+        "2",
+        "3",
+        "4",
+        "5",
+        "6",
+        "7",
+        "8",
+        "9",
+        "10"
+       ],
+       "filas": [
+        [
+         "one",
+         "two",
+         "three",
+         "four",
+         "five",
+         "six",
+         "seven",
+         "eight",
+         "nine",
+         "ten"
+        ]
+       ]
+      },
+      {
+       "t": "lineas",
+       "n": 2,
+       "prompt": "My favourite animal is a ____________. It is ____________ (colour)."
+      }
+     ]
+    },
+    {
+     "titulo": "Starters · Vocabulary 2 · Food, drink and clothes",
+     "imprimible": true,
+     "bloques": [
+      {
+       "t": "p",
+       "txt": "Name: ____________________   Date: ____________"
+      },
+      {
+       "t": "p",
+       "txt": "A. Look and say."
+      },
+      {
+       "t": "dibujos",
+       "items": [
+        {
+         "ic": "apple",
+         "en": "apple"
+        },
+        {
+         "ic": "banana",
+         "en": "banana"
+        },
+        {
+         "ic": "bread",
+         "en": "bread"
+        },
+        {
+         "ic": "milk",
+         "en": "milk"
+        },
+        {
+         "ic": "juice",
+         "en": "juice"
+        },
+        {
+         "ic": "tshirt",
+         "en": "T-shirt"
+        },
+        {
+         "ic": "shoes",
+         "en": "shoes"
+        },
+        {
+         "ic": "hat",
+         "en": "hat"
+        },
+        {
+         "ic": "dress",
+         "en": "dress"
+        }
+       ]
+      },
+      {
+       "t": "p",
+       "txt": "B. More words: egg · cake · carrot · tomato · water · socks · skirt · trousers · jacket"
+      },
+      {
+       "t": "p",
+       "txt": "C. Write about you."
+      },
+      {
+       "t": "lineas",
+       "n": 2,
+       "prompt": "I like ____________. I don't like ____________."
+      },
+      {
+       "t": "lineas",
+       "n": 2,
+       "prompt": "Today I'm wearing a ____________ and ____________."
+      },
+      {
+       "t": "frase",
+       "en": "Do you like bananas? Yes, I do. / No, I don't.",
+       "es": "¿Te gustan las bananas? Sí. / No."
+      }
+     ]
+    },
+    {
+     "titulo": "Starters · Vocabulary 3 · Family, body, school and home",
+     "imprimible": true,
+     "bloques": [
+      {
+       "t": "p",
+       "txt": "Name: ____________________   Date: ____________"
+      },
+      {
+       "t": "p",
+       "txt": "A. Look and say."
+      },
+      {
+       "t": "dibujos",
+       "items": [
+        {
+         "ic": "mum",
+         "en": "mum"
+        },
+        {
+         "ic": "dad",
+         "en": "dad"
+        },
+        {
+         "ic": "baby",
+         "en": "baby"
+        },
+        {
+         "ic": "head",
+         "en": "head"
+        },
+        {
+         "ic": "hand",
+         "en": "hand"
+        },
+        {
+         "ic": "pencil",
+         "en": "pencil"
+        },
+        {
+         "ic": "book",
+         "en": "book"
+        },
+        {
+         "ic": "bed",
+         "en": "bed"
+        },
+        {
+         "ic": "sofa",
+         "en": "sofa"
+        }
+       ]
+      },
+      {
+       "t": "tabla",
+       "cab": [
+        "Family",
+        "Body",
+        "School",
+        "Home"
+       ],
+       "filas": [
+        [
+         "grandma",
+         "eye",
+         "ruler",
+         "kitchen"
+        ],
+        [
+         "grandpa",
+         "nose",
+         "rubber",
+         "table"
+        ],
+        [
+         "brother",
+         "mouth",
+         "desk",
+         "chair"
+        ],
+        [
+         "sister",
+         "arm",
+         "board",
+         "door"
+        ]
+       ]
+      },
+      {
+       "t": "p",
+       "txt": "B. Point and say: Touch your nose! Show me your hand! Where's the door?"
+      },
+      {
+       "t": "lineas",
+       "n": 2,
+       "prompt": "In my bag I've got a ____________, a ____________ and a ____________."
+      }
+     ]
+    },
+    {
+     "titulo": "Starters · Reading & Writing · Test 1 · Sheet A",
+     "imprimible": true,
+     "bloques": [
+      {
+       "t": "p",
+       "txt": "Name: ____________________   Date: ____________"
+      },
+      {
+       "t": "p",
+       "txt": "Part 1. Look and read. Write the word under the number."
+      },
+      {
+       "t": "dibujos",
+       "items": [
+        {
+         "ic": "giraffe",
+         "en": "1"
+        },
+        {
+         "ic": "pear",
+         "en": "2"
+        },
+        {
+         "ic": "ruler",
+         "en": "3"
+        },
+        {
+         "ic": "kite",
+         "en": "4"
+        },
+        {
+         "ic": "socks",
+         "en": "5"
+        },
+        {
+         "ic": "duck",
+         "en": "6"
+        }
+       ]
+      },
+      {
+       "t": "p",
+       "txt": "Words: kite · duck · pear · lion · ruler · socks · giraffe · cake"
+      },
+      {
+       "t": "tabla",
+       "cab": [
+        "1",
+        "2",
+        "3",
+        "4",
+        "5",
+        "6"
+       ],
+       "filas": [
+        [
+         "__________",
+         "__________",
+         "__________",
+         "__________",
+         "__________",
+         "__________"
+        ]
+       ]
+      },
+      {
+       "t": "p",
+       "txt": "Part 2. Look at the pictures again. Read and write yes or no."
+      },
+      {
+       "t": "tabla",
+       "cab": [
+        "",
+        "Sentence",
+        "yes / no"
+       ],
+       "filas": [
+        [
+         "Example",
+         "Picture 1 is a giraffe.",
+         "yes"
+        ],
+        [
+         "1",
+         "Picture 2 is a banana.",
+         "__________"
+        ],
+        [
+         "2",
+         "You can draw lines with picture 3.",
+         "__________"
+        ],
+        [
+         "3",
+         "Picture 4 can fly in the sky.",
+         "__________"
+        ],
+        [
+         "4",
+         "You wear picture 5 on your hands.",
+         "__________"
+        ],
+        [
+         "5",
+         "Picture 6 is a bird. It can swim.",
+         "__________"
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "titulo": "Starters · Reading & Writing · Test 1 · Sheet B",
+     "imprimible": true,
+     "bloques": [
+      {
+       "t": "p",
+       "txt": "Name: ____________________   Date: ____________"
+      },
+      {
+       "t": "p",
+       "txt": "Part 3. Look at the letters. Write the word."
+      },
+      {
+       "t": "dibujos",
+       "items": [
+        {
+         "ic": "fish",
+         "en": "s h i f"
+        },
+        {
+         "ic": "bed",
+         "en": "d e b"
+        },
+        {
+         "ic": "hat",
+         "en": "t a h"
+        },
+        {
+         "ic": "milk",
+         "en": "k l i m"
+        },
+        {
+         "ic": "bike",
+         "en": "k e b i"
+        }
+       ]
+      },
+      {
+       "t": "tabla",
+       "cab": [
+        "1",
+        "2",
+        "3",
+        "4",
+        "5"
+       ],
+       "filas": [
+        [
+         "__________",
+         "__________",
+         "__________",
+         "__________",
+         "__________"
+        ]
+       ]
+      },
+      {
+       "t": "p",
+       "txt": "Part 4. Read and complete. Choose a word from the box."
+      },
+      {
+       "t": "p",
+       "txt": "Box: cat · fish · milk · bed · ball · kite · shoes"
+      },
+      {
+       "t": "p",
+       "txt": "My name is Juana and I'm seven. I've got a small (1) __________. Its name is Pancho. It's black and white. Pancho likes eating (2) __________ and drinking (3) __________. At night, he sleeps on my (4) __________. In the garden, we play with a red (5) __________."
+      }
+     ]
+    },
+    {
+     "titulo": "Starters · Reading & Writing · Test 1 · Sheet C",
+     "imprimible": true,
+     "bloques": [
+      {
+       "t": "p",
+       "txt": "Name: ____________________   Date: ____________"
+      },
+      {
+       "t": "p",
+       "txt": "Part 5. Read the story. Answer the questions. Write one or two words."
+      },
+      {
+       "t": "dibujos",
+       "items": [
+        {
+         "ic": "park"
+        },
+        {
+         "ic": "kite"
+        },
+        {
+         "ic": "ball"
+        },
+        {
+         "ic": "tree"
+        },
+        {
+         "ic": "dog"
+        }
+       ]
+      },
+      {
+       "t": "p",
+       "txt": "It's Saturday. Tomás and his sister Mora are at the park with Grandpa. Tomás has got a blue kite. Mora has got a red ball. Grandpa is sitting under a big tree. He is eating an apple. A small dog runs to Mora. It wants the ball! Mora laughs. The dog's name is Coco."
+      },
+      {
+       "t": "tabla",
+       "cab": [
+        "",
+        "Question",
+        "Answer"
+       ],
+       "filas": [
+        [
+         "1",
+         "Who is at the park with Tomás and Mora?",
+         "__________"
+        ],
+        [
+         "2",
+         "What colour is the kite?",
+         "__________"
+        ],
+        [
+         "3",
+         "What has Mora got?",
+         "a __________"
+        ],
+        [
+         "4",
+         "Where is Grandpa sitting?",
+         "under a __________"
+        ],
+        [
+         "5",
+         "What is Grandpa eating?",
+         "an __________"
+        ],
+        [
+         "6",
+         "What's the dog's name?",
+         "__________"
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "titulo": "Starters · Reading & Writing · Test 2 · Sheet A",
+     "imprimible": true,
+     "bloques": [
+      {
+       "t": "p",
+       "txt": "Name: ____________________   Date: ____________"
+      },
+      {
+       "t": "p",
+       "txt": "Part 1. Look and read. Write the word under the number."
+      },
+      {
+       "t": "dibujos",
+       "items": [
+        {
+         "ic": "elephant",
+         "en": "1"
+        },
+        {
+         "ic": "tomato",
+         "en": "2"
+        },
+        {
+         "ic": "chair",
+         "en": "3"
+        },
+        {
+         "ic": "jumper",
+         "en": "4"
+        },
+        {
+         "ic": "guitar",
+         "en": "5"
+        },
+        {
+         "ic": "cow",
+         "en": "6"
+        }
+       ]
+      },
+      {
+       "t": "p",
+       "txt": "Words: cow · table · jumper · horse · elephant · guitar · chair · tomato"
+      },
+      {
+       "t": "tabla",
+       "cab": [
+        "1",
+        "2",
+        "3",
+        "4",
+        "5",
+        "6"
+       ],
+       "filas": [
+        [
+         "__________",
+         "__________",
+         "__________",
+         "__________",
+         "__________",
+         "__________"
+        ]
+       ]
+      },
+      {
+       "t": "p",
+       "txt": "Part 2. Look at the pictures again. Read and write yes or no."
+      },
+      {
+       "t": "tabla",
+       "cab": [
+        "",
+        "Sentence",
+        "yes / no"
+       ],
+       "filas": [
+        [
+         "Example",
+         "Picture 1 is an elephant.",
+         "yes"
+        ],
+        [
+         "1",
+         "Picture 2 is an orange.",
+         "__________"
+        ],
+        [
+         "2",
+         "You sit on picture 3.",
+         "__________"
+        ],
+        [
+         "3",
+         "You wear picture 4 when it's cold.",
+         "__________"
+        ],
+        [
+         "4",
+         "Picture 5 is a ball.",
+         "__________"
+        ],
+        [
+         "5",
+         "Picture 6 is an animal. It gives us milk.",
+         "__________"
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "titulo": "Starters · Reading & Writing · Test 2 · Sheet B",
+     "imprimible": true,
+     "bloques": [
+      {
+       "t": "p",
+       "txt": "Name: ____________________   Date: ____________"
+      },
+      {
+       "t": "p",
+       "txt": "Part 3. Look at the letters. Write the word."
+      },
+      {
+       "t": "dibujos",
+       "items": [
+        {
+         "ic": "frog",
+         "en": "g o r f"
+        },
+        {
+         "ic": "bread",
+         "en": "d a e r b"
+        },
+        {
+         "ic": "door",
+         "en": "r o o d"
+        },
+        {
+         "ic": "shoes",
+         "en": "s e o h s"
+        },
+        {
+         "ic": "monkey",
+         "en": "k e y o n m"
+        }
+       ]
+      },
+      {
+       "t": "tabla",
+       "cab": [
+        "1",
+        "2",
+        "3",
+        "4",
+        "5"
+       ],
+       "filas": [
+        [
+         "__________",
+         "__________",
+         "__________",
+         "__________",
+         "__________"
+        ]
+       ]
+      },
+      {
+       "t": "p",
+       "txt": "Part 4. Read and complete. Choose a word from the box."
+      },
+      {
+       "t": "p",
+       "txt": "Box: board · desk · window · rubber · music · kitchen · bath"
+      },
+      {
+       "t": "p",
+       "txt": "This is my classroom. Our teacher, Miss Ana, writes on the big (1) __________. I sit at my (2) __________ with my friend Facu. I can see the park from the (3) __________. In my bag, I've got a pencil, a ruler and a (4) __________. On Fridays, we sing songs in our (5) __________ class."
+      }
+     ]
+    },
+    {
+     "titulo": "Starters · Reading & Writing · Test 2 · Sheet C",
+     "imprimible": true,
+     "bloques": [
+      {
+       "t": "p",
+       "txt": "Name: ____________________   Date: ____________"
+      },
+      {
+       "t": "p",
+       "txt": "Part 5. Read the story. Answer the questions. Write one or two words."
+      },
+      {
+       "t": "dibujos",
+       "items": [
+        {
+         "ic": "cake"
+        },
+        {
+         "ic": "teddy"
+        },
+        {
+         "ic": "balloon"
+        },
+        {
+         "ic": "juice"
+        },
+        {
+         "ic": "house"
+        }
+       ]
+      },
+      {
+       "t": "p",
+       "txt": "Today is Lola's birthday. She is eight. Her mum has got a big chocolate cake. Lola's friends, Bruno and Valentina, are at her house. Bruno has got a present for Lola: a teddy! Valentina has got a yellow balloon. The children eat cake and drink orange juice. Then they dance in the garden."
+      },
+      {
+       "t": "tabla",
+       "cab": [
+        "",
+        "Question",
+        "Answer"
+       ],
+       "filas": [
+        [
+         "1",
+         "How old is Lola?",
+         "__________"
+        ],
+        [
+         "2",
+         "Who has got the cake?",
+         "Lola's __________"
+        ],
+        [
+         "3",
+         "What is Bruno's present?",
+         "a __________"
+        ],
+        [
+         "4",
+         "What colour is the balloon?",
+         "__________"
+        ],
+        [
+         "5",
+         "What do the children drink?",
+         "__________"
+        ],
+        [
+         "6",
+         "Where do they dance?",
+         "in the __________"
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "titulo": "Starters · Listening · Part 1",
+     "imprimible": true,
+     "bloques": [
+      {
+       "t": "audio",
+       "id": "kids-starters-l1",
+       "titulo": "Listening · Part 1",
+       "guion": "Starters practice. Listening, Part 1. Look at the pictures. Listen and write the number under the picture. There is one picture with no number. Number 1. Look at this! It's my new guitar. I play it every day. Number 1. Look at this! It's my new guitar. I play it every day. Number 2. Mmm, this cake is very nice. It's a chocolate cake. Number 2. Mmm, this cake is very nice. It's a chocolate cake. Number 3. This is my frog. It's green and it can jump. Number 3. This is my frog. It's green and it can jump. Number 4. My kite is in the sky. It's a big kite. Number 4. My kite is in the sky. It's a big kite. Number 5. I ride my bike to school with my dad. Number 5. I ride my bike to school with my dad. That is the end of Part 1."
+      },
+      {
+       "t": "p",
+       "txt": "Name: ____________________   Date: ____________"
+      },
+      {
+       "t": "p",
+       "txt": "Part 1. Listen and write the number (1 to 5) under the picture. One picture has no number."
+      },
+      {
+       "t": "dibujos",
+       "items": [
+        {
+         "ic": "kite",
+         "en": "___"
+        },
+        {
+         "ic": "hat",
+         "en": "___"
+        },
+        {
+         "ic": "cake",
+         "en": "___"
+        },
+        {
+         "ic": "bike",
+         "en": "___"
+        },
+        {
+         "ic": "frog",
+         "en": "___"
+        },
+        {
+         "ic": "guitar",
+         "en": "___"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "titulo": "Starters · Listening · Part 2",
+     "imprimible": true,
+     "bloques": [
+      {
+       "t": "audio",
+       "id": "kids-starters-l2",
+       "titulo": "Listening · Part 2",
+       "guion": "Listening, Part 2. Listen and write a name or a number. Miss Ana is talking to a new girl at school. Number 1. Miss Ana asks: What's your name? The girl says: My name's Lucía. L, U, C, I, A. Lucía. Number 1. Miss Ana asks: What's your name? The girl says: My name's Lucía. L, U, C, I, A. Lucía. Number 2. Miss Ana asks: How old are you, Lucía? Lucía says: I'm seven. Number 2. Miss Ana asks: How old are you, Lucía? Lucía says: I'm seven. Number 3. Miss Ana asks: Have you got a brother? Lucía says: Yes. His name's Bruno. B, R, U, N, O. Number 3. Miss Ana asks: Have you got a brother? Lucía says: Yes. His name's Bruno. B, R, U, N, O. Number 4. Miss Ana asks: How many pencils have you got? Lucía says: I've got nine pencils. Number 4. Miss Ana asks: How many pencils have you got? Lucía says: I've got nine pencils. Number 5. Miss Ana says: This is your classroom. It's number twelve. Number 5. Miss Ana says: This is your classroom. It's number twelve. That is the end of Part 2."
+      },
+      {
+       "t": "p",
+       "txt": "Name: ____________________   Date: ____________"
+      },
+      {
+       "t": "p",
+       "txt": "Part 2. Listen and write a name or a number."
+      },
+      {
+       "t": "tabla",
+       "cab": [
+        "",
+        "Question",
+        "Answer"
+       ],
+       "filas": [
+        [
+         "1",
+         "What's the girl's name?",
+         "__________"
+        ],
+        [
+         "2",
+         "How old is she?",
+         "__________"
+        ],
+        [
+         "3",
+         "What's her brother's name?",
+         "__________"
+        ],
+        [
+         "4",
+         "How many pencils has she got?",
+         "__________"
+        ],
+        [
+         "5",
+         "What's the number of the classroom?",
+         "__________"
+        ]
+       ]
+      },
+      {
+       "t": "dibujos",
+       "items": [
+        {
+         "ic": "girl"
+        },
+        {
+         "ic": "boy"
+        },
+        {
+         "ic": "pencil"
+        },
+        {
+         "ic": "school"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "titulo": "Starters · Listening · Part 3",
+     "imprimible": true,
+     "bloques": [
+      {
+       "t": "audio",
+       "id": "kids-starters-l3",
+       "titulo": "Listening · Part 3",
+       "guion": "Listening, Part 3. Listen and tick the box: A, B or C. Number 1. What has Sofi got in her bag? Sofi, have you got an apple in your bag? No, I haven't got an apple today. I've got a banana. Number 1. What has Sofi got in her bag? Sofi, have you got an apple in your bag? No, I haven't got an apple today. I've got a banana. Number 2. Which is Joaquín's pet? Joaquín has got a pet. It isn't a dog and it isn't a fish. It's a white rabbit. Number 2. Which is Joaquín's pet? Joaquín has got a pet. It isn't a dog and it isn't a fish. It's a white rabbit. Number 3. What is Mum wearing today? Mum isn't wearing her jacket or her scarf today. She's wearing a long dress. Number 3. What is Mum wearing today? Mum isn't wearing her jacket or her scarf today. She's wearing a long dress. That is the end of the Listening test."
+      },
+      {
+       "t": "p",
+       "txt": "Name: ____________________   Date: ____________"
+      },
+      {
+       "t": "p",
+       "txt": "Part 3. Listen and tick the box: A, B or C."
+      },
+      {
+       "t": "p",
+       "txt": "1. What has Sofi got in her bag?"
+      },
+      {
+       "t": "dibujos",
+       "items": [
+        {
+         "ic": "apple",
+         "en": "A [  ]"
+        },
+        {
+         "ic": "banana",
+         "en": "B [  ]"
+        },
+        {
+         "ic": "bread",
+         "en": "C [  ]"
+        }
+       ]
+      },
+      {
+       "t": "p",
+       "txt": "2. Which is Joaquín's pet?"
+      },
+      {
+       "t": "dibujos",
+       "items": [
+        {
+         "ic": "dog",
+         "en": "A [  ]"
+        },
+        {
+         "ic": "rabbit",
+         "en": "B [  ]"
+        },
+        {
+         "ic": "fish",
+         "en": "C [  ]"
+        }
+       ]
+      },
+      {
+       "t": "p",
+       "txt": "3. What is Mum wearing today?"
+      },
+      {
+       "t": "dibujos",
+       "items": [
+        {
+         "ic": "jacket",
+         "en": "A [  ]"
+        },
+        {
+         "ic": "dress",
+         "en": "B [  ]"
+        },
+        {
+         "ic": "scarf",
+         "en": "C [  ]"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "titulo": "Starters · Speaking · Question cards",
+     "imprimible": true,
+     "bloques": [
+      {
+       "t": "p",
+       "txt": "Cut out the cards. Take a card, ask the question and answer."
+      },
+      {
+       "t": "tarjetas",
+       "items": [
+        {
+         "ic": "happy",
+         "en": "What's your name?",
+         "es": "¿Cómo te llamás?"
+        },
+        {
+         "ic": "cake",
+         "en": "How old are you?",
+         "es": "¿Cuántos años tenés?"
+        },
+        {
+         "ic": "star",
+         "en": "What's your favourite colour?",
+         "es": "¿Cuál es tu color favorito?"
+        },
+        {
+         "ic": "dog",
+         "en": "Have you got a pet?",
+         "es": "¿Tenés mascota?"
+        },
+        {
+         "ic": "pizza",
+         "en": "What do you like eating?",
+         "es": "¿Qué te gusta comer?"
+        },
+        {
+         "ic": "house",
+         "en": "Who is in your family?",
+         "es": "¿Quiénes son tu familia?"
+        },
+        {
+         "ic": "ball",
+         "en": "What's your favourite toy?",
+         "es": "¿Cuál es tu juguete favorito?"
+        },
+        {
+         "ic": "swim",
+         "en": "Can you swim?",
+         "es": "¿Sabés nadar?"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "titulo": "Starters · Speaking · Look and talk",
+     "imprimible": true,
+     "bloques": [
+      {
+       "t": "p",
+       "txt": "Name: ____________________   Date: ____________"
+      },
+      {
+       "t": "p",
+       "txt": "Look at the pictures. Point and say. Answer the questions."
+      },
+      {
+       "t": "dibujos",
+       "items": [
+        {
+         "ic": "park"
+        },
+        {
+         "ic": "boy"
+        },
+        {
+         "ic": "girl"
+        },
+        {
+         "ic": "dog"
+        },
+        {
+         "ic": "kite"
+        },
+        {
+         "ic": "tree"
+        },
+        {
+         "ic": "bike"
+        },
+        {
+         "ic": "ball"
+        },
+        {
+         "ic": "sun"
+        }
+       ]
+      },
+      {
+       "t": "lista",
+       "items": [
+        "Where's the dog? Point to it.",
+        "What's this? (kite / bike / tree)",
+        "How many children can you see?",
+        "What colour is your kite? Colour it!",
+        "Do you like the park? What do you do there?"
+       ]
+      }
+     ]
+    },
+    {
+     "titulo": "Starters · Speaking · Guía de la docente",
+     "imprimible": false,
+     "bloques": [
+      {
+       "t": "p",
+       "txt": "En el examen real el Speaking es una charla corta con un examinador, a partir de dibujos. Lo que se busca es que el chico entienda y conteste: con una palabra alcanza en este nivel. Practicalo como un juego, nunca como un interrogatorio."
+      },
+      {
+       "t": "pasos",
+       "items": [
+        {
+         "en": "Hello! What's your name?",
+         "es": "Saludá con una sonrisa y presentate. Esperá la respuesta sin apurar."
+        },
+        {
+         "en": "Point to the dog.",
+         "es": "Con la hoja Look and talk, pedile que señale cosas. Solo tiene que entender, no hablar."
+        },
+        {
+         "en": "What's this? How many…?",
+         "es": "Pasá a preguntas de una palabra: nombrar objetos, contar, decir colores."
+        },
+        {
+         "en": "Tell me about your family.",
+         "es": "Cerrá con preguntas personales de las tarjetas. Aceptá respuestas cortas."
+        },
+        {
+         "en": "Thank you. Goodbye!",
+         "es": "Despedite siempre en inglés: es una rutina que le da seguridad el día del examen."
+        }
+       ]
+      },
+      {
+       "t": "lista",
+       "items": [
+        "Practicá en parejas: un chico hace de examinador con las tarjetas y el otro contesta. Después cambian.",
+        "Si un chico se queda callado, repetí la pregunta más despacio o señalá el dibujo. No traduzcas.",
+        "Valorá la comprensión, el vocabulario y la pronunciación clara. Los errores de gramática a esta edad no son el foco.",
+        "Anotá en la planilla una carita por chico: se anima solo, se anima con ayuda o todavía no."
+       ]
+      },
+      {
+       "t": "frase",
+       "en": "Can you say that again, please?",
+       "es": "¿Me lo repetís, por favor? Enseñala: le sirve al chico si no entiende."
+      }
+     ]
+    },
+    {
+     "titulo": "Starters · Clave de respuestas",
+     "imprimible": false,
+     "bloques": [
+      {
+       "t": "tabla",
+       "cab": [
+        "Test 1 (Reading & Writing)",
+        "Respuestas"
+       ],
+       "filas": [
+        [
+         "Part 1",
+         "1 giraffe · 2 pear · 3 ruler · 4 kite · 5 socks · 6 duck"
+        ],
+        [
+         "Part 2",
+         "1 no · 2 yes · 3 yes · 4 no · 5 yes"
+        ],
+        [
+         "Part 3",
+         "1 fish · 2 bed · 3 hat · 4 milk · 5 bike"
+        ],
+        [
+         "Part 4",
+         "1 cat · 2 fish · 3 milk · 4 bed · 5 ball"
+        ],
+        [
+         "Part 5",
+         "1 (his) Grandpa · 2 blue · 3 (a) ball · 4 (under a) tree · 5 (an) apple · 6 Coco"
+        ]
+       ]
+      },
+      {
+       "t": "tabla",
+       "cab": [
+        "Test 2 (Reading & Writing)",
+        "Respuestas"
+       ],
+       "filas": [
+        [
+         "Part 1",
+         "1 elephant · 2 tomato · 3 chair · 4 jumper · 5 guitar · 6 cow"
+        ],
+        [
+         "Part 2",
+         "1 no · 2 yes · 3 yes · 4 no · 5 yes"
+        ],
+        [
+         "Part 3",
+         "1 frog · 2 bread · 3 door · 4 shoes · 5 monkey"
+        ],
+        [
+         "Part 4",
+         "1 board · 2 desk · 3 window · 4 rubber · 5 music"
+        ],
+        [
+         "Part 5",
+         "1 eight / 8 · 2 (Lola's) mum · 3 (a) teddy · 4 yellow · 5 (orange) juice · 6 (in the) garden"
+        ]
+       ]
+      },
+      {
+       "t": "tabla",
+       "cab": [
+        "Listening",
+        "Respuestas"
+       ],
+       "filas": [
+        [
+         "Part 1",
+         "guitar 1 · cake 2 · frog 3 · kite 4 · bike 5 · hat: sin número"
+        ],
+        [
+         "Part 2",
+         "1 Lucía · 2 7 · 3 Bruno · 4 9 · 5 12"
+        ],
+        [
+         "Part 3",
+         "1 B (banana) · 2 B (rabbit) · 3 B (dress)"
+        ]
+       ]
+      },
+      {
+       "t": "nota",
+       "txt": "En Part 5 aceptá respuestas de una palabra o la frase corta: lo que importa es que la información sea correcta y esté bien escrita. En Listening Part 2 aceptá el número en cifra o en palabra si está bien escrito."
+      }
+     ]
+    },
+    {
+     "titulo": "Starters · Planilla de seguimiento del grupo",
+     "imprimible": true,
+     "bloques": [
+      {
+       "t": "p",
+       "txt": "Group: ____________________   Teacher: ____________________   Term: ________"
+      },
+      {
+       "t": "tabla",
+       "cab": [
+        "Name",
+        "Vocabulary",
+        "Listening",
+        "Reading & Writing",
+        "Speaking",
+        "Notes"
+       ],
+       "filas": [
+        [
+         "1.",
+         "",
+         "",
+         "",
+         "",
+         ""
+        ],
+        [
+         "2.",
+         "",
+         "",
+         "",
+         "",
+         ""
+        ],
+        [
+         "3.",
+         "",
+         "",
+         "",
+         "",
+         ""
+        ],
+        [
+         "4.",
+         "",
+         "",
+         "",
+         "",
+         ""
+        ],
+        [
+         "5.",
+         "",
+         "",
+         "",
+         "",
+         ""
+        ],
+        [
+         "6.",
+         "",
+         "",
+         "",
+         "",
+         ""
+        ],
+        [
+         "7.",
+         "",
+         "",
+         "",
+         "",
+         ""
+        ],
+        [
+         "8.",
+         "",
+         "",
+         "",
+         "",
+         ""
+        ],
+        [
+         "9.",
+         "",
+         "",
+         "",
+         "",
+         ""
+        ],
+        [
+         "10.",
+         "",
+         "",
+         "",
+         "",
+         ""
+        ],
+        [
+         "11.",
+         "",
+         "",
+         "",
+         "",
+         ""
+        ],
+        [
+         "12.",
+         "",
+         "",
+         "",
+         "",
+         ""
+        ]
+       ]
+      },
+      {
+       "t": "p",
+       "txt": "Write the score (for example 18/21) or use: + (easy) · = (with help) · - (not yet)."
+      }
+     ]
+    },
+    {
+     "titulo": "Movers · el examen en pocas palabras",
+     "imprimible": false,
+     "bloques": [
+      {
+       "t": "p",
+       "txt": "Movers es el escalón del medio de los exámenes de Cambridge English para chicos (Starters, Movers y Flyers). Apunta a un nivel A1: los chicos ya entienden historias cortas, hablan de lo que hicieron y comparan cosas con frases simples."
+      },
+      {
+       "t": "lista",
+       "items": [
+        "Tiene tres partes que se rinden por separado: Listening, Reading & Writing y Speaking.",
+        "Cada parte está armada con varias tareas cortas: unir palabras con definiciones, completar diálogos y cuentos, contestar preguntas sobre una historia, escuchar y escribir, escuchar y elegir.",
+        "El Speaking es una charla breve y uno a uno con un examinador, con dibujos para describir y una historia para contar.",
+        "No se aprueba ni se desaprueba: cada chico recibe escudos por parte. La idea es que salga contento y con ganas de seguir."
+       ]
+      },
+      {
+       "t": "p",
+       "txt": "Qué cambia respecto de Starters: aparece el pasado simple, los comparativos y superlativos, los lugares de la ciudad, la salud, el clima y el tiempo libre. Los textos son un poco más largos y piden escribir palabras sueltas o frases cortas."
+      },
+      {
+       "t": "p",
+       "txt": "Cómo usar este módulo: empezá por las 4 hojas de vocabulario y gramática (una por semana), después tomá el simulacro 1 de Reading & Writing, el Listening y el Speaking. Dejá el simulacro 2 para las semanas previas al examen y anotá todo en la planilla del grupo."
+      },
+      {
+       "t": "nota",
+       "txt": "Todo este material es propio y de práctica: no es material oficial. Las especificaciones vigentes (cantidad de partes, tiempos, listas de vocabulario) están en la web de Cambridge English; revisalas antes de inscribir al grupo."
+      }
+     ]
+    },
+    {
+     "titulo": "Movers · Vocabulario 1: comparativos y superlativos",
+     "imprimible": true,
+     "bloques": [
+      {
+       "t": "p",
+       "txt": "Name: ____________________   Date: __________"
+      },
+      {
+       "t": "tabla",
+       "cab": [
+        "Adjective",
+        "Comparative",
+        "Superlative"
+       ],
+       "filas": [
+        [
+         "tall",
+         "taller",
+         "the tallest"
+        ],
+        [
+         "big",
+         "bigger",
+         "the biggest"
+        ],
+        [
+         "hot",
+         "hotter",
+         "the hottest"
+        ],
+        [
+         "happy",
+         "happier",
+         "the happiest"
+        ],
+        [
+         "fast",
+         "faster",
+         "the fastest"
+        ],
+        [
+         "good",
+         "better",
+         "the best"
+        ],
+        [
+         "bad",
+         "worse",
+         "the worst"
+        ],
+        [
+         "beautiful",
+         "more beautiful",
+         "the most beautiful"
+        ]
+       ]
+      },
+      {
+       "t": "frase",
+       "en": "A giraffe is taller than a horse.",
+       "es": "Una jirafa es más alta que un caballo."
+      },
+      {
+       "t": "p",
+       "txt": "Write the correct word."
+      },
+      {
+       "t": "lista",
+       "items": [
+        "1. An elephant is ______________ than a dog. (big)",
+        "2. Today is ______________ than yesterday. (hot)",
+        "3. My new bike is ______________ than my old bike. (good)",
+        "4. Lionel is the ______________ player in the team. (fast)",
+        "5. The whale is the ______________ animal in the sea. (big)"
+       ]
+      },
+      {
+       "t": "lineas",
+       "n": 2,
+       "prompt": "Write about you and a friend: I am ______ than ______."
+      }
+     ]
+    },
+    {
+     "titulo": "Movers · Vocabulario 2: el pasado simple",
+     "imprimible": true,
+     "bloques": [
+      {
+       "t": "p",
+       "txt": "Name: ____________________   Date: __________"
+      },
+      {
+       "t": "tabla",
+       "cab": [
+        "Verb",
+        "Past",
+        "Castellano"
+       ],
+       "filas": [
+        [
+         "go",
+         "went",
+         "ir / fui"
+        ],
+        [
+         "have",
+         "had",
+         "tener / tuve"
+        ],
+        [
+         "eat",
+         "ate",
+         "comer / comí"
+        ],
+        [
+         "see",
+         "saw",
+         "ver / vi"
+        ],
+        [
+         "buy",
+         "bought",
+         "comprar / compré"
+        ],
+        [
+         "take",
+         "took",
+         "llevar, sacar / llevé"
+        ],
+        [
+         "ride",
+         "rode",
+         "andar en (bici) / anduve"
+        ],
+        [
+         "swim",
+         "swam",
+         "nadar / nadé"
+        ],
+        [
+         "play",
+         "played",
+         "jugar / jugué"
+        ],
+        [
+         "watch",
+         "watched",
+         "mirar / miré"
+        ]
+       ]
+      },
+      {
+       "t": "nota",
+       "txt": "Los verbos regulares suman -ed (played, watched). Los irregulares se aprenden de memoria."
+      },
+      {
+       "t": "p",
+       "txt": "Complete Tomás's diary."
+      },
+      {
+       "t": "lista",
+       "items": [
+        "Yesterday I ______________ (go) to the zoo with my class.",
+        "We ______________ (see) a big lion and two monkeys.",
+        "At lunch I ______________ (eat) a cheese sandwich.",
+        "In the afternoon we ______________ (play) football in the park."
+       ]
+      },
+      {
+       "t": "lineas",
+       "n": 2,
+       "prompt": "What did you do yesterday? Yesterday I ______"
+      }
+     ]
+    },
+    {
+     "titulo": "Movers · Vocabulario 3: lugares de la ciudad",
+     "imprimible": true,
+     "bloques": [
+      {
+       "t": "p",
+       "txt": "Name: ____________________   Date: __________"
+      },
+      {
+       "t": "dibujos",
+       "items": [
+        {
+         "ic": "hospital",
+         "en": "hospital"
+        },
+        {
+         "ic": "supermarket",
+         "en": "supermarket"
+        },
+        {
+         "ic": "library",
+         "en": "library"
+        },
+        {
+         "ic": "park",
+         "en": "park"
+        },
+        {
+         "ic": "school",
+         "en": "school"
+        },
+        {
+         "ic": "shop",
+         "en": "shop"
+        }
+       ]
+      },
+      {
+       "t": "tabla",
+       "cab": [
+        "English",
+        "Castellano"
+       ],
+       "filas": [
+        [
+         "next to",
+         "al lado de"
+        ],
+        [
+         "opposite",
+         "enfrente de"
+        ],
+        [
+         "between",
+         "entre"
+        ],
+        [
+         "behind",
+         "detrás de"
+        ],
+        [
+         "Turn left. / Turn right.",
+         "Doblá a la izquierda. / a la derecha."
+        ],
+        [
+         "Go straight on.",
+         "Seguí derecho."
+        ]
+       ]
+      },
+      {
+       "t": "p",
+       "txt": "Where can you ...? Write the place."
+      },
+      {
+       "t": "lista",
+       "items": [
+        "1. buy food and milk: the ______________",
+        "2. borrow books: the ______________",
+        "3. see a doctor: the ______________",
+        "4. play football with friends: the ______________"
+       ]
+      },
+      {
+       "t": "lineas",
+       "n": 2,
+       "prompt": "Your town: The ______ is next to the ______."
+      }
+     ]
+    },
+    {
+     "titulo": "Movers · Vocabulario 4: el clima y la salud",
+     "imprimible": true,
+     "bloques": [
+      {
+       "t": "p",
+       "txt": "Name: ____________________   Date: __________"
+      },
+      {
+       "t": "dibujos",
+       "items": [
+        {
+         "ic": "sun",
+         "en": "sunny"
+        },
+        {
+         "ic": "cloud",
+         "en": "cloudy"
+        },
+        {
+         "ic": "wind",
+         "en": "windy"
+        },
+        {
+         "ic": "rain",
+         "en": "rainy"
+        },
+        {
+         "ic": "snow",
+         "en": "snowy"
+        }
+       ]
+      },
+      {
+       "t": "frase",
+       "en": "What's the matter? I've got a cold.",
+       "es": "¿Qué te pasa? Estoy resfriado."
+      },
+      {
+       "t": "tabla",
+       "cab": [
+        "I've got ...",
+        "Castellano"
+       ],
+       "filas": [
+        [
+         "a headache",
+         "dolor de cabeza"
+        ],
+        [
+         "a stomach-ache",
+         "dolor de panza"
+        ],
+        [
+         "a toothache",
+         "dolor de muela"
+        ],
+        [
+         "an earache",
+         "dolor de oído"
+        ],
+        [
+         "a cold",
+         "un resfrío"
+        ],
+        [
+         "a cough",
+         "tos"
+        ],
+        [
+         "a temperature",
+         "fiebre"
+        ]
+       ]
+      },
+      {
+       "t": "p",
+       "txt": "Write the correct word."
+      },
+      {
+       "t": "lista",
+       "items": [
+        "1. It's ______________ . Take your umbrella!",
+        "2. It's ______________ . Let's fly a kite!",
+        "3. Joaquín ate ten alfajores. Now he's got a ______________ .",
+        "4. Martina can't hear well. She's got an ______________ ."
+       ]
+      }
+     ]
+    },
+    {
+     "titulo": "Simulacro 1 · Reading & Writing · Partes 1 y 2",
+     "imprimible": true,
+     "bloques": [
+      {
+       "t": "p",
+       "txt": "Name: ____________________   Date: __________"
+      },
+      {
+       "t": "p",
+       "txt": "Part 1. Read and choose the correct words. Write them on the lines. There are three extra words."
+      },
+      {
+       "t": "tabla",
+       "cab": [
+        "Words",
+        "",
+        ""
+       ],
+       "filas": [
+        [
+         "a dentist",
+         "a library",
+         "a kitten"
+        ],
+        [
+         "a map",
+         "a bottle",
+         "a farm"
+        ],
+        [
+         "a pilot",
+         "a scarf",
+         "a ticket"
+        ]
+       ]
+      },
+      {
+       "t": "lista",
+       "items": [
+        "1. You can borrow books from this place. ______________",
+        "2. This person looks at your teeth. ______________",
+        "3. You wear this around your neck when it is cold. ______________",
+        "4. This is a young cat. ______________",
+        "5. You can put water or juice in this. ______________",
+        "6. People use this to find streets in a city. ______________"
+       ]
+      },
+      {
+       "t": "p",
+       "txt": "Part 2. Put the words in order. Write the sentences."
+      },
+      {
+       "t": "lista",
+       "items": [
+        "1. taller / Lucas / than / is / Pedro",
+        "2. went / We / the beach / to / yesterday",
+        "3. is / The library / the park / next to"
+       ]
+      },
+      {
+       "t": "lineas",
+       "n": 3,
+       "prompt": ""
+      }
+     ]
+    },
+    {
+     "titulo": "Simulacro 1 · Reading & Writing · Parte 3",
+     "imprimible": true,
+     "bloques": [
+      {
+       "t": "p",
+       "txt": "Name: ____________________   Date: __________"
+      },
+      {
+       "t": "p",
+       "txt": "Part 3. Read the conversation. Choose the best answer: A, B or C. Circle it."
+      },
+      {
+       "t": "lista",
+       "items": [
+        "Joaquín: What did you do on Saturday, Martina?   Martina: (1) ......   A) I went to my grandma's house.   B) Yes, I did.   C) It's next to the park.",
+        "Joaquín: Where does she live?   Martina: (2) ......   A) She's eighty.   B) In Tigre, near the river.   C) On Sunday.",
+        "Joaquín: What did you do there?   Martina: (3) ......   A) We went in a boat!   B) I don't like boats.   C) It was blue.",
+        "Joaquín: Was it cold?   Martina: (4) ......   A) No, it wasn't. It was sunny.   B) Yes, I can.   C) It's my coat.",
+        "Joaquín: Can I go with you next time?   Martina: (5) ......   A) It's my turn.   B) Sure! That's a great idea.   C) I'm fine, thanks."
+       ]
+      },
+      {
+       "t": "nota",
+       "txt": "Tip: leé la pregunta de Joaquín dos veces antes de mirar las opciones."
+      }
+     ]
+    },
+    {
+     "titulo": "Simulacro 1 · Reading & Writing · Partes 4 y 5",
+     "imprimible": true,
+     "bloques": [
+      {
+       "t": "p",
+       "txt": "Name: ____________________   Date: __________"
+      },
+      {
+       "t": "p",
+       "txt": "Part 4. Read the story. Choose a word from the box. Write it next to numbers 1-5. There are three extra words."
+      },
+      {
+       "t": "tabla",
+       "cab": [
+        "ran",
+        "found",
+        "under",
+        "hungry"
+       ],
+       "filas": [
+        [
+         "slept",
+         "bigger",
+         "quickly",
+         "after"
+        ]
+       ]
+      },
+      {
+       "t": "p",
+       "txt": "Last Sunday, Facundo went to the park with his dog, Chispa. It was windy and Chispa (1) ______________ after a red ball. The ball went (2) ______________ a big tree. Facundo looked for it, but he couldn't see it. Then Chispa (3) ______________ it! After that they were very (4) ______________ , so they ate empanadas with Dad. That night, Chispa (5) ______________ on Facundo's bed."
+      },
+      {
+       "t": "p",
+       "txt": "Part 5. Answer the questions. Write one, two or three words."
+      },
+      {
+       "t": "lista",
+       "items": [
+        "1. Where did Facundo go on Sunday? To the ______________",
+        "2. What colour was the ball? ______________",
+        "3. What was the weather like? ______________",
+        "4. What did they eat? ______________",
+        "5. Who did they eat with? ______________"
+       ]
+      }
+     ]
+    },
+    {
+     "titulo": "Simulacro 2 · Reading & Writing · Partes 1 y 2",
+     "imprimible": true,
+     "bloques": [
+      {
+       "t": "p",
+       "txt": "Name: ____________________   Date: __________"
+      },
+      {
+       "t": "p",
+       "txt": "Part 1. Read and choose the correct words. Write them on the lines. There are three extra words."
+      },
+      {
+       "t": "tabla",
+       "cab": [
+        "Words",
+        "",
+        ""
+       ],
+       "filas": [
+        [
+         "a nurse",
+         "a cinema",
+         "a towel"
+        ],
+        [
+         "a lake",
+         "a parrot",
+         "a waiter"
+        ],
+        [
+         "a bridge",
+         "a blanket",
+         "a supermarket"
+        ]
+       ]
+      },
+      {
+       "t": "lista",
+       "items": [
+        "1. You can watch films in this place. ______________",
+        "2. This person helps doctors and looks after sick people. ______________",
+        "3. You use this to get dry after a shower. ______________",
+        "4. This bird can be green, red or blue, and some can talk. ______________",
+        "5. This person brings food to your table in a café. ______________",
+        "6. You put this on your bed when it is cold. ______________"
+       ]
+      },
+      {
+       "t": "p",
+       "txt": "Part 2. Put the words in order. Write the sentences."
+      },
+      {
+       "t": "lista",
+       "items": [
+        "1. got / I've / a headache",
+        "2. rainy / was / It / on Saturday",
+        "3. the guitar / Grandpa / played"
+       ]
+      },
+      {
+       "t": "lineas",
+       "n": 3,
+       "prompt": ""
+      }
+     ]
+    },
+    {
+     "titulo": "Simulacro 2 · Reading & Writing · Parte 3",
+     "imprimible": true,
+     "bloques": [
+      {
+       "t": "p",
+       "txt": "Name: ____________________   Date: __________"
+      },
+      {
+       "t": "p",
+       "txt": "Part 3. Valentina is at the doctor's. Choose the best answer: A, B or C. Circle it."
+      },
+      {
+       "t": "lista",
+       "items": [
+        "Doctor: Hello, Valentina. What's the matter?   Valentina: (1) ......   A) I've got a bad stomach-ache.   B) I'm ten.   C) Yes, please.",
+        "Doctor: When did it start?   Valentina: (2) ......   A) At the zoo.   B) Last night, after dinner.   C) With my brother.",
+        "Doctor: What did you eat for dinner?   Valentina: (3) ......   A) A lot of pizza and three alfajores!   B) I don't know her.   C) It's my plate.",
+        "Doctor: Have you got a temperature?   Valentina: (4) ......   A) No, I haven't.   B) No, I can't.   C) No, she isn't.",
+        "Doctor: Drink some water and rest today.   Valentina: (5) ......   A) It's my turn.   B) OK. Thank you, doctor.   C) Here you are."
+       ]
+      },
+      {
+       "t": "nota",
+       "txt": "Tip: fijate si la pregunta empieza con What, When, Where o Have you: la respuesta tiene que encajar."
+      }
+     ]
+    },
+    {
+     "titulo": "Simulacro 2 · Reading & Writing · Partes 4 y 5",
+     "imprimible": true,
+     "bloques": [
+      {
+       "t": "p",
+       "txt": "Name: ____________________   Date: __________"
+      },
+      {
+       "t": "p",
+       "txt": "Part 4. Read the story. Choose a word from the box. Write it next to numbers 1-5. There are three extra words."
+      },
+      {
+       "t": "tabla",
+       "cab": [
+        "watched",
+        "came",
+        "guitar",
+        "danced"
+       ],
+       "filas": [
+        [
+         "bikes",
+         "swam",
+         "slowly",
+         "cheese"
+        ]
+       ]
+      },
+      {
+       "t": "p",
+       "txt": "Last Saturday was a rainy day, so Lucía and her brother Tomás stayed at home. In the morning they (1) ______________ a film about whales on TV. Then Grandpa (2) ______________ with a big box. In the box there was an old (3) ______________ . Grandpa played a song and the children (4) ______________ in the kitchen. In the afternoon the sun came out and they went to the park on their (5) ______________ ."
+      },
+      {
+       "t": "p",
+       "txt": "Part 5. Answer the questions. Write one, two or three words."
+      },
+      {
+       "t": "lista",
+       "items": [
+        "1. What was the weather like on Saturday? ______________",
+        "2. What was the film about? ______________",
+        "3. Who came with a box? ______________",
+        "4. Where did the children dance? In the ______________",
+        "5. Where did they go in the afternoon? To the ______________"
+       ]
+      }
+     ]
+    },
+    {
+     "titulo": "Listening · Parte 1: escuchá y escribí",
+     "imprimible": true,
+     "bloques": [
+      {
+       "t": "audio",
+       "id": "kids-movers-l1",
+       "titulo": "Movers Listening · Part 1",
+       "guion": "Movers practice test. Listening, part one. Listen and write a name or a number. There is one example. Mum: Hi, Benja! Did you have a good day at school? Benja: Yes, Mum! We have a school trip next week. Mum: Great! What day is the trip? Benja: It's on Thursday. Can you see the answer? Thursday. Now you listen and write. One. Mum: Who is going with you? Benja: Our teacher, Ms Ruiz. Mum: How do you spell that? Benja: R, U, I, Z. Listen again. Mum: Who is going with you? Benja: Our teacher, Ms Ruiz. Mum: How do you spell that? Benja: R, U, I, Z. Two. Mum: How many children are going? Benja: All my class. That's twenty-six children. Listen again. Mum: How many children are going? Benja: All my class. That's twenty-six children. Three. Mum: Are you going by bus? Benja: Yes. It's bus number fifteen. Listen again. Mum: Are you going by bus? Benja: Yes. It's bus number fifteen. Four. Mum: Are there animals at the farm? Benja: Yes! There's a big horse called Tango. T, A, N, G, O. Listen again. Mum: Are there animals at the farm? Benja: Yes! There's a big horse called Tango. T, A, N, G, O. Five. Mum: What time do you come back? Benja: At four o'clock. No, sorry, at five o'clock. Listen again. Mum: What time do you come back? Benja: At four o'clock. No, sorry, at five o'clock. Now listen to part one again. That is the end of part one."
+      },
+      {
+       "t": "p",
+       "txt": "Name: ____________________   Date: __________"
+      },
+      {
+       "t": "p",
+       "txt": "Listen and write a name or a number. There is one example."
+      },
+      {
+       "t": "tabla",
+       "cab": [
+        "Benja's school trip",
+        "Answer"
+       ],
+       "filas": [
+        [
+         "Example: Day of the trip",
+         "Thursday"
+        ],
+        [
+         "1. Teacher's name",
+         "Ms ______________"
+        ],
+        [
+         "2. Number of children",
+         "______________"
+        ],
+        [
+         "3. Bus number",
+         "______________"
+        ],
+        [
+         "4. Name of the horse",
+         "______________"
+        ],
+        [
+         "5. Time they come back",
+         "______________ o'clock"
+        ]
+       ]
+      },
+      {
+       "t": "nota",
+       "txt": "Para la docente: cada ítem se escucha dos veces. Antes de dar play, leé la tabla con el grupo."
+      }
+     ]
+    },
+    {
+     "titulo": "Listening · Parte 2: escuchá y marcá",
+     "imprimible": true,
+     "bloques": [
+      {
+       "t": "audio",
+       "id": "kids-movers-l2",
+       "titulo": "Movers Listening · Part 2",
+       "guion": "Listening, part two. Listen and tick the box. There is one example. What is Benja's favourite fruit? Girl: Do you like bananas, Benja? Benja: They're OK, but I love grapes. Can you see the tick? Grapes. Now you listen and tick the box. One. What did Sofía have for lunch? Man: Did you have pizza for lunch, Sofía? Sofía: No, there wasn't any pizza today. I had a milanesa. Listen again. Man: Did you have pizza for lunch, Sofía? Sofía: No, there wasn't any pizza today. I had a milanesa. Two. Which animal is Nico's pet? Girl: Is the white rabbit your pet, Nico? Nico: No, that's my cousin's rabbit. My pet is a little brown dog. Listen again. Girl: Is the white rabbit your pet, Nico? Nico: No, that's my cousin's rabbit. My pet is a little brown dog. Three. How did Abril go to school today? Abril: I usually go by bus, but today it was raining, so Dad took me in the car. Listen again. Abril: I usually go by bus, but today it was raining, so Dad took me in the car. Four. What's the matter with Joaquín? Mum: Have you got a headache, Joaquín? Joaquín: No, Mum. My head is fine. It's my tooth. It hurts a lot. Listen again. Mum: Have you got a headache, Joaquín? Joaquín: No, Mum. My head is fine. It's my tooth. It hurts a lot. Five. Where is the library? Woman: The library isn't next to the park. Go straight on. It's between the hospital and the supermarket. Listen again. Woman: The library isn't next to the park. Go straight on. It's between the hospital and the supermarket. That is the end of part two."
+      },
+      {
+       "t": "p",
+       "txt": "Name: ____________________   Date: __________"
+      },
+      {
+       "t": "p",
+       "txt": "Listen and tick the box: A, B or C. There is one example."
+      },
+      {
+       "t": "tabla",
+       "cab": [
+        "Question",
+        "A",
+        "B",
+        "C"
+       ],
+       "filas": [
+        [
+         "Example: Benja's favourite fruit?",
+         "banana",
+         "grapes (tick)",
+         "apple"
+        ],
+        [
+         "1. Sofía's lunch?",
+         "pizza",
+         "milanesa",
+         "empanada"
+        ],
+        [
+         "2. Nico's pet?",
+         "rabbit",
+         "cat",
+         "dog"
+        ],
+        [
+         "3. How did Abril go to school?",
+         "bus",
+         "bike",
+         "car"
+        ],
+        [
+         "4. What's the matter with Joaquín?",
+         "headache",
+         "earache",
+         "toothache"
+        ],
+        [
+         "5. Where is the library?",
+         "next to the park",
+         "opposite the school",
+         "between the hospital and the supermarket"
+        ]
+       ]
+      },
+      {
+       "t": "nota",
+       "txt": "Para la docente: avisá que a veces nombran dos opciones y solo una es la correcta."
+      }
+     ]
+    },
+    {
+     "titulo": "Listening · Parte 3: escuchá y uní",
+     "imprimible": true,
+     "bloques": [
+      {
+       "t": "audio",
+       "id": "kids-movers-l3",
+       "titulo": "Movers Listening · Part 3",
+       "guion": "Listening, part three. What did each child do last weekend? Listen and write a letter in each box. There is one example. Teacher: Good morning, everybody! Tell me about your weekend. Lucía, what did you do? Lucía: I rode my bike in the park with my sister. Can you see the letter A? Now you listen and write a letter in each box. One. Teacher: And you, Tomás? Tomás: I went to the lake with my uncle and took photos of birds. Listen again. Teacher: And you, Tomás? Tomás: I went to the lake with my uncle and took photos of birds. Two. Teacher: Valentina, did you go swimming? Valentina: No, I didn't. I flew my new kite on the beach. Listen again. Teacher: Valentina, did you go swimming? Valentina: No, I didn't. I flew my new kite on the beach. Three. Teacher: What about you, Mateo? Mateo: We went camping in the mountains. We slept in a tent! Listen again. Teacher: What about you, Mateo? Mateo: We went camping in the mountains. We slept in a tent! Four. Teacher: Martina? Martina: I wanted to go to the swimming pool, but it was cold. So I played the guitar at home. Listen again. Teacher: Martina? Martina: I wanted to go to the swimming pool, but it was cold. So I played the guitar at home. Five. Teacher: And Santiago? Santiago: I went to the square with my friends and we skated all afternoon. Listen again. Teacher: And Santiago? Santiago: I went to the square with my friends and we skated all afternoon. That is the end of the Listening test."
+      },
+      {
+       "t": "p",
+       "txt": "Name: ____________________   Date: __________"
+      },
+      {
+       "t": "p",
+       "txt": "What did each child do last weekend? Listen and write a letter in each box."
+      },
+      {
+       "t": "dibujos",
+       "items": [
+        {
+         "ic": "bike",
+         "en": "A"
+        },
+        {
+         "ic": "swim",
+         "en": "B"
+        },
+        {
+         "ic": "kite",
+         "en": "C"
+        },
+        {
+         "ic": "guitar",
+         "en": "D"
+        },
+        {
+         "ic": "skate",
+         "en": "E"
+        },
+        {
+         "ic": "camera",
+         "en": "F"
+        },
+        {
+         "ic": "tent",
+         "en": "G"
+        }
+       ]
+      },
+      {
+       "t": "tabla",
+       "cab": [
+        "Name",
+        "Letter"
+       ],
+       "filas": [
+        [
+         "Example: Lucía",
+         "A"
+        ],
+        [
+         "1. Tomás",
+         "______"
+        ],
+        [
+         "2. Valentina",
+         "______"
+        ],
+        [
+         "3. Mateo",
+         "______"
+        ],
+        [
+         "4. Martina",
+         "______"
+        ],
+        [
+         "5. Santiago",
+         "______"
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "titulo": "Speaking · hoja para los chicos",
+     "imprimible": true,
+     "bloques": [
+      {
+       "t": "p",
+       "txt": "1. Which one is different? Why?"
+      },
+      {
+       "t": "dibujos",
+       "items": [
+        {
+         "ic": "cow",
+         "en": "A"
+        },
+        {
+         "ic": "sheep",
+         "en": "B"
+        },
+        {
+         "ic": "duck",
+         "en": "C"
+        },
+        {
+         "ic": "bus",
+         "en": "D"
+        }
+       ]
+      },
+      {
+       "t": "p",
+       "txt": "2. Look at the pictures. This is Juana. Tell the story."
+      },
+      {
+       "t": "dibujos",
+       "items": [
+        {
+         "ic": "park",
+         "en": "1"
+        },
+        {
+         "ic": "kite",
+         "en": "2"
+        },
+        {
+         "ic": "tree",
+         "en": "3"
+        },
+        {
+         "ic": "happy",
+         "en": "4"
+        }
+       ]
+      },
+      {
+       "t": "p",
+       "txt": "3. Talk about you."
+      },
+      {
+       "t": "lista",
+       "items": [
+        "What did you do last weekend?",
+        "What's your favourite place in your town? Why?",
+        "Who is taller, you or your best friend?",
+        "What do you do when it's rainy?",
+        "What do you do when you've got a cold?"
+       ]
+      }
+     ]
+    },
+    {
+     "titulo": "Speaking · guía de la docente",
+     "imprimible": true,
+     "bloques": [
+      {
+       "t": "p",
+       "txt": "Hacelo uno a uno, en un rincón tranquilo, de 5 a 7 minutos por chico. Mientras, el resto del grupo trabaja con una hoja de vocabulario."
+      },
+      {
+       "t": "pasos",
+       "items": [
+        {
+         "en": "Hello! What's your name? How old are you?",
+         "es": "Saludá y bajá los nervios con preguntas fáciles."
+        },
+        {
+         "en": "Look at these pictures. Which one is different? Why?",
+         "es": "Esperá algo como: «The bus. The others are animals.» Si se traba, ayudá con «Is it an animal?»."
+        },
+        {
+         "en": "This is Juana. She's at the park with her new kite. Now you tell me.",
+         "es": "Contás vos el dibujo 1 y el chico sigue con 2, 3 y 4 (el viento, el barrilete en el árbol, el final feliz)."
+        },
+        {
+         "en": "What did you do last weekend?",
+         "es": "Preguntas personales: aceptá respuestas cortas y repreguntá una sola vez."
+        },
+        {
+         "en": "Thank you! Well done. Goodbye!",
+         "es": "Cerrá siempre con algo positivo, salga como salga."
+        }
+       ]
+      },
+      {
+       "t": "nota",
+       "txt": "En el examen también suelen pedir encontrar diferencias entre dos dibujos parecidos. Practicalo dibujando dos escenas casi iguales en el pizarrón (un gato en la mesa y otro debajo, tres manzanas y cuatro)."
+      },
+      {
+       "t": "p",
+       "txt": "Qué mirar: si entiende la consigna, si contesta con sentido, el vocabulario que usa y si se lo entiende al hablar. Anotalo en la planilla con 1 a 5 escudos."
+      }
+     ]
+    },
+    {
+     "titulo": "Movers · clave de respuestas",
+     "imprimible": true,
+     "bloques": [
+      {
+       "t": "tabla",
+       "cab": [
+        "Hoja",
+        "Respuestas"
+       ],
+       "filas": [
+        [
+         "Vocabulario 1 y 2",
+         "bigger, hotter, better, fastest, biggest · went, saw, ate, played"
+        ],
+        [
+         "Vocabulario 3 y 4",
+         "supermarket, library, hospital, park · rainy, windy, stomach-ache, earache"
+        ],
+        [
+         "Simulacro 1 · P1 y P2",
+         "library, dentist, scarf, kitten, bottle, map · Lucas is taller than Pedro. / We went to the beach yesterday. / The library is next to the park."
+        ],
+        [
+         "Simulacro 1 · P3",
+         "1 A · 2 B · 3 A · 4 A · 5 B"
+        ],
+        [
+         "Simulacro 1 · P4 y P5",
+         "ran, under, found, hungry, slept · park, red, windy, empanadas, Dad"
+        ],
+        [
+         "Simulacro 2 · P1 y P2",
+         "cinema, nurse, towel, parrot, waiter, blanket · I've got a headache. / It was rainy on Saturday. / Grandpa played the guitar."
+        ],
+        [
+         "Simulacro 2 · P3",
+         "1 A · 2 B · 3 A · 4 A · 5 B"
+        ],
+        [
+         "Simulacro 2 · P4 y P5",
+         "watched, came, guitar, danced, bikes · rainy, whales, Grandpa, kitchen, park"
+        ],
+        [
+         "Listening · Parte 1",
+         "Ruiz · 26 · 15 · Tango · 5"
+        ],
+        [
+         "Listening · Parte 2",
+         "1 B · 2 C · 3 C · 4 C · 5 C"
+        ],
+        [
+         "Listening · Parte 3",
+         "Tomás F · Valentina C · Mateo G · Martina D · Santiago E (sobra B)"
+        ]
+       ]
+      },
+      {
+       "t": "nota",
+       "txt": "Puntaje sugerido: cada simulacro de Reading & Writing vale 24 puntos y el Listening 15. En las respuestas de palabras sueltas aceptá errores chicos de ortografía si se entiende."
+      }
+     ]
+    },
+    {
+     "titulo": "Movers · planilla de seguimiento del grupo",
+     "imprimible": true,
+     "bloques": [
+      {
+       "t": "p",
+       "txt": "Grupo: ____________________   Fecha del examen: __________"
+      },
+      {
+       "t": "tabla",
+       "cab": [
+        "Nombre",
+        "R&W 1 (/24)",
+        "R&W 2 (/24)",
+        "Listening (/15)",
+        "Speaking (1-5)",
+        "Para reforzar"
+       ],
+       "filas": [
+        [
+         "",
+         "",
+         "",
+         "",
+         "",
+         ""
+        ],
+        [
+         "",
+         "",
+         "",
+         "",
+         "",
+         ""
+        ],
+        [
+         "",
+         "",
+         "",
+         "",
+         "",
+         ""
+        ],
+        [
+         "",
+         "",
+         "",
+         "",
+         "",
+         ""
+        ],
+        [
+         "",
+         "",
+         "",
+         "",
+         "",
+         ""
+        ],
+        [
+         "",
+         "",
+         "",
+         "",
+         "",
+         ""
+        ],
+        [
+         "",
+         "",
+         "",
+         "",
+         "",
+         ""
+        ],
+        [
+         "",
+         "",
+         "",
+         "",
+         "",
+         ""
+        ],
+        [
+         "",
+         "",
+         "",
+         "",
+         "",
+         ""
+        ],
+        [
+         "",
+         "",
+         "",
+         "",
+         "",
+         ""
+        ]
+       ]
+      },
+      {
+       "t": "nota",
+       "txt": "Con menos de la mitad de los puntos en una parte, repasá la hoja de vocabulario de ese tema antes del simulacro 2. Compartí los avances con las familias: los motiva mucho."
+      }
+     ]
+    },
+    {
+     "titulo": "Flyers · el examen en pocas palabras",
+     "imprimible": false,
+     "bloques": [
+      {
+       "t": "p",
+       "txt": "Flyers es el tercer escalón de los exámenes para chicos de Cambridge English, después de Starters y Movers. Apunta a un nivel A2: el chico ya cuenta cosas que pasaron, hace planes, compara y opina con frases simples. Suele rendirse en 6.º o 7.º grado, o antes en colegios bilingües."
+      },
+      {
+       "t": "p",
+       "txt": "Tiene tres pruebas: Listening, Reading & Writing y Speaking. Listening y Reading & Writing se hacen en papel (o en computadora, según el centro); el Speaking es cara a cara con un examinador y dura pocos minutos. No se aprueba ni se desaprueba: cada prueba se informa con escudos, y lo que buscás es que el grupo llegue con muchos escudos en las tres."
+      },
+      {
+       "t": "lista",
+       "items": [
+        "Reading & Writing: definiciones para elegir de una lista, un diálogo con opciones, una historia con huecos para completar con palabras dadas, un texto informativo con huecos para elegir la palabra correcta y escribir una historia corta mirando dibujos, entre otras tareas.",
+        "Listening: completar datos (nombres deletreados, números, días), marcar la opción correcta y unir personas con lo que hicieron. Cada grabación se escucha dos veces.",
+        "Speaking: describir diferencias entre dibujos, pedir y dar información, contar una historia a partir de dibujos y responder preguntas personales.",
+        "Lo nuevo frente a Movers: present perfect, futuro con going to y will, superlativos largos (the most...), trabajos, el mundo y la naturaleza, materiales y el tiempo."
+       ]
+      },
+      {
+       "t": "nota",
+       "txt": "Cantidad exacta de partes, duración y lista de palabras: chequealas siempre en la página oficial de Cambridge English antes de la fecha de examen, porque se actualizan. Este módulo es práctica propia en el estilo del examen, no un examen oficial."
+      },
+      {
+       "t": "p",
+       "txt": "Cómo usarlo: primero las 3 hojas de gramática y vocabulario (una por semana), después el Simulacro A en clase con tiempo libre, el Simulacro B con reloj, el Listening con el audio de la app y el Speaking de a uno mientras el resto trabaja. Anotá todo en la planilla del final para ver qué repasar."
+      }
+     ]
+    },
+    {
+     "titulo": "Flyers · Gramática 1 · Present perfect y futuro",
+     "imprimible": true,
+     "bloques": [
+      {
+       "t": "nota",
+       "txt": "Present perfect: experiencias y cosas que acaban de pasar (have/has + participio). Going to: planes y lo que se ve venir. Will: decisiones del momento y predicciones."
+      },
+      {
+       "t": "tabla",
+       "cab": [
+        "Estructura",
+        "Ejemplo"
+       ],
+       "filas": [
+        [
+         "have / has + participio",
+         "Martina has visited Salta twice."
+        ],
+        [
+         "haven't / hasn't + participio",
+         "I haven't seen that film yet."
+        ],
+        [
+         "going to + verbo",
+         "Next summer we're going to visit Córdoba."
+        ],
+        [
+         "will + verbo",
+         "I'm cold. I'll close the window."
+        ]
+       ]
+      },
+      {
+       "t": "p",
+       "txt": "A. Complete with the present perfect."
+      },
+      {
+       "t": "lista",
+       "items": [
+        "1. My grandpa ______ (make) empanadas for lunch.",
+        "2. ______ you ever ______ (ride) a horse?",
+        "3. We ______ (lose) our ball! Can you help us?",
+        "4. Joaquín ______ (never / fly) in a plane."
+       ]
+      },
+      {
+       "t": "p",
+       "txt": "B. Circle the best answer."
+      },
+      {
+       "t": "lista",
+       "items": [
+        "1. Mum has bought flour and eggs. She ('s going to / will) make a cake.",
+        "2. The phone is ringing! I ('m going to / 'll) answer it.",
+        "3. Look at those black clouds! It ('s going to / will) rain.",
+        "4. I think Lucía (is going to / will) win the race. She's very fast."
+       ]
+      },
+      {
+       "t": "lineas",
+       "n": 2,
+       "prompt": "C. Write about you: I have never ... / Next weekend I'm going to ..."
+      }
+     ]
+    },
+    {
+     "titulo": "Flyers · Vocabulario 1 · Superlativos y trabajos",
+     "imprimible": true,
+     "bloques": [
+      {
+       "t": "tabla",
+       "cab": [
+        "Adjetivo",
+        "Superlativo",
+        "Adjetivo",
+        "Superlativo"
+       ],
+       "filas": [
+        [
+         "tall",
+         "the tallest",
+         "beautiful",
+         "the most beautiful"
+        ],
+        [
+         "big",
+         "the biggest",
+         "dangerous",
+         "the most dangerous"
+        ],
+        [
+         "funny",
+         "the funniest",
+         "good",
+         "the best"
+        ],
+        [
+         "high",
+         "the highest",
+         "bad",
+         "the worst"
+        ]
+       ]
+      },
+      {
+       "t": "p",
+       "txt": "A. Complete the sentences."
+      },
+      {
+       "t": "lista",
+       "items": [
+        "1. Aconcagua is ______ (high) mountain in South America.",
+        "2. Tomi is ______ (funny) boy in our class.",
+        "3. Which is ______ (dangerous) animal at the zoo?",
+        "4. I lost my bag and it rained all day. It was ______ (bad) day of the year!"
+       ]
+      },
+      {
+       "t": "p",
+       "txt": "B. Read and write the job. Words: nurse · pilot · firefighter · farmer · cook · journalist · dentist · mechanic"
+      },
+      {
+       "t": "lista",
+       "items": [
+        "1. This person looks after animals and grows vegetables. ______",
+        "2. This person helps doctors and sick people in a hospital. ______",
+        "3. This person makes food in a restaurant. ______",
+        "4. This person writes stories for a newspaper. ______",
+        "5. This person repairs cars and motorbikes. ______",
+        "6. This person puts out fires. ______"
+       ]
+      }
+     ]
+    },
+    {
+     "titulo": "Flyers · Vocabulario 2 · El mundo, materiales y el tiempo",
+     "imprimible": true,
+     "bloques": [
+      {
+       "t": "tabla",
+       "cab": [
+        "El mundo y la naturaleza",
+        "Materiales",
+        "El tiempo"
+       ],
+       "filas": [
+        [
+         "desert",
+         "wood",
+         "storm"
+        ],
+        [
+         "forest",
+         "metal",
+         "fog"
+        ],
+        [
+         "island",
+         "glass",
+         "ice"
+        ],
+        [
+         "river / lake",
+         "plastic",
+         "wet / dry"
+        ],
+        [
+         "ocean",
+         "paper",
+         "sunny / cloudy"
+        ],
+        [
+         "volcano",
+         "gold / silver",
+         "temperature"
+        ]
+       ]
+      },
+      {
+       "t": "p",
+       "txt": "A. What is it made of? Write a material."
+      },
+      {
+       "t": "lista",
+       "items": [
+        "1. A window is made of ______.",
+        "2. My grandma's old table is made of ______.",
+        "3. A ring can be made of ______.",
+        "4. A water bottle is usually made of ______."
+       ]
+      },
+      {
+       "t": "p",
+       "txt": "B. Complete the weather report with words from the table."
+      },
+      {
+       "t": "p",
+       "txt": "Good morning! Today in Ushuaia it is very cold and there is (1) ______ on the roads, so drive carefully. In the morning there will be (2) ______, so it will be difficult to see. Tomorrow a big (3) ______ is coming with lots of rain and wind. In Salta it will be hot and (4) ______ all week."
+      },
+      {
+       "t": "lineas",
+       "n": 2,
+       "prompt": "C. What's the weather like today where you live?"
+      }
+     ]
+    },
+    {
+     "titulo": "Flyers · Simulacro A · Reading & Writing · Definiciones y diálogo",
+     "imprimible": true,
+     "bloques": [
+      {
+       "t": "lineas",
+       "n": 1,
+       "prompt": "Name: ____________________  Date: __________"
+      },
+      {
+       "t": "p",
+       "txt": "Part A. Look and read. Choose the correct words and write them on the lines. There is one example."
+      },
+      {
+       "t": "p",
+       "txt": "a pilot · a desert · a key · a volcano · an island · a museum · a dentist · a calendar · a newspaper · a passport"
+      },
+      {
+       "t": "lista",
+       "items": [
+        "Example: This person flies a plane. a pilot",
+        "1. You can see old and interesting things in this building. ______",
+        "2. This person looks after your teeth. ______",
+        "3. This is land with water all around it. ______",
+        "4. You need this to open a door. ______",
+        "5. It's very hot and dry here and there is a lot of sand. ______"
+       ]
+      },
+      {
+       "t": "p",
+       "txt": "Part B. Read the conversation and circle the best answer: A, B or C."
+      },
+      {
+       "t": "lista",
+       "items": [
+        "1. Grandma: Where were you this afternoon, Valentina?  A I'm at school.  B I was at Sofía's house.  C I'll go tomorrow.",
+        "2. Grandma: What did you do there?  A We did our science project.  B We're going to the park.  C Yes, I did.",
+        "3. Grandma: Was it difficult?  A No, it wasn't very hard.  B It's on Monday.  C I don't know her.",
+        "4. Grandma: When do you have to give it to your teacher?  A With my teacher.  B Next Friday.  C Because it's long.",
+        "5. Grandma: Would you like some hot chocolate?  A Yes, please! I'm really cold.  B It's a chocolate.  C I like the colour."
+       ]
+      }
+     ]
+    },
+    {
+     "titulo": "Flyers · Simulacro A · Reading & Writing · Historia y texto informativo",
+     "imprimible": true,
+     "bloques": [
+      {
+       "t": "p",
+       "txt": "Part C. Read the story. Choose a word from the box and write it next to numbers 1 to 5."
+      },
+      {
+       "t": "p",
+       "txt": "sunny · boat · shouted · photos · best · worst · train"
+      },
+      {
+       "t": "p",
+       "txt": "Last July, Mateo and his family went to Puerto Madryn because they wanted to see the whales. On the first morning, the weather was (1) ______ and the sea was very calm. They got on a small (2) ______ with twenty other people. After half an hour, Mateo saw something very big in the water. «Look! A whale!» he (3) ______. The whale jumped out of the water and everyone took (4) ______. Mateo said, «This is the (5) ______ day of my life!»"
+      },
+      {
+       "t": "p",
+       "txt": "Part D. Read the text and circle the best word: A, B or C."
+      },
+      {
+       "t": "p",
+       "txt": "Capybaras are the biggest rodents (1) ______ the world. They live near rivers and lakes in South America, and you can find them in the north of Argentina. Capybaras are very good swimmers and they (2) ______ stay under the water for a few minutes. They eat grass and plants, and they (3) ______ a lot of water every day. Capybaras usually live in big groups. Many people think they are the (4) ______ friendly animals in the world, because birds and other animals often sit on (5) ______ backs!"
+      },
+      {
+       "t": "tabla",
+       "cab": [
+        "",
+        "A",
+        "B",
+        "C"
+       ],
+       "filas": [
+        [
+         "1",
+         "in",
+         "at",
+         "on"
+        ],
+        [
+         "2",
+         "must",
+         "can",
+         "have"
+        ],
+        [
+         "3",
+         "drink",
+         "drinks",
+         "drinking"
+        ],
+        [
+         "4",
+         "more",
+         "most",
+         "much"
+        ],
+        [
+         "5",
+         "its",
+         "their",
+         "them"
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "titulo": "Flyers · Simulacro A · Reading & Writing · Escribir la historia",
+     "imprimible": true,
+     "bloques": [
+      {
+       "t": "p",
+       "txt": "Part E. Look at the three pictures. Write about this story. Write 20 or more words."
+      },
+      {
+       "t": "dibujos",
+       "items": [
+        {
+         "ic": "kite",
+         "en": "1. Lautaro at the park"
+        },
+        {
+         "ic": "wind",
+         "en": "2. A strong wind"
+        },
+        {
+         "ic": "tree",
+         "en": "3. Up in the tree!"
+        }
+       ]
+      },
+      {
+       "t": "nota",
+       "txt": "Before you write, think: Who is in the story? Where are they? What happened? How did they feel at the end?"
+      },
+      {
+       "t": "lineas",
+       "n": 6,
+       "prompt": "Write your story here:"
+      }
+     ]
+    },
+    {
+     "titulo": "Flyers · Simulacro B · Reading & Writing · Definiciones y diálogo",
+     "imprimible": true,
+     "bloques": [
+      {
+       "t": "lineas",
+       "n": 1,
+       "prompt": "Name: ____________________  Date: __________"
+      },
+      {
+       "t": "p",
+       "txt": "Part A. Look and read. Choose the correct words and write them on the lines. There is one example."
+      },
+      {
+       "t": "p",
+       "txt": "a hotel · a mechanic · a forest · a scarf · a dictionary · a journalist · an envelope · a castle · glue · a rocket"
+      },
+      {
+       "t": "lista",
+       "items": [
+        "Example: You can sleep here when you are on holiday. a hotel",
+        "1. There are lots of trees in this place. ______",
+        "2. You wear this around your neck when it's cold. ______",
+        "3. You can find the meaning of a word in this book. ______",
+        "4. You put a letter in this before you send it. ______",
+        "5. This can take people into space. ______"
+       ]
+      },
+      {
+       "t": "p",
+       "txt": "Part B. Read the conversation and circle the best answer: A, B or C."
+      },
+      {
+       "t": "lista",
+       "items": [
+        "1. Agus: Hi Nico! Have you finished your homework?  A Yes, I've just finished it.  B No, I'm not.  C I do it every day.",
+        "2. Agus: Are you going to come camping with us on Saturday?  A I went last year.  B I'd love to! What time?  C It's my tent.",
+        "3. Agus: At eight o'clock. Have you got a sleeping bag?  A Yes, but it's quite old.  B It's sleeping.  C At nine o'clock.",
+        "4. Agus: What will we eat?  A We ate pizza.  B My mum will make some sandwiches.  C I wasn't hungry.",
+        "5. Agus: Don't forget your torch!  A OK, I'll put it in my bag now.  B Yes, it's dark.  C I forgot it yesterday."
+       ]
+      }
+     ]
+    },
+    {
+     "titulo": "Flyers · Simulacro B · Reading & Writing · Historia y texto informativo",
+     "imprimible": true,
+     "bloques": [
+      {
+       "t": "p",
+       "txt": "Part C. Read the story. Choose a word from the box and write it next to numbers 1 to 5."
+      },
+      {
+       "t": "p",
+       "txt": "queen · paper · saw · smiled · fantastic · slept · kitchen"
+      },
+      {
+       "t": "p",
+       "txt": "Camila was very nervous. It was the day of the school play and she was going to be the (1) ______. Her costume was long and gold, and she had a big crown made of (2) ______. When she walked onto the stage, she (3) ______ all the families in the hall. Then she forgot her words! Her friend Bruno whispered them to her and Camila (4) ______. At the end, everyone clapped and her teacher said, «You were (5) ______, Camila!»"
+      },
+      {
+       "t": "p",
+       "txt": "Part D. Read the text and circle the best word: A, B or C."
+      },
+      {
+       "t": "p",
+       "txt": "Every year, thousands of penguins arrive at Punta Tombo, in Chubut. They (1) ______ there in spring, after many months in the ocean. Penguins can't fly, (2) ______ they are excellent swimmers. They make their nests under bushes or in holes in the ground, and the parents take turns to look (3) ______ the eggs. When the chicks are born, they are grey and very hungry. Scientists say this is one of the (4) ______ penguin colonies in South America. If you visit, you (5) ______ stay on the paths and never touch the birds."
+      },
+      {
+       "t": "tabla",
+       "cab": [
+        "",
+        "A",
+        "B",
+        "C"
+       ],
+       "filas": [
+        [
+         "1",
+         "arrive",
+         "arrives",
+         "arriving"
+        ],
+        [
+         "2",
+         "because",
+         "but",
+         "so"
+        ],
+        [
+         "3",
+         "after",
+         "for",
+         "at"
+        ],
+        [
+         "4",
+         "larger",
+         "large",
+         "largest"
+        ],
+        [
+         "5",
+         "must",
+         "mustn't",
+         "don't"
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "titulo": "Flyers · Simulacro B · Reading & Writing · Escribir la historia",
+     "imprimible": true,
+     "bloques": [
+      {
+       "t": "p",
+       "txt": "Part E. Look at the three pictures. Write about this story. Write 20 or more words."
+      },
+      {
+       "t": "dibujos",
+       "items": [
+        {
+         "ic": "beach",
+         "en": "1. Abril at the beach"
+        },
+        {
+         "ic": "icecream",
+         "en": "2. A big ice cream"
+        },
+        {
+         "ic": "dog",
+         "en": "3. Oh no!"
+        }
+       ]
+      },
+      {
+       "t": "nota",
+       "txt": "Before you write, think: Who is in the story? Where are they? What happened? How did they feel at the end?"
+      },
+      {
+       "t": "lineas",
+       "n": 6,
+       "prompt": "Write your story here:"
+      }
+     ]
+    },
+    {
+     "titulo": "Flyers · Listening · Parte 1 · Listen and write",
+     "imprimible": true,
+     "bloques": [
+      {
+       "t": "audio",
+       "id": "kids-flyers-l1",
+       "titulo": "Flyers Listening · Part 1",
+       "guion": "Flyers Listening, Part 1. Listen and write. There is one example. Teacher: Hello! Do you want to join the summer art course? Delfina: Yes, please! Teacher: Great. What's your first name? Delfina: Delfina. The answer is Delfina. Now you listen and write. Teacher: And what's your surname, Delfina? Delfina: Romero. R, O, M, E, R, O. Teacher: Thank you. How old are you? Delfina: I'm eleven. I'll be twelve in December. Teacher: The course is on Mondays and Wednesdays. Which day would you like? Delfina: Wednesday, please. On Mondays I have swimming. Teacher: OK. You need to bring something to the first class. Not paints. We've got lots of paints. Delfina: Do I need to bring a brush? Teacher: No. Please bring an old T-shirt. Art can be messy! Delfina: An old T-shirt. OK. Teacher: And your teacher will be Mr Paz. That's P, A, Z. Delfina: Mr Paz. Great, thank you! Now listen again. Teacher: And what's your surname, Delfina? Delfina: Romero. R, O, M, E, R, O. Teacher: Thank you. How old are you? Delfina: I'm eleven. I'll be twelve in December. Teacher: The course is on Mondays and Wednesdays. Which day would you like? Delfina: Wednesday, please. On Mondays I have swimming. Teacher: OK. You need to bring something to the first class. Not paints. We've got lots of paints. Delfina: Do I need to bring a brush? Teacher: No. Please bring an old T-shirt. Art can be messy! Delfina: An old T-shirt. OK. Teacher: And your teacher will be Mr Paz. That's P, A, Z. Delfina: Mr Paz. Great, thank you! That is the end of Part 1."
+      },
+      {
+       "t": "lineas",
+       "n": 1,
+       "prompt": "Name: ____________________"
+      },
+      {
+       "t": "p",
+       "txt": "Listen and write. There is one example."
+      },
+      {
+       "t": "tabla",
+       "cab": [
+        "Summer art course",
+        ""
+       ],
+       "filas": [
+        [
+         "Example: First name",
+         "Delfina"
+        ],
+        [
+         "1. Surname",
+         "______________"
+        ],
+        [
+         "2. Age",
+         "______________"
+        ],
+        [
+         "3. Day of the course",
+         "______________"
+        ],
+        [
+         "4. Bring to the first class",
+         "an old ______________"
+        ],
+        [
+         "5. Teacher's name",
+         "Mr ______________"
+        ]
+       ]
+      },
+      {
+       "t": "nota",
+       "txt": "Para la profe: pasá el audio completo una vez sin frenar. Si el grupo es nuevo en Flyers, la primera vez podés pausar después del ejemplo."
+      }
+     ]
+    },
+    {
+     "titulo": "Flyers · Listening · Parte 2 · Listen and tick",
+     "imprimible": true,
+     "bloques": [
+      {
+       "t": "audio",
+       "id": "kids-flyers-l2",
+       "titulo": "Flyers Listening · Part 2",
+       "guion": "Flyers Listening, Part 2. Listen and tick the box. There is one example. What did Ramiro have for lunch? Mum: Did you have pizza at school today, Ramiro? Ramiro: No, Mum. We had pizza yesterday. Today we had milanesa with potatoes. Mum: Did you like it? Ramiro: Yes, it was the best lunch of the week! The answer is milanesa. Now you listen and tick the box. One. Where is Ramiro's dad now? Ramiro: Is Dad at home, Mum? Mum: No. He went to the hospital this morning to visit Grandpa, but Grandpa is fine now. Dad is at the supermarket. He's buying things for dinner. Ramiro: Oh, OK. Two. What is Martina going to buy for her brother? Dad: Martina, what are you going to buy for Lucas's birthday? A ball? Martina: No, Dad. He's got three balls! And he doesn't like teddies now. I'm going to buy him a kite. He loves windy days. Three. How did Joaquín get to school today? Teacher: You're late, Joaquín! Did you come by bike? Joaquín: No, my bike is broken. I usually walk, but today it was raining, so I took the bus, and it was very slow. Four. What will the weather be like on Saturday? Sofía: Dad, are we going to the beach on Saturday? Dad: I've just looked at the weather on my phone. It won't rain and it won't be cloudy. It's going to be hot and sunny! Sofía: Hooray! Now listen again. One. Where is Ramiro's dad now? Ramiro: Is Dad at home, Mum? Mum: No. He went to the hospital this morning to visit Grandpa, but Grandpa is fine now. Dad is at the supermarket. He's buying things for dinner. Ramiro: Oh, OK. Two. What is Martina going to buy for her brother? Dad: Martina, what are you going to buy for Lucas's birthday? A ball? Martina: No, Dad. He's got three balls! And he doesn't like teddies now. I'm going to buy him a kite. He loves windy days. Three. How did Joaquín get to school today? Teacher: You're late, Joaquín! Did you come by bike? Joaquín: No, my bike is broken. I usually walk, but today it was raining, so I took the bus, and it was very slow. Four. What will the weather be like on Saturday? Sofía: Dad, are we going to the beach on Saturday? Dad: I've just looked at the weather on my phone. It won't rain and it won't be cloudy. It's going to be hot and sunny! Sofía: Hooray! That is the end of Part 2."
+      },
+      {
+       "t": "lineas",
+       "n": 1,
+       "prompt": "Name: ____________________"
+      },
+      {
+       "t": "p",
+       "txt": "Listen and tick the box. There is one example."
+      },
+      {
+       "t": "tabla",
+       "cab": [
+        "Question",
+        "A",
+        "B",
+        "C"
+       ],
+       "filas": [
+        [
+         "Example: What did Ramiro have for lunch?",
+         "pizza",
+         "milanesa (tick)",
+         "empanadas"
+        ],
+        [
+         "1. Where is Ramiro's dad now?",
+         "at the hospital",
+         "at the supermarket",
+         "at home"
+        ],
+        [
+         "2. What is Martina going to buy for her brother?",
+         "a kite",
+         "a teddy",
+         "a ball"
+        ],
+        [
+         "3. How did Joaquín get to school today?",
+         "by bus",
+         "by bike",
+         "on foot"
+        ],
+        [
+         "4. What will the weather be like on Saturday?",
+         "rainy",
+         "cloudy",
+         "sunny"
+        ]
+       ]
+      },
+      {
+       "t": "dibujos",
+       "items": [
+        {
+         "ic": "hospital"
+        },
+        {
+         "ic": "supermarket"
+        },
+        {
+         "ic": "house"
+        },
+        {
+         "ic": "kite"
+        },
+        {
+         "ic": "teddy"
+        },
+        {
+         "ic": "ball"
+        },
+        {
+         "ic": "bus"
+        },
+        {
+         "ic": "bike"
+        },
+        {
+         "ic": "sun"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "titulo": "Flyers · Listening · Parte 3 · Listen and match",
+     "imprimible": true,
+     "bloques": [
+      {
+       "t": "audio",
+       "id": "kids-flyers-l3",
+       "titulo": "Flyers Listening · Part 3",
+       "guion": "Flyers Listening, Part 3. What did each child do at the school fair? Listen and write a letter in each box. There is one example. Ms Díaz: Hello, Clara! Did you enjoy the school fair on Saturday? Clara: Yes! I sold cakes with my mum. We sold all of them! The answer is C. Clara sold cakes. Now you listen and write a letter in each box. Ms Díaz: Well done! What did Bruno do? I saw him with a camera. Clara: He wanted to take photos, but his camera didn't work. So he played the guitar with the school band. He was great! Ms Díaz: And Mía? Did she paint faces? Clara: No, that was her sister. Mía sold juice. It was very hot, so she sold lots! Ms Díaz: What about Tomás? Did he play football with the older boys? Clara: No, he didn't have time. Tomás helped in the kitchen all afternoon. He made the hot dogs. Ms Díaz: And Abril? Clara: Abril painted faces. Look, she painted a lion on my face! Ms Díaz: And Santi? Did he sell books? Clara: No, Mrs López sold the books. Santi took all the photos for the school website. Now listen again. Ms Díaz: Well done! What did Bruno do? I saw him with a camera. Clara: He wanted to take photos, but his camera didn't work. So he played the guitar with the school band. He was great! Ms Díaz: And Mía? Did she paint faces? Clara: No, that was her sister. Mía sold juice. It was very hot, so she sold lots! Ms Díaz: What about Tomás? Did he play football with the older boys? Clara: No, he didn't have time. Tomás helped in the kitchen all afternoon. He made the hot dogs. Ms Díaz: And Abril? Clara: Abril painted faces. Look, she painted a lion on my face! Ms Díaz: And Santi? Did he sell books? Clara: No, Mrs López sold the books. Santi took all the photos for the school website. That is the end of Part 3."
+      },
+      {
+       "t": "lineas",
+       "n": 1,
+       "prompt": "Name: ____________________"
+      },
+      {
+       "t": "p",
+       "txt": "What did each child do at the school fair? Listen and write a letter in each box. There is one example."
+      },
+      {
+       "t": "tabla",
+       "cab": [
+        "Child",
+        "Letter"
+       ],
+       "filas": [
+        [
+         "Example: Clara",
+         "C"
+        ],
+        [
+         "1. Bruno",
+         "[    ]"
+        ],
+        [
+         "2. Mía",
+         "[    ]"
+        ],
+        [
+         "3. Tomás",
+         "[    ]"
+        ],
+        [
+         "4. Abril",
+         "[    ]"
+        ],
+        [
+         "5. Santi",
+         "[    ]"
+        ]
+       ]
+      },
+      {
+       "t": "tabla",
+       "cab": [
+        "",
+        "",
+        "",
+        ""
+       ],
+       "filas": [
+        [
+         "A took photos",
+         "B played the guitar",
+         "C sold cakes",
+         "D painted faces"
+        ],
+        [
+         "E sold books",
+         "F helped in the kitchen",
+         "G played football",
+         "H sold juice"
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "titulo": "Flyers · Speaking · Contar una historia (hoja del chico)",
+     "imprimible": true,
+     "bloques": [
+      {
+       "t": "p",
+       "txt": "These pictures tell a story. It's called «Rocky runs away». Look at the pictures first."
+      },
+      {
+       "t": "dibujos",
+       "items": [
+        {
+         "ic": "dog",
+         "en": "1. Tomás and Rocky"
+        },
+        {
+         "ic": "park",
+         "en": "2. At the park"
+        },
+        {
+         "ic": "cat",
+         "en": "3. A cat!"
+        },
+        {
+         "ic": "sad",
+         "en": "4. Where's Rocky?"
+        },
+        {
+         "ic": "house",
+         "en": "5. Back home"
+        },
+        {
+         "ic": "happy",
+         "en": "6. Together again"
+        }
+       ]
+      },
+      {
+       "t": "nota",
+       "txt": "Words that can help you: was walking · suddenly · ran after · looked everywhere · couldn't find · when he got home · was waiting"
+      }
+     ]
+    },
+    {
+     "titulo": "Flyers · Speaking · Preguntas personales y guía de la docente",
+     "imprimible": true,
+     "bloques": [
+      {
+       "t": "p",
+       "txt": "El Speaking es cara a cara y corto. Hacelo de a uno, con el resto del grupo trabajando en otra tarea. Arrancá siempre con algo fácil para que el chico se relaje."
+      },
+      {
+       "t": "pasos",
+       "items": [
+        {
+         "en": "Tomás is taking his dog Rocky to the park. Now you tell the story.",
+         "es": "Mostrá la hoja de dibujos y contá vos el primero. Esperá que siga con el 2 al 6, en pasado."
+        },
+        {
+         "en": "Tell me about your best friend.",
+         "es": "Busca 2 o 3 frases seguidas, no una palabra suelta."
+        },
+        {
+         "en": "What did you do last weekend?",
+         "es": "Pasado simple: went, played, saw."
+        },
+        {
+         "en": "What are you going to do in the summer holidays?",
+         "es": "Futuro con going to."
+        },
+        {
+         "en": "Have you ever been to the mountains or the sea?",
+         "es": "Present perfect: Yes, I have / No, I haven't."
+        },
+        {
+         "en": "What's the most interesting subject at school? Why?",
+         "es": "Superlativo y un porque (because)."
+        },
+        {
+         "en": "What would you like to be when you're older?",
+         "es": "Trabajos: a vet, a pilot, a journalist."
+        }
+       ]
+      },
+      {
+       "t": "tabla",
+       "cab": [
+        "Qué mirás",
+        "1",
+        "2",
+        "3"
+       ],
+       "filas": [
+        [
+         "Cuenta la historia en pasado y en orden",
+         "",
+         "",
+         ""
+        ],
+        [
+         "Responde con más de una palabra",
+         "",
+         "",
+         ""
+        ],
+        [
+         "Pronunciación clara, se entiende",
+         "",
+         "",
+         ""
+        ],
+        [
+         "Si no entiende, pide que repitas (Sorry, can you repeat?)",
+         "",
+         "",
+         ""
+        ]
+       ]
+      },
+      {
+       "t": "nota",
+       "txt": "1 = todavía no · 2 = con ayuda · 3 = sin ayuda. Anotalo en la planilla del grupo."
+      }
+     ]
+    },
+    {
+     "titulo": "Flyers · Clave de respuestas",
+     "imprimible": true,
+     "bloques": [
+      {
+       "t": "tabla",
+       "cab": [
+        "Parte",
+        "Respuestas"
+       ],
+       "filas": [
+        [
+         "Gramática 1 · A / B",
+         "has made · Have, ridden · have lost · has never flown / 's going to · 'll · 's going to · will"
+        ],
+        [
+         "Vocabulario 1 · A / B",
+         "the highest · the funniest · the most dangerous · the worst / farmer · nurse · cook · journalist · mechanic · firefighter"
+        ],
+        [
+         "Vocabulario 2 · A / B",
+         "glass · wood · gold o silver · plastic / ice · fog · storm · sunny"
+        ],
+        [
+         "Simulacro A · Definiciones",
+         "1 a museum · 2 a dentist · 3 an island · 4 a key · 5 a desert"
+        ],
+        [
+         "Simulacro A · Diálogo",
+         "1 B · 2 A · 3 A · 4 B · 5 A"
+        ],
+        [
+         "Simulacro A · Historia / Texto",
+         "sunny · boat · shouted · photos · best / 1 A · 2 B · 3 A · 4 B · 5 B"
+        ],
+        [
+         "Simulacro B · Definiciones",
+         "1 a forest · 2 a scarf · 3 a dictionary · 4 an envelope · 5 a rocket"
+        ],
+        [
+         "Simulacro B · Diálogo",
+         "1 A · 2 B · 3 A · 4 B · 5 A"
+        ],
+        [
+         "Simulacro B · Historia / Texto",
+         "queen · paper · saw · smiled · fantastic / 1 A · 2 B · 3 A · 4 C · 5 A"
+        ],
+        [
+         "Listening 1",
+         "Romero · 11 · Wednesday · (old) T-shirt · Paz"
+        ],
+        [
+         "Listening 2 / Listening 3",
+         "1 B · 2 A · 3 A · 4 C / Bruno B · Mía H · Tomás F · Abril D · Santi A"
+        ]
+       ]
+      },
+      {
+       "t": "nota",
+       "txt": "Escribir la historia (Part E): mirá que tenga 20 palabras o más, que cuente lo que pasa en los tres dibujos, en pasado y que se entienda. Un error de ortografía que no cambia el sentido no le saca el punto. Listening 1: el apellido y el nombre del profe valen solo bien deletreados."
+      }
+     ]
+    },
+    {
+     "titulo": "Flyers · Planilla de seguimiento del grupo",
+     "imprimible": true,
+     "bloques": [
+      {
+       "t": "lineas",
+       "n": 1,
+       "prompt": "Grupo: ______________  Fecha del examen: ______________"
+      },
+      {
+       "t": "tabla",
+       "cab": [
+        "Alumno/a",
+        "R&W A /20",
+        "R&W B /20",
+        "Listening /14",
+        "Speaking /12",
+        "Repasar"
+       ],
+       "filas": [
+        [
+         "1.",
+         "",
+         "",
+         "",
+         "",
+         ""
+        ],
+        [
+         "2.",
+         "",
+         "",
+         "",
+         "",
+         ""
+        ],
+        [
+         "3.",
+         "",
+         "",
+         "",
+         "",
+         ""
+        ],
+        [
+         "4.",
+         "",
+         "",
+         "",
+         "",
+         ""
+        ],
+        [
+         "5.",
+         "",
+         "",
+         "",
+         "",
+         ""
+        ],
+        [
+         "6.",
+         "",
+         "",
+         "",
+         "",
+         ""
+        ],
+        [
+         "7.",
+         "",
+         "",
+         "",
+         "",
+         ""
+        ],
+        [
+         "8.",
+         "",
+         "",
+         "",
+         "",
+         ""
+        ],
+        [
+         "9.",
+         "",
+         "",
+         "",
+         "",
+         ""
+        ],
+        [
+         "10.",
+         "",
+         "",
+         "",
+         "",
+         ""
+        ],
+        [
+         "11.",
+         "",
+         "",
+         "",
+         "",
+         ""
+        ],
+        [
+         "12.",
+         "",
+         "",
+         "",
+         "",
+         ""
+        ]
+       ]
+      },
+      {
+       "t": "nota",
+       "txt": "R&W: 1 punto por respuesta (Partes A a D = 20) y la historia aparte con la guía de la clave. Listening: 5 + 4 + 5 = 14. Speaking: la suma de la tabla de la guía (máximo 12). Lo que se repite en «Repasar» es lo que trabajás la semana siguiente."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "premios",
+   "titulo": "Premios y Diplomas en Inglés",
+   "bajada": "Estrellas, tarjetas de premio y diplomas listos para imprimir: el grupo motivado todo el año y un cierre lindo sin diseñar nada.",
+   "secciones": [
+    {
+     "titulo": "Cómo usarlo",
+     "imprimible": false,
+     "bloques": [
+      {
+       "t": "p",
+       "txt": "Este kit te resuelve dos cosas: tener al grupo motivado y ordenado durante el año, y cerrar noviembre con un reconocimiento lindo para cada chico sin diseñar nada. Todo se imprime en A4 blanco y negro: si querés color, que lo pinten ellos (les encanta pintar su propio diploma)."
+      },
+      {
+       "t": "p",
+       "txt": "1. El sistema de estrellas por equipo (todo el año)"
+      },
+      {
+       "t": "lista",
+       "items": [
+        "Dividí el grado en 4 o 5 equipos fijos por mes. Ponéles nombre en inglés: Lions, Penguins, Llamas, Capybaras, Monkeys.",
+        "Pegá la «Tabla de estrellas del grupo» en la pared, con un equipo por fila (o un chico por fila, si el grupo es chico).",
+        "Una estrella se gana por algo concreto: hablar en inglés, escuchar en silencio la consigna, ayudar a un compañero, ordenar el banco a tiempo, animarse a leer en voz alta.",
+        "Regla de oro: las estrellas se ganan y nunca se sacan. Si un equipo se porta mal, simplemente no suma ese día.",
+        "Meta: cuando un equipo completa la fila, gana un Golden Ticket para todo el equipo. Cada mes la tabla arranca de cero."
+       ]
+      },
+      {
+       "t": "p",
+       "txt": "2. Tarjetas de premio sin que nadie quede afuera"
+      },
+      {
+       "t": "lista",
+       "items": [
+        "Imprimí las hojas de tarjetas y recortalas de a una hoja por vez. Guardalas en un sobre en tu carpeta.",
+        "Premiá el esfuerzo, no solo el resultado: «Fantastic effort» vale lo mismo que «Brilliant reading». El chico que más cuesta es el que más necesita la tarjeta.",
+        "Llevá una lista del grado y marcá a quién le diste. Meta: que cada chico reciba al menos una tarjeta por mes.",
+        "Entregala en el Bye de la clase, diciendo en voz alta qué hizo: «Well done, Martina! You listened very well today.»",
+        "Nunca compares («fue el mejor de todos»): la tarjeta dice lo que hizo él, no lo que no hicieron los demás.",
+        "En la tarjeta escribí el nombre y la fecha atrás. Muchos la pegan en el cuaderno y la muestran en casa."
+       ]
+      },
+      {
+       "t": "p",
+       "txt": "3. Diplomas de fin de año"
+      },
+      {
+       "t": "lista",
+       "items": [
+        "Cada chico recibe el diploma de su grado (Certificate of Achievement). Es igual para todos: reconoce el año entero.",
+        "Si querés, sumá un diploma por logro: uno por chico, elegido por su fortaleza. Hay 10 motivos distintos y se pueden repetir. Con 30 chicos, cada diploma sale unas 3 veces.",
+        "Completá el nombre con lapicera y letra grande. Firmá vos y, si podés, que firme también la dirección.",
+        "Entregalos en la última clase, uno por uno, con aplauso del grupo. Leé el motivo en inglés y traducilo."
+       ]
+      },
+      {
+       "t": "nota",
+       "txt": "Truco que funciona: antes de imprimir los diplomas por logro, hacé una lista con el nombre de cada chico y escribí al lado una cosa que hizo bien en el año. Ese dato te dice qué diploma le corresponde y nadie queda sin el suyo."
+      }
+     ]
+    },
+    {
+     "titulo": "Frases de elogio en inglés",
+     "imprimible": false,
+     "bloques": [
+      {
+       "t": "p",
+       "txt": "Usalas todos los días, no solo con la tarjeta. Decí la frase en inglés con gesto y, las primeras veces, la traducción. A las pocas semanas la entienden solos."
+      },
+      {
+       "t": "tabla",
+       "cab": [
+        "En inglés",
+        "Qué significa",
+        "Cuándo usarla"
+       ],
+       "filas": [
+        [
+         "Well done!",
+         "¡Muy bien!",
+         "Para cualquier logro, chico o grande."
+        ],
+        [
+         "Great job!",
+         "¡Gran trabajo!",
+         "Cuando termina una tarea completa."
+        ],
+        [
+         "Good try!",
+         "¡Buen intento!",
+         "Cuando se animó aunque se equivocó."
+        ],
+        [
+         "You can do it!",
+         "¡Vos podés!",
+         "Antes de una tarea que le cuesta."
+        ],
+        [
+         "Much better!",
+         "¡Mucho mejor!",
+         "Cuando mejora respecto de la vez anterior."
+        ],
+        [
+         "I'm proud of you.",
+         "Estoy orgullosa de vos.",
+         "Para un esfuerzo grande o sostenido."
+        ],
+        [
+         "Excellent listening!",
+         "¡Excelente escucha!",
+         "Cuando sigue la consigna en inglés sin traducción."
+        ],
+        [
+         "Beautiful work!",
+         "¡Hermoso trabajo!",
+         "Para un dibujo, un cartel o un cuaderno prolijo."
+        ],
+        [
+         "Thank you for helping.",
+         "Gracias por ayudar.",
+         "Cuando ayuda a un compañero o a vos."
+        ],
+        [
+         "Nice and quiet. Thank you!",
+         "Lindo silencio. ¡Gracias!",
+         "Para un grupo o equipo que se ordenó rápido."
+        ],
+        [
+         "Keep going!",
+         "¡Seguí así!",
+         "Mientras trabaja, para que no afloje."
+        ],
+        [
+         "What a great idea!",
+         "¡Qué buena idea!",
+         "Cuando propone algo propio."
+        ],
+        [
+         "You did it!",
+         "¡Lo lograste!",
+         "Cuando termina algo que le costaba."
+        ],
+        [
+         "Give yourselves a big hand!",
+         "¡Un aplauso para ustedes!",
+         "Para cerrar una actividad grupal."
+        ]
+       ]
+      },
+      {
+       "t": "frase",
+       "en": "Well done, everyone! Give yourselves a big hand!",
+       "es": "¡Muy bien, todos! ¡Un aplauso para ustedes! (Ideal para el Bye.)"
+      }
+     ]
+    },
+    {
+     "titulo": "Cómo usar los Golden Tickets y la nota para la familia",
+     "imprimible": false,
+     "bloques": [
+      {
+       "t": "p",
+       "txt": "Golden Tickets"
+      },
+      {
+       "t": "lista",
+       "items": [
+        "El Golden Ticket es el premio grande: lo gana un equipo que completó su fila de estrellas, o un chico que juntó 5 tarjetas de premio.",
+        "Todos los premios son privilegios de clase, no comida ni regalos: no cuestan plata y no dejan a nadie en desventaja.",
+        "El chico elige qué ticket quiere entre los que tenés recortados. Escribí su nombre atrás y la fecha en que lo usa.",
+        "Usalo la clase siguiente, sin falta. Si se posterga, pierde el efecto."
+       ]
+      },
+      {
+       "t": "frase",
+       "en": "You've got a Golden Ticket! Choose one!",
+       "es": "¡Ganaste un Golden Ticket! ¡Elegí uno!"
+      },
+      {
+       "t": "p",
+       "txt": "Nota para la familia «Good news from English class»"
+      },
+      {
+       "t": "p",
+       "txt": "Salen 2 notas por hoja. Mandala pegada en el cuaderno el día que el chico hizo algo que vale la pena contar. Son 30 segundos para vos y en casa la guardan para siempre."
+      },
+      {
+       "t": "lista",
+       "items": [
+        "Escribí algo concreto: «Today Tomás read a whole page in English!» o «Hoy Sofi ayudó a un compañero a terminar la tarea».",
+        "Podés escribir en castellano: lo importante es que la familia entienda qué hizo bien.",
+        "Priorizá a los chicos que casi nunca llevan buenas noticias a casa. Para ellos cambia todo.",
+        "Anotá en tu lista a quién se la mandaste, así en el año le llega al menos una a cada familia."
+       ]
+      },
+      {
+       "t": "frase",
+       "en": "Take this note home and show your family!",
+       "es": "¡Llevá esta nota a casa y mostrásela a tu familia!"
+      }
+     ]
+    },
+    {
+     "titulo": "Tarjetas de premio · Hoja 1 · Bien hecho",
+     "imprimible": true,
+     "bloques": [
+      {
+       "t": "tarjetas",
+       "items": [
+        {
+         "ic": "star",
+         "en": "Well done!",
+         "es": "¡Muy bien!"
+        },
+        {
+         "ic": "star",
+         "en": "Super star!",
+         "es": "¡Súper estrella!"
+        },
+        {
+         "ic": "happy",
+         "en": "Great job!",
+         "es": "¡Gran trabajo!"
+        },
+        {
+         "ic": "heart",
+         "en": "You did it!",
+         "es": "¡Lo lograste!"
+        },
+        {
+         "ic": "star",
+         "en": "Well done!",
+         "es": "¡Muy bien!"
+        },
+        {
+         "ic": "star",
+         "en": "Super star!",
+         "es": "¡Súper estrella!"
+        },
+        {
+         "ic": "happy",
+         "en": "Great job!",
+         "es": "¡Gran trabajo!"
+        },
+        {
+         "ic": "heart",
+         "en": "You did it!",
+         "es": "¡Lo lograste!"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "titulo": "Tarjetas de premio · Hoja 2 · Escuchar y leer",
+     "imprimible": true,
+     "bloques": [
+      {
+       "t": "tarjetas",
+       "items": [
+        {
+         "ic": "ear",
+         "en": "Great listening!",
+         "es": "¡Excelente escucha!"
+        },
+        {
+         "ic": "book",
+         "en": "Brilliant reading!",
+         "es": "¡Lectura brillante!"
+        },
+        {
+         "ic": "eye",
+         "en": "Eyes on me! Thank you!",
+         "es": "¡Atención perfecta!"
+        },
+        {
+         "ic": "library",
+         "en": "Book lover!",
+         "es": "¡Amante de los libros!"
+        },
+        {
+         "ic": "ear",
+         "en": "Great listening!",
+         "es": "¡Excelente escucha!"
+        },
+        {
+         "ic": "book",
+         "en": "Brilliant reading!",
+         "es": "¡Lectura brillante!"
+        },
+        {
+         "ic": "eye",
+         "en": "Eyes on me! Thank you!",
+         "es": "¡Atención perfecta!"
+        },
+        {
+         "ic": "library",
+         "en": "Book lover!",
+         "es": "¡Amante de los libros!"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "titulo": "Tarjetas de premio · Hoja 3 · Esfuerzo y progreso",
+     "imprimible": true,
+     "bloques": [
+      {
+       "t": "tarjetas",
+       "items": [
+        {
+         "ic": "kite",
+         "en": "Fantastic effort!",
+         "es": "¡Esfuerzo fantástico!"
+        },
+        {
+         "ic": "climb",
+         "en": "Much better!",
+         "es": "¡Mucho mejor!"
+        },
+        {
+         "ic": "run",
+         "en": "Keep going!",
+         "es": "¡Seguí así!"
+        },
+        {
+         "ic": "balloon",
+         "en": "Good try!",
+         "es": "¡Buen intento!"
+        },
+        {
+         "ic": "kite",
+         "en": "Fantastic effort!",
+         "es": "¡Esfuerzo fantástico!"
+        },
+        {
+         "ic": "climb",
+         "en": "Much better!",
+         "es": "¡Mucho mejor!"
+        },
+        {
+         "ic": "run",
+         "en": "Keep going!",
+         "es": "¡Seguí así!"
+        },
+        {
+         "ic": "balloon",
+         "en": "Good try!",
+         "es": "¡Buen intento!"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "titulo": "Tarjetas de premio · Hoja 4 · Compañerismo",
+     "imprimible": true,
+     "bloques": [
+      {
+       "t": "tarjetas",
+       "items": [
+        {
+         "ic": "heart",
+         "en": "Kind friend!",
+         "es": "¡Buen compañero!"
+        },
+        {
+         "ic": "hand",
+         "en": "Great helper!",
+         "es": "¡Gran ayudante!"
+        },
+        {
+         "ic": "ball",
+         "en": "Team player!",
+         "es": "¡Gran trabajo en equipo!"
+        },
+        {
+         "ic": "happy",
+         "en": "Thank you for sharing!",
+         "es": "¡Gracias por compartir!"
+        },
+        {
+         "ic": "heart",
+         "en": "Kind friend!",
+         "es": "¡Buen compañero!"
+        },
+        {
+         "ic": "hand",
+         "en": "Great helper!",
+         "es": "¡Gran ayudante!"
+        },
+        {
+         "ic": "ball",
+         "en": "Team player!",
+         "es": "¡Gran trabajo en equipo!"
+        },
+        {
+         "ic": "happy",
+         "en": "Thank you for sharing!",
+         "es": "¡Gracias por compartir!"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "titulo": "Tarjetas de premio · Hoja 5 · Hablar y crear",
+     "imprimible": true,
+     "bloques": [
+      {
+       "t": "tarjetas",
+       "items": [
+        {
+         "ic": "mouth",
+         "en": "Super speaker!",
+         "es": "¡Gran pronunciación!"
+        },
+        {
+         "ic": "art",
+         "en": "Beautiful work!",
+         "es": "¡Hermoso trabajo!"
+        },
+        {
+         "ic": "music",
+         "en": "Singing star!",
+         "es": "¡Estrella del canto!"
+        },
+        {
+         "ic": "pencil",
+         "en": "Neat writing!",
+         "es": "¡Letra prolija!"
+        },
+        {
+         "ic": "mouth",
+         "en": "Super speaker!",
+         "es": "¡Gran pronunciación!"
+        },
+        {
+         "ic": "art",
+         "en": "Beautiful work!",
+         "es": "¡Hermoso trabajo!"
+        },
+        {
+         "ic": "music",
+         "en": "Singing star!",
+         "es": "¡Estrella del canto!"
+        },
+        {
+         "ic": "pencil",
+         "en": "Neat writing!",
+         "es": "¡Letra prolija!"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "titulo": "Tarjetas de premio · Hoja 6 · Orden y rutina",
+     "imprimible": true,
+     "bloques": [
+      {
+       "t": "tarjetas",
+       "items": [
+        {
+         "ic": "clock",
+         "en": "Ready on time!",
+         "es": "¡Listo a tiempo!"
+        },
+        {
+         "ic": "desk",
+         "en": "Tidy desk!",
+         "es": "¡Banco ordenado!"
+        },
+        {
+         "ic": "english",
+         "en": "English only!",
+         "es": "¡Todo en inglés!"
+        },
+        {
+         "ic": "star",
+         "en": "Brilliant idea!",
+         "es": "¡Idea brillante!"
+        },
+        {
+         "ic": "clock",
+         "en": "Ready on time!",
+         "es": "¡Listo a tiempo!"
+        },
+        {
+         "ic": "desk",
+         "en": "Tidy desk!",
+         "es": "¡Banco ordenado!"
+        },
+        {
+         "ic": "english",
+         "en": "English only!",
+         "es": "¡Todo en inglés!"
+        },
+        {
+         "ic": "star",
+         "en": "Brilliant idea!",
+         "es": "¡Idea brillante!"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "titulo": "Golden Tickets para recortar",
+     "imprimible": true,
+     "bloques": [
+      {
+       "t": "tarjetas",
+       "items": [
+        {
+         "ic": "music",
+         "en": "Golden Ticket · Choose the song!",
+         "es": "Elegís la canción de la clase."
+        },
+        {
+         "ic": "ball",
+         "en": "Golden Ticket · Choose the game!",
+         "es": "Elegís el juego del Hello."
+        },
+        {
+         "ic": "book",
+         "en": "Golden Ticket · Pick the story!",
+         "es": "Elegís el cuento que leemos."
+        },
+        {
+         "ic": "star",
+         "en": "Golden Ticket · Teacher's helper!",
+         "es": "Sos ayudante de la profe por un día."
+        },
+        {
+         "ic": "chair",
+         "en": "Golden Ticket · Sit with a friend!",
+         "es": "Te sentás con quien quieras una clase."
+        },
+        {
+         "ic": "board",
+         "en": "Golden Ticket · Draw on the board!",
+         "es": "Dibujás en el pizarrón al final."
+        },
+        {
+         "ic": "run",
+         "en": "Golden Ticket · Line leader!",
+         "es": "Encabezás la fila todo el día."
+        },
+        {
+         "ic": "crayon",
+         "en": "Golden Ticket · Free drawing time!",
+         "es": "Cinco minutos de dibujo libre."
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "titulo": "Tabla de estrellas del grupo",
+     "imprimible": true,
+     "bloques": [
+      {
+       "t": "lineas",
+       "n": 1,
+       "prompt": "Our Star Chart · Grade: ______   Month: ______________"
+      },
+      {
+       "t": "tabla",
+       "cab": [
+        "Name / Team",
+        "1",
+        "2",
+        "3",
+        "4",
+        "5",
+        "6",
+        "7",
+        "8",
+        "9",
+        "10"
+       ],
+       "filas": [
+        [
+         "",
+         "",
+         "",
+         "",
+         "",
+         "",
+         "",
+         "",
+         "",
+         "",
+         ""
+        ],
+        [
+         "",
+         "",
+         "",
+         "",
+         "",
+         "",
+         "",
+         "",
+         "",
+         "",
+         ""
+        ],
+        [
+         "",
+         "",
+         "",
+         "",
+         "",
+         "",
+         "",
+         "",
+         "",
+         "",
+         ""
+        ],
+        [
+         "",
+         "",
+         "",
+         "",
+         "",
+         "",
+         "",
+         "",
+         "",
+         "",
+         ""
+        ],
+        [
+         "",
+         "",
+         "",
+         "",
+         "",
+         "",
+         "",
+         "",
+         "",
+         "",
+         ""
+        ],
+        [
+         "",
+         "",
+         "",
+         "",
+         "",
+         "",
+         "",
+         "",
+         "",
+         "",
+         ""
+        ],
+        [
+         "",
+         "",
+         "",
+         "",
+         "",
+         "",
+         "",
+         "",
+         "",
+         "",
+         ""
+        ],
+        [
+         "",
+         "",
+         "",
+         "",
+         "",
+         "",
+         "",
+         "",
+         "",
+         "",
+         ""
+        ],
+        [
+         "",
+         "",
+         "",
+         "",
+         "",
+         "",
+         "",
+         "",
+         "",
+         "",
+         ""
+        ],
+        [
+         "",
+         "",
+         "",
+         "",
+         "",
+         "",
+         "",
+         "",
+         "",
+         "",
+         ""
+        ],
+        [
+         "",
+         "",
+         "",
+         "",
+         "",
+         "",
+         "",
+         "",
+         "",
+         "",
+         ""
+        ],
+        [
+         "",
+         "",
+         "",
+         "",
+         "",
+         "",
+         "",
+         "",
+         "",
+         "",
+         ""
+        ]
+       ]
+      },
+      {
+       "t": "p",
+       "txt": "Una estrella por casilla. Fila completa = Golden Ticket. Stars are never taken away!"
+      }
+     ]
+    },
+    {
+     "titulo": "My stars (tabla individual)",
+     "imprimible": true,
+     "bloques": [
+      {
+       "t": "lineas",
+       "n": 1,
+       "prompt": "Name: ____________________________   Grade: ______"
+      },
+      {
+       "t": "p",
+       "txt": "MY STARS.  Colour a star every time you get one!  (Pintá una casilla cada vez que ganás una estrella.)"
+      },
+      {
+       "t": "tabla",
+       "cab": [
+        "Week",
+        "Mon",
+        "Tue",
+        "Wed",
+        "Thu",
+        "Fri"
+       ],
+       "filas": [
+        [
+         "Week 1",
+         "",
+         "",
+         "",
+         "",
+         ""
+        ],
+        [
+         "Week 2",
+         "",
+         "",
+         "",
+         "",
+         ""
+        ],
+        [
+         "Week 3",
+         "",
+         "",
+         "",
+         "",
+         ""
+        ],
+        [
+         "Week 4",
+         "",
+         "",
+         "",
+         "",
+         ""
+        ],
+        [
+         "Week 5",
+         "",
+         "",
+         "",
+         "",
+         ""
+        ],
+        [
+         "Week 6",
+         "",
+         "",
+         "",
+         "",
+         ""
+        ],
+        [
+         "Week 7",
+         "",
+         "",
+         "",
+         "",
+         ""
+        ],
+        [
+         "Week 8",
+         "",
+         "",
+         "",
+         "",
+         ""
+        ],
+        [
+         "Week 9",
+         "",
+         "",
+         "",
+         "",
+         ""
+        ],
+        [
+         "Week 10",
+         "",
+         "",
+         "",
+         "",
+         ""
+        ]
+       ]
+      },
+      {
+       "t": "lineas",
+       "n": 1,
+       "prompt": "My goal this month (mi meta del mes): ________________________________"
+      },
+      {
+       "t": "lineas",
+       "n": 1,
+       "prompt": "I'm proud of… (estoy orgulloso/a de…): ________________________________"
+      }
+     ]
+    },
+    {
+     "titulo": "Nota para la familia · Good news from English class",
+     "imprimible": true,
+     "bloques": [
+      {
+       "t": "p",
+       "txt": "GOOD NEWS FROM ENGLISH CLASS!  ·  ¡Buenas noticias de la clase de inglés!"
+      },
+      {
+       "t": "lineas",
+       "n": 1,
+       "prompt": "Dear family of (querida familia de) ______________________________"
+      },
+      {
+       "t": "lineas",
+       "n": 3,
+       "prompt": "Today… (hoy…)"
+      },
+      {
+       "t": "lineas",
+       "n": 1,
+       "prompt": "Teacher: ____________________   Date: ____________"
+      },
+      {
+       "t": "p",
+       "txt": "- - - - - - - - - - - - - - - - - - - - recortá acá - - - - - - - - - - - - - - - - - - - -"
+      },
+      {
+       "t": "p",
+       "txt": "GOOD NEWS FROM ENGLISH CLASS!  ·  ¡Buenas noticias de la clase de inglés!"
+      },
+      {
+       "t": "lineas",
+       "n": 1,
+       "prompt": "Dear family of (querida familia de) ______________________________"
+      },
+      {
+       "t": "lineas",
+       "n": 3,
+       "prompt": "Today… (hoy…)"
+      },
+      {
+       "t": "lineas",
+       "n": 1,
+       "prompt": "Teacher: ____________________   Date: ____________"
+      }
+     ]
+    },
+    {
+     "titulo": "Diploma de fin de año · 1.º grado",
+     "imprimible": true,
+     "bloques": [
+      {
+       "t": "diploma",
+       "titulo": "Certificate of Achievement · English · 1st grade 2027",
+       "entrega": "This certificate is awarded to",
+       "motivo": "for a wonderful first year of English full of songs, colours and smiles",
+       "firma": "Teacher",
+       "fecha": "Date",
+       "ic": "happy"
+      }
+     ]
+    },
+    {
+     "titulo": "Diploma de fin de año · 2.º grado",
+     "imprimible": true,
+     "bloques": [
+      {
+       "t": "diploma",
+       "titulo": "Certificate of Achievement · English · 2nd grade 2027",
+       "entrega": "This certificate is awarded to",
+       "motivo": "for learning, playing and growing in English all year long",
+       "firma": "Teacher",
+       "fecha": "Date",
+       "ic": "star"
+      }
+     ]
+    },
+    {
+     "titulo": "Diploma de fin de año · 3.º grado",
+     "imprimible": true,
+     "bloques": [
+      {
+       "t": "diploma",
+       "titulo": "Certificate of Achievement · English · 3rd grade 2027",
+       "entrega": "This certificate is awarded to",
+       "motivo": "for reading, writing and sharing new words in English this year",
+       "firma": "Teacher",
+       "fecha": "Date",
+       "ic": "book"
+      }
+     ]
+    },
+    {
+     "titulo": "Diploma de fin de año · 4.º grado",
+     "imprimible": true,
+     "bloques": [
+      {
+       "t": "diploma",
+       "titulo": "Certificate of Achievement · English · 4th grade 2027",
+       "entrega": "This certificate is awarded to",
+       "motivo": "for a great year of English with effort, curiosity and good teamwork",
+       "firma": "Teacher",
+       "fecha": "Date",
+       "ic": "english"
+      }
+     ]
+    },
+    {
+     "titulo": "Diploma de fin de año · 5.º grado",
+     "imprimible": true,
+     "bloques": [
+      {
+       "t": "diploma",
+       "titulo": "Certificate of Achievement · English · 5th grade 2027",
+       "entrega": "This certificate is awarded to",
+       "motivo": "for working hard and speaking up in English all year long",
+       "firma": "Teacher",
+       "fecha": "Date",
+       "ic": "globe"
+      }
+     ]
+    },
+    {
+     "titulo": "Diploma de fin de año · 6.º grado",
+     "imprimible": true,
+     "bloques": [
+      {
+       "t": "diploma",
+       "titulo": "Certificate of Achievement · English · 6th grade 2027",
+       "entrega": "This certificate is awarded to",
+       "motivo": "for a brilliant year of English: reading, writing and talking with confidence",
+       "firma": "Teacher",
+       "fecha": "Date",
+       "ic": "pencil"
+      }
+     ]
+    },
+    {
+     "titulo": "Diploma de fin de año · 7.º grado",
+     "imprimible": true,
+     "bloques": [
+      {
+       "t": "diploma",
+       "titulo": "Certificate of Achievement · English · 7th grade 2027",
+       "entrega": "This certificate is awarded to",
+       "motivo": "for finishing primary school English with effort, progress and great ideas",
+       "firma": "Teacher",
+       "fecha": "Date",
+       "ic": "school"
+      }
+     ]
+    },
+    {
+     "titulo": "Diploma por logro · Mejor esfuerzo",
+     "imprimible": true,
+     "bloques": [
+      {
+       "t": "diploma",
+       "titulo": "Best Effort Award",
+       "entrega": "This certificate is awarded to",
+       "motivo": "for always trying your best, even when it was difficult",
+       "firma": "Teacher",
+       "fecha": "Date",
+       "ic": "star"
+      }
+     ]
+    },
+    {
+     "titulo": "Diploma por logro · Gran lector",
+     "imprimible": true,
+     "bloques": [
+      {
+       "t": "diploma",
+       "titulo": "Super Reader Award",
+       "entrega": "This certificate is awarded to",
+       "motivo": "for reading in English with interest and courage",
+       "firma": "Teacher",
+       "fecha": "Date",
+       "ic": "book"
+      }
+     ]
+    },
+    {
+     "titulo": "Diploma por logro · Gran oyente",
+     "imprimible": true,
+     "bloques": [
+      {
+       "t": "diploma",
+       "titulo": "Great Listener Award",
+       "entrega": "This certificate is awarded to",
+       "motivo": "for listening carefully and following instructions in English",
+       "firma": "Teacher",
+       "fecha": "Date",
+       "ic": "ear"
+      }
+     ]
+    },
+    {
+     "titulo": "Diploma por logro · Buen compañero",
+     "imprimible": true,
+     "bloques": [
+      {
+       "t": "diploma",
+       "titulo": "Kind Friend Award",
+       "entrega": "This certificate is awarded to",
+       "motivo": "for helping your classmates and being kind every day",
+       "firma": "Teacher",
+       "fecha": "Date",
+       "ic": "heart"
+      }
+     ]
+    },
+    {
+     "titulo": "Diploma por logro · Gran progreso",
+     "imprimible": true,
+     "bloques": [
+      {
+       "t": "diploma",
+       "titulo": "Amazing Progress Award",
+       "entrega": "This certificate is awarded to",
+       "motivo": "for making amazing progress in English this year",
+       "firma": "Teacher",
+       "fecha": "Date",
+       "ic": "kite"
+      }
+     ]
+    },
+    {
+     "titulo": "Diploma por logro · Creatividad",
+     "imprimible": true,
+     "bloques": [
+      {
+       "t": "diploma",
+       "titulo": "Creative Star Award",
+       "entrega": "This certificate is awarded to",
+       "motivo": "for your creative ideas, drawings and stories in English",
+       "firma": "Teacher",
+       "fecha": "Date",
+       "ic": "art"
+      }
+     ]
+    },
+    {
+     "titulo": "Diploma por logro · Participación",
+     "imprimible": true,
+     "bloques": [
+      {
+       "t": "diploma",
+       "titulo": "Super Participation Award",
+       "entrega": "This certificate is awarded to",
+       "motivo": "for raising your hand and taking part in every English class",
+       "firma": "Teacher",
+       "fecha": "Date",
+       "ic": "hand"
+      }
+     ]
+    },
+    {
+     "titulo": "Diploma por logro · Buena pronunciación",
+     "imprimible": true,
+     "bloques": [
+      {
+       "t": "diploma",
+       "titulo": "Super Speaker Award",
+       "entrega": "This certificate is awarded to",
+       "motivo": "for speaking English clearly and with confidence",
+       "firma": "Teacher",
+       "fecha": "Date",
+       "ic": "mouth"
+      }
+     ]
+    },
+    {
+     "titulo": "Diploma por logro · Cuaderno prolijo",
+     "imprimible": true,
+     "bloques": [
+      {
+       "t": "diploma",
+       "titulo": "Neat Work Award",
+       "entrega": "This certificate is awarded to",
+       "motivo": "for keeping beautiful, tidy and complete work in your English notebook",
+       "firma": "Teacher",
+       "fecha": "Date",
+       "ic": "pencil"
+      }
+     ]
+    },
+    {
+     "titulo": "Diploma por logro · Canto y ritmo",
+     "imprimible": true,
+     "bloques": [
+      {
+       "t": "diploma",
+       "titulo": "Music Star Award",
+       "entrega": "This certificate is awarded to",
+       "motivo": "for singing English songs and chants with energy and joy",
+       "firma": "Teacher",
+       "fecha": "Date",
+       "ic": "music"
+      }
+     ]
+    }
+   ]
+  }
  ]
 };
