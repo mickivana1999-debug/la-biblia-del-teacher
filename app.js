@@ -10,6 +10,8 @@
     precioSecundaria: 'AR$ 12.990',
     mailAyuda: 'plataformacreativa11@gmail.com'
   };
+  var SEC = B.modo === 'secundaria';
+  var CURSO = SEC ? 'año' : 'grado', CURSOS = SEC ? 'años' : 'grados';
   var COLORES = ['azul', 'rojo', 'amarillo'];
   var NIVEL_CORTO = ['Nivel 1', 'Nivel 2', 'Nivel 3'];
   var $app = document.getElementById('app');
@@ -176,16 +178,16 @@
 
   function inicio() {
     var h = '<header class="portada"><div class="marca"><span class="sello">2027</span><h1>La Biblia del<br>Teacher</h1></div>' +
-      '<p>Tu ciclo lectivo listo · Inglés de 1.º a 7.º grado</p>' +
+      '<p>Tu ciclo lectivo listo · Inglés ' + (SEC ? 'de 1.º a 6.º año · Secundaria' : 'de 1.º a 7.º grado') + '</p>' +
       '<button class="instalar" id="btnInstalar" hidden>' + ICO.bajar + ' Instalar en el celular</button></header>' +
-      '<main class="contenido"><h2 class="titulo-sec">¿Qué grado das?</h2><div class="grados">';
+      '<main class="contenido"><h2 class="titulo-sec">¿Qué ' + CURSO + ' das?</h2><div class="grados">';
     B.grados.forEach(function (g, i) {
-      h += '<a class="tile ' + COLORES[i % 3] + '" href="#/g/' + g.grado + '"><span class="tile-n">' + g.grado + '.º</span><span class="tile-t">grado</span>' + ICO.flecha + '</a>';
+      h += '<a class="tile ' + COLORES[i % 3] + '" href="#/g/' + g.grado + '"><span class="tile-n">' + g.grado + '.º</span><span class="tile-t">' + CURSO + '</span>' + ICO.flecha + '</a>';
     });
     h += '<a class="tile plan" href="#/plan"><span class="tile-t">Planificación<br>anual</span>' + ICO.bajar + '</a></div>' +
-      '<a class="aviso-mes" href="#/g/1/u1"><b>Marzo · Unidad 1 · Hello, school!</b><span>El mismo tema en todos los grados: con un solo tema por mes, tus flashcards y afiches sirven para todas tus escuelas.</span></a>' +
-      '<a class="card-bonus" href="#/bonus"><b>Tus 7 bonus</b><span>Primera semana · 40 arranques · suplencias · boletín · inclusión · actos · agenda</span>' + ICO.flecha + '</a>' +
-      '<a class="card-secundaria" href="#/secundaria">' + ICO.candado + '<div><b>Secundaria (1.º a 6.º año)</b><span>Sumala a tu Biblia</span></div>' + ICO.flecha + '</a>' +
+      '<a class="aviso-mes" href="#/g/1/u1"><b>Marzo · Unidad 1 · Hello, school!</b><span>El mismo tema en todos los ' + CURSOS + ': con un solo tema por mes, tus flashcards y afiches sirven para todas tus escuelas.</span></a>' +
+      (SEC || !B.bonus.length ? '' : '<a class="card-bonus" href="#/bonus"><b>Tus 7 bonus</b><span>Primera semana · 40 arranques · suplencias · boletín · inclusión · actos · agenda</span>' + ICO.flecha + '</a>') +
+      (SEC ? '' : '<a class="card-secundaria" href="#/secundaria">' + ICO.candado + '<div><b>Secundaria (1.º a 6.º año)</b><span>Sumala a tu Biblia</span></div>' + ICO.flecha + '</a>') +
       '</main>';
     $app.innerHTML = h;
     prepararInstalar();
@@ -197,7 +199,7 @@
     g.disponibles.forEach(function (u, i) {
       h += '<a class="unidad-abierta ' + COLORES[(n - 1 + i) % 3] + '" href="#/g/' + n + '/u' + u.u + '"><small>Unidad ' + u.u + ' · ' + esc(u.mes) + '</small><b>' + esc(u.tema_en) + '</b><span>' + u.hojas.length + ' hojas · 3 niveles · audios · clase paso a paso</span>' + ICO.flecha + '</a>';
     });
-    h += '<h2 class="titulo-sec">El plan del año</h2><p class="nota">«Un tema por mes»: el mismo tema en todos los grados.</p><ol class="plan-anio">';
+    h += '<h2 class="titulo-sec">El plan del año</h2><p class="nota">«Un tema por mes»: el mismo tema en todos los ' + CURSOS + '.</p><ol class="plan-anio">';
     g.plan.forEach(function (u) {
       if (u.u === 5) h += '<li class="comodin"><span class="mes">Julio</span><div><b>2 semanas comodín</b><span>Receso de invierno, repaso y actos.</span></div></li>';
       var fila = '<span class="mes">' + esc(u.mes) + '</span><div><b>U' + u.u + ' · ' + esc(u.tema_en) + '</b><span>' + esc(u.tema_es) + ' · ' + esc(u.frases) + '</span></div>';
@@ -416,9 +418,9 @@
   }
 
   function pantallaPlan() {
-    var h = barra('Planificación anual 2027', '#/', 'Los 7 grados · 8 unidades · lista para presentar') + '<main class="contenido">' +
-      '<a class="boton grande" href="descargas/planificacion-anual-2027-ingles-primaria.docx" download>' + ICO.bajar + ' Bajar en Word (editable)</a>' +
-      '<p class="nota">Fundamentación, ejes NAP, evaluación y el cuadro de cada grado: mes, tema, frases y vocabulario. Completá escuela y docente, y presentala.</p>';
+    var h = barra('Planificación anual 2027', '#/', (SEC ? 'Los 6 años' : 'Los 7 grados') + ' · 8 unidades · lista para presentar') + '<main class="contenido">' +
+      '<a class="boton grande" href="descargas/planificacion-anual-2027-ingles-' + (SEC ? 'secundaria' : 'primaria') + '.docx" download>' + ICO.bajar + ' Bajar en Word (editable)</a>' +
+      '<p class="nota">Fundamentación, ejes NAP, evaluación y el cuadro de cada ' + CURSO + ': mes, tema, frases y vocabulario. Completá escuela y docente, y presentala.</p>';
     B.grados.forEach(function (g) {
       h += '<details class="plan-grado"><summary>' + esc(g.titulo) + '</summary><table><thead><tr><th>Mes</th><th>Tema</th><th>Frases</th><th>Vocabulario</th></tr></thead><tbody>';
       g.plan.forEach(function (u) { h += '<tr><td>' + esc(u.mes) + '</td><td><b>' + esc(u.tema_en) + '</b></td><td>' + esc(u.frases) + '</td><td>' + esc(u.vocabulario) + '</td></tr>'; });
@@ -438,7 +440,7 @@
   function pantallaAyuda() {
     $app.innerHTML = barra('Ayuda', '#/') + '<main class="contenido">' +
       '<details class="faq" open><summary>¿Cómo la instalo en el celular?</summary><p><b>Android:</b> tocá «Instalar en el celular» en el inicio (o el menú ⋮ del navegador → «Instalar app»). <b>iPhone:</b> abrila en Safari → botón Compartir → «Agregar a inicio».</p></details>' +
-      '<details class="faq"><summary>¿Funciona sin internet?</summary><p>Lo que ya abriste queda guardado en el celular. Para los audios, entrá a tu grado y tocá «Guardar los audios en el celular» con wifi.</p></details>' +
+      '<details class="faq"><summary>¿Funciona sin internet?</summary><p>Lo que ya abriste queda guardado en el celular. Para los audios, entrá a tu ' + CURSO + ' y tocá «Guardar los audios en el celular» con wifi.</p></details>' +
       '<details class="faq"><summary>¿Cómo imprimo una hoja?</summary><p>Entrá a la hoja → pestaña «Hoja» → elegí el nivel → «Imprimir». Sale en blanco y negro, lista para fotocopiar. Desde el celu podés «Guardar como PDF» y mandarla a la fotocopiadora.</p></details>' +
       '<details class="faq"><summary>¿Y si no tengo parlante?</summary><p>En la pestaña «Audio» está el texto para leerlo vos en voz alta, en inglés y en castellano.</p></details>' +
       '<details class="faq"><summary>¿Tiene suscripción?</summary><p>No. Pagás una vez y es tuya para siempre.</p></details>' +
@@ -494,6 +496,7 @@
 
   window.ACCESO.verificar().then(function (a) {
     if (a && a.secundaria) CONFIG.linkSecundaria = '#/secundaria'; // a futuro: abrir el contenido comprado
+    if (SEC) document.querySelectorAll('.nav-abajo a[data-s="secundaria"],.nav-abajo a[data-s="bonus"]').forEach(function (a) { a.remove(); });
     window.addEventListener('hashchange', ruta);
     ruta();
   });
