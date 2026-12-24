@@ -599,7 +599,134 @@ window.BIBLIA = {
         }
        }
       }
-     ]
+     ],
+     "flash": [
+      {
+       "ic": "balloon",
+       "en": "balloon"
+      },
+      {
+       "ic": "pencil",
+       "en": "pencil"
+      },
+      {
+       "ic": "book",
+       "en": "book"
+      },
+      {
+       "ic": "bag",
+       "en": "bag"
+      },
+      {
+       "ic": "crayon",
+       "en": "crayon"
+      },
+      {
+       "ic": "rubber",
+       "en": "rubber"
+      },
+      {
+       "ic": "ruler",
+       "en": "ruler"
+      },
+      {
+       "ic": "boy",
+       "en": "boy"
+      },
+      {
+       "ic": "school",
+       "en": "school"
+      },
+      {
+       "ic": "sad",
+       "en": "sad"
+      },
+      {
+       "ic": "girl",
+       "en": "girl"
+      },
+      {
+       "ic": "happy",
+       "en": "happy"
+      }
+     ],
+     "cuento": {
+      "grado": 1,
+      "u": 1,
+      "titulo_en": "Hello, red crayon!",
+      "titulo_es": "¡Hola, crayón rojo!",
+      "paginas": [
+       {
+        "ic": [
+         "boy",
+         "school"
+        ],
+        "en": "Hello! I'm Joaco. Hello, school!",
+        "es": "¡Hola! Soy Joaco. ¡Hola, escuela!"
+       },
+       {
+        "ic": [
+         "bag",
+         "pencil",
+         "book"
+        ],
+        "en": "A blue bag! A pencil, a book…",
+        "es": "¡Una mochila azul! Un lápiz, un libro…"
+       },
+       {
+        "ic": [
+         "boy",
+         "sad",
+         "crayon"
+        ],
+        "en": "Oh no! No red crayon!",
+        "es": "¡Ay, no! ¡No hay crayón rojo!"
+       },
+       {
+        "ic": [
+         "girl",
+         "crayon"
+        ],
+        "en": "Hello! I'm Sofi. It's red!",
+        "es": "¡Hola! Soy Sofi. ¡Es rojo!"
+       },
+       {
+        "ic": [
+         "boy",
+         "happy",
+         "crayon"
+        ],
+        "en": "Thank you, Sofi! Hello, red crayon!",
+        "es": "¡Gracias, Sofi! ¡Hola, crayón rojo!"
+       },
+       {
+        "ic": [
+         "boy",
+         "girl"
+        ],
+        "en": "Goodbye, Sofi! Goodbye, school!",
+        "es": "¡Chau, Sofi! ¡Chau, escuela!"
+       }
+      ],
+      "preguntas": [
+       {
+        "en": "What colour is the bag?",
+        "es": "¿De qué color es la mochila?",
+        "ok": "Blue. / It's blue."
+       },
+       {
+        "en": "What colour is Sofi's crayon?",
+        "es": "¿De qué color es el crayón de Sofi?",
+        "ok": "Red. / It's red."
+       },
+       {
+        "en": "What's in the bag?",
+        "es": "¿Qué hay en la mochila?",
+        "ok": "A pencil and a book."
+       }
+      ],
+      "id": "g1-u1-cuento"
+     }
     },
     {
      "u": 2,
@@ -1080,7 +1207,144 @@ window.BIBLIA = {
         }
        }
       }
-     ]
+     ],
+     "flash": [
+      {
+       "ic": "mum",
+       "en": "mum"
+      },
+      {
+       "ic": "dad",
+       "en": "dad"
+      },
+      {
+       "ic": "grandma",
+       "en": "grandma"
+      },
+      {
+       "ic": "grandpa",
+       "en": "grandpa"
+      },
+      {
+       "ic": "boy",
+       "en": "boy"
+      },
+      {
+       "ic": "girl",
+       "en": "girl"
+      },
+      {
+       "ic": "head",
+       "en": "head"
+      },
+      {
+       "ic": "eye",
+       "en": "eye"
+      },
+      {
+       "ic": "nose",
+       "en": "nose"
+      },
+      {
+       "ic": "mouth",
+       "en": "mouth"
+      },
+      {
+       "ic": "ear",
+       "en": "ear"
+      },
+      {
+       "ic": "hand",
+       "en": "hand"
+      },
+      {
+       "ic": "baby",
+       "en": "baby"
+      },
+      {
+       "ic": "sad",
+       "en": "sad"
+      },
+      {
+       "ic": "happy",
+       "en": "happy"
+      }
+     ],
+     "cuento": {
+      "grado": 1,
+      "u": 2,
+      "titulo_en": "Grandpa's red nose",
+      "titulo_es": "La nariz roja del abuelo",
+      "paginas": [
+       {
+        "ic": [
+         "girl",
+         "baby"
+        ],
+        "en": "This is my baby brother, Leo.",
+        "es": "Este es mi hermanito bebé, Leo."
+       },
+       {
+        "ic": [
+         "baby",
+         "sad"
+        ],
+        "en": "Waaa! Waaa! Oh no, Leo!",
+        "es": "¡Buaaa! ¡Buaaa! ¡Ay, no, Leo!"
+       },
+       {
+        "ic": [
+         "mum",
+         "baby"
+        ],
+        "en": "Mum: “Touch your nose, Leo!” Waaa!",
+        "es": "Mamá: «¡Tocate la nariz, Leo!». ¡Buaaa!"
+       },
+       {
+        "ic": [
+         "dad",
+         "baby"
+        ],
+        "en": "Dad: “Touch your ears, Leo!” Waaa!",
+        "es": "Papá: «¡Tocate las orejas, Leo!». ¡Buaaa!"
+       },
+       {
+        "ic": [
+         "grandma",
+         "baby"
+        ],
+        "en": "Grandma: “Clap your hands, Leo!” Waaa!",
+        "es": "Abuela: «¡Aplaudí, Leo!». ¡Buaaa!"
+       },
+       {
+        "ic": [
+         "grandpa",
+         "nose",
+         "happy"
+        ],
+        "en": "Look! Grandpa's big red nose! Ha, ha!",
+        "es": "¡Mirá! ¡La narizota roja del abuelo! ¡Ja, ja!"
+       }
+      ],
+      "preguntas": [
+       {
+        "en": "Who is Leo?",
+        "es": "¿Quién es Leo?",
+        "ok": "The baby. / My baby brother."
+       },
+       {
+        "en": "Dad: “Touch your…?”",
+        "es": "Papá dice: «Tocate las…».",
+        "ok": "Ears!"
+       },
+       {
+        "en": "What colour is Grandpa's nose?",
+        "es": "¿De qué color es la nariz del abuelo?",
+        "ok": "Red. / It's red."
+       }
+      ],
+      "id": "g1-u2-cuento"
+     }
     },
     {
      "u": 3,
@@ -1548,7 +1812,145 @@ window.BIBLIA = {
         }
        }
       }
-     ]
+     ],
+     "flash": [
+      {
+       "ic": "tshirt",
+       "en": "T-shirt"
+      },
+      {
+       "ic": "hat",
+       "en": "hat"
+      },
+      {
+       "ic": "dress",
+       "en": "dress"
+      },
+      {
+       "ic": "shoes",
+       "en": "shoes"
+      },
+      {
+       "ic": "socks",
+       "en": "socks"
+      },
+      {
+       "ic": "trousers",
+       "en": "trousers"
+      },
+      {
+       "ic": "happy",
+       "en": "happy"
+      },
+      {
+       "ic": "sad",
+       "en": "sad"
+      },
+      {
+       "ic": "tired",
+       "en": "tired"
+      },
+      {
+       "ic": "hungry",
+       "en": "hungry"
+      },
+      {
+       "ic": "boy",
+       "en": "boy"
+      },
+      {
+       "ic": "bed",
+       "en": "bed"
+      },
+      {
+       "ic": "dad",
+       "en": "dad"
+      },
+      {
+       "ic": "grandma",
+       "en": "grandma"
+      },
+      {
+       "ic": "mum",
+       "en": "mum"
+      }
+     ],
+     "cuento": {
+      "grado": 1,
+      "u": 3,
+      "titulo_en": "Benja gets dressed",
+      "titulo_es": "Benja se viste",
+      "paginas": [
+       {
+        "ic": [
+         "boy",
+         "tired",
+         "bed"
+        ],
+        "en": "I'm Benja. I'm tired. Yawn!",
+        "es": "Soy Benja. Estoy cansado. ¡Aaah! (bostezo)"
+       },
+       {
+        "ic": [
+         "dad",
+         "trousers"
+        ],
+        "en": "Dad's trousers? No, no, no!",
+        "es": "¿El pantalón de papá? ¡No, no, no!"
+       },
+       {
+        "ic": [
+         "grandma",
+         "hat"
+        ],
+        "en": "Grandma's hat? No, no, no!",
+        "es": "¿El sombrero de la abuela? ¡No, no, no!"
+       },
+       {
+        "ic": [
+         "mum",
+         "dress"
+        ],
+        "en": "Mum's dress? No, no, no!",
+        "es": "¿El vestido de mamá? ¡No, no, no!"
+       },
+       {
+        "ic": [
+         "tshirt",
+         "socks",
+         "shoes"
+        ],
+        "en": "My T-shirt, my socks, my shoes! Yes!",
+        "es": "¡Mi remera, mis medias, mis zapatos! ¡Sí!"
+       },
+       {
+        "ic": [
+         "boy",
+         "happy"
+        ],
+        "en": "I'm happy! And I'm hungry!",
+        "es": "¡Estoy contento! ¡Y tengo hambre!"
+       }
+      ],
+      "preguntas": [
+       {
+        "en": "Is Benja tired?",
+        "es": "¿Benja está cansado?",
+        "ok": "Yes!"
+       },
+       {
+        "en": "Is the hat Grandma's or Benja's?",
+        "es": "¿El sombrero es de la abuela o de Benja?",
+        "ok": "Grandma's!"
+       },
+       {
+        "en": "Is Benja happy or sad at the end?",
+        "es": "Al final, ¿Benja está contento o triste?",
+        "ok": "Happy! (and hungry)"
+       }
+      ],
+      "id": "g1-u3-cuento"
+     }
     },
     {
      "u": 4,
@@ -2046,7 +2448,125 @@ window.BIBLIA = {
         }
        }
       }
-     ]
+     ],
+     "flash": [
+      {
+       "ic": "apple",
+       "en": "apple"
+      },
+      {
+       "ic": "banana",
+       "en": "banana"
+      },
+      {
+       "ic": "orange",
+       "en": "orange"
+      },
+      {
+       "ic": "pear",
+       "en": "pear"
+      },
+      {
+       "ic": "grapes",
+       "en": "grapes"
+      },
+      {
+       "ic": "bread",
+       "en": "bread"
+      },
+      {
+       "ic": "milk",
+       "en": "milk"
+      },
+      {
+       "ic": "girl",
+       "en": "girl"
+      },
+      {
+       "ic": "hungry",
+       "en": "hungry"
+      },
+      {
+       "ic": "grandma",
+       "en": "grandma"
+      },
+      {
+       "ic": "happy",
+       "en": "happy"
+      }
+     ],
+     "cuento": {
+      "grado": 1,
+      "u": 4,
+      "titulo_en": "Mili is hungry",
+      "titulo_es": "Mili tiene hambre",
+      "paginas": [
+       {
+        "ic": [
+         "girl",
+         "hungry"
+        ],
+        "en": "I'm Mili. I'm hungry!",
+        "es": "Soy Mili. ¡Tengo hambre!"
+       },
+       {
+        "ic": [
+         "apple"
+        ],
+        "en": "An apple? Hmm… no, thank you.",
+        "es": "¿Una manzana? Mmm… no, gracias."
+       },
+       {
+        "ic": [
+         "banana"
+        ],
+        "en": "A banana? Hmm… no, thank you.",
+        "es": "¿Una banana? Mmm… no, gracias."
+       },
+       {
+        "ic": [
+         "grapes"
+        ],
+        "en": "Grapes? Hmm… no, thank you.",
+        "es": "¿Uvas? Mmm… no, gracias."
+       },
+       {
+        "ic": [
+         "grandma",
+         "bread",
+         "milk"
+        ],
+        "en": "Grandma: “Bread and milk, Mili!”",
+        "es": "Abuela: «¡Pan y leche, Mili!»."
+       },
+       {
+        "ic": [
+         "girl",
+         "happy"
+        ],
+        "en": "I like bread and milk. Yum!",
+        "es": "Me gustan el pan y la leche. ¡Qué rico!"
+       }
+      ],
+      "preguntas": [
+       {
+        "en": "Is Mili hungry?",
+        "es": "¿Mili tiene hambre?",
+        "ok": "Yes!"
+       },
+       {
+        "en": "An apple for Mili? Yes or no?",
+        "es": "¿Una manzana para Mili? ¿Sí o no?",
+        "ok": "No!"
+       },
+       {
+        "en": "What does Mili like? Bread and…?",
+        "es": "¿Qué le gusta a Mili? Pan y…",
+        "ok": "Milk!"
+       }
+      ],
+      "id": "g1-u4-cuento"
+     }
     },
     {
      "u": 5,
@@ -2487,7 +3007,136 @@ window.BIBLIA = {
         }
        }
       }
-     ]
+     ],
+     "flash": [
+      {
+       "ic": "house",
+       "en": "house"
+      },
+      {
+       "ic": "kitchen",
+       "en": "kitchen"
+      },
+      {
+       "ic": "bed",
+       "en": "bed"
+      },
+      {
+       "ic": "bath",
+       "en": "bath"
+      },
+      {
+       "ic": "table",
+       "en": "table"
+      },
+      {
+       "ic": "teddy",
+       "en": "teddy"
+      },
+      {
+       "ic": "ball",
+       "en": "ball"
+      },
+      {
+       "ic": "cat",
+       "en": "cat"
+      },
+      {
+       "ic": "book",
+       "en": "book"
+      },
+      {
+       "ic": "box",
+       "en": "box"
+      },
+      {
+       "ic": "girl",
+       "en": "girl"
+      },
+      {
+       "ic": "tired",
+       "en": "tired"
+      },
+      {
+       "ic": "baby",
+       "en": "baby"
+      }
+     ],
+     "cuento": {
+      "grado": 1,
+      "u": 5,
+      "titulo_en": "Where's my teddy?",
+      "titulo_es": "¿Dónde está mi osito?",
+      "paginas": [
+       {
+        "ic": [
+         "girl",
+         "tired",
+         "bed"
+        ],
+        "en": "I'm tired. Where's my teddy?",
+        "es": "Estoy cansada. ¿Dónde está mi osito?"
+       },
+       {
+        "ic": [
+         "kitchen",
+         "table"
+        ],
+        "en": "In the kitchen? On the table? No!",
+        "es": "¿En la cocina? ¿Sobre la mesa? ¡No!"
+       },
+       {
+        "ic": [
+         "bath"
+        ],
+        "en": "In the bathroom? In the bath? No!",
+        "es": "¿En el baño? ¿En la bañera? ¡No!"
+       },
+       {
+        "ic": [
+         "box"
+        ],
+        "en": "In the box? No! Where's my teddy?",
+        "es": "¿En la caja? ¡No! ¿Dónde está mi osito?"
+       },
+       {
+        "ic": [
+         "baby",
+         "teddy",
+         "bed"
+        ],
+        "en": "Look! Teddy is on the baby's bed!",
+        "es": "¡Mirá! ¡El osito está en la cama del bebé!"
+       },
+       {
+        "ic": [
+         "girl",
+         "baby",
+         "teddy"
+        ],
+        "en": "Shh! Baby, teddy and me, in bed!",
+        "es": "¡Shh! El bebé, el osito y yo, a la cama."
+       }
+      ],
+      "preguntas": [
+       {
+        "en": "Is teddy in the kitchen?",
+        "es": "¿El osito está en la cocina?",
+        "ok": "No!"
+       },
+       {
+        "en": "Where's teddy?",
+        "es": "¿Dónde está el osito?",
+        "ok": "On the baby's bed."
+       },
+       {
+        "en": "Is the girl tired?",
+        "es": "¿La nena está cansada?",
+        "ok": "Yes!"
+       }
+      ],
+      "id": "g1-u5-cuento"
+     }
     },
     {
      "u": 6,
@@ -2979,7 +3628,120 @@ window.BIBLIA = {
         }
        }
       }
-     ]
+     ],
+     "flash": [
+      {
+       "ic": "cat",
+       "en": "cat"
+      },
+      {
+       "ic": "dog",
+       "en": "dog"
+      },
+      {
+       "ic": "bird",
+       "en": "bird"
+      },
+      {
+       "ic": "horse",
+       "en": "horse"
+      },
+      {
+       "ic": "fish",
+       "en": "fish"
+      },
+      {
+       "ic": "rabbit",
+       "en": "rabbit"
+      },
+      {
+       "ic": "sun",
+       "en": "sun"
+      },
+      {
+       "ic": "duck",
+       "en": "duck"
+      },
+      {
+       "ic": "rain",
+       "en": "rain"
+      },
+      {
+       "ic": "happy",
+       "en": "happy"
+      }
+     ],
+     "cuento": {
+      "grado": 1,
+      "u": 6,
+      "titulo_en": "Mum? Miaow!",
+      "titulo_es": "¿Mamá? ¡Miau!",
+      "paginas": [
+       {
+        "ic": [
+         "cat",
+         "rain"
+        ],
+        "en": "It's rainy. Miaow! Mum?",
+        "es": "Llueve. ¡Miau! ¿Mamá?"
+       },
+       {
+        "ic": [
+         "dog"
+        ],
+        "en": "Mum? Woof! It's a dog.",
+        "es": "¿Mamá? ¡Guau! Es un perro."
+       },
+       {
+        "ic": [
+         "bird"
+        ],
+        "en": "Mum? Tweet! It's a bird.",
+        "es": "¿Mamá? ¡Pío! Es un pájaro."
+       },
+       {
+        "ic": [
+         "horse"
+        ],
+        "en": "Mum? Neigh! It's a horse.",
+        "es": "¿Mamá? ¡Iiih! Es un caballo."
+       },
+       {
+        "ic": [
+         "cat",
+         "sun"
+        ],
+        "en": "Mum? Miaow! It's mum! It's sunny!",
+        "es": "¿Mamá? ¡Miau! ¡Es mamá! ¡Salió el sol!"
+       },
+       {
+        "ic": [
+         "cat",
+         "happy"
+        ],
+        "en": "Mum and baby cat. Miaow, miaow!",
+        "es": "Mamá gata y su gatito. ¡Miau, miau!"
+       }
+      ],
+      "preguntas": [
+       {
+        "en": "Is it sunny or rainy at the start?",
+        "es": "Al principio, ¿hay sol o llueve?",
+        "ok": "Rainy. / It's rainy."
+       },
+       {
+        "en": "Who says “Neigh”?",
+        "es": "¿Quién dice «Iiih»?",
+        "ok": "The horse. / It's a horse."
+       },
+       {
+        "en": "Is mum a dog?",
+        "es": "¿La mamá es un perro?",
+        "ok": "No! A cat."
+       }
+      ],
+      "id": "g1-u6-cuento"
+     }
     },
     {
      "u": 7,
@@ -3434,7 +4196,134 @@ window.BIBLIA = {
         }
        }
       }
-     ]
+     ],
+     "flash": [
+      {
+       "ic": "ball",
+       "en": "ball"
+      },
+      {
+       "ic": "car",
+       "en": "car"
+      },
+      {
+       "ic": "teddy",
+       "en": "teddy"
+      },
+      {
+       "ic": "doll",
+       "en": "doll"
+      },
+      {
+       "ic": "kite",
+       "en": "kite"
+      },
+      {
+       "ic": "jump",
+       "en": "jump"
+      },
+      {
+       "ic": "run",
+       "en": "run"
+      },
+      {
+       "ic": "swim",
+       "en": "swim"
+      },
+      {
+       "ic": "boy",
+       "en": "boy"
+      },
+      {
+       "ic": "tree",
+       "en": "tree"
+      },
+      {
+       "ic": "sad",
+       "en": "sad"
+      },
+      {
+       "ic": "girl",
+       "en": "girl"
+      }
+     ],
+     "cuento": {
+      "grado": 1,
+      "u": 7,
+      "titulo_en": "The kite in the tree",
+      "titulo_es": "El barrilete en el árbol",
+      "paginas": [
+       {
+        "ic": [
+         "boy",
+         "kite"
+        ],
+        "en": "I've got a kite. A red kite!",
+        "es": "Tengo un barrilete. ¡Un barrilete rojo!"
+       },
+       {
+        "ic": [
+         "kite",
+         "tree",
+         "sad"
+        ],
+        "en": "Oh no! My kite! In the tree!",
+        "es": "¡Ay, no! ¡Mi barrilete! ¡En el árbol!"
+       },
+       {
+        "ic": [
+         "boy",
+         "jump"
+        ],
+        "en": "I can jump! Jump, jump… No!",
+        "es": "¡Yo sé saltar! Salto, salto… ¡No!"
+       },
+       {
+        "ic": [
+         "girl",
+         "ball"
+        ],
+        "en": "Ana: “I've got a ball!”",
+        "es": "Ana: «¡Yo tengo una pelota!»."
+       },
+       {
+        "ic": [
+         "ball",
+         "kite",
+         "tree"
+        ],
+        "en": "One, two, three… ball! My kite! Yes!",
+        "es": "Uno, dos, tres… ¡pelota! ¡Mi barrilete! ¡Sí!"
+       },
+       {
+        "ic": [
+         "boy",
+         "girl",
+         "run"
+        ],
+        "en": "Let's play! Run, run, run!",
+        "es": "¡A jugar! ¡Corré, corré, corré!"
+       }
+      ],
+      "preguntas": [
+       {
+        "en": "What colour is the kite?",
+        "es": "¿De qué color es el barrilete?",
+        "ok": "Red. / It's red."
+       },
+       {
+        "en": "Where's the kite? In the…?",
+        "es": "¿Dónde está el barrilete? En el…",
+        "ok": "In the tree!"
+       },
+       {
+        "en": "What's Ana got?",
+        "es": "¿Qué tiene Ana?",
+        "ok": "A ball."
+       }
+      ],
+      "id": "g1-u7-cuento"
+     }
     },
     {
      "u": 8,
@@ -3928,7 +4817,147 @@ window.BIBLIA = {
         }
        }
       }
-     ]
+     ],
+     "flash": [
+      {
+       "ic": "sun",
+       "en": "sun"
+      },
+      {
+       "ic": "moon",
+       "en": "moon"
+      },
+      {
+       "ic": "balloon",
+       "en": "balloon"
+      },
+      {
+       "ic": "star",
+       "en": "star"
+      },
+      {
+       "ic": "ball",
+       "en": "ball"
+      },
+      {
+       "ic": "kite",
+       "en": "kite"
+      },
+      {
+       "ic": "cake",
+       "en": "cake"
+      },
+      {
+       "ic": "teddy",
+       "en": "teddy"
+      },
+      {
+       "ic": "car",
+       "en": "car"
+      },
+      {
+       "ic": "doll",
+       "en": "doll"
+      },
+      {
+       "ic": "pencil",
+       "en": "pencil"
+      },
+      {
+       "ic": "grandma",
+       "en": "grandma"
+      },
+      {
+       "ic": "nose",
+       "en": "nose"
+      },
+      {
+       "ic": "book",
+       "en": "book"
+      },
+      {
+       "ic": "bag",
+       "en": "bag"
+      },
+      {
+       "ic": "mum",
+       "en": "mum"
+      }
+     ],
+     "cuento": {
+      "grado": 1,
+      "u": 8,
+      "titulo_en": "Six balloons",
+      "titulo_es": "Seis globos",
+      "paginas": [
+       {
+        "ic": [
+         "sun",
+         "boy"
+        ],
+        "en": "Good morning! It's my birthday!",
+        "es": "¡Buen día! ¡Es mi cumpleaños!"
+       },
+       {
+        "ic": [
+         "cake",
+         "balloon"
+        ],
+        "en": "Happy birthday, Fran! A cake! Yum!",
+        "es": "¡Feliz cumpleaños, Fran! ¡Una torta! ¡Qué rica!"
+       },
+       {
+        "ic": [
+         "boy",
+         "happy"
+        ],
+        "en": "How old are you? I'm six!",
+        "es": "¿Cuántos años tenés? ¡Tengo seis!"
+       },
+       {
+        "ic": [
+         "balloon"
+        ],
+        "en": "One, two, three, four, five, six balloons!",
+        "es": "¡Uno, dos, tres, cuatro, cinco, seis globos!"
+       },
+       {
+        "ic": [
+         "balloon",
+         "sad"
+        ],
+        "en": "Oh no! Bye bye, balloon!",
+        "es": "¡Ay, no! ¡Chau, chau, globo!"
+       },
+       {
+        "ic": [
+         "moon",
+         "star",
+         "balloon"
+        ],
+        "en": "Good night, moon! Good night, balloon!",
+        "es": "¡Buenas noches, luna! ¡Buenas noches, globo!"
+       }
+      ],
+      "preguntas": [
+       {
+        "en": "How old is Fran?",
+        "es": "¿Cuántos años tiene Fran?",
+        "ok": "Six. / He's six."
+       },
+       {
+        "en": "How many balloons?",
+        "es": "¿Cuántos globos hay?",
+        "ok": "Six."
+       },
+       {
+        "en": "Where's the balloon at night? With the…?",
+        "es": "¿Dónde está el globo a la noche? Con la…",
+        "ok": "Moon (and the stars)."
+       }
+      ],
+      "id": "g1-u8-cuento"
+     }
     }
    ]
   },
@@ -4551,7 +5580,131 @@ window.BIBLIA = {
         }
        }
       }
-     ]
+     ],
+     "flash": [
+      {
+       "ic": "crayon",
+       "en": "crayon"
+      },
+      {
+       "ic": "pencil",
+       "en": "pencil"
+      },
+      {
+       "ic": "book",
+       "en": "book"
+      },
+      {
+       "ic": "ruler",
+       "en": "ruler"
+      },
+      {
+       "ic": "bag",
+       "en": "bag"
+      },
+      {
+       "ic": "rubber",
+       "en": "rubber"
+      },
+      {
+       "ic": "scissors",
+       "en": "scissors"
+      },
+      {
+       "ic": "girl",
+       "en": "girl"
+      },
+      {
+       "ic": "sad",
+       "en": "sad"
+      },
+      {
+       "ic": "boy",
+       "en": "boy"
+      },
+      {
+       "ic": "happy",
+       "en": "happy"
+      },
+      {
+       "ic": "star",
+       "en": "star"
+      }
+     ],
+     "cuento": {
+      "grado": 2,
+      "u": 1,
+      "titulo_en": "Abril's crayons",
+      "titulo_es": "Los crayones de Abril",
+      "paginas": [
+       {
+        "ic": [
+         "girl",
+         "crayon"
+        ],
+        "en": "I'm Abril. I've got eight crayons.",
+        "es": "Soy Abril. Tengo ocho crayones."
+       },
+       {
+        "ic": [
+         "crayon"
+        ],
+        "en": "How many crayons? One, two… seven!",
+        "es": "¿Cuántos crayones? Uno, dos… ¡siete!"
+       },
+       {
+        "ic": [
+         "crayon",
+         "sad"
+        ],
+        "en": "Oh no! What colour is it?",
+        "es": "¡Ay, no! ¿De qué color es el que falta?"
+       },
+       {
+        "ic": [
+         "boy",
+         "crayon"
+        ],
+        "en": "Tomás: “I've got a pink crayon!”",
+        "es": "Tomás: «¡Yo tengo un crayón rosa!»."
+       },
+       {
+        "ic": [
+         "girl",
+         "happy",
+         "crayon"
+        ],
+        "en": "It's pink! It's my crayon! Thanks!",
+        "es": "¡Es rosa! ¡Es mi crayón! ¡Gracias!"
+       },
+       {
+        "ic": [
+         "crayon",
+         "star"
+        ],
+        "en": "How many crayons? Eight! Hooray!",
+        "es": "¿Cuántos crayones? ¡Ocho! ¡Bravo!"
+       }
+      ],
+      "preguntas": [
+       {
+        "en": "How many crayons has Abril got?",
+        "es": "¿Cuántos crayones tiene Abril?",
+        "ok": "Eight."
+       },
+       {
+        "en": "What colour is the missing crayon?",
+        "es": "¿De qué color es el crayón que falta?",
+        "ok": "Pink. / It's pink."
+       },
+       {
+        "en": "Who has got the pink crayon?",
+        "es": "¿Quién tiene el crayón rosa?",
+        "ok": "Tomás."
+       }
+      ],
+      "id": "g2-u1-cuento"
+     }
     },
     {
      "u": 2,
@@ -5027,7 +6180,139 @@ window.BIBLIA = {
         }
        }
       }
-     ]
+     ],
+     "flash": [
+      {
+       "ic": "mum",
+       "en": "mum"
+      },
+      {
+       "ic": "dad",
+       "en": "dad"
+      },
+      {
+       "ic": "girl",
+       "en": "girl"
+      },
+      {
+       "ic": "boy",
+       "en": "boy"
+      },
+      {
+       "ic": "grandma",
+       "en": "grandma"
+      },
+      {
+       "ic": "dog",
+       "en": "dog"
+      },
+      {
+       "ic": "head",
+       "en": "head"
+      },
+      {
+       "ic": "eye",
+       "en": "eye"
+      },
+      {
+       "ic": "ear",
+       "en": "ear"
+      },
+      {
+       "ic": "arm",
+       "en": "arm"
+      },
+      {
+       "ic": "leg",
+       "en": "leg"
+      },
+      {
+       "ic": "capybara",
+       "en": "capybara"
+      },
+      {
+       "ic": "sad",
+       "en": "sad"
+      },
+      {
+       "ic": "happy",
+       "en": "happy"
+      }
+     ],
+     "cuento": {
+      "grado": 2,
+      "u": 2,
+      "titulo_en": "We are five!",
+      "titulo_es": "¡Somos cinco!",
+      "paginas": [
+       {
+        "ic": [
+         "capybara"
+        ],
+        "en": "Hi! I'm Pancho, the capybara.",
+        "es": "¡Hola! Soy Pancho, el carpincho."
+       },
+       {
+        "ic": [
+         "capybara",
+         "mum",
+         "dad"
+        ],
+        "en": "This is my mum and my dad.",
+        "es": "Esta es mi mamá y este es mi papá."
+       },
+       {
+        "ic": [
+         "capybara",
+         "girl",
+         "grandma"
+        ],
+        "en": "This is my sister and my grandma.",
+        "es": "Esta es mi hermana y esta es mi abuela."
+       },
+       {
+        "ic": [
+         "capybara"
+        ],
+        "en": "We are five! One, two, three, four…",
+        "es": "¡Somos cinco! Uno, dos, tres, cuatro…"
+       },
+       {
+        "ic": [
+         "capybara",
+         "sad"
+        ],
+        "en": "Four? Oh no! We are five!",
+        "es": "¿Cuatro? ¡Ay, no! ¡Somos cinco!"
+       },
+       {
+        "ic": [
+         "capybara",
+         "happy"
+        ],
+        "en": "And me, Pancho! We are five!",
+        "es": "¡Y yo, Pancho! ¡Somos cinco!"
+       }
+      ],
+      "preguntas": [
+       {
+        "en": "Who is in Pancho's family?",
+        "es": "¿Quiénes están en la familia de Pancho?",
+        "ok": "Mum, dad, sister, grandma (and Pancho)."
+       },
+       {
+        "en": "Pancho counts: one, two, three… How many?",
+        "es": "Pancho cuenta: uno, dos, tres… ¿Cuántos le dan?",
+        "ok": "Four."
+       },
+       {
+        "en": "How many are they?",
+        "es": "¿Cuántos son en total?",
+        "ok": "Five! / We are five!"
+       }
+      ],
+      "id": "g2-u2-cuento"
+     }
     },
     {
      "u": 3,
@@ -5583,7 +6868,145 @@ window.BIBLIA = {
         }
        }
       }
-     ]
+     ],
+     "flash": [
+      {
+       "ic": "jumper",
+       "en": "jumper"
+      },
+      {
+       "ic": "shorts",
+       "en": "shorts"
+      },
+      {
+       "ic": "jacket",
+       "en": "jacket"
+      },
+      {
+       "ic": "boots",
+       "en": "boots"
+      },
+      {
+       "ic": "skirt",
+       "en": "skirt"
+      },
+      {
+       "ic": "hat",
+       "en": "hat"
+      },
+      {
+       "ic": "scarf",
+       "en": "scarf"
+      },
+      {
+       "ic": "tshirt",
+       "en": "T-shirt"
+      },
+      {
+       "ic": "happy",
+       "en": "happy"
+      },
+      {
+       "ic": "tired",
+       "en": "tired"
+      },
+      {
+       "ic": "hungry",
+       "en": "hungry"
+      },
+      {
+       "ic": "sad",
+       "en": "sad"
+      },
+      {
+       "ic": "angry",
+       "en": "angry"
+      },
+      {
+       "ic": "socks",
+       "en": "socks"
+      },
+      {
+       "ic": "girl",
+       "en": "girl"
+      },
+      {
+       "ic": "snow",
+       "en": "snow"
+      }
+     ],
+     "cuento": {
+      "grado": 2,
+      "u": 3,
+      "titulo_en": "Lupe's snowman",
+      "titulo_es": "El muñeco de nieve de Lupe",
+      "paginas": [
+       {
+        "ic": [
+         "girl",
+         "snow"
+        ],
+        "en": "Look! Lupe's snowman in Bariloche!",
+        "es": "¡Mirá! ¡El muñeco de nieve de Lupe en Bariloche!"
+       },
+       {
+        "ic": [
+         "snow",
+         "sad"
+        ],
+        "en": "Are you happy, snowman? No, I'm not.",
+        "es": "¿Estás contento, muñeco? No, no estoy contento."
+       },
+       {
+        "ic": [
+         "scarf"
+        ],
+        "en": "Put on your scarf! Are you happy?",
+        "es": "¡Ponete la bufanda! ¿Estás contento?"
+       },
+       {
+        "ic": [
+         "hat"
+        ],
+        "en": "No, I'm not. Put on your hat!",
+        "es": "No, no estoy contento. ¡Ponete el gorro!"
+       },
+       {
+        "ic": [
+         "boots"
+        ],
+        "en": "Put on your boots! Are you happy?",
+        "es": "¡Ponete las botas! ¿Estás contento?"
+       },
+       {
+        "ic": [
+         "snow",
+         "happy",
+         "girl"
+        ],
+        "en": "Yes, I am! Thank you, Lupe!",
+        "es": "¡Sí, estoy contento! ¡Gracias, Lupe!"
+       }
+      ],
+      "preguntas": [
+       {
+        "en": "Is the snowman happy at the start?",
+        "es": "Al principio, ¿el muñeco está contento?",
+        "ok": "No, he isn't. / No."
+       },
+       {
+        "en": "What does the snowman put on?",
+        "es": "¿Qué se pone el muñeco?",
+        "ok": "A scarf, a hat and boots."
+       },
+       {
+        "en": "Is he happy at the end?",
+        "es": "Al final, ¿está contento?",
+        "ok": "Yes, he is."
+       }
+      ],
+      "id": "g2-u3-cuento"
+     }
     },
     {
      "u": 4,
@@ -6075,7 +7498,148 @@ window.BIBLIA = {
         }
        }
       }
-     ]
+     ],
+     "flash": [
+      {
+       "ic": "carrot",
+       "en": "carrot"
+      },
+      {
+       "ic": "tomato",
+       "en": "tomato"
+      },
+      {
+       "ic": "potato",
+       "en": "potato"
+      },
+      {
+       "ic": "pear",
+       "en": "pear"
+      },
+      {
+       "ic": "banana",
+       "en": "banana"
+      },
+      {
+       "ic": "grapes",
+       "en": "grapes"
+      },
+      {
+       "ic": "cheese",
+       "en": "cheese"
+      },
+      {
+       "ic": "apple",
+       "en": "apple"
+      },
+      {
+       "ic": "milk",
+       "en": "milk"
+      },
+      {
+       "ic": "mug",
+       "en": "mug"
+      },
+      {
+       "ic": "juice",
+       "en": "juice"
+      },
+      {
+       "ic": "water",
+       "en": "water"
+      },
+      {
+       "ic": "orange",
+       "en": "orange"
+      },
+      {
+       "ic": "rabbit",
+       "en": "rabbit"
+      },
+      {
+       "ic": "hungry",
+       "en": "hungry"
+      },
+      {
+       "ic": "happy",
+       "en": "happy"
+      }
+     ],
+     "cuento": {
+      "grado": 2,
+      "u": 4,
+      "titulo_en": "Tito, the hungry rabbit",
+      "titulo_es": "Tito, el conejo con hambre",
+      "paginas": [
+       {
+        "ic": [
+         "rabbit",
+         "hungry"
+        ],
+        "en": "This is Tito. Tito is hungry.",
+        "es": "Este es Tito. Tito tiene hambre."
+       },
+       {
+        "ic": [
+         "rabbit",
+         "carrot"
+        ],
+        "en": "Do you like carrots? No, I don't!",
+        "es": "¿Te gustan las zanahorias? ¡No, no me gustan!"
+       },
+       {
+        "ic": [
+         "rabbit",
+         "apple"
+        ],
+        "en": "Do you like apples? No, I don't!",
+        "es": "¿Te gustan las manzanas? ¡No, no me gustan!"
+       },
+       {
+        "ic": [
+         "rabbit",
+         "tomato"
+        ],
+        "en": "Do you like tomatoes? No, I don't!",
+        "es": "¿Te gustan los tomates? ¡No, no me gustan!"
+       },
+       {
+        "ic": [
+         "rabbit",
+         "cheese"
+        ],
+        "en": "Do you like cheese? Yes, I do!",
+        "es": "¿Te gusta el queso? ¡Sí, me gusta!"
+       },
+       {
+        "ic": [
+         "rabbit",
+         "cheese",
+         "happy"
+        ],
+        "en": "Cheese for Tito! Yum, yum!",
+        "es": "¡Queso para Tito! ¡Mmm, qué rico!"
+       }
+      ],
+      "preguntas": [
+       {
+        "en": "Does Tito like carrots?",
+        "es": "¿A Tito le gustan las zanahorias?",
+        "ok": "No."
+       },
+       {
+        "en": "Does Tito like cheese?",
+        "es": "¿A Tito le gusta el queso?",
+        "ok": "Yes!"
+       },
+       {
+        "en": "And you? Do you like cheese?",
+        "es": "¿Y a vos? ¿Te gusta el queso?",
+        "ok": "Yes, I do. / No, I don't."
+       }
+      ],
+      "id": "g2-u4-cuento"
+     }
     },
     {
      "u": 5,
@@ -6567,7 +8131,148 @@ window.BIBLIA = {
         }
        }
       }
-     ]
+     ],
+     "flash": [
+      {
+       "ic": "sofa",
+       "en": "sofa"
+      },
+      {
+       "ic": "kitchen",
+       "en": "kitchen"
+      },
+      {
+       "ic": "bath",
+       "en": "bath"
+      },
+      {
+       "ic": "bed",
+       "en": "bed"
+      },
+      {
+       "ic": "chair",
+       "en": "chair"
+      },
+      {
+       "ic": "tv",
+       "en": "TV"
+      },
+      {
+       "ic": "cat",
+       "en": "cat"
+      },
+      {
+       "ic": "dog",
+       "en": "dog"
+      },
+      {
+       "ic": "ball",
+       "en": "ball"
+      },
+      {
+       "ic": "teddy",
+       "en": "teddy"
+      },
+      {
+       "ic": "book",
+       "en": "book"
+      },
+      {
+       "ic": "pencil",
+       "en": "pencil"
+      },
+      {
+       "ic": "bag",
+       "en": "bag"
+      },
+      {
+       "ic": "rubber",
+       "en": "rubber"
+      },
+      {
+       "ic": "shoes",
+       "en": "shoes"
+      },
+      {
+       "ic": "crayon",
+       "en": "crayon"
+      }
+     ],
+     "cuento": {
+      "grado": 2,
+      "u": 5,
+      "titulo_en": "Where's Grandpa?",
+      "titulo_es": "¿Dónde está el abuelo?",
+      "paginas": [
+       {
+        "ic": [
+         "grandpa",
+         "girl",
+         "house"
+        ],
+        "en": "Let's play, Mili! Where's Grandpa?",
+        "es": "¡A jugar, Mili! ¿Dónde está el abuelo?"
+       },
+       {
+        "ic": [
+         "bed"
+        ],
+        "en": "Under the bed? No! Where's Grandpa?",
+        "es": "¿Debajo de la cama? ¡No! ¿Dónde está el abuelo?"
+       },
+       {
+        "ic": [
+         "sofa",
+         "tv"
+        ],
+        "en": "On the sofa? No! Where's Grandpa?",
+        "es": "¿En el sillón? ¡No! ¿Dónde está el abuelo?"
+       },
+       {
+        "ic": [
+         "kitchen",
+         "table"
+        ],
+        "en": "Under the table? No! Where's Grandpa?",
+        "es": "¿Debajo de la mesa? ¡No! ¿Dónde está el abuelo?"
+       },
+       {
+        "ic": [
+         "bath",
+         "grandpa"
+        ],
+        "en": "In the bath? Yes! Hello, Grandpa!",
+        "es": "¿En la bañera? ¡Sí! ¡Hola, abuelo!"
+       },
+       {
+        "ic": [
+         "grandpa",
+         "girl",
+         "happy"
+        ],
+        "en": "Ha, ha! Now… where's Mili?",
+        "es": "¡Ja, ja! Y ahora… ¿dónde está Mili?"
+       }
+      ],
+      "preguntas": [
+       {
+        "en": "Is Grandpa under the bed?",
+        "es": "¿El abuelo está debajo de la cama?",
+        "ok": "No."
+       },
+       {
+        "en": "Where's Grandpa?",
+        "es": "¿Dónde está el abuelo?",
+        "ok": "In the bath."
+       },
+       {
+        "en": "And now? Where's…?",
+        "es": "¿Y ahora? ¿Dónde está…?",
+        "ok": "Mili!"
+       }
+      ],
+      "id": "g2-u5-cuento"
+     }
     },
     {
      "u": 6,
@@ -7108,7 +8813,147 @@ window.BIBLIA = {
         }
        }
       }
-     ]
+     ],
+     "flash": [
+      {
+       "ic": "cow",
+       "en": "cow"
+      },
+      {
+       "ic": "duck",
+       "en": "duck"
+      },
+      {
+       "ic": "sheep",
+       "en": "sheep"
+      },
+      {
+       "ic": "elephant",
+       "en": "elephant"
+      },
+      {
+       "ic": "monkey",
+       "en": "monkey"
+      },
+      {
+       "ic": "lion",
+       "en": "lion"
+      },
+      {
+       "ic": "bird",
+       "en": "bird"
+      },
+      {
+       "ic": "giraffe",
+       "en": "giraffe"
+      },
+      {
+       "ic": "fish",
+       "en": "fish"
+      },
+      {
+       "ic": "horse",
+       "en": "horse"
+      },
+      {
+       "ic": "rabbit",
+       "en": "rabbit"
+      },
+      {
+       "ic": "dog",
+       "en": "dog"
+      },
+      {
+       "ic": "cat",
+       "en": "cat"
+      },
+      {
+       "ic": "sad",
+       "en": "sad"
+      },
+      {
+       "ic": "run",
+       "en": "run"
+      },
+      {
+       "ic": "swim",
+       "en": "swim"
+      }
+     ],
+     "cuento": {
+      "grado": 2,
+      "u": 6,
+      "titulo_en": "Can it fly?",
+      "titulo_es": "¿Puede volar?",
+      "paginas": [
+       {
+        "ic": [
+         "duck"
+        ],
+        "en": "Look! A small duck. It's Pipo.",
+        "es": "¡Mirá! Un pato chiquito. Es Pipo."
+       },
+       {
+        "ic": [
+         "duck",
+         "sad"
+        ],
+        "en": "Can it fly? No, it can't.",
+        "es": "¿Puede volar? No, no puede."
+       },
+       {
+        "ic": [
+         "horse",
+         "run"
+        ],
+        "en": "The horse can run. Run, run!",
+        "es": "El caballo puede correr. ¡Corre, corre!"
+       },
+       {
+        "ic": [
+         "duck",
+         "swim"
+        ],
+        "en": "Can Pipo swim? Yes, it can!",
+        "es": "¿Pipo puede nadar? ¡Sí, puede!"
+       },
+       {
+        "ic": [
+         "duck",
+         "sun"
+        ],
+        "en": "One, two, three… fly, Pipo, fly!",
+        "es": "Uno, dos, tres… ¡volá, Pipo, volá!"
+       },
+       {
+        "ic": [
+         "duck",
+         "happy",
+         "bird"
+        ],
+        "en": "Can it fly? Yes, it can! Hooray!",
+        "es": "¿Puede volar? ¡Sí, puede! ¡Bravo!"
+       }
+      ],
+      "preguntas": [
+       {
+        "en": "Is Pipo big or small?",
+        "es": "¿Pipo es grande o chiquito?",
+        "ok": "Small. / It's small."
+       },
+       {
+        "en": "Can Pipo swim?",
+        "es": "¿Pipo puede nadar?",
+        "ok": "Yes, it can."
+       },
+       {
+        "en": "Can Pipo fly at the end?",
+        "es": "Al final, ¿Pipo puede volar?",
+        "ok": "Yes, it can!"
+       }
+      ],
+      "id": "g2-u6-cuento"
+     }
     },
     {
      "u": 7,
@@ -7619,7 +9464,146 @@ window.BIBLIA = {
         }
        }
       }
-     ]
+     ],
+     "flash": [
+      {
+       "ic": "kite",
+       "en": "kite"
+      },
+      {
+       "ic": "ball",
+       "en": "ball"
+      },
+      {
+       "ic": "doll",
+       "en": "doll"
+      },
+      {
+       "ic": "car",
+       "en": "car"
+      },
+      {
+       "ic": "teddy",
+       "en": "teddy"
+      },
+      {
+       "ic": "bike",
+       "en": "bike"
+      },
+      {
+       "ic": "jump",
+       "en": "jump"
+      },
+      {
+       "ic": "skip",
+       "en": "skip"
+      },
+      {
+       "ic": "climb",
+       "en": "climb"
+      },
+      {
+       "ic": "swim",
+       "en": "swim"
+      },
+      {
+       "ic": "boy",
+       "en": "boy"
+      },
+      {
+       "ic": "sad",
+       "en": "sad"
+      },
+      {
+       "ic": "girl",
+       "en": "girl"
+      },
+      {
+       "ic": "happy",
+       "en": "happy"
+      },
+      {
+       "ic": "park",
+       "en": "park"
+      }
+     ],
+     "cuento": {
+      "grado": 2,
+      "u": 7,
+      "titulo_en": "Bruno's new bike",
+      "titulo_es": "La bici nueva de Bruno",
+      "paginas": [
+       {
+        "ic": [
+         "boy",
+         "bike"
+        ],
+        "en": "Look! A new bike for Bruno!",
+        "es": "¡Mirá! ¡Una bici nueva para Bruno!"
+       },
+       {
+        "ic": [
+         "boy",
+         "bike",
+         "sad"
+        ],
+        "en": "Can you ride it? No, I can't.",
+        "es": "¿Sabés andar? No, no sé."
+       },
+       {
+        "ic": [
+         "bike",
+         "sad"
+        ],
+        "en": "One, two, three… Oh no! Not yet!",
+        "es": "Uno, dos, tres… ¡Ay, no! ¡Todavía no!"
+       },
+       {
+        "ic": [
+         "girl",
+         "bike"
+        ],
+        "en": "Sofi: “One, two, three… Go, Bruno!”",
+        "es": "Sofi: «Uno, dos, tres… ¡Dale, Bruno!»."
+       },
+       {
+        "ic": [
+         "boy",
+         "bike",
+         "happy"
+        ],
+        "en": "Can you ride it? Yes, I can!",
+        "es": "¿Sabés andar? ¡Sí, sé!"
+       },
+       {
+        "ic": [
+         "boy",
+         "girl",
+         "park"
+        ],
+        "en": "Let's go to the plaza!",
+        "es": "¡Vamos a la plaza!"
+       }
+      ],
+      "preguntas": [
+       {
+        "en": "What's Bruno's new toy?",
+        "es": "¿Qué tiene Bruno de nuevo?",
+        "ok": "A bike."
+       },
+       {
+        "en": "Can Bruno ride it at first?",
+        "es": "Al principio, ¿Bruno sabe andar?",
+        "ok": "No, he can't."
+       },
+       {
+        "en": "Can he ride it at the end?",
+        "es": "Al final, ¿sabe andar?",
+        "ok": "Yes, he can!"
+       }
+      ],
+      "id": "g2-u7-cuento"
+     }
     },
     {
      "u": 8,
@@ -8113,7 +10097,137 @@ window.BIBLIA = {
         }
        }
       }
-     ]
+     ],
+     "flash": [
+      {
+       "ic": "star",
+       "en": "star"
+      },
+      {
+       "ic": "balloon",
+       "en": "balloon"
+      },
+      {
+       "ic": "ball",
+       "en": "ball"
+      },
+      {
+       "ic": "kite",
+       "en": "kite"
+      },
+      {
+       "ic": "girl",
+       "en": "girl"
+      },
+      {
+       "ic": "boy",
+       "en": "boy"
+      },
+      {
+       "ic": "bike",
+       "en": "bike"
+      },
+      {
+       "ic": "swim",
+       "en": "swim"
+      },
+      {
+       "ic": "cake",
+       "en": "cake"
+      },
+      {
+       "ic": "dog",
+       "en": "dog"
+      },
+      {
+       "ic": "sad",
+       "en": "sad"
+      },
+      {
+       "ic": "sun",
+       "en": "sun"
+      },
+      {
+       "ic": "happy",
+       "en": "happy"
+      }
+     ],
+     "cuento": {
+      "grado": 2,
+      "u": 8,
+      "titulo_en": "Not today!",
+      "titulo_es": "¡Hoy no!",
+      "paginas": [
+       {
+        "ic": [
+         "boy",
+         "cake"
+        ],
+        "en": "I'm Tobi. My birthday is on Saturday!",
+        "es": "Soy Tobi. ¡Mi cumpleaños es el sábado!"
+       },
+       {
+        "ic": [
+         "boy",
+         "sad"
+        ],
+        "en": "Monday, Tuesday, Wednesday… Not today!",
+        "es": "Lunes, martes, miércoles… ¡Hoy no!"
+       },
+       {
+        "ic": [
+         "boy",
+         "sad"
+        ],
+        "en": "Thursday, Friday… Not today!",
+        "es": "Jueves, viernes… ¡Hoy no!"
+       },
+       {
+        "ic": [
+         "sun",
+         "cake",
+         "balloon"
+        ],
+        "en": "Saturday! Happy birthday, Tobi!",
+        "es": "¡Sábado! ¡Feliz cumpleaños, Tobi!"
+       },
+       {
+        "ic": [
+         "boy",
+         "happy"
+        ],
+        "en": "How old are you? I'm eight!",
+        "es": "¿Cuántos años tenés? ¡Tengo ocho!"
+       },
+       {
+        "ic": [
+         "balloon",
+         "boy",
+         "girl"
+        ],
+        "en": "Fifteen friends and twenty balloons. Hooray!",
+        "es": "Quince amigos y veinte globos. ¡Bravo!"
+       }
+      ],
+      "preguntas": [
+       {
+        "en": "When is Tobi's birthday?",
+        "es": "¿Cuándo es el cumpleaños de Tobi?",
+        "ok": "On Saturday."
+       },
+       {
+        "en": "How old is Tobi?",
+        "es": "¿Cuántos años cumple Tobi?",
+        "ok": "Eight. / He's eight."
+       },
+       {
+        "en": "How many balloons?",
+        "es": "¿Cuántos globos hay?",
+        "ok": "Twenty."
+       }
+      ],
+      "id": "g2-u8-cuento"
+     }
     }
    ]
   },
@@ -8687,7 +10801,149 @@ window.BIBLIA = {
         }
        }
       }
-     ]
+     ],
+     "flash": [
+      {
+       "ic": "pen",
+       "en": "pen"
+      },
+      {
+       "ic": "bag",
+       "en": "bag"
+      },
+      {
+       "ic": "book",
+       "en": "book"
+      },
+      {
+       "ic": "desk",
+       "en": "desk"
+      },
+      {
+       "ic": "pencil",
+       "en": "pencil"
+      },
+      {
+       "ic": "chair",
+       "en": "chair"
+      },
+      {
+       "ic": "crayon",
+       "en": "crayon"
+      },
+      {
+       "ic": "ruler",
+       "en": "ruler"
+      },
+      {
+       "ic": "boy",
+       "en": "boy"
+      },
+      {
+       "ic": "girl",
+       "en": "girl"
+      },
+      {
+       "ic": "window",
+       "en": "window"
+      },
+      {
+       "ic": "board",
+       "en": "board"
+      },
+      {
+       "ic": "clock",
+       "en": "clock"
+      },
+      {
+       "ic": "door",
+       "en": "door"
+      },
+      {
+       "ic": "school",
+       "en": "school"
+      },
+      {
+       "ic": "sad",
+       "en": "sad"
+      }
+     ],
+     "cuento": {
+      "grado": 3,
+      "u": 1,
+      "titulo_en": "Z for Zoe",
+      "titulo_es": "Z de Zoe",
+      "paginas": [
+       {
+        "ic": [
+         "girl",
+         "school"
+        ],
+        "en": "This is Zoe. It's her first day at a new school.",
+        "es": "Esta es Zoe. Es su primer día en una escuela nueva."
+       },
+       {
+        "ic": [
+         "board",
+         "clock",
+         "chair"
+        ],
+        "en": "There's a big board and a clock. There are twenty chairs.",
+        "es": "Hay un pizarrón grande y un reloj. Hay veinte sillas."
+       },
+       {
+        "ic": [
+         "desk",
+         "sad"
+        ],
+        "en": "Look! There's a name on a desk: S-O-E. Oh no!",
+        "es": "¡Mirá! Hay un nombre en un pupitre: S-O-E. ¡Ay, no!"
+       },
+       {
+        "ic": [
+         "girl",
+         "boy"
+        ],
+        "en": "Lucas: “How do you spell your name?” Zoe: “Z-O-E!”",
+        "es": "Lucas: «¿Cómo se escribe tu nombre?». Zoe: «¡Z-O-E!»."
+       },
+       {
+        "ic": [
+         "desk",
+         "happy"
+        ],
+        "en": "Now it's Z-O-E on the desk. Hooray!",
+        "es": "Ahora dice Z-O-E en el pupitre. ¡Bravo!"
+       },
+       {
+        "ic": [
+         "girl",
+         "boy",
+         "happy"
+        ],
+        "en": "Zoe: “How do you spell your name?” Lucas: “L-U-C-A-S!”",
+        "es": "Zoe: «¿Cómo se escribe tu nombre?». Lucas: «¡L-U-C-A-S!»."
+       }
+      ],
+      "preguntas": [
+       {
+        "en": "How do you spell Zoe?",
+        "es": "¿Cómo se deletrea Zoe?",
+        "ok": "Z-O-E."
+       },
+       {
+        "en": "How many chairs are there?",
+        "es": "¿Cuántas sillas hay?",
+        "ok": "There are twenty chairs. / Twenty."
+       },
+       {
+        "en": "What's the name on the desk at first?",
+        "es": "Al principio, ¿qué nombre dice el pupitre?",
+        "ok": "S-O-E."
+       }
+      ],
+      "id": "g3-u1-cuento"
+     }
     },
     {
      "u": 2,
@@ -9180,7 +11436,130 @@ window.BIBLIA = {
         }
        }
       }
-     ]
+     ],
+     "flash": [
+      {
+       "ic": "mum",
+       "en": "mum"
+      },
+      {
+       "ic": "dad",
+       "en": "dad"
+      },
+      {
+       "ic": "grandma",
+       "en": "grandma"
+      },
+      {
+       "ic": "grandpa",
+       "en": "grandpa"
+      },
+      {
+       "ic": "boy",
+       "en": "boy"
+      },
+      {
+       "ic": "girl",
+       "en": "girl"
+      },
+      {
+       "ic": "glasses",
+       "en": "glasses"
+      },
+      {
+       "ic": "cat",
+       "en": "cat"
+      },
+      {
+       "ic": "dog",
+       "en": "dog"
+      },
+      {
+       "ic": "bus",
+       "en": "bus"
+      },
+      {
+       "ic": "happy",
+       "en": "happy"
+      }
+     ],
+     "cuento": {
+      "grado": 3,
+      "u": 2,
+      "titulo_en": "Who's this? It's Grandma!",
+      "titulo_es": "¿Quién es? ¡Es la abuela!",
+      "paginas": [
+       {
+        "ic": [
+         "boy",
+         "dad",
+         "bus"
+        ],
+        "en": "Mati and Dad are at the bus station. Grandma Ana is on the bus!",
+        "es": "Mati y papá están en la terminal. ¡La abuela Ana viene en el micro!"
+       },
+       {
+        "ic": [
+         "grandma",
+         "glasses"
+        ],
+        "en": "Grandma is short. She's got short white hair and glasses.",
+        "es": "La abuela es bajita. Tiene el pelo corto y blanco, y usa anteojos."
+       },
+       {
+        "ic": [
+         "boy",
+         "bus"
+        ],
+        "en": "Who's this? She's tall. It isn't Grandma!",
+        "es": "¿Quién es? Es alta. ¡No es la abuela!"
+       },
+       {
+        "ic": [
+         "boy",
+         "bus"
+        ],
+        "en": "Who's this? She's got long hair. It isn't Grandma!",
+        "es": "¿Quién es? Tiene el pelo largo. ¡No es la abuela!"
+       },
+       {
+        "ic": [
+         "grandma",
+         "glasses",
+         "happy"
+        ],
+        "en": "Who's this? She's short and she's got glasses. It's Grandma!",
+        "es": "¿Quién es? Es bajita y usa anteojos. ¡Es la abuela!"
+       },
+       {
+        "ic": [
+         "grandma",
+         "boy",
+         "dad"
+        ],
+        "en": "Hello, Grandma! Welcome to Rosario!",
+        "es": "¡Hola, abuela! ¡Bienvenida a Rosario!"
+       }
+      ],
+      "preguntas": [
+       {
+        "en": "Is Grandma Ana tall or short?",
+        "es": "¿La abuela Ana es alta o bajita?",
+        "ok": "Short. / She's short."
+       },
+       {
+        "en": "Has Grandma got glasses?",
+        "es": "¿La abuela usa anteojos?",
+        "ok": "Yes, she has."
+       },
+       {
+        "en": "What colour is Grandma's hair?",
+        "es": "¿De qué color es el pelo de la abuela?",
+        "ok": "White. / It's white."
+       }
+      ],
+      "id": "g3-u2-cuento"
+     }
     },
     {
      "u": 3,
@@ -9665,7 +12044,149 @@ window.BIBLIA = {
         }
        }
       }
-     ]
+     ],
+     "flash": [
+      {
+       "ic": "jacket",
+       "en": "jacket"
+      },
+      {
+       "ic": "trousers",
+       "en": "trousers"
+      },
+      {
+       "ic": "jumper",
+       "en": "jumper"
+      },
+      {
+       "ic": "skirt",
+       "en": "skirt"
+      },
+      {
+       "ic": "boots",
+       "en": "boots"
+      },
+      {
+       "ic": "scarf",
+       "en": "scarf"
+      },
+      {
+       "ic": "boy",
+       "en": "boy"
+      },
+      {
+       "ic": "girl",
+       "en": "girl"
+      },
+      {
+       "ic": "happy",
+       "en": "happy"
+      },
+      {
+       "ic": "icecream",
+       "en": "ice cream"
+      },
+      {
+       "ic": "scared",
+       "en": "scared"
+      },
+      {
+       "ic": "angry",
+       "en": "angry"
+      },
+      {
+       "ic": "tired",
+       "en": "tired"
+      },
+      {
+       "ic": "hat",
+       "en": "hat"
+      },
+      {
+       "ic": "dress",
+       "en": "dress"
+      },
+      {
+       "ic": "shorts",
+       "en": "shorts"
+      }
+     ],
+     "cuento": {
+      "grado": 3,
+      "u": 3,
+      "titulo_en": "The yellow hat",
+      "titulo_es": "El gorro amarillo",
+      "paginas": [
+       {
+        "ic": [
+         "girl",
+         "jacket",
+         "scarf"
+        ],
+        "en": "It's a cold day. Lucía is wearing a blue jacket and a long scarf.",
+        "es": "Es un día frío. Lucía tiene puesta una campera azul y una bufanda larga."
+       },
+       {
+        "ic": [
+         "girl",
+         "sad"
+        ],
+        "en": "But where's her yellow hat? How does Lucía feel? She's sad.",
+        "es": "Pero ¿dónde está su gorro amarillo? ¿Cómo se siente Lucía? Está triste."
+       },
+       {
+        "ic": [
+         "dog",
+         "hat"
+        ],
+        "en": "Look at Toby, the dog! He's wearing a yellow hat!",
+        "es": "¡Mirá a Toby, el perro! ¡Tiene puesto un gorro amarillo!"
+       },
+       {
+        "ic": [
+         "girl",
+         "angry"
+        ],
+        "en": "“Toby! That's my hat!” How does Lucía feel? She's angry!",
+        "es": "«¡Toby! ¡Ese es mi gorro!». ¿Cómo se siente Lucía? ¡Está enojada!"
+       },
+       {
+        "ic": [
+         "dog",
+         "snow"
+        ],
+        "en": "Poor Toby is cold. Lucía has got an idea!",
+        "es": "Pobre Toby, tiene frío. ¡Lucía tiene una idea!"
+       },
+       {
+        "ic": [
+         "girl",
+         "dog",
+         "happy"
+        ],
+        "en": "Now Lucía is wearing her hat and Toby is wearing her scarf. How do they feel? Happy!",
+        "es": "Ahora Lucía tiene su gorro y Toby tiene su bufanda. ¿Cómo se sienten? ¡Contentos!"
+       }
+      ],
+      "preguntas": [
+       {
+        "en": "What's Lucía wearing?",
+        "es": "¿Qué tiene puesto Lucía?",
+        "ok": "A blue jacket and a long scarf."
+       },
+       {
+        "en": "Who is wearing the yellow hat?",
+        "es": "¿Quién tiene puesto el gorro amarillo?",
+        "ok": "Toby, the dog."
+       },
+       {
+        "en": "How does Lucía feel at the end?",
+        "es": "¿Cómo se siente Lucía al final?",
+        "ok": "She's happy. / Happy."
+       }
+      ],
+      "id": "g3-u3-cuento"
+     }
     },
     {
      "u": 4,
@@ -10149,7 +12670,150 @@ window.BIBLIA = {
         }
        }
       }
-     ]
+     ],
+     "flash": [
+      {
+       "ic": "empanada",
+       "en": "empanada"
+      },
+      {
+       "ic": "pizza",
+       "en": "pizza"
+      },
+      {
+       "ic": "carrot",
+       "en": "carrot"
+      },
+      {
+       "ic": "milanesa",
+       "en": "milanesa"
+      },
+      {
+       "ic": "egg",
+       "en": "egg"
+      },
+      {
+       "ic": "alfajor",
+       "en": "alfajor"
+      },
+      {
+       "ic": "juice",
+       "en": "juice"
+      },
+      {
+       "ic": "water",
+       "en": "water"
+      },
+      {
+       "ic": "apple",
+       "en": "apple"
+      },
+      {
+       "ic": "bread",
+       "en": "bread"
+      },
+      {
+       "ic": "cheese",
+       "en": "cheese"
+      },
+      {
+       "ic": "grapes",
+       "en": "grapes"
+      },
+      {
+       "ic": "milk",
+       "en": "milk"
+      },
+      {
+       "ic": "banana",
+       "en": "banana"
+      },
+      {
+       "ic": "dog",
+       "en": "dog"
+      },
+      {
+       "ic": "grandma",
+       "en": "grandma"
+      }
+     ],
+     "cuento": {
+      "grado": 3,
+      "u": 4,
+      "titulo_en": "Empanadas for everybody",
+      "titulo_es": "Empanadas para todos",
+      "paginas": [
+       {
+        "ic": [
+         "grandma",
+         "empanada"
+        ],
+        "en": "It's Sunday lunch at Grandma Rosa's house. There are twelve empanadas!",
+        "es": "Es el almuerzo del domingo en lo de la abuela Rosa. ¡Hay doce empanadas!"
+       },
+       {
+        "ic": [
+         "dad",
+         "empanada"
+        ],
+        "en": "“Can I have an empanada, please?” “Here you are!”",
+        "es": "«¿Me das una empanada, por favor?». «¡Acá tenés!»."
+       },
+       {
+        "ic": [
+         "boy",
+         "girl",
+         "empanada"
+        ],
+        "en": "“Can I have three empanadas, please?” “Here you are!”",
+        "es": "«¿Me das tres empanadas, por favor?». «¡Acá tenés!»."
+       },
+       {
+        "ic": [
+         "plate",
+         "grandma",
+         "sad"
+        ],
+        "en": "Oh no! There aren't any empanadas for Grandma!",
+        "es": "¡Ay, no! ¡No quedan empanadas para la abuela!"
+       },
+       {
+        "ic": [
+         "boy",
+         "empanada"
+        ],
+        "en": "Nico has got one empanada. “Here you are, Grandma!”",
+        "es": "Nico tiene una empanada. «¡Tomá, abuela!»."
+       },
+       {
+        "ic": [
+         "grandma",
+         "alfajor",
+         "happy"
+        ],
+        "en": "“Thank you, Nico! Now there are alfajores for everybody!”",
+        "es": "«¡Gracias, Nico! ¡Ahora hay alfajores para todos!»."
+       }
+      ],
+      "preguntas": [
+       {
+        "en": "How many empanadas are there?",
+        "es": "¿Cuántas empanadas hay?",
+        "ok": "There are twelve. / Twelve."
+       },
+       {
+        "en": "Are there any empanadas for Grandma?",
+        "es": "¿Quedan empanadas para la abuela?",
+        "ok": "No, there aren't."
+       },
+       {
+        "en": "What's for everybody at the end?",
+        "es": "Al final, ¿qué hay para todos?",
+        "ok": "Alfajores."
+       }
+      ],
+      "id": "g3-u4-cuento"
+     }
     },
     {
      "u": 5,
@@ -10627,7 +13291,151 @@ window.BIBLIA = {
         }
        }
       }
-     ]
+     ],
+     "flash": [
+      {
+       "ic": "table",
+       "en": "table"
+      },
+      {
+       "ic": "sofa",
+       "en": "sofa"
+      },
+      {
+       "ic": "bed",
+       "en": "bed"
+      },
+      {
+       "ic": "bath",
+       "en": "bath"
+      },
+      {
+       "ic": "tree",
+       "en": "tree"
+      },
+      {
+       "ic": "chair",
+       "en": "chair"
+      },
+      {
+       "ic": "dog",
+       "en": "dog"
+      },
+      {
+       "ic": "cat",
+       "en": "cat"
+      },
+      {
+       "ic": "ball",
+       "en": "ball"
+      },
+      {
+       "ic": "teddy",
+       "en": "teddy"
+      },
+      {
+       "ic": "book",
+       "en": "book"
+      },
+      {
+       "ic": "rabbit",
+       "en": "rabbit"
+      },
+      {
+       "ic": "school",
+       "en": "school"
+      },
+      {
+       "ic": "shop",
+       "en": "shop"
+      },
+      {
+       "ic": "park",
+       "en": "park"
+      },
+      {
+       "ic": "hospital",
+       "en": "hospital"
+      }
+     ],
+     "cuento": {
+      "grado": 3,
+      "u": 5,
+      "titulo_en": "A new friend in the neighbourhood",
+      "titulo_es": "Una amiga nueva en el barrio",
+      "paginas": [
+       {
+        "ic": [
+         "boy",
+         "flat",
+         "sad"
+        ],
+        "en": "This is Tomi's new flat in Mendoza. Tomi hasn't got any friends here.",
+        "es": "Este es el departamento nuevo de Tomi, en Mendoza. Tomi no tiene amigos acá."
+       },
+       {
+        "ic": [
+         "boy",
+         "dad",
+         "shop"
+        ],
+        "en": "“Let's go out, Tomi!” Look, there's a kiosk next to the flat.",
+        "es": "«¡Vamos a dar una vuelta, Tomi!». Mirá, hay un kiosco al lado del departamento."
+       },
+       {
+        "ic": [
+         "supermarket",
+         "bus"
+        ],
+        "en": "There's a big supermarket next to the bus stop.",
+        "es": "Hay un supermercado grande al lado de la parada del colectivo."
+       },
+       {
+        "ic": [
+         "park",
+         "tree",
+         "ball"
+        ],
+        "en": "And look! There's a park. There's a ball under a tree.",
+        "es": "¡Y mirá! Hay una plaza. Hay una pelota debajo de un árbol."
+       },
+       {
+        "ic": [
+         "girl",
+         "ball"
+        ],
+        "en": "“Is it your ball?” “Yes! I'm Mía. Let's play!”",
+        "es": "«¿Es tu pelota?». «¡Sí! Soy Mía. ¡Juguemos!»."
+       },
+       {
+        "ic": [
+         "boy",
+         "girl",
+         "happy"
+        ],
+        "en": "Now Tomi is happy. There's a new friend in his neighbourhood!",
+        "es": "Ahora Tomi está contento. ¡Hay una amiga nueva en su barrio!"
+       }
+      ],
+      "preguntas": [
+       {
+        "en": "Where's the kiosk?",
+        "es": "¿Dónde está el kiosco?",
+        "ok": "Next to the flat."
+       },
+       {
+        "en": "Where's the ball?",
+        "es": "¿Dónde está la pelota?",
+        "ok": "Under a tree."
+       },
+       {
+        "en": "Who is Tomi's new friend?",
+        "es": "¿Quién es la amiga nueva de Tomi?",
+        "ok": "Mía."
+       }
+      ],
+      "id": "g3-u5-cuento"
+     }
     },
     {
      "u": 6,
@@ -11157,7 +13965,146 @@ window.BIBLIA = {
         }
        }
       }
-     ]
+     ],
+     "flash": [
+      {
+       "ic": "monkey",
+       "en": "monkey"
+      },
+      {
+       "ic": "fish",
+       "en": "fish"
+      },
+      {
+       "ic": "frog",
+       "en": "frog"
+      },
+      {
+       "ic": "bird",
+       "en": "bird"
+      },
+      {
+       "ic": "snake",
+       "en": "snake"
+      },
+      {
+       "ic": "elephant",
+       "en": "elephant"
+      },
+      {
+       "ic": "dog",
+       "en": "dog"
+      },
+      {
+       "ic": "duck",
+       "en": "duck"
+      },
+      {
+       "ic": "girl",
+       "en": "girl"
+      },
+      {
+       "ic": "grandpa",
+       "en": "grandpa"
+      },
+      {
+       "ic": "cat",
+       "en": "cat"
+      },
+      {
+       "ic": "capybara",
+       "en": "capybara"
+      },
+      {
+       "ic": "lion",
+       "en": "lion"
+      },
+      {
+       "ic": "cow",
+       "en": "cow"
+      },
+      {
+       "ic": "tired",
+       "en": "tired"
+      },
+      {
+       "ic": "tree",
+       "en": "tree"
+      }
+     ],
+     "cuento": {
+      "grado": 3,
+      "u": 6,
+      "titulo_en": "Fefa can't sleep!",
+      "titulo_es": "¡Fefa no puede dormir!",
+      "paginas": [
+       {
+        "ic": [
+         "frog",
+         "tired"
+        ],
+        "en": "Fefa the frog is very tired. Yawn!",
+        "es": "Fefa, la rana, está muy cansada. ¡Aaah! (bostezo)"
+       },
+       {
+        "ic": [
+         "monkey",
+         "tree"
+        ],
+        "en": "But the monkeys are jumping in the trees. Fefa can't sleep!",
+        "es": "Pero los monos están saltando en los árboles. ¡Fefa no puede dormir!"
+       },
+       {
+        "ic": [
+         "duck",
+         "swim"
+        ],
+        "en": "The ducks are swimming: quack, quack! Fefa can't sleep!",
+        "es": "Los patos están nadando: ¡cuac, cuac! ¡Fefa no puede dormir!"
+       },
+       {
+        "ic": [
+         "bird"
+        ],
+        "en": "The birds are singing: tweet, tweet! Fefa can't sleep!",
+        "es": "Los pájaros están cantando: ¡pío, pío! ¡Fefa no puede dormir!"
+       },
+       {
+        "ic": [
+         "capybara"
+        ],
+        "en": "Look at the capybara! It isn't singing, it's eating grass.",
+        "es": "¡Mirá al carpincho! No está cantando: está comiendo pasto."
+       },
+       {
+        "ic": [
+         "frog",
+         "capybara",
+         "happy"
+        ],
+        "en": "Now Fefa is sleeping on the capybara. Shh!",
+        "es": "Ahora Fefa está durmiendo arriba del carpincho. ¡Shh!"
+       }
+      ],
+      "preguntas": [
+       {
+        "en": "What are the monkeys doing?",
+        "es": "¿Qué están haciendo los monos?",
+        "ok": "They're jumping."
+       },
+       {
+        "en": "What's the capybara doing?",
+        "es": "¿Qué está haciendo el carpincho?",
+        "ok": "It's eating grass."
+       },
+       {
+        "en": "Where's Fefa sleeping?",
+        "es": "¿Dónde está durmiendo Fefa?",
+        "ok": "On the capybara."
+       }
+      ],
+      "id": "g3-u6-cuento"
+     }
     },
     {
      "u": 7,
@@ -11584,7 +14531,141 @@ window.BIBLIA = {
         }
        }
       }
-     ]
+     ],
+     "flash": [
+      {
+       "ic": "ball",
+       "en": "ball"
+      },
+      {
+       "ic": "swim",
+       "en": "swim"
+      },
+      {
+       "ic": "skate",
+       "en": "skateboard"
+      },
+      {
+       "ic": "bike",
+       "en": "bike"
+      },
+      {
+       "ic": "climb",
+       "en": "climb"
+      },
+      {
+       "ic": "guitar",
+       "en": "guitar"
+      },
+      {
+       "ic": "run",
+       "en": "run"
+      },
+      {
+       "ic": "skip",
+       "en": "skip"
+      },
+      {
+       "ic": "jump",
+       "en": "jump"
+      },
+      {
+       "ic": "boy",
+       "en": "boy"
+      },
+      {
+       "ic": "playground",
+       "en": "playground"
+      },
+      {
+       "ic": "girl",
+       "en": "girl"
+      },
+      {
+       "ic": "sad",
+       "en": "sad"
+      },
+      {
+       "ic": "music",
+       "en": "music"
+      }
+     ],
+     "cuento": {
+      "grado": 3,
+      "u": 7,
+      "titulo_en": "Sorry, not now!",
+      "titulo_es": "¡Perdón, ahora no!",
+      "paginas": [
+       {
+        "ic": [
+         "boy",
+         "playground"
+        ],
+        "en": "It's break time. Fede is in the playground.",
+        "es": "Es la hora del recreo. Fede está en el patio."
+       },
+       {
+        "ic": [
+         "boy",
+         "ball"
+        ],
+        "en": "“Let's play football, Lucas!” “Sorry, not now.”",
+        "es": "«¡Juguemos al fútbol, Lucas!». «Perdón, ahora no»."
+       },
+       {
+        "ic": [
+         "girl",
+         "jump"
+        ],
+        "en": "“Let's play hopscotch, Ana!” “Sorry, not now.”",
+        "es": "«¡Juguemos a la rayuela, Ana!». «Perdón, ahora no»."
+       },
+       {
+        "ic": [
+         "boy",
+         "sad",
+         "guitar"
+        ],
+        "en": "Fede can't play football, but he can play the guitar!",
+        "es": "Fede no sabe jugar al fútbol, ¡pero sabe tocar la guitarra!"
+       },
+       {
+        "ic": [
+         "guitar",
+         "music"
+        ],
+        "en": "Fede is playing the guitar. Look! Lucas and Ana are running to Fede!",
+        "es": "Fede está tocando la guitarra. ¡Mirá! ¡Lucas y Ana vienen corriendo!"
+       },
+       {
+        "ic": [
+         "guitar",
+         "boy",
+         "girl"
+        ],
+        "en": "“Let's sing, Fede!” “OK! Let's go!”",
+        "es": "«¡Cantemos, Fede!». «¡Dale! ¡Vamos!»."
+       }
+      ],
+      "preguntas": [
+       {
+        "en": "Can Fede play football?",
+        "es": "¿Fede sabe jugar al fútbol?",
+        "ok": "No, he can't."
+       },
+       {
+        "en": "What can Fede play?",
+        "es": "¿Qué sabe tocar Fede?",
+        "ok": "The guitar."
+       },
+       {
+        "en": "What do Lucas and Ana say at the end?",
+        "es": "¿Qué dicen Lucas y Ana al final?",
+        "ok": "Let's sing, Fede!"
+       }
+      ],
+      "id": "g3-u7-cuento"
+     }
     },
     {
      "u": 8,
@@ -12047,7 +15128,144 @@ window.BIBLIA = {
         }
        }
       }
-     ]
+     ],
+     "flash": [
+      {
+       "ic": "grandpa",
+       "en": "grandpa"
+      },
+      {
+       "ic": "cat",
+       "en": "cat"
+      },
+      {
+       "ic": "dog",
+       "en": "dog"
+      },
+      {
+       "ic": "skate",
+       "en": "skateboard"
+      },
+      {
+       "ic": "sun",
+       "en": "sun"
+      },
+      {
+       "ic": "rain",
+       "en": "rain"
+      },
+      {
+       "ic": "cloud",
+       "en": "cloud"
+      },
+      {
+       "ic": "wind",
+       "en": "wind"
+      },
+      {
+       "ic": "snow",
+       "en": "snow"
+      },
+      {
+       "ic": "girl",
+       "en": "girl"
+      },
+      {
+       "ic": "cake",
+       "en": "cake"
+      },
+      {
+       "ic": "sad",
+       "en": "sad"
+      },
+      {
+       "ic": "balloon",
+       "en": "balloon"
+      },
+      {
+       "ic": "happy",
+       "en": "happy"
+      },
+      {
+       "ic": "park",
+       "en": "park"
+      }
+     ],
+     "cuento": {
+      "grado": 3,
+      "u": 8,
+      "titulo_en": "A sunny birthday",
+      "titulo_es": "Un cumpleaños con sol",
+      "paginas": [
+       {
+        "ic": [
+         "girl",
+         "cake"
+        ],
+        "en": "Sol's birthday is in July, in winter. The party is in the park!",
+        "es": "El cumpleaños de Sol es en julio, en invierno. ¡La fiesta es en la plaza!"
+       },
+       {
+        "ic": [
+         "rain"
+        ],
+        "en": "Monday: What's the weather like? It's rainy.",
+        "es": "Lunes: ¿cómo está el tiempo? Llueve."
+       },
+       {
+        "ic": [
+         "wind",
+         "cloud"
+        ],
+        "en": "Tuesday: What's the weather like? It's windy and cold.",
+        "es": "Martes: ¿cómo está el tiempo? Hay viento y hace frío."
+       },
+       {
+        "ic": [
+         "cloud",
+         "sad"
+        ],
+        "en": "Friday: What's the weather like? It's cloudy. Sol is sad.",
+        "es": "Viernes: ¿cómo está el tiempo? Está nublado. Sol está triste."
+       },
+       {
+        "ic": [
+         "sun",
+         "cake",
+         "balloon"
+        ],
+        "en": "Saturday: What's the weather like? It's sunny! Happy birthday, Sol!",
+        "es": "Sábado: ¿cómo está el tiempo? ¡Hay sol! ¡Feliz cumpleaños, Sol!"
+       },
+       {
+        "ic": [
+         "girl",
+         "happy",
+         "park"
+        ],
+        "en": "It's winter, but it's a sunny day in the park. Sol is very happy!",
+        "es": "Es invierno, pero hay sol en la plaza. ¡Sol está muy contenta!"
+       }
+      ],
+      "preguntas": [
+       {
+        "en": "When is Sol's birthday?",
+        "es": "¿Cuándo es el cumpleaños de Sol?",
+        "ok": "In July. / In winter."
+       },
+       {
+        "en": "What's the weather like on Tuesday?",
+        "es": "¿Cómo está el tiempo el martes?",
+        "ok": "It's windy and cold."
+       },
+       {
+        "en": "What's the weather like on Saturday?",
+        "es": "¿Cómo está el tiempo el sábado?",
+        "ok": "It's sunny."
+       }
+      ],
+      "id": "g3-u8-cuento"
+     }
     }
    ]
   },
@@ -12591,7 +15809,148 @@ window.BIBLIA = {
         }
        }
       }
-     ]
+     ],
+     "flash": [
+      {
+       "ic": "maths",
+       "en": "maths"
+      },
+      {
+       "ic": "science",
+       "en": "science"
+      },
+      {
+       "ic": "art",
+       "en": "art"
+      },
+      {
+       "ic": "music",
+       "en": "music"
+      },
+      {
+       "ic": "pe",
+       "en": "PE"
+      },
+      {
+       "ic": "english",
+       "en": "english"
+      },
+      {
+       "ic": "lengua",
+       "en": "Spanish"
+      },
+      {
+       "ic": "board",
+       "en": "board"
+      },
+      {
+       "ic": "window",
+       "en": "window"
+      },
+      {
+       "ic": "chair",
+       "en": "chair"
+      },
+      {
+       "ic": "desk",
+       "en": "desk"
+      },
+      {
+       "ic": "clock",
+       "en": "clock"
+      },
+      {
+       "ic": "boy",
+       "en": "boy"
+      },
+      {
+       "ic": "school",
+       "en": "school"
+      },
+      {
+       "ic": "sad",
+       "en": "sad"
+      },
+      {
+       "ic": "crayon",
+       "en": "crayon"
+      }
+     ],
+     "cuento": {
+      "grado": 4,
+      "u": 1,
+      "titulo_en": "The classroom without a clock",
+      "titulo_es": "El aula sin reloj",
+      "paginas": [
+       {
+        "ic": [
+         "boy",
+         "school"
+        ],
+        "en": "Good morning! I'm Nico, the new boy at school.",
+        "es": "¡Buen día! Soy Nico, el chico nuevo de la escuela."
+       },
+       {
+        "ic": [
+         "board",
+         "desk",
+         "chair"
+        ],
+        "en": "In my classroom there is a big board. There are twenty desks and twenty chairs.",
+        "es": "En mi aula hay un pizarrón grande. Hay veinte bancos y veinte sillas."
+       },
+       {
+        "ic": [
+         "clock",
+         "sad"
+        ],
+        "en": "But there isn't a clock! Miss Ana, the teacher, is sad.",
+        "es": "¡Pero no hay reloj! La seño Ana, la maestra, está triste."
+       },
+       {
+        "ic": [
+         "art",
+         "boy"
+        ],
+        "en": "My favourite subject is Art. I've got an idea!",
+        "es": "Mi materia favorita es Plástica. ¡Tengo una idea!"
+       },
+       {
+        "ic": [
+         "crayon",
+         "clock"
+        ],
+        "en": "I draw a big clock with my crayons. Now there is a clock on the wall!",
+        "es": "Dibujo un reloj grande con mis crayones. ¡Ahora hay un reloj en la pared!"
+       },
+       {
+        "ic": [
+         "happy",
+         "girl"
+        ],
+        "en": "Miss Ana is happy. \"Thank you! How do you spell your name?\" \"N-I-C-O!\"",
+        "es": "La seño Ana está contenta. «¡Gracias! ¿Cómo se escribe tu nombre?» «¡N-I-C-O!»"
+       }
+      ],
+      "preguntas": [
+       {
+        "en": "What's the new boy's name?",
+        "es": "¿Cómo se llama el chico nuevo?",
+        "ok": "Nico. / His name is Nico."
+       },
+       {
+        "en": "What isn't there in the classroom?",
+        "es": "¿Qué no hay en el aula?",
+        "ok": "A clock. / There isn't a clock."
+       },
+       {
+        "en": "What's Nico's favourite subject?",
+        "es": "¿Cuál es la materia favorita de Nico?",
+        "ok": "Art."
+       }
+      ],
+      "id": "g4-u1-cuento"
+     }
     },
     {
      "u": 2,
@@ -13040,7 +16399,134 @@ window.BIBLIA = {
         }
        }
       }
-     ]
+     ],
+     "flash": [
+      {
+       "ic": "mum",
+       "en": "mum"
+      },
+      {
+       "ic": "boy",
+       "en": "boy"
+      },
+      {
+       "ic": "girl",
+       "en": "girl"
+      },
+      {
+       "ic": "dog",
+       "en": "dog"
+      },
+      {
+       "ic": "glasses",
+       "en": "glasses"
+      },
+      {
+       "ic": "house",
+       "en": "house"
+      },
+      {
+       "ic": "cake",
+       "en": "cake"
+      },
+      {
+       "ic": "happy",
+       "en": "happy"
+      },
+      {
+       "ic": "bus",
+       "en": "bus"
+      },
+      {
+       "ic": "sad",
+       "en": "sad"
+      },
+      {
+       "ic": "grandma",
+       "en": "grandma"
+      },
+      {
+       "ic": "door",
+       "en": "door"
+      },
+      {
+       "ic": "heart",
+       "en": "heart"
+      }
+     ],
+     "cuento": {
+      "grado": 4,
+      "u": 2,
+      "titulo_en": "Who is Uncle Tito?",
+      "titulo_es": "¿Quién es el tío Tito?",
+      "paginas": [
+       {
+        "ic": [
+         "girl",
+         "house"
+        ],
+        "en": "I'm Zoe and I live with my mum and my grandma. I haven't got a brother.",
+        "es": "Soy Zoe. Vivo con mi mamá y mi abuela. No tengo hermanos."
+       },
+       {
+        "ic": [
+         "cake",
+         "happy"
+        ],
+        "en": "Today there is a big family party at my house. My uncle Tito lives in Salta.",
+        "es": "Hoy hay una fiesta familiar grande en mi casa. Mi tío Tito vive en Salta."
+       },
+       {
+        "ic": [
+         "bus",
+         "sad"
+        ],
+        "en": "I haven't got a photo of Uncle Tito. What does he look like?",
+        "es": "No tengo una foto del tío Tito. ¿Cómo es?"
+       },
+       {
+        "ic": [
+         "grandma"
+        ],
+        "en": "Grandma says: \"He's tall. He's got short dark hair and a beard.\"",
+        "es": "La abuela dice: «Es alto. Tiene el pelo corto y oscuro, y barba»."
+       },
+       {
+        "ic": [
+         "door",
+         "glasses"
+        ],
+        "en": "There's a tall man at the door. He's got a beard… and glasses!",
+        "es": "Hay un hombre alto en la puerta. Tiene barba… ¡y anteojos!"
+       },
+       {
+        "ic": [
+         "happy",
+         "heart"
+        ],
+        "en": "\"Hello, Zoe!\" Yes, it's Uncle Tito. Now he's got glasses, too!",
+        "es": "«¡Hola, Zoe!» Sí, es el tío Tito. ¡Ahora también tiene anteojos!"
+       }
+      ],
+      "preguntas": [
+       {
+        "en": "Who does Zoe live with?",
+        "es": "¿Con quién vive Zoe?",
+        "ok": "With her mum and her grandma."
+       },
+       {
+        "en": "What does Uncle Tito look like?",
+        "es": "¿Cómo es el tío Tito?",
+        "ok": "He's tall. He's got short dark hair, a beard and glasses."
+       },
+       {
+        "en": "Has Zoe got a brother?",
+        "es": "¿Zoe tiene hermanos?",
+        "ok": "No, she hasn't."
+       }
+      ],
+      "id": "g4-u2-cuento"
+     }
     },
     {
      "u": 3,
@@ -13512,7 +16998,137 @@ window.BIBLIA = {
         }
        }
       }
-     ]
+     ],
+     "flash": [
+      {
+       "ic": "girl",
+       "en": "girl"
+      },
+      {
+       "ic": "boy",
+       "en": "boy"
+      },
+      {
+       "ic": "gloves",
+       "en": "gloves"
+      },
+      {
+       "ic": "hat",
+       "en": "hat"
+      },
+      {
+       "ic": "shoes",
+       "en": "shoes"
+      },
+      {
+       "ic": "bike",
+       "en": "bike"
+      },
+      {
+       "ic": "sad",
+       "en": "sad"
+      },
+      {
+       "ic": "playground",
+       "en": "playground"
+      },
+      {
+       "ic": "jumper",
+       "en": "jumper"
+      },
+      {
+       "ic": "happy",
+       "en": "happy"
+      },
+      {
+       "ic": "music",
+       "en": "music"
+      },
+      {
+       "ic": "star",
+       "en": "star"
+      },
+      {
+       "ic": "heart",
+       "en": "heart"
+      }
+     ],
+     "cuento": {
+      "grado": 4,
+      "u": 3,
+      "titulo_en": "Lola's red jumper",
+      "titulo_es": "El buzo rojo de Lola",
+      "paginas": [
+       {
+        "ic": [
+         "girl",
+         "hat",
+         "gloves"
+        ],
+        "en": "It's a cold day. Lola is wearing her school coat, a hat and gloves.",
+        "es": "Es un día frío. Lola tiene puesto el guardapolvo, un gorro y guantes."
+       },
+       {
+        "ic": [
+         "playground",
+         "sad"
+        ],
+        "en": "At break time Lola feels sad because her jumper is at home!",
+        "es": "En el recreo Lola se siente triste porque ¡su buzo está en casa!"
+       },
+       {
+        "ic": [
+         "boy",
+         "jumper"
+        ],
+        "en": "Her friend Tomi is wearing two jumpers, a red one and a blue one.",
+        "es": "Su amigo Tomi tiene puestos dos buzos, uno rojo y uno azul."
+       },
+       {
+        "ic": [
+         "jumper",
+         "happy"
+        ],
+        "en": "\"Here you are, Lola!\" Now Lola is wearing a red jumper.",
+        "es": "«¡Tomá, Lola!» Ahora Lola tiene puesto un buzo rojo."
+       },
+       {
+        "ic": [
+         "music",
+         "star"
+        ],
+        "en": "In Music they sing a song. Lola feels proud because she sings very well.",
+        "es": "En Música cantan una canción. Lola se siente orgullosa porque canta muy bien."
+       },
+       {
+        "ic": [
+         "girl",
+         "boy",
+         "heart"
+        ],
+        "en": "\"How do you feel, Lola?\" \"I feel happy because I've got a great friend!\"",
+        "es": "«¿Cómo te sentís, Lola?» «¡Me siento feliz porque tengo un gran amigo!»"
+       }
+      ],
+      "preguntas": [
+       {
+        "en": "Why does Lola feel sad?",
+        "es": "¿Por qué Lola se siente triste?",
+        "ok": "Because her jumper is at home."
+       },
+       {
+        "en": "What colour is the jumper for Lola?",
+        "es": "¿De qué color es el buzo para Lola?",
+        "ok": "It's red. / Red."
+       },
+       {
+        "en": "How does Lola feel at the end?",
+        "es": "¿Cómo se siente Lola al final?",
+        "ok": "Happy. / She feels happy."
+       }
+      ],
+      "id": "g4-u3-cuento"
+     }
     },
     {
      "u": 4,
@@ -13985,7 +17601,148 @@ window.BIBLIA = {
         }
        }
       }
-     ]
+     ],
+     "flash": [
+      {
+       "ic": "mug",
+       "en": "mug"
+      },
+      {
+       "ic": "milanesa",
+       "en": "milanesa"
+      },
+      {
+       "ic": "alfajor",
+       "en": "alfajor"
+      },
+      {
+       "ic": "plate",
+       "en": "plate"
+      },
+      {
+       "ic": "bread",
+       "en": "bread"
+      },
+      {
+       "ic": "orange",
+       "en": "orange"
+      },
+      {
+       "ic": "pizza",
+       "en": "pizza"
+      },
+      {
+       "ic": "empanada",
+       "en": "empanada"
+      },
+      {
+       "ic": "tomato",
+       "en": "tomato"
+      },
+      {
+       "ic": "boy",
+       "en": "boy"
+      },
+      {
+       "ic": "milk",
+       "en": "milk"
+      },
+      {
+       "ic": "grandpa",
+       "en": "grandpa"
+      },
+      {
+       "ic": "kitchen",
+       "en": "kitchen"
+      },
+      {
+       "ic": "girl",
+       "en": "girl"
+      },
+      {
+       "ic": "sad",
+       "en": "sad"
+      },
+      {
+       "ic": "happy",
+       "en": "happy"
+      }
+     ],
+     "cuento": {
+      "grado": 4,
+      "u": 4,
+      "titulo_en": "Mora doesn't like anything",
+      "titulo_es": "A Mora no le gusta nada",
+      "paginas": [
+       {
+        "ic": [
+         "boy",
+         "bread",
+         "milk"
+        ],
+        "en": "I'm Ciro. For breakfast I have bread and milk.",
+        "es": "Soy Ciro. En el desayuno como pan y tomo leche."
+       },
+       {
+        "ic": [
+         "grandpa",
+         "kitchen"
+        ],
+        "en": "On Sundays we have lunch at Grandpa Juan's house. He cooks a lot!",
+        "es": "Los domingos almorzamos en la casa del abuelo Juan. ¡Cocina un montón!"
+       },
+       {
+        "ic": [
+         "girl",
+         "sad"
+        ],
+        "en": "\"Do you like soup, Mora?\" \"No, I don't!\" \"Do you like salad?\" \"No, I don't!\"",
+        "es": "«¿Te gusta la sopa, Mora?» «¡No!» «¿Te gusta la ensalada?» «¡No!»"
+       },
+       {
+        "ic": [
+         "grandpa",
+         "empanada"
+        ],
+        "en": "Grandpa has got an idea. He makes empanadas with Mora.",
+        "es": "El abuelo tiene una idea. Hace empanadas con Mora."
+       },
+       {
+        "ic": [
+         "empanada",
+         "happy"
+        ],
+        "en": "\"Do you like empanadas, Mora?\" \"Yes, I do! Yum!\"",
+        "es": "«¿Te gustan las empanadas, Mora?» «¡Sí! ¡Mmm!»"
+       },
+       {
+        "ic": [
+         "milk",
+         "alfajor"
+        ],
+        "en": "For the afternoon snack we have milk and alfajores.",
+        "es": "En la merienda tomamos leche y comemos alfajores."
+       }
+      ],
+      "preguntas": [
+       {
+        "en": "Where do they have lunch on Sundays?",
+        "es": "¿Dónde almuerzan los domingos?",
+        "ok": "At Grandpa Juan's house."
+       },
+       {
+        "en": "Does Mora like soup?",
+        "es": "¿A Mora le gusta la sopa?",
+        "ok": "No, she doesn't."
+       },
+       {
+        "en": "What do Mora and Grandpa make?",
+        "es": "¿Qué hacen Mora y el abuelo?",
+        "ok": "Empanadas."
+       }
+      ],
+      "id": "g4-u4-cuento"
+     }
     },
     {
      "u": 5,
@@ -14485,7 +18242,148 @@ window.BIBLIA = {
         }
        }
       }
-     ]
+     ],
+     "flash": [
+      {
+       "ic": "shop",
+       "en": "shop"
+      },
+      {
+       "ic": "school",
+       "en": "school"
+      },
+      {
+       "ic": "park",
+       "en": "park"
+      },
+      {
+       "ic": "library",
+       "en": "library"
+      },
+      {
+       "ic": "hospital",
+       "en": "hospital"
+      },
+      {
+       "ic": "supermarket",
+       "en": "supermarket"
+      },
+      {
+       "ic": "house",
+       "en": "house"
+      },
+      {
+       "ic": "kitchen",
+       "en": "kitchen"
+      },
+      {
+       "ic": "sofa",
+       "en": "sofa"
+      },
+      {
+       "ic": "bath",
+       "en": "bath"
+      },
+      {
+       "ic": "bed",
+       "en": "bed"
+      },
+      {
+       "ic": "bus",
+       "en": "bus"
+      },
+      {
+       "ic": "glasses",
+       "en": "glasses"
+      },
+      {
+       "ic": "mug",
+       "en": "mug"
+      },
+      {
+       "ic": "tv",
+       "en": "TV"
+      },
+      {
+       "ic": "cat",
+       "en": "cat"
+      }
+     ],
+     "cuento": {
+      "grado": 4,
+      "u": 5,
+      "titulo_en": "Where's the library?",
+      "titulo_es": "¿Dónde está la biblioteca?",
+      "paginas": [
+       {
+        "ic": [
+         "girl",
+         "flat",
+         "window"
+        ],
+        "en": "I'm Sofi and I live in a flat in Mendoza. My favourite room is my bedroom because it's got a big window.",
+        "es": "Soy Sofi. Vivo en un departamento en Mendoza. Mi cuarto favorito es mi dormitorio porque tiene una ventana grande."
+       },
+       {
+        "ic": [
+         "book",
+         "whale"
+        ],
+        "en": "I want a book about whales. Where's the library?",
+        "es": "Quiero un libro sobre ballenas. ¿Dónde está la biblioteca?"
+       },
+       {
+        "ic": [
+         "shop"
+        ],
+        "en": "The man at the kiosk says: \"It's next to the hospital.\"",
+        "es": "El señor del kiosco dice: «Está al lado del hospital»."
+       },
+       {
+        "ic": [
+         "supermarket",
+         "park"
+        ],
+        "en": "There's a supermarket, a park and a school… Where's the hospital?",
+        "es": "Hay un supermercado, una plaza y una escuela… ¿Dónde está el hospital?"
+       },
+       {
+        "ic": [
+         "hospital",
+         "library"
+        ],
+        "en": "There it is! And next to the hospital… the library!",
+        "es": "¡Ahí está! Y al lado del hospital… ¡la biblioteca!"
+       },
+       {
+        "ic": [
+         "bed",
+         "book",
+         "happy"
+        ],
+        "en": "Now Sofi is on her bed with a big book about whales.",
+        "es": "Ahora Sofi está en su cama con un libro grande sobre ballenas."
+       }
+      ],
+      "preguntas": [
+       {
+        "en": "Where does Sofi live?",
+        "es": "¿Dónde vive Sofi?",
+        "ok": "In a flat in Mendoza."
+       },
+       {
+        "en": "Where's the library?",
+        "es": "¿Dónde está la biblioteca?",
+        "ok": "It's next to the hospital."
+       },
+       {
+        "en": "What is Sofi's book about?",
+        "es": "¿De qué es el libro de Sofi?",
+        "ok": "Whales."
+       }
+      ],
+      "id": "g4-u5-cuento"
+     }
     },
     {
      "u": 6,
@@ -14957,7 +18855,140 @@ window.BIBLIA = {
         }
        }
       }
-     ]
+     ],
+     "flash": [
+      {
+       "ic": "penguin",
+       "en": "penguin"
+      },
+      {
+       "ic": "whale",
+       "en": "whale"
+      },
+      {
+       "ic": "monkey",
+       "en": "monkey"
+      },
+      {
+       "ic": "llama",
+       "en": "llama"
+      },
+      {
+       "ic": "capybara",
+       "en": "capybara"
+      },
+      {
+       "ic": "sun",
+       "en": "sun"
+      },
+      {
+       "ic": "rain",
+       "en": "rain"
+      },
+      {
+       "ic": "cloud",
+       "en": "cloud"
+      },
+      {
+       "ic": "wind",
+       "en": "wind"
+      },
+      {
+       "ic": "snow",
+       "en": "snow"
+      },
+      {
+       "ic": "sad",
+       "en": "sad"
+      },
+      {
+       "ic": "tired",
+       "en": "tired"
+      },
+      {
+       "ic": "fish",
+       "en": "fish"
+      },
+      {
+       "ic": "happy",
+       "en": "happy"
+      }
+     ],
+     "cuento": {
+      "grado": 4,
+      "u": 6,
+      "titulo_en": "Pipo wants a hot place",
+      "titulo_es": "Pipo quiere un lugar caluroso",
+      "paginas": [
+       {
+        "ic": [
+         "penguin",
+         "snow"
+        ],
+        "en": "Pipo the penguin lives by the sea in Ushuaia. It's snowy and very cold there.",
+        "es": "Pipo, el pingüino, vive junto al mar en Ushuaia. Ahí nieva y hace mucho frío."
+       },
+       {
+        "ic": [
+         "penguin",
+         "sad"
+        ],
+        "en": "Pipo is sad. \"It's always cold here! I want a hot place.\"",
+        "es": "Pipo está triste. «¡Acá siempre hace frío! Quiero un lugar caluroso»."
+       },
+       {
+        "ic": [
+         "whale",
+         "penguin"
+        ],
+        "en": "His friend the whale can help. They swim to the north.",
+        "es": "Su amiga la ballena puede ayudarlo. Nadan hacia el norte."
+       },
+       {
+        "ic": [
+         "monkey",
+         "rain"
+        ],
+        "en": "In the jungle it's hot and rainy. Monkeys eat fruit and leaves, but Pipo can't eat fruit!",
+        "es": "En la selva hace calor y llueve. Los monos comen fruta y hojas, ¡pero Pipo no puede comer fruta!"
+       },
+       {
+        "ic": [
+         "capybara",
+         "tired"
+        ],
+        "en": "A capybara says: \"It's very hot for you, Pipo!\" Pipo is tired and hungry.",
+        "es": "Un carpincho dice: «¡Hace mucho calor para vos, Pipo!» Pipo está cansado y tiene hambre."
+       },
+       {
+        "ic": [
+         "penguin",
+         "fish",
+         "happy"
+        ],
+        "en": "Pipo swims home to the cold sea and the fish. \"I love my home!\"",
+        "es": "Pipo vuelve nadando al mar frío y a los peces. «¡Amo mi casa!»"
+       }
+      ],
+      "preguntas": [
+       {
+        "en": "Where do penguins live?",
+        "es": "¿Dónde viven los pingüinos?",
+        "ok": "By the sea."
+       },
+       {
+        "en": "What's the weather like in the jungle?",
+        "es": "¿Cómo está el tiempo en la selva?",
+        "ok": "It's hot and rainy."
+       },
+       {
+        "en": "What do monkeys eat?",
+        "es": "¿Qué comen los monos?",
+        "ok": "Fruit and leaves."
+       }
+      ],
+      "id": "g4-u6-cuento"
+     }
     },
     {
      "u": 7,
@@ -15426,7 +19457,132 @@ window.BIBLIA = {
         }
        }
       }
-     ]
+     ],
+     "flash": [
+      {
+       "ic": "skate",
+       "en": "skateboard"
+      },
+      {
+       "ic": "guitar",
+       "en": "guitar"
+      },
+      {
+       "ic": "swim",
+       "en": "swim"
+      },
+      {
+       "ic": "girl",
+       "en": "girl"
+      },
+      {
+       "ic": "mum",
+       "en": "mum"
+      },
+      {
+       "ic": "sad",
+       "en": "sad"
+      },
+      {
+       "ic": "dad",
+       "en": "dad"
+      },
+      {
+       "ic": "tv",
+       "en": "TV"
+      },
+      {
+       "ic": "grandma",
+       "en": "grandma"
+      },
+      {
+       "ic": "happy",
+       "en": "happy"
+      },
+      {
+       "ic": "park",
+       "en": "park"
+      },
+      {
+       "ic": "heart",
+       "en": "heart"
+      }
+     ],
+     "cuento": {
+      "grado": 4,
+      "u": 7,
+      "titulo_en": "Can you skate, Grandma?",
+      "titulo_es": "¿Sabés patinar, abuela?",
+      "paginas": [
+       {
+        "ic": [
+         "girl",
+         "skate"
+        ],
+        "en": "I'm Martu. On Saturdays I go to the plaza and I skate with my friends.",
+        "es": "Soy Martu. Los sábados voy a la plaza y patino con mis amigos."
+       },
+       {
+        "ic": [
+         "mum",
+         "sad"
+        ],
+        "en": "Today my friends can't come. \"Can you skate, Mum?\" \"No, I can't.\"",
+        "es": "Hoy mis amigos no pueden venir. «¿Sabés patinar, mamá?» «No, no sé»."
+       },
+       {
+        "ic": [
+         "dad",
+         "tv"
+        ],
+        "en": "\"Can you skate, Dad?\" \"No, I can't. I watch TV on Saturdays!\"",
+        "es": "«¿Sabés patinar, papá?» «No, no sé. ¡Los sábados miro tele!»"
+       },
+       {
+        "ic": [
+         "grandma",
+         "happy"
+        ],
+        "en": "My grandma laughs. \"I can skate! And I can ride a bike, too!\"",
+        "es": "Mi abuela se ríe. «¡Yo sé patinar! ¡Y también sé andar en bici!»"
+       },
+       {
+        "ic": [
+         "grandma",
+         "skate",
+         "park"
+        ],
+        "en": "Now Grandma and I go to the plaza on Saturdays. She skates very well!",
+        "es": "Ahora la abuela y yo vamos a la plaza los sábados. ¡Patina muy bien!"
+       },
+       {
+        "ic": [
+         "grandma",
+         "heart"
+        ],
+        "en": "She plays volleyball on Mondays, too. She's my hero!",
+        "es": "Los lunes también juega al vóley. ¡Es mi heroína!"
+       }
+      ],
+      "preguntas": [
+       {
+        "en": "What does Martu do on Saturdays?",
+        "es": "¿Qué hace Martu los sábados?",
+        "ok": "She goes to the plaza and she skates."
+       },
+       {
+        "en": "Can Martu's dad skate?",
+        "es": "¿El papá de Martu sabe patinar?",
+        "ok": "No, he can't."
+       },
+       {
+        "en": "Who skates with Martu now?",
+        "es": "¿Quién patina con Martu ahora?",
+        "ok": "Her grandma."
+       }
+      ],
+      "id": "g4-u7-cuento"
+     }
     },
     {
      "u": 8,
@@ -15890,7 +20046,140 @@ window.BIBLIA = {
         }
        }
       }
-     ]
+     ],
+     "flash": [
+      {
+       "ic": "clock",
+       "en": "clock"
+      },
+      {
+       "ic": "sun",
+       "en": "sun"
+      },
+      {
+       "ic": "school",
+       "en": "school"
+      },
+      {
+       "ic": "house",
+       "en": "house"
+      },
+      {
+       "ic": "bed",
+       "en": "bed"
+      },
+      {
+       "ic": "ball",
+       "en": "ball"
+      },
+      {
+       "ic": "girl",
+       "en": "girl"
+      },
+      {
+       "ic": "scared",
+       "en": "scared"
+      },
+      {
+       "ic": "kitchen",
+       "en": "kitchen"
+      },
+      {
+       "ic": "run",
+       "en": "run"
+      },
+      {
+       "ic": "bag",
+       "en": "bag"
+      },
+      {
+       "ic": "door",
+       "en": "door"
+      },
+      {
+       "ic": "mum",
+       "en": "mum"
+      },
+      {
+       "ic": "happy",
+       "en": "happy"
+      }
+     ],
+     "cuento": {
+      "grado": 4,
+      "u": 8,
+      "titulo_en": "Late for school!",
+      "titulo_es": "¡Llego tarde a la escuela!",
+      "paginas": [
+       {
+        "ic": [
+         "girl",
+         "bed"
+        ],
+        "en": "I'm Uma. On school days I get up at seven o'clock.",
+        "es": "Soy Uma. Los días de escuela me levanto a las siete."
+       },
+       {
+        "ic": [
+         "clock",
+         "scared"
+        ],
+        "en": "Today my clock says half past eight! Oh no, I'm late!",
+        "es": "¡Hoy mi reloj dice ocho y media! ¡Ay no, llego tarde!"
+       },
+       {
+        "ic": [
+         "kitchen",
+         "run"
+        ],
+        "en": "I run to the kitchen. I have breakfast in one minute!",
+        "es": "Corro a la cocina. ¡Desayuno en un minuto!"
+       },
+       {
+        "ic": [
+         "bag",
+         "door"
+        ],
+        "en": "I go to the door with my bag. Then Mum says: \"Uma! What day is it today?\"",
+        "es": "Voy a la puerta con mi mochila. Entonces mamá dice: «¡Uma! ¿Qué día es hoy?»"
+       },
+       {
+        "ic": [
+         "mum",
+         "happy"
+        ],
+        "en": "\"It's Saturday! There's no school today!\"",
+        "es": "«¡Es sábado! ¡Hoy no hay escuela!»"
+       },
+       {
+        "ic": [
+         "bed",
+         "sun",
+         "happy"
+        ],
+        "en": "I go back to bed. On Saturdays I get up at ten o'clock!",
+        "es": "Vuelvo a la cama. ¡Los sábados me levanto a las diez!"
+       }
+      ],
+      "preguntas": [
+       {
+        "en": "What time does Uma get up on school days?",
+        "es": "¿A qué hora se levanta Uma los días de escuela?",
+        "ok": "At seven o'clock."
+       },
+       {
+        "en": "What time is it on her clock?",
+        "es": "¿Qué hora marca su reloj?",
+        "ok": "Half past eight."
+       },
+       {
+        "en": "Why is there no school?",
+        "es": "¿Por qué no hay escuela?",
+        "ok": "Because it's Saturday."
+       }
+      ],
+      "id": "g4-u8-cuento"
+     }
     }
    ]
   },
@@ -16488,7 +20777,135 @@ window.BIBLIA = {
         }
        }
       }
-     ]
+     ],
+     "flash": [
+      {
+       "ic": "maths",
+       "en": "maths"
+      },
+      {
+       "ic": "music",
+       "en": "music"
+      },
+      {
+       "ic": "art",
+       "en": "art"
+      },
+      {
+       "ic": "pe",
+       "en": "PE"
+      },
+      {
+       "ic": "girl",
+       "en": "girl"
+      },
+      {
+       "ic": "school",
+       "en": "school"
+      },
+      {
+       "ic": "ball",
+       "en": "ball"
+      },
+      {
+       "ic": "rain",
+       "en": "rain"
+      },
+      {
+       "ic": "sad",
+       "en": "sad"
+      },
+      {
+       "ic": "board",
+       "en": "board"
+      },
+      {
+       "ic": "jump",
+       "en": "jump"
+      },
+      {
+       "ic": "run",
+       "en": "run"
+      },
+      {
+       "ic": "happy",
+       "en": "happy"
+      }
+     ],
+     "cuento": {
+      "grado": 5,
+      "u": 1,
+      "titulo_en": "PE and Maths on Wednesday",
+      "titulo_es": "Educación Física y Matemática el miércoles",
+      "paginas": [
+       {
+        "ic": [
+         "girl",
+         "school"
+        ],
+        "en": "This is Lupe. She's in fifth grade. Her favourite day is Wednesday, because on Wednesday she has PE.",
+        "es": "Esta es Lupe. Está en quinto grado. Su día favorito es el miércoles, porque los miércoles tiene Educación Física."
+       },
+       {
+        "ic": [
+         "pe",
+         "ball"
+        ],
+        "en": "Lupe likes running and football. She doesn't like Maths. \"Numbers, numbers, numbers!\" she says.",
+        "es": "A Lupe le gusta correr y el fútbol. No le gusta Matemática. «¡Números, números, números!», dice."
+       },
+       {
+        "ic": [
+         "rain",
+         "sad"
+        ],
+        "en": "Today is Wednesday, but it's raining. There's no PE in the playground today.",
+        "es": "Hoy es miércoles, pero está lloviendo. Hoy no hay Educación Física en el patio."
+       },
+       {
+        "ic": [
+         "maths",
+         "board"
+        ],
+        "en": "Mr Gil, the PE teacher, has an idea. \"Today we have PE and Maths together!\"",
+        "es": "El profe Gil, de Educación Física, tiene una idea. «¡Hoy tenemos Educación Física y Matemática juntas!»"
+       },
+       {
+        "ic": [
+         "jump",
+         "run"
+        ],
+        "en": "The children jump and count: ten, twenty, thirty! Then they run to the board and add the numbers.",
+        "es": "Los chicos saltan y cuentan: ¡diez, veinte, treinta! Después corren al pizarrón y suman los números."
+       },
+       {
+        "ic": [
+         "girl",
+         "happy"
+        ],
+        "en": "\"Do you like Maths now, Lupe?\" \"Yes, I do… on Wednesdays!\"",
+        "es": "«¿Ahora te gusta Matemática, Lupe?» «Sí… ¡los miércoles!»"
+       }
+      ],
+      "preguntas": [
+       {
+        "en": "What's Lupe's favourite day? Why?",
+        "es": "¿Cuál es el día favorito de Lupe? ¿Por qué?",
+        "ok": "Wednesday, because she has PE."
+       },
+       {
+        "en": "Does Lupe like Maths at the start?",
+        "es": "¿Al principio a Lupe le gusta Matemática?",
+        "ok": "No, she doesn't."
+       },
+       {
+        "en": "Why is there no PE in the playground?",
+        "es": "¿Por qué no hay Educación Física en el patio?",
+        "ok": "Because it's raining."
+       }
+      ],
+      "id": "g5-u1-cuento"
+     }
     },
     {
      "u": 2,
@@ -16979,7 +21396,131 @@ window.BIBLIA = {
         }
        }
       }
-     ]
+     ],
+     "flash": [
+      {
+       "ic": "dad",
+       "en": "dad"
+      },
+      {
+       "ic": "baby",
+       "en": "baby"
+      },
+      {
+       "ic": "mum",
+       "en": "mum"
+      },
+      {
+       "ic": "house",
+       "en": "house"
+      },
+      {
+       "ic": "girl",
+       "en": "girl"
+      },
+      {
+       "ic": "boy",
+       "en": "boy"
+      },
+      {
+       "ic": "table",
+       "en": "table"
+      },
+      {
+       "ic": "sad",
+       "en": "sad"
+      },
+      {
+       "ic": "book",
+       "en": "book"
+      },
+      {
+       "ic": "penguin",
+       "en": "penguin"
+      },
+      {
+       "ic": "happy",
+       "en": "happy"
+      },
+      {
+       "ic": "heart",
+       "en": "heart"
+      }
+     ],
+     "cuento": {
+      "grado": 5,
+      "u": 2,
+      "titulo_en": "My shy cousin",
+      "titulo_es": "Mi primo tímido",
+      "paginas": [
+       {
+        "ic": [
+         "girl",
+         "house"
+        ],
+        "en": "I'm Mica. My aunt and uncle live in Ushuaia. On Sunday my cousin Dante comes to my house for the first time.",
+        "es": "Soy Mica. Mis tíos viven en Ushuaia. El domingo mi primo Dante viene a mi casa por primera vez."
+       },
+       {
+        "ic": [
+         "boy"
+        ],
+        "en": "What does he look like? He's tall and he's got dark curly hair. What is he like? Mum says he's shy.",
+        "es": "¿Cómo es físicamente? Es alto y tiene el pelo oscuro y con rulos. ¿Cómo es de carácter? Mamá dice que es tímido."
+       },
+       {
+        "ic": [
+         "table",
+         "sad"
+        ],
+        "en": "At lunch Dante doesn't talk. My baby sister is very noisy and my uncle tells jokes, but Dante is quiet.",
+        "es": "En el almuerzo Dante no habla. Mi hermanita es muy ruidosa y mi tío cuenta chistes, pero Dante está callado."
+       },
+       {
+        "ic": [
+         "book",
+         "penguin"
+        ],
+        "en": "After lunch I see Dante with a book about penguins. \"I like penguins, too!\" I say.",
+        "es": "Después de almorzar veo a Dante con un libro sobre pingüinos. «¡A mí también me gustan los pingüinos!», le digo."
+       },
+       {
+        "ic": [
+         "penguin",
+         "happy"
+        ],
+        "en": "Dante smiles. He knows a lot about animals. He's very clever!",
+        "es": "Dante sonríe. Sabe un montón de animales. ¡Es muy inteligente!"
+       },
+       {
+        "ic": [
+         "boy",
+         "girl",
+         "heart"
+        ],
+        "en": "Now Dante is my favourite cousin. He's shy, but he's very kind and funny.",
+        "es": "Ahora Dante es mi primo favorito. Es tímido, pero es muy bueno y divertido."
+       }
+      ],
+      "preguntas": [
+       {
+        "en": "What does Dante look like?",
+        "es": "¿Cómo es Dante físicamente?",
+        "ok": "He's tall and he's got dark curly hair."
+       },
+       {
+        "en": "What is Dante like?",
+        "es": "¿Cómo es Dante de carácter?",
+        "ok": "He's shy, clever, kind and funny."
+       },
+       {
+        "en": "What does Dante like?",
+        "es": "¿Qué le gusta a Dante?",
+        "ok": "Penguins. / Animals."
+       }
+      ],
+      "id": "g5-u2-cuento"
+     }
     },
     {
      "u": 3,
@@ -17499,7 +22040,139 @@ window.BIBLIA = {
         }
        }
       }
-     ]
+     ],
+     "flash": [
+      {
+       "ic": "shoes",
+       "en": "shoes"
+      },
+      {
+       "ic": "hat",
+       "en": "hat"
+      },
+      {
+       "ic": "dress",
+       "en": "dress"
+      },
+      {
+       "ic": "boy",
+       "en": "boy"
+      },
+      {
+       "ic": "jumper",
+       "en": "jumper"
+      },
+      {
+       "ic": "maths",
+       "en": "maths"
+      },
+      {
+       "ic": "scared",
+       "en": "scared"
+      },
+      {
+       "ic": "mum",
+       "en": "mum"
+      },
+      {
+       "ic": "sad",
+       "en": "sad"
+      },
+      {
+       "ic": "jacket",
+       "en": "jacket"
+      },
+      {
+       "ic": "desk",
+       "en": "desk"
+      },
+      {
+       "ic": "pencil",
+       "en": "pencil"
+      },
+      {
+       "ic": "star",
+       "en": "star"
+      },
+      {
+       "ic": "happy",
+       "en": "happy"
+      }
+     ],
+     "cuento": {
+      "grado": 5,
+      "u": 3,
+      "titulo_en": "Fede's lucky hoodie",
+      "titulo_es": "El buzo de la suerte de Fede",
+      "paginas": [
+       {
+        "ic": [
+         "boy",
+         "jumper"
+        ],
+        "en": "Fede has got a lucky hoodie. It's green. He always wears it on test days.",
+        "es": "Fede tiene un buzo con capucha de la suerte. Es verde. Siempre se lo pone los días de prueba."
+       },
+       {
+        "ic": [
+         "maths",
+         "scared"
+        ],
+        "en": "Today there's a Maths test. Fede usually feels relaxed, but today he feels very nervous.",
+        "es": "Hoy hay prueba de Matemática. Fede casi siempre se siente tranquilo, pero hoy está muy nervioso."
+       },
+       {
+        "ic": [
+         "mum",
+         "sad"
+        ],
+        "en": "Where's his hoodie? It's wet! His mum always washes it on Mondays.",
+        "es": "¿Dónde está su buzo? ¡Está mojado! Su mamá siempre lo lava los lunes."
+       },
+       {
+        "ic": [
+         "boy",
+         "jacket"
+        ],
+        "en": "Fede wears his old blue sweatshirt. \"I never pass tests without my hoodie!\" he says.",
+        "es": "Fede se pone su buzo azul viejo. «¡Sin mi buzo nunca apruebo!», dice."
+       },
+       {
+        "ic": [
+         "desk",
+         "pencil"
+        ],
+        "en": "He sits at his desk and reads the questions. He knows the answers!",
+        "es": "Se sienta en su banco y lee las preguntas. ¡Sabe las respuestas!"
+       },
+       {
+        "ic": [
+         "star",
+         "happy"
+        ],
+        "en": "Fede gets ten out of ten! Now he sometimes wears his hoodie, and sometimes he doesn't. The luck is in his head!",
+        "es": "¡Fede se saca un diez! Ahora a veces se pone el buzo y a veces no. ¡La suerte está en su cabeza!"
+       }
+      ],
+      "preguntas": [
+       {
+        "en": "What colour is Fede's lucky hoodie?",
+        "es": "¿De qué color es el buzo de la suerte de Fede?",
+        "ok": "It's green."
+       },
+       {
+        "en": "How does Fede feel before the test?",
+        "es": "¿Cómo se siente Fede antes de la prueba?",
+        "ok": "Very nervous."
+       },
+       {
+        "en": "What does he wear for the test?",
+        "es": "¿Qué se pone para la prueba?",
+        "ok": "His old blue sweatshirt."
+       }
+      ],
+      "id": "g5-u3-cuento"
+     }
     },
     {
      "u": 4,
@@ -17964,7 +22637,122 @@ window.BIBLIA = {
         }
        }
       }
-     ]
+     ],
+     "flash": [
+      {
+       "ic": "pizza",
+       "en": "pizza"
+      },
+      {
+       "ic": "empanada",
+       "en": "empanada"
+      },
+      {
+       "ic": "alfajor",
+       "en": "alfajor"
+      },
+      {
+       "ic": "juice",
+       "en": "juice"
+      },
+      {
+       "ic": "boy",
+       "en": "boy"
+      },
+      {
+       "ic": "school",
+       "en": "school"
+      },
+      {
+       "ic": "cake",
+       "en": "cake"
+      },
+      {
+       "ic": "sad",
+       "en": "sad"
+      },
+      {
+       "ic": "girl",
+       "en": "girl"
+      },
+      {
+       "ic": "heart",
+       "en": "heart"
+      }
+     ],
+     "cuento": {
+      "grado": 5,
+      "u": 4,
+      "titulo_en": "A hundred pesos at the fair",
+      "titulo_es": "Cien pesos en la feria",
+      "paginas": [
+       {
+        "ic": [
+         "boy",
+         "school"
+        ],
+        "en": "It's the school fair! Tiago has got a hundred pesos. He's very hungry.",
+        "es": "¡Es la feria de la escuela! Tiago tiene cien pesos. Tiene mucha hambre."
+       },
+       {
+        "ic": [
+         "empanada"
+        ],
+        "en": "\"How much is an empanada?\" \"It's seventy pesos.\" \"Can I have one, please?\" \"Sure!\"",
+        "es": "«¿Cuánto sale una empanada?» «Setenta pesos.» «¿Me das una, por favor?» «¡Claro!»"
+       },
+       {
+        "ic": [
+         "alfajor",
+         "cake"
+        ],
+        "en": "Then he wants an alfajor and a slice of cake. The alfajor is thirty pesos and the cake is fifty.",
+        "es": "Después quiere un alfajor y una porción de torta. El alfajor sale treinta pesos y la torta, cincuenta."
+       },
+       {
+        "ic": [
+         "boy",
+         "sad"
+        ],
+        "en": "Oh no! Tiago has only got thirty pesos now. He buys the alfajor, but the cake is too expensive!",
+        "es": "¡Ay, no! A Tiago ahora le quedan solo treinta pesos. Compra el alfajor, pero ¡la torta es muy cara!"
+       },
+       {
+        "ic": [
+         "girl",
+         "cake"
+        ],
+        "en": "His friend Juana has got a slice of cake, but she hasn't got an alfajor. \"Let's share!\" she says.",
+        "es": "Su amiga Juana tiene una porción de torta, pero no tiene alfajor. «¡Compartamos!», dice."
+       },
+       {
+        "ic": [
+         "alfajor",
+         "heart"
+        ],
+        "en": "Half an alfajor and half a slice of cake… The cake was delicious, but sharing was the best part!",
+        "es": "Medio alfajor y media porción de torta… La torta estaba riquísima, ¡pero compartir fue lo mejor!"
+       }
+      ],
+      "preguntas": [
+       {
+        "en": "How much is an empanada?",
+        "es": "¿Cuánto sale una empanada?",
+        "ok": "It's seventy pesos."
+       },
+       {
+        "en": "Why can't Tiago buy the cake?",
+        "es": "¿Por qué Tiago no puede comprar la torta?",
+        "ok": "Because it's too expensive. He has only got thirty pesos."
+       },
+       {
+        "en": "What do Tiago and Juana do?",
+        "es": "¿Qué hacen Tiago y Juana?",
+        "ok": "They share the cake and the alfajor."
+       }
+      ],
+      "id": "g5-u4-cuento"
+     }
     },
     {
      "u": 5,
@@ -18465,7 +23253,147 @@ window.BIBLIA = {
         }
        }
       }
-     ]
+     ],
+     "flash": [
+      {
+       "ic": "pe",
+       "en": "PE"
+      },
+      {
+       "ic": "swim",
+       "en": "swim"
+      },
+      {
+       "ic": "tv",
+       "en": "TV"
+      },
+      {
+       "ic": "book",
+       "en": "book"
+      },
+      {
+       "ic": "library",
+       "en": "library"
+      },
+      {
+       "ic": "bus",
+       "en": "bus"
+      },
+      {
+       "ic": "plane",
+       "en": "plane"
+      },
+      {
+       "ic": "park",
+       "en": "park"
+      },
+      {
+       "ic": "shop",
+       "en": "shop"
+      },
+      {
+       "ic": "bread",
+       "en": "bread"
+      },
+      {
+       "ic": "supermarket",
+       "en": "supermarket"
+      },
+      {
+       "ic": "school",
+       "en": "school"
+      },
+      {
+       "ic": "girl",
+       "en": "girl"
+      },
+      {
+       "ic": "house",
+       "en": "house"
+      },
+      {
+       "ic": "sad",
+       "en": "sad"
+      },
+      {
+       "ic": "cake",
+       "en": "cake"
+      }
+     ],
+     "cuento": {
+      "grado": 5,
+      "u": 5,
+      "titulo_en": "A present for Grandma",
+      "titulo_es": "Un regalo para la abuela",
+      "paginas": [
+       {
+        "ic": [
+         "girl",
+         "house"
+        ],
+        "en": "Ema lives in a small town in Entre Ríos. Tomorrow is her grandma's birthday and she wants a book for her.",
+        "es": "Ema vive en un pueblo chico de Entre Ríos. Mañana es el cumpleaños de su abuela y quiere comprarle un libro."
+       },
+       {
+        "ic": [
+         "shop",
+         "sad"
+        ],
+        "en": "\"Is there a bookshop in town?\" she asks at the kiosk. \"No, there isn't, sorry.\"",
+        "es": "«¿Hay una librería en el pueblo?», pregunta en el kiosco. «No, no hay, perdón.»"
+       },
+       {
+        "ic": [
+         "library",
+         "book"
+        ],
+        "en": "There's a library opposite the square, but you can't buy books there.",
+        "es": "Hay una biblioteca enfrente de la plaza, pero ahí no se pueden comprar libros."
+       },
+       {
+        "ic": [
+         "supermarket"
+        ],
+        "en": "Are there any books at the supermarket? No, there aren't. Ema is sad.",
+        "es": "¿Hay libros en el supermercado? No, no hay. Ema está triste."
+       },
+       {
+        "ic": [
+         "shop",
+         "cake"
+        ],
+        "en": "Then she sees the bakery, between the pharmacy and the bus station. Her grandma loves cakes!",
+        "es": "Entonces ve la panadería, entre la farmacia y la terminal de micros. ¡A su abuela le encantan las tortas!"
+       },
+       {
+        "ic": [
+         "grandma",
+         "cake",
+         "happy"
+        ],
+        "en": "Ema buys a big chocolate cake. \"This is the best present!\" says Grandma.",
+        "es": "Ema compra una torta de chocolate grande. «¡Es el mejor regalo!», dice la abuela."
+       }
+      ],
+      "preguntas": [
+       {
+        "en": "Is there a bookshop in Ema's town?",
+        "es": "¿Hay librería en el pueblo de Ema?",
+        "ok": "No, there isn't."
+       },
+       {
+        "en": "Where's the library?",
+        "es": "¿Dónde está la biblioteca?",
+        "ok": "It's opposite the square."
+       },
+       {
+        "en": "Where's the bakery?",
+        "es": "¿Dónde está la panadería?",
+        "ok": "It's between the pharmacy and the bus station."
+       }
+      ],
+      "id": "g5-u5-cuento"
+     }
     },
     {
      "u": 6,
@@ -18920,7 +23848,147 @@ window.BIBLIA = {
         }
        }
       }
-     ]
+     ],
+     "flash": [
+      {
+       "ic": "elephant",
+       "en": "elephant"
+      },
+      {
+       "ic": "giraffe",
+       "en": "giraffe"
+      },
+      {
+       "ic": "horse",
+       "en": "horse"
+      },
+      {
+       "ic": "snake",
+       "en": "snake"
+      },
+      {
+       "ic": "capybara",
+       "en": "capybara"
+      },
+      {
+       "ic": "whale",
+       "en": "whale"
+      },
+      {
+       "ic": "lion",
+       "en": "lion"
+      },
+      {
+       "ic": "rabbit",
+       "en": "rabbit"
+      },
+      {
+       "ic": "duck",
+       "en": "duck"
+      },
+      {
+       "ic": "sun",
+       "en": "sun"
+      },
+      {
+       "ic": "rain",
+       "en": "rain"
+      },
+      {
+       "ic": "wind",
+       "en": "wind"
+      },
+      {
+       "ic": "house",
+       "en": "house"
+      },
+      {
+       "ic": "star",
+       "en": "star"
+      },
+      {
+       "ic": "frog",
+       "en": "frog"
+      },
+      {
+       "ic": "tired",
+       "en": "tired"
+      }
+     ],
+     "cuento": {
+      "grado": 5,
+      "u": 6,
+      "titulo_en": "Carpi and the proud horse",
+      "titulo_es": "Carpi y el caballo orgulloso",
+      "paginas": [
+       {
+        "ic": [
+         "capybara",
+         "sun"
+        ],
+        "en": "It was a hot day at the river. Carpi the capybara was in the water with his family.",
+        "es": "Era un día de calor en el río. Carpi, el carpincho, estaba en el agua con su familia."
+       },
+       {
+        "ic": [
+         "horse"
+        ],
+        "en": "A horse was next to the river. \"I'm bigger than you, I'm taller than you and I'm faster than you!\" He was very proud.",
+        "es": "Había un caballo al lado del río. «¡Soy más grande que vos, más alto que vos y más rápido que vos!» Estaba muy orgulloso."
+       },
+       {
+        "ic": [
+         "frog",
+         "snake"
+        ],
+        "en": "The frog and the snake were angry. \"You're bigger, but you aren't kinder!\"",
+        "es": "La rana y la víbora estaban enojadas. «¡Sos más grande, pero no sos más bueno!»"
+       },
+       {
+        "ic": [
+         "horse",
+         "tired"
+        ],
+        "en": "But it was very, very hot. After an hour the horse was tired and very hot.",
+        "es": "Pero hacía mucho, mucho calor. Después de una hora el caballo estaba cansado y acalorado."
+       },
+       {
+        "ic": [
+         "capybara",
+         "swim"
+        ],
+        "en": "\"Come in the water!\" Carpi was very kind. The river was cool. In the water Carpi was faster than the horse!",
+        "es": "«¡Vení al agua!» Carpi era muy bueno. El río estaba fresquito. ¡En el agua Carpi era más rápido que el caballo!"
+       },
+       {
+        "ic": [
+         "horse",
+         "capybara",
+         "happy"
+        ],
+        "en": "In the evening it was cloudy and windy. The horse and the capybaras were friends. Bigger? Smaller? It wasn't important.",
+        "es": "A la tarde estaba nublado y ventoso. El caballo y los carpinchos ya eran amigos. ¿Más grande? ¿Más chico? No era importante."
+       }
+      ],
+      "preguntas": [
+       {
+        "en": "Where was Carpi?",
+        "es": "¿Dónde estaba Carpi?",
+        "ok": "In the river. / In the water."
+       },
+       {
+        "en": "What was the weather like?",
+        "es": "¿Cómo estaba el tiempo?",
+        "ok": "It was very hot (and then cloudy and windy)."
+       },
+       {
+        "en": "Who was faster in the water?",
+        "es": "¿Quién era más rápido en el agua?",
+        "ok": "Carpi."
+       }
+      ],
+      "id": "g5-u6-cuento"
+     }
     },
     {
      "u": 7,
@@ -19346,7 +24414,119 @@ window.BIBLIA = {
         }
        }
       }
-     ]
+     ],
+     "flash": [
+      {
+       "ic": "bike",
+       "en": "bike"
+      },
+      {
+       "ic": "tv",
+       "en": "TV"
+      },
+      {
+       "ic": "girl",
+       "en": "girl"
+      },
+      {
+       "ic": "grandpa",
+       "en": "grandpa"
+      },
+      {
+       "ic": "sad",
+       "en": "sad"
+      },
+      {
+       "ic": "book",
+       "en": "book"
+      },
+      {
+       "ic": "laptop",
+       "en": "laptop"
+      },
+      {
+       "ic": "clock",
+       "en": "clock"
+      },
+      {
+       "ic": "happy",
+       "en": "happy"
+      }
+     ],
+     "cuento": {
+      "grado": 5,
+      "u": 7,
+      "titulo_en": "Abril and the chess champion",
+      "titulo_es": "Abril y el campeón de ajedrez",
+      "paginas": [
+       {
+        "ic": [
+         "girl",
+         "grandpa"
+        ],
+        "en": "Abril plays chess with her grandpa once a week, on Saturdays. Grandpa is very good.",
+        "es": "Abril juega al ajedrez con su abuelo una vez por semana, los sábados. El abuelo juega muy bien."
+       },
+       {
+        "ic": [
+         "girl",
+         "sad"
+        ],
+        "en": "Abril never wins. Grandpa always says \"Checkmate!\" and laughs.",
+        "es": "Abril nunca gana. El abuelo siempre dice «¡Jaque mate!» y se ríe."
+       },
+       {
+        "ic": [
+         "book",
+         "laptop"
+        ],
+        "en": "Abril has a plan. Now she reads chess books and plays chess on the laptop every day after school.",
+        "es": "Abril tiene un plan. Ahora lee libros de ajedrez y juega en la compu todos los días después de la escuela."
+       },
+       {
+        "ic": [
+         "girl",
+         "tv"
+        ],
+        "en": "She hardly ever watches TV now. She plays chess with her friend Ludmi twice a week, too.",
+        "es": "Ahora casi nunca mira tele. Y también juega al ajedrez con su amiga Ludmi dos veces por semana."
+       },
+       {
+        "ic": [
+         "grandpa",
+         "clock"
+        ],
+        "en": "On Saturday she plays with Grandpa again. Grandpa thinks and thinks… \"Checkmate!\" says Abril.",
+        "es": "El sábado juega otra vez con el abuelo. El abuelo piensa y piensa… «¡Jaque mate!», dice Abril."
+       },
+       {
+        "ic": [
+         "grandpa",
+         "happy"
+        ],
+        "en": "Grandpa is very proud. \"How often do you practise, Abril?\" \"Every day, Grandpa!\"",
+        "es": "El abuelo está muy orgulloso. «¿Cada cuánto practicás, Abril?» «¡Todos los días, abuelo!»"
+       }
+      ],
+      "preguntas": [
+       {
+        "en": "How often does Abril play chess with her grandpa?",
+        "es": "¿Cada cuánto juega Abril al ajedrez con su abuelo?",
+        "ok": "Once a week, on Saturdays."
+       },
+       {
+        "en": "How often does she play with Ludmi?",
+        "es": "¿Cada cuánto juega con Ludmi?",
+        "ok": "Twice a week."
+       },
+       {
+        "en": "Who wins at the end?",
+        "es": "¿Quién gana al final?",
+        "ok": "Abril."
+       }
+      ],
+      "id": "g5-u7-cuento"
+     }
     },
     {
      "u": 8,
@@ -19832,7 +25012,144 @@ window.BIBLIA = {
         }
        }
       }
-     ]
+     ],
+     "flash": [
+      {
+       "ic": "clock",
+       "en": "clock"
+      },
+      {
+       "ic": "school",
+       "en": "school"
+      },
+      {
+       "ic": "house",
+       "en": "house"
+      },
+      {
+       "ic": "bed",
+       "en": "bed"
+      },
+      {
+       "ic": "park",
+       "en": "park"
+      },
+      {
+       "ic": "boy",
+       "en": "boy"
+      },
+      {
+       "ic": "scared",
+       "en": "scared"
+      },
+      {
+       "ic": "bus",
+       "en": "bus"
+      },
+      {
+       "ic": "run",
+       "en": "run"
+      },
+      {
+       "ic": "dad",
+       "en": "dad"
+      },
+      {
+       "ic": "bike",
+       "en": "bike"
+      },
+      {
+       "ic": "sun",
+       "en": "sun"
+      },
+      {
+       "ic": "ball",
+       "en": "ball"
+      },
+      {
+       "ic": "moon",
+       "en": "moon"
+      },
+      {
+       "ic": "happy",
+       "en": "happy"
+      }
+     ],
+     "cuento": {
+      "grado": 5,
+      "u": 8,
+      "titulo_en": "Students' Day",
+      "titulo_es": "El Día del Estudiante",
+      "paginas": [
+       {
+        "ic": [
+         "boy",
+         "clock"
+        ],
+        "en": "Today is the twenty-first of September: Students' Day! Bruno usually gets up at quarter past seven.",
+        "es": "Hoy es 21 de septiembre: ¡el Día del Estudiante! Bruno casi siempre se levanta a las siete y cuarto."
+       },
+       {
+        "ic": [
+         "bed",
+         "scared"
+        ],
+        "en": "But today he gets up at half past seven! He gets dressed and brushes his teeth very fast.",
+        "es": "¡Pero hoy se levanta a las siete y media! Se viste y se lava los dientes rapidísimo."
+       },
+       {
+        "ic": [
+         "bus",
+         "run"
+        ],
+        "en": "The school bus leaves at quarter to eight. Bruno runs and runs… but the bus isn't there.",
+        "es": "El micro escolar sale a las ocho menos cuarto. Bruno corre y corre… pero el micro ya no está."
+       },
+       {
+        "ic": [
+         "dad",
+         "bike"
+        ],
+        "en": "His dad has an idea. \"Let's go by bike!\" They ride to the park together.",
+        "es": "Su papá tiene una idea. «¡Vamos en bici!» Van juntos pedaleando hasta el parque."
+       },
+       {
+        "ic": [
+         "park",
+         "sun",
+         "ball"
+        ],
+        "en": "His friends are there with a ball and a big picnic. The weather is perfect.",
+        "es": "Ahí están sus amigos con una pelota y un picnic enorme. El tiempo está perfecto."
+       },
+       {
+        "ic": [
+         "moon",
+         "happy"
+        ],
+        "en": "That night Bruno writes in his diary: \"Students' Day was the best day of the year!\"",
+        "es": "Esa noche Bruno escribe en su diario: «¡El Día del Estudiante fue el mejor día del año!»"
+       }
+      ],
+      "preguntas": [
+       {
+        "en": "What's the date today?",
+        "es": "¿Qué fecha es hoy?",
+        "ok": "The twenty-first of September."
+       },
+       {
+        "en": "What time does Bruno get up today?",
+        "es": "¿A qué hora se levanta Bruno hoy?",
+        "ok": "At half past seven."
+       },
+       {
+        "en": "How does Bruno go to the park?",
+        "es": "¿Cómo va Bruno al parque?",
+        "ok": "By bike, with his dad."
+       }
+      ],
+      "id": "g5-u8-cuento"
+     }
     }
    ]
   },
@@ -20346,7 +25663,128 @@ window.BIBLIA = {
         }
        }
       }
-     ]
+     ],
+     "flash": [
+      {
+       "ic": "library",
+       "en": "library"
+      },
+      {
+       "ic": "playground",
+       "en": "playground"
+      },
+      {
+       "ic": "pe",
+       "en": "PE"
+      },
+      {
+       "ic": "laptop",
+       "en": "laptop"
+      },
+      {
+       "ic": "dining",
+       "en": "dining room"
+      },
+      {
+       "ic": "boy",
+       "en": "boy"
+      },
+      {
+       "ic": "school",
+       "en": "school"
+      },
+      {
+       "ic": "cat",
+       "en": "cat"
+      },
+      {
+       "ic": "sad",
+       "en": "sad"
+      },
+      {
+       "ic": "book",
+       "en": "book"
+      },
+      {
+       "ic": "happy",
+       "en": "happy"
+      }
+     ],
+     "cuento": {
+      "grado": 6,
+      "u": 1,
+      "titulo_en": "Where's Tito?",
+      "titulo_es": "¿Dónde está Tito?",
+      "paginas": [
+       {
+        "ic": [
+         "boy",
+         "school"
+        ],
+        "en": "Hi! My name is Ivo. I'm eleven years old and I live in Paraná. I'm in sixth grade.",
+        "es": "¡Hola! Me llamo Ivo. Tengo once años y vivo en Paraná. Estoy en sexto grado."
+       },
+       {
+        "ic": [
+         "cat",
+         "playground"
+        ],
+        "en": "Our school has got a cat. His name is Tito and he's very old. Every morning he's in the playground.",
+        "es": "Nuestra escuela tiene un gato. Se llama Tito y es muy viejito. Todas las mañanas está en el patio."
+       },
+       {
+        "ic": [
+         "playground",
+         "sad"
+        ],
+        "en": "But today Tito isn't in the playground. Where's Tito? Is he in the gym? No, he isn't.",
+        "es": "Pero hoy Tito no está en el patio. ¿Dónde está Tito? ¿Está en el gimnasio? No, no está."
+       },
+       {
+        "ic": [
+         "dining",
+         "laptop"
+        ],
+        "en": "Is he in the dining room? No, only the cook is there. Is he in the computer room? No!",
+        "es": "¿Está en el comedor? No, ahí solo está la cocinera. ¿Está en la sala de computación? ¡No!"
+       },
+       {
+        "ic": [
+         "library",
+         "book"
+        ],
+        "en": "Then I go to the library. Mrs Rosa, the librarian, is smiling. \"Shh! Look!\"",
+        "es": "Entonces voy a la biblioteca. La señora Rosa, la bibliotecaria, está sonriendo. «¡Shh! ¡Mirá!»"
+       },
+       {
+        "ic": [
+         "cat",
+         "book",
+         "happy"
+        ],
+        "en": "Tito is sleeping on a big book about animals. He loves the library, like me!",
+        "es": "Tito está durmiendo arriba de un libro grande sobre animales. ¡Le encanta la biblioteca, como a mí!"
+       }
+      ],
+      "preguntas": [
+       {
+        "en": "How old is Ivo?",
+        "es": "¿Cuántos años tiene Ivo?",
+        "ok": "He's eleven. / Eleven."
+       },
+       {
+        "en": "Where's Tito every morning?",
+        "es": "¿Dónde está Tito todas las mañanas?",
+        "ok": "He's in the playground."
+       },
+       {
+        "en": "Where's Tito at the end? What's he doing?",
+        "es": "¿Dónde está Tito al final? ¿Qué está haciendo?",
+        "ok": "He's in the library. He's sleeping on a book."
+       }
+      ],
+      "id": "g6-u1-cuento"
+     }
     },
     {
      "u": 2,
@@ -20814,7 +26252,119 @@ window.BIBLIA = {
         }
        }
       }
-     ]
+     ],
+     "flash": [
+      {
+       "ic": "girl",
+       "en": "girl"
+      },
+      {
+       "ic": "camera",
+       "en": "camera"
+      },
+      {
+       "ic": "glasses",
+       "en": "glasses"
+      },
+      {
+       "ic": "ball",
+       "en": "ball"
+      },
+      {
+       "ic": "mum",
+       "en": "mum"
+      },
+      {
+       "ic": "grandpa",
+       "en": "grandpa"
+      },
+      {
+       "ic": "grandma",
+       "en": "grandma"
+      },
+      {
+       "ic": "happy",
+       "en": "happy"
+      },
+      {
+       "ic": "heart",
+       "en": "heart"
+      }
+     ],
+     "cuento": {
+      "grado": 6,
+      "u": 2,
+      "titulo_en": "The girl in the old photo",
+      "titulo_es": "La chica de la foto vieja",
+      "paginas": [
+       {
+        "ic": [
+         "girl",
+         "camera"
+        ],
+        "en": "My name is Lola. Today I'm at my grandparents' house, and I've got an old photo from Grandpa's desk.",
+        "es": "Me llamo Lola. Hoy estoy en la casa de mis abuelos y tengo una foto vieja del escritorio del abuelo."
+       },
+       {
+        "ic": [
+         "girl",
+         "glasses",
+         "ball"
+        ],
+        "en": "It's a girl with curly dark hair and glasses. She's tall and she's got a ball. Who is she?",
+        "es": "Es una chica de pelo oscuro con rulos y anteojos. Es alta y tiene una pelota. ¿Quién es?"
+       },
+       {
+        "ic": [
+         "mum"
+        ],
+        "en": "Is she Mum's cousin? No. Is she my uncle's daughter? No, my uncle hasn't got any children.",
+        "es": "¿Es la prima de mamá? No. ¿Es la hija de mi tío? No, mi tío no tiene hijos."
+       },
+       {
+        "ic": [
+         "grandpa"
+        ],
+        "en": "\"What's she like, Grandpa?\" I ask. \"She's funny, clever, very sporty… and a bit bossy!\"",
+        "es": "«¿Cómo es ella, abuelo?», le pregunto. «Es divertida, inteligente, muy deportista… ¡y un poco mandona!»"
+       },
+       {
+        "ic": [
+         "grandma",
+         "glasses",
+         "happy"
+        ],
+        "en": "Then Grandma comes in with her glasses and a big smile. \"That girl is me!\"",
+        "es": "Entonces entra la abuela con sus anteojos y una sonrisa enorme. «¡Esa chica soy yo!»"
+       },
+       {
+        "ic": [
+         "girl",
+         "heart"
+        ],
+        "en": "Now I know: I've got my grandma's curly hair. And Mum says I'm a bit bossy, too!",
+        "es": "Ahora lo sé: tengo los rulos de mi abuela. ¡Y mamá dice que yo también soy un poco mandona!"
+       }
+      ],
+      "preguntas": [
+       {
+        "en": "What does the girl in the photo look like?",
+        "es": "¿Cómo es físicamente la chica de la foto?",
+        "ok": "She's tall. She's got curly dark hair and glasses."
+       },
+       {
+        "en": "What's she like?",
+        "es": "¿Cómo es de carácter?",
+        "ok": "She's funny, clever, sporty and a bit bossy."
+       },
+       {
+        "en": "Who is the girl in the photo?",
+        "es": "¿Quién es la chica de la foto?",
+        "ok": "Lola's grandma."
+       }
+      ],
+      "id": "g6-u2-cuento"
+     }
     },
     {
      "u": 3,
@@ -21270,7 +26820,149 @@ window.BIBLIA = {
         }
        }
       }
-     ]
+     ],
+     "flash": [
+      {
+       "ic": "head",
+       "en": "head"
+      },
+      {
+       "ic": "mouth",
+       "en": "mouth"
+      },
+      {
+       "ic": "nose",
+       "en": "nose"
+      },
+      {
+       "ic": "jumper",
+       "en": "jumper"
+      },
+      {
+       "ic": "hat",
+       "en": "hat"
+      },
+      {
+       "ic": "gloves",
+       "en": "gloves"
+      },
+      {
+       "ic": "boots",
+       "en": "boots"
+      },
+      {
+       "ic": "socks",
+       "en": "socks"
+      },
+      {
+       "ic": "shorts",
+       "en": "shorts"
+      },
+      {
+       "ic": "glasses",
+       "en": "glasses"
+      },
+      {
+       "ic": "scarf",
+       "en": "scarf"
+      },
+      {
+       "ic": "boy",
+       "en": "boy"
+      },
+      {
+       "ic": "bag",
+       "en": "bag"
+      },
+      {
+       "ic": "girl",
+       "en": "girl"
+      },
+      {
+       "ic": "mountain",
+       "en": "mountain"
+      },
+      {
+       "ic": "snow",
+       "en": "snow"
+      }
+     ],
+     "cuento": {
+      "grado": 6,
+      "u": 3,
+      "titulo_en": "Sandals in the snow",
+      "titulo_es": "Sandalias en la nieve",
+      "paginas": [
+       {
+        "ic": [
+         "boy",
+         "bag",
+         "hat"
+        ],
+        "en": "Last July Teo's class went to a camp in the mountains. It was winter, so Teo packed a woolly hat, gloves and a raincoat.",
+        "es": "En julio el grado de Teo se fue de campamento a las montañas. Era invierno, así que Teo guardó un gorro de lana, guantes y un piloto."
+       },
+       {
+        "ic": [
+         "girl",
+         "boy"
+        ],
+        "en": "His little sister wanted to help. \"Pack sandals and a swimsuit!\" Teo laughed: \"It's winter!\"",
+        "es": "Su hermanita quería ayudar. «¡Llevá sandalias y malla!» Teo se rió: «¡Es invierno!»"
+       },
+       {
+        "ic": [
+         "mountain",
+         "snow",
+         "bag"
+        ],
+        "en": "At the camp it was freezing. Teo opened his bag… there were sandals and a swimsuit, but there weren't any boots!",
+        "es": "En el campamento hacía un frío tremendo. Teo abrió su bolso… había sandalias y una malla, ¡pero no había botas!"
+       },
+       {
+        "ic": [
+         "boy",
+         "sad"
+        ],
+        "en": "That night Teo didn't feel well. He had a cold, a cough and a sore throat.",
+        "es": "Esa noche Teo no se sintió bien. Tenía un resfrío, tos y dolor de garganta."
+       },
+       {
+        "ic": [
+         "mug",
+         "socks"
+        ],
+        "en": "\"What's the matter, Teo?\" asked the teacher. She gave him hot tea and thick socks.",
+        "es": "«¿Qué te pasa, Teo?», le preguntó la maestra. Le dio té caliente y medias gruesas."
+       },
+       {
+        "ic": [
+         "boy",
+         "happy"
+        ],
+        "en": "Two days later Teo felt better. And at home his sister laughed: \"Your feet were cold, but the sandals were pretty!\"",
+        "es": "Dos días después Teo se sintió mejor. Y en casa su hermana se rió: «Tenías los pies fríos, ¡pero las sandalias eran lindas!»"
+       }
+      ],
+      "preguntas": [
+       {
+        "en": "Why did Teo pack a woolly hat and gloves?",
+        "es": "¿Por qué Teo llevó gorro de lana y guantes?",
+        "ok": "Because it was winter. / Because it was cold."
+       },
+       {
+        "en": "What was the matter with Teo?",
+        "es": "¿Qué le pasaba a Teo?",
+        "ok": "He had a cold, a cough and a sore throat."
+       },
+       {
+        "en": "Who put the sandals in the bag?",
+        "es": "¿Quién puso las sandalias en el bolso?",
+        "ok": "His little sister."
+       }
+      ],
+      "id": "g6-u3-cuento"
+     }
     },
     {
      "u": 4,
@@ -21758,7 +27450,149 @@ window.BIBLIA = {
         }
        }
       }
-     ]
+     ],
+     "flash": [
+      {
+       "ic": "egg",
+       "en": "egg"
+      },
+      {
+       "ic": "milk",
+       "en": "milk"
+      },
+      {
+       "ic": "empanada",
+       "en": "empanada"
+      },
+      {
+       "ic": "juice",
+       "en": "juice"
+      },
+      {
+       "ic": "water",
+       "en": "water"
+      },
+      {
+       "ic": "apple",
+       "en": "apple"
+      },
+      {
+       "ic": "banana",
+       "en": "banana"
+      },
+      {
+       "ic": "pizza",
+       "en": "pizza"
+      },
+      {
+       "ic": "cheese",
+       "en": "cheese"
+      },
+      {
+       "ic": "dad",
+       "en": "dad"
+      },
+      {
+       "ic": "girl",
+       "en": "girl"
+      },
+      {
+       "ic": "cake",
+       "en": "cake"
+      },
+      {
+       "ic": "kitchen",
+       "en": "kitchen"
+      },
+      {
+       "ic": "sad",
+       "en": "sad"
+      },
+      {
+       "ic": "happy",
+       "en": "happy"
+      },
+      {
+       "ic": "mum",
+       "en": "mum"
+      }
+     ],
+     "cuento": {
+      "grado": 6,
+      "u": 4,
+      "titulo_en": "The flat birthday cake",
+      "titulo_es": "La torta chata de cumpleaños",
+      "paginas": [
+       {
+        "ic": [
+         "dad",
+         "girl",
+         "cake"
+        ],
+        "en": "It's Mum's birthday. Sami and her dad want to make a cake. What do they need?",
+        "es": "Es el cumpleaños de mamá. Sami y su papá quieren hacer una torta. ¿Qué necesitan?"
+       },
+       {
+        "ic": [
+         "egg",
+         "milk"
+        ],
+        "en": "They need three eggs, a cup of sugar, two cups of flour and a little butter. How much milk? Half a cup.",
+        "es": "Necesitan tres huevos, una taza de azúcar, dos tazas de harina y un poco de manteca. ¿Cuánta leche? Media taza."
+       },
+       {
+        "ic": [
+         "kitchen",
+         "egg"
+        ],
+        "en": "First, break the eggs into a bowl. Then, add the sugar and the milk. Mix well and pour it into a pan.",
+        "es": "Primero, rompé los huevos en un bol. Después, agregá el azúcar y la leche. Mezclá bien y echalo en un molde."
+       },
+       {
+        "ic": [
+         "cake",
+         "sad"
+        ],
+        "en": "Forty minutes later the cake is very flat. Then Dad sees the flour on the table. Oops!",
+        "es": "Cuarenta minutos después la torta está chatísima. Entonces papá ve la harina sobre la mesa. ¡Uy!"
+       },
+       {
+        "ic": [
+         "girl",
+         "happy"
+        ],
+        "en": "Sami has an idea. \"Spread a lot of dulce de leche on it and roll it!\"",
+        "es": "Sami tiene una idea. «¡Untala con mucho dulce de leche y enrollala!»"
+       },
+       {
+        "ic": [
+         "mum",
+         "cake",
+         "heart"
+        ],
+        "en": "Mum loves her birthday roll. \"What's the recipe?\" she asks. Sami and Dad laugh.",
+        "es": "A mamá le encanta su arrollado de cumpleaños. «¿Cuál es la receta?», pregunta. Sami y papá se ríen."
+       }
+      ],
+      "preguntas": [
+       {
+        "en": "How many eggs do they need?",
+        "es": "¿Cuántos huevos necesitan?",
+        "ok": "Three."
+       },
+       {
+        "en": "What do they forget?",
+        "es": "¿Qué se olvidan?",
+        "ok": "The flour."
+       },
+       {
+        "en": "What do they spread on the cake?",
+        "es": "¿Qué le untan a la torta?",
+        "ok": "Dulce de leche."
+       }
+      ],
+      "id": "g6-u4-cuento"
+     }
     },
     {
      "u": 5,
@@ -22203,7 +28037,143 @@ window.BIBLIA = {
         }
        }
       }
-     ]
+     ],
+     "flash": [
+      {
+       "ic": "bread",
+       "en": "bread"
+      },
+      {
+       "ic": "book",
+       "en": "book"
+      },
+      {
+       "ic": "hospital",
+       "en": "hospital"
+      },
+      {
+       "ic": "pen",
+       "en": "pen"
+      },
+      {
+       "ic": "camera",
+       "en": "camera"
+      },
+      {
+       "ic": "bus",
+       "en": "bus"
+      },
+      {
+       "ic": "boy",
+       "en": "boy"
+      },
+      {
+       "ic": "star",
+       "en": "star"
+      },
+      {
+       "ic": "run",
+       "en": "run"
+      },
+      {
+       "ic": "shop",
+       "en": "shop"
+      },
+      {
+       "ic": "park",
+       "en": "park"
+      },
+      {
+       "ic": "library",
+       "en": "library"
+      },
+      {
+       "ic": "box",
+       "en": "box"
+      },
+      {
+       "ic": "cake",
+       "en": "cake"
+      },
+      {
+       "ic": "happy",
+       "en": "happy"
+      }
+     ],
+     "cuento": {
+      "grado": 6,
+      "u": 5,
+      "titulo_en": "Follow the directions!",
+      "titulo_es": "¡Seguí las indicaciones!",
+      "paginas": [
+       {
+        "ic": [
+         "boy",
+         "star"
+        ],
+        "en": "Today is Lucas's birthday. His cousin Flor gives him a card: \"Find your present! Follow the directions.\"",
+        "es": "Hoy es el cumpleaños de Lucas. Su prima Flor le da una tarjeta: «¡Encontrá tu regalo! Seguí las indicaciones»."
+       },
+       {
+        "ic": [
+         "boy",
+         "run"
+        ],
+        "en": "\"Go straight on along Rivadavia Street for two blocks. Turn left at the bank.\" Lucas and his friends run.",
+        "es": "«Seguí derecho por la calle Rivadavia dos cuadras. Doblá a la izquierda en el banco.» Lucas y sus amigos corren."
+       },
+       {
+        "ic": [
+         "shop",
+         "park"
+        ],
+        "en": "\"Go past the post office and the museum. Turn right at the square.\" Where's the present?",
+        "es": "«Pasá el correo y el museo. Doblá a la derecha en la plaza.» ¿Dónde está el regalo?"
+       },
+       {
+        "ic": [
+         "library",
+         "bread"
+        ],
+        "en": "\"It's on the left, opposite the library. You can buy bread there.\"",
+        "es": "«Está a la izquierda, enfrente de la biblioteca. Ahí podés comprar pan.»"
+       },
+       {
+        "ic": [
+         "shop",
+         "box"
+        ],
+        "en": "\"The bakery!\" Lucas goes in. The baker smiles and gives him a big box.",
+        "es": "«¡La panadería!» Lucas entra. El panadero sonríe y le da una caja grande."
+       },
+       {
+        "ic": [
+         "cake",
+         "happy"
+        ],
+        "en": "In the box there's a birthday cake and a note: \"Happy birthday! Love, Flor.\"",
+        "es": "En la caja hay una torta de cumpleaños y una notita: «¡Feliz cumple! Te quiere, Flor»."
+       }
+      ],
+      "preguntas": [
+       {
+        "en": "Where do they turn left?",
+        "es": "¿Dónde doblan a la izquierda?",
+        "ok": "At the bank."
+       },
+       {
+        "en": "Where's the present?",
+        "es": "¿Dónde está el regalo?",
+        "ok": "At the bakery, opposite the library."
+       },
+       {
+        "en": "What's in the box?",
+        "es": "¿Qué hay en la caja?",
+        "ok": "A birthday cake (and a note)."
+       }
+      ],
+      "id": "g6-u5-cuento"
+     }
     },
     {
      "u": 6,
@@ -22697,7 +28667,147 @@ window.BIBLIA = {
         }
        }
       }
-     ]
+     ],
+     "flash": [
+      {
+       "ic": "rain",
+       "en": "rain"
+      },
+      {
+       "ic": "house",
+       "en": "house"
+      },
+      {
+       "ic": "snow",
+       "en": "snow"
+      },
+      {
+       "ic": "park",
+       "en": "park"
+      },
+      {
+       "ic": "pizza",
+       "en": "pizza"
+      },
+      {
+       "ic": "mountain",
+       "en": "mountain"
+      },
+      {
+       "ic": "bird",
+       "en": "bird"
+      },
+      {
+       "ic": "monkey",
+       "en": "monkey"
+      },
+      {
+       "ic": "snake",
+       "en": "snake"
+      },
+      {
+       "ic": "tree",
+       "en": "tree"
+      },
+      {
+       "ic": "camera",
+       "en": "camera"
+      },
+      {
+       "ic": "capybara",
+       "en": "capybara"
+      },
+      {
+       "ic": "kite",
+       "en": "kite"
+      },
+      {
+       "ic": "wind",
+       "en": "wind"
+      },
+      {
+       "ic": "happy",
+       "en": "happy"
+      },
+      {
+       "ic": "sad",
+       "en": "sad"
+      }
+     ],
+     "cuento": {
+      "grado": 6,
+      "u": 6,
+      "titulo_en": "Our bird hero",
+      "titulo_es": "Nuestro pájaro héroe",
+      "paginas": [
+       {
+        "ic": [
+         "kite",
+         "wind"
+        ],
+        "en": "Last Sunday it was very windy in Bariloche, so my sister Juli and I walked to the lake with our new kite.",
+        "es": "El domingo pasado había mucho viento en Bariloche, así que mi hermana Juli y yo caminamos hasta el lago con nuestro barrilete nuevo."
+       },
+       {
+        "ic": [
+         "kite",
+         "happy"
+        ],
+        "en": "We played on a hill all morning. The kite danced in the sky.",
+        "es": "Jugamos en una loma toda la mañana. El barrilete bailaba en el cielo."
+       },
+       {
+        "ic": [
+         "tree",
+         "sad"
+        ],
+        "en": "Suddenly the wind stopped and the kite landed in a tall tree. We wanted it back, but the tree was too tall!",
+        "es": "De repente el viento paró y el barrilete aterrizó en un árbol alto. Lo queríamos recuperar, ¡pero el árbol era demasiado alto!"
+       },
+       {
+        "ic": [
+         "bird",
+         "tree"
+        ],
+        "en": "Then a big bird landed next to the kite. It looked at us… and it pulled the string!",
+        "es": "Entonces un pájaro grande se posó al lado del barrilete. Nos miró… ¡y tiró del hilo!"
+       },
+       {
+        "ic": [
+         "kite",
+         "bird"
+        ],
+        "en": "The kite dropped down to us. The bird flew away into the clouds.",
+        "es": "El barrilete cayó hasta nosotras. El pájaro se fue volando entre las nubes."
+       },
+       {
+        "ic": [
+         "pizza",
+         "happy"
+        ],
+        "en": "We thanked the bird, but it didn't answer, of course! At home Dad cooked pizza and we laughed about our bird hero.",
+        "es": "Le dimos las gracias al pájaro, pero no contestó, ¡obvio! En casa papá cocinó pizza y nos reímos de nuestro pájaro héroe."
+       }
+      ],
+      "preguntas": [
+       {
+        "en": "What was the weather like on Sunday?",
+        "es": "¿Cómo estuvo el tiempo el domingo?",
+        "ok": "It was very windy."
+       },
+       {
+        "en": "Where did the kite land?",
+        "es": "¿Dónde aterrizó el barrilete?",
+        "ok": "In a tall tree."
+       },
+       {
+        "en": "Who helped the girls?",
+        "es": "¿Quién ayudó a las chicas?",
+        "ok": "A big bird."
+       }
+      ],
+      "id": "g6-u6-cuento"
+     }
     },
     {
      "u": 7,
@@ -23151,7 +29261,148 @@ window.BIBLIA = {
         }
        }
       }
-     ]
+     ],
+     "flash": [
+      {
+       "ic": "ball",
+       "en": "ball"
+      },
+      {
+       "ic": "park",
+       "en": "park"
+      },
+      {
+       "ic": "tv",
+       "en": "TV"
+      },
+      {
+       "ic": "grandpa",
+       "en": "grandpa"
+      },
+      {
+       "ic": "tent",
+       "en": "tent"
+      },
+      {
+       "ic": "cake",
+       "en": "cake"
+      },
+      {
+       "ic": "empanada",
+       "en": "empanada"
+      },
+      {
+       "ic": "kitchen",
+       "en": "kitchen"
+      },
+      {
+       "ic": "plate",
+       "en": "plate"
+      },
+      {
+       "ic": "sad",
+       "en": "sad"
+      },
+      {
+       "ic": "boy",
+       "en": "boy"
+      },
+      {
+       "ic": "dad",
+       "en": "dad"
+      },
+      {
+       "ic": "dog",
+       "en": "dog"
+      },
+      {
+       "ic": "sofa",
+       "en": "sofa"
+      },
+      {
+       "ic": "grandma",
+       "en": "grandma"
+      },
+      {
+       "ic": "pizza",
+       "en": "pizza"
+      }
+     ],
+     "cuento": {
+      "grado": 6,
+      "u": 7,
+      "titulo_en": "Who ate the empanadas?",
+      "titulo_es": "¿Quién se comió las empanadas?",
+      "paginas": [
+       {
+        "ic": [
+         "empanada",
+         "kitchen"
+        ],
+        "en": "Last Saturday Mum made twelve empanadas for Grandma's visit. They were on the kitchen table.",
+        "es": "El sábado pasado mamá hizo doce empanadas para la visita de la abuela. Estaban en la mesa de la cocina."
+       },
+       {
+        "ic": [
+         "plate",
+         "sad"
+        ],
+        "en": "In the afternoon we went to the plaza. In the evening the plate was empty!",
+        "es": "A la tarde fuimos a la plaza. ¡A la noche el plato estaba vacío!"
+       },
+       {
+        "ic": [
+         "boy",
+         "ball"
+        ],
+        "en": "\"Did you eat the empanadas, Tomi?\" \"No, I didn't! I played football all afternoon.\"",
+        "es": "«¿Te comiste las empanadas, Tomi?» «¡No! Jugué al fútbol toda la tarde.»"
+       },
+       {
+        "ic": [
+         "dad",
+         "tv"
+        ],
+        "en": "\"Did you eat them, Dad?\" \"No, I didn't. I watched the match on TV.\"",
+        "es": "«¿Te las comiste vos, papá?» «No. Miré el partido en la tele.»"
+       },
+       {
+        "ic": [
+         "dog",
+         "sofa"
+        ],
+        "en": "Then we saw Rocky, our dog, on the sofa. He had a very big tummy and a happy face!",
+        "es": "Entonces vimos a Rocky, nuestro perro, en el sillón. ¡Tenía la panza enorme y cara de feliz!"
+       },
+       {
+        "ic": [
+         "grandma",
+         "pizza",
+         "happy"
+        ],
+        "en": "Grandma laughed a lot. We didn't have empanadas, so we made pizza together.",
+        "es": "La abuela se rió muchísimo. No teníamos empanadas, así que hicimos pizza todos juntos."
+       }
+      ],
+      "preguntas": [
+       {
+        "en": "What did Mum make?",
+        "es": "¿Qué hizo mamá?",
+        "ok": "Twelve empanadas."
+       },
+       {
+        "en": "Did Dad eat the empanadas? What did he do?",
+        "es": "¿Papá se comió las empanadas? ¿Qué hizo?",
+        "ok": "No, he didn't. He watched the match on TV."
+       },
+       {
+        "en": "Who ate the empanadas?",
+        "es": "¿Quién se comió las empanadas?",
+        "ok": "Rocky, the dog."
+       }
+      ],
+      "id": "g6-u7-cuento"
+     }
     },
     {
      "u": 8,
@@ -23608,7 +29859,135 @@ window.BIBLIA = {
         }
        }
       }
-     ]
+     ],
+     "flash": [
+      {
+       "ic": "baby",
+       "en": "baby"
+      },
+      {
+       "ic": "bike",
+       "en": "bike"
+      },
+      {
+       "ic": "house",
+       "en": "house"
+      },
+      {
+       "ic": "girl",
+       "en": "girl"
+      },
+      {
+       "ic": "cake",
+       "en": "cake"
+      },
+      {
+       "ic": "bus",
+       "en": "bus"
+      },
+      {
+       "ic": "sad",
+       "en": "sad"
+      },
+      {
+       "ic": "boy",
+       "en": "boy"
+      },
+      {
+       "ic": "school",
+       "en": "school"
+      },
+      {
+       "ic": "happy",
+       "en": "happy"
+      },
+      {
+       "ic": "balloon",
+       "en": "balloon"
+      },
+      {
+       "ic": "star",
+       "en": "star"
+      },
+      {
+       "ic": "heart",
+       "en": "heart"
+      }
+     ],
+     "cuento": {
+      "grado": 6,
+      "u": 8,
+      "titulo_en": "Birthday twins",
+      "titulo_es": "Mellizos de cumpleaños",
+      "paginas": [
+       {
+        "ic": [
+         "girl",
+         "cake"
+        ],
+        "en": "My name is Cande. I was born on the fifth of March, 2015, in Neuquén.",
+        "es": "Me llamo Cande. Nací el 5 de marzo de 2015 en Neuquén."
+       },
+       {
+        "ic": [
+         "bus",
+         "sad"
+        ],
+        "en": "When I was nine, we moved to Salta. I started at a new school and I didn't know anybody.",
+        "es": "Cuando tenía nueve años, nos mudamos a Salta. Empecé en una escuela nueva y no conocía a nadie."
+       },
+       {
+        "ic": [
+         "boy",
+         "school"
+        ],
+        "en": "On my first day the teacher asked: \"When's your birthday?\" A boy called Benja answered: \"It's on the fifth of March.\"",
+        "es": "El primer día la maestra preguntó: «¿Cuándo es tu cumpleaños?». Un chico que se llamaba Benja contestó: «Es el 5 de marzo»."
+       },
+       {
+        "ic": [
+         "girl",
+         "happy"
+        ],
+        "en": "\"Mine too!\" I shouted. Everybody laughed.",
+        "es": "«¡El mío también!», grité. Todos se rieron."
+       },
+       {
+        "ic": [
+         "balloon",
+         "cake"
+        ],
+        "en": "We met that day and we became best friends. Every year we have one big birthday party for two.",
+        "es": "Nos conocimos ese día y nos hicimos mejores amigos. Todos los años hacemos una sola fiesta grande para los dos."
+       },
+       {
+        "ic": [
+         "star",
+         "heart"
+        ],
+        "en": "My best moment of the year? Our cake with two names on it, of course!",
+        "es": "¿Mi mejor momento del año? ¡Nuestra torta con los dos nombres, obvio!"
+       }
+      ],
+      "preguntas": [
+       {
+        "en": "When's Cande's birthday?",
+        "es": "¿Cuándo es el cumpleaños de Cande?",
+        "ok": "It's on the fifth of March."
+       },
+       {
+        "en": "Where was she born?",
+        "es": "¿Dónde nació?",
+        "ok": "In Neuquén."
+       },
+       {
+        "en": "Who did she meet at her new school?",
+        "es": "¿A quién conoció en su escuela nueva?",
+        "ok": "Benja."
+       }
+      ],
+      "id": "g6-u8-cuento"
+     }
     }
    ]
   },
@@ -24124,7 +30503,149 @@ window.BIBLIA = {
         }
        }
       }
-     ]
+     ],
+     "flash": [
+      {
+       "ic": "beach",
+       "en": "beach"
+      },
+      {
+       "ic": "bus",
+       "en": "bus"
+      },
+      {
+       "ic": "swim",
+       "en": "swim"
+      },
+      {
+       "ic": "icecream",
+       "en": "ice cream"
+      },
+      {
+       "ic": "mountain",
+       "en": "mountain"
+      },
+      {
+       "ic": "plane",
+       "en": "plane"
+      },
+      {
+       "ic": "bike",
+       "en": "bike"
+      },
+      {
+       "ic": "tent",
+       "en": "tent"
+      },
+      {
+       "ic": "camera",
+       "en": "camera"
+      },
+      {
+       "ic": "sun",
+       "en": "sun"
+      },
+      {
+       "ic": "rain",
+       "en": "rain"
+      },
+      {
+       "ic": "sad",
+       "en": "sad"
+      },
+      {
+       "ic": "llama",
+       "en": "llama"
+      },
+      {
+       "ic": "empanada",
+       "en": "empanada"
+      },
+      {
+       "ic": "moon",
+       "en": "moon"
+      },
+      {
+       "ic": "star",
+       "en": "star"
+      }
+     ],
+     "cuento": {
+      "grado": 7,
+      "u": 1,
+      "titulo_en": "The worst holiday… or the best?",
+      "titulo_es": "¿Las peores vacaciones… o las mejores?",
+      "paginas": [
+       {
+        "ic": [
+         "mountain",
+         "tent",
+         "bus"
+        ],
+        "en": "Last summer my family and I went camping in the mountains of Jujuy. We went by bus with two big bags and a tent.",
+        "es": "El verano pasado mi familia y yo fuimos de campamento a las montañas de Jujuy. Fuimos en micro con dos bolsos grandes y una carpa."
+       },
+       {
+        "ic": [
+         "rain",
+         "tent",
+         "sad"
+        ],
+        "en": "The first night it rained a lot. Water came into the tent and my sleeping bag was wet. I wanted to go home!",
+        "es": "La primera noche llovió muchísimo. Entró agua en la carpa y mi bolsa de dormir quedó mojada. ¡Me quería volver a casa!"
+       },
+       {
+        "ic": [
+         "sun",
+         "llama"
+        ],
+        "en": "But the next morning was sunny. We walked up a hill and we saw a family of llamas. One llama ate my sandwich!",
+        "es": "Pero la mañana siguiente salió el sol. Subimos una loma y vimos una familia de llamas. ¡Una llama se comió mi sándwich!"
+       },
+       {
+        "ic": [
+         "swim",
+         "empanada"
+        ],
+        "en": "In the afternoon we swam in a cold river. In the evening we had empanadas in a small town.",
+        "es": "A la tarde nadamos en un río helado. A la noche comimos empanadas en un pueblito."
+       },
+       {
+        "ic": [
+         "moon",
+         "star"
+        ],
+        "en": "That night there weren't any clouds. I saw thousands of stars. It was amazing!",
+        "es": "Esa noche no había ni una nube. Vi miles de estrellas. ¡Fue increíble!"
+       },
+       {
+        "ic": [
+         "boy",
+         "happy"
+        ],
+        "en": "First it was the worst holiday, then it was the best. Next summer? Jujuy again!",
+        "es": "Primero fueron las peores vacaciones y después, las mejores. ¿El verano que viene? ¡Jujuy otra vez!"
+       }
+      ],
+      "preguntas": [
+       {
+        "en": "Where did the family go?",
+        "es": "¿Adónde fue la familia?",
+        "ok": "Camping in the mountains of Jujuy."
+       },
+       {
+        "en": "What happened on the first night?",
+        "es": "¿Qué pasó la primera noche?",
+        "ok": "It rained a lot and the sleeping bag was wet."
+       },
+       {
+        "en": "What did the llama do?",
+        "es": "¿Qué hizo la llama?",
+        "ok": "It ate the sandwich."
+       }
+      ],
+      "id": "g7-u1-cuento"
+     }
     },
     {
      "u": 2,
@@ -24568,7 +31089,110 @@ window.BIBLIA = {
         }
        }
       }
-     ]
+     ],
+     "flash": [
+      {
+       "ic": "boy",
+       "en": "boy"
+      },
+      {
+       "ic": "house",
+       "en": "house"
+      },
+      {
+       "ic": "run",
+       "en": "run"
+      },
+      {
+       "ic": "dad",
+       "en": "dad"
+      },
+      {
+       "ic": "grandma",
+       "en": "grandma"
+      },
+      {
+       "ic": "happy",
+       "en": "happy"
+      },
+      {
+       "ic": "heart",
+       "en": "heart"
+      }
+     ],
+     "cuento": {
+      "grado": 7,
+      "u": 2,
+      "titulo_en": "The strongest in the family",
+      "titulo_es": "La más fuerte de la familia",
+      "paginas": [
+       {
+        "ic": [
+         "boy",
+         "house"
+        ],
+        "en": "I'm Leo and I've got a big, noisy family. Every Christmas we have a family competition in my grandparents' garden.",
+        "es": "Soy Leo y tengo una familia grande y ruidosa. Cada Navidad hacemos una competencia familiar en el jardín de mis abuelos."
+       },
+       {
+        "ic": [
+         "boy",
+         "run"
+        ],
+        "en": "My cousin Bauti is the fastest. He's younger than me, but he runs faster than everybody!",
+        "es": "Mi primo Bauti es el más rápido. Es más chico que yo, ¡pero corre más rápido que todos!"
+       },
+       {
+        "ic": [
+         "dad"
+        ],
+        "en": "My uncle Gus is the tallest, and he thinks he's the strongest. \"I'm stronger than all of you!\" he says.",
+        "es": "Mi tío Gus es el más alto, y se cree el más fuerte. «¡Soy más fuerte que todos ustedes!», dice."
+       },
+       {
+        "ic": [
+         "grandma",
+         "dad"
+        ],
+        "en": "This year the competition was a tug of war: Uncle Gus against Grandma Elsa. Everybody laughed.",
+        "es": "Este año la competencia fue una cinchada: el tío Gus contra la abuela Elsa. Todos se rieron."
+       },
+       {
+        "ic": [
+         "grandma",
+         "happy"
+        ],
+        "en": "Grandma is the oldest and the shortest person in the family… but she pulled and pulled, and she won!",
+        "es": "La abuela es la más grande y la más bajita de la familia… pero tiró y tiró, ¡y ganó!"
+       },
+       {
+        "ic": [
+         "grandma",
+         "heart"
+        ],
+        "en": "Uncle Gus was very surprised. Grandma smiled: \"I'm older than you, so I'm better at this!\"",
+        "es": "El tío Gus no lo podía creer. La abuela sonrió: «Soy más grande que vos, ¡así que en esto soy mejor!»"
+       }
+      ],
+      "preguntas": [
+       {
+        "en": "Who's the fastest in Leo's family?",
+        "es": "¿Quién es el más rápido de la familia de Leo?",
+        "ok": "Bauti, his cousin."
+       },
+       {
+        "en": "Who's the tallest?",
+        "es": "¿Quién es el más alto?",
+        "ok": "Uncle Gus."
+       },
+       {
+        "en": "Who won the tug of war?",
+        "es": "¿Quién ganó la cinchada?",
+        "ok": "Grandma Elsa."
+       }
+      ],
+      "id": "g7-u2-cuento"
+     }
     },
     {
      "u": 3,
@@ -24999,7 +31623,148 @@ window.BIBLIA = {
         }
        }
       }
-     ]
+     ],
+     "flash": [
+      {
+       "ic": "jacket",
+       "en": "jacket"
+      },
+      {
+       "ic": "gloves",
+       "en": "gloves"
+      },
+      {
+       "ic": "hat",
+       "en": "hat"
+      },
+      {
+       "ic": "shoes",
+       "en": "shoes"
+      },
+      {
+       "ic": "boots",
+       "en": "boots"
+      },
+      {
+       "ic": "glasses",
+       "en": "glasses"
+      },
+      {
+       "ic": "shorts",
+       "en": "shorts"
+      },
+      {
+       "ic": "scarf",
+       "en": "scarf"
+      },
+      {
+       "ic": "boy",
+       "en": "boy"
+      },
+      {
+       "ic": "snow",
+       "en": "snow"
+      },
+      {
+       "ic": "mountain",
+       "en": "mountain"
+      },
+      {
+       "ic": "sad",
+       "en": "sad"
+      },
+      {
+       "ic": "girl",
+       "en": "girl"
+      },
+      {
+       "ic": "socks",
+       "en": "socks"
+      },
+      {
+       "ic": "happy",
+       "en": "happy"
+      },
+      {
+       "ic": "sun",
+       "en": "sun"
+      }
+     ],
+     "cuento": {
+      "grado": 7,
+      "u": 3,
+      "titulo_en": "Trainers in the snow",
+      "titulo_es": "Zapatillas en la nieve",
+      "paginas": [
+       {
+        "ic": [
+         "boy",
+         "snow",
+         "mountain"
+        ],
+        "en": "Nico's class went on a trip to Bariloche. \"You should take snow boots,\" said his mum. \"And you should wear layers.\"",
+        "es": "El grado de Nico se fue de viaje a Bariloche. «Tendrías que llevar botas para la nieve», le dijo su mamá. «Y tendrías que vestirte en capas.»"
+       },
+       {
+        "ic": [
+         "shoes",
+         "jacket"
+        ],
+        "en": "But Nico didn't listen. He wore his new white trainers and a thin jacket. \"Snow boots are ugly!\" he thought.",
+        "es": "Pero Nico no le hizo caso. Se puso sus zapatillas blancas nuevas y una campera finita. «¡Las botas para la nieve son feas!», pensó."
+       },
+       {
+        "ic": [
+         "snow",
+         "sad"
+        ],
+        "en": "On the first day it snowed a lot. After ten minutes Nico's feet were wet and he was freezing.",
+        "es": "El primer día nevó un montón. A los diez minutos Nico tenía los pies mojados y se estaba congelando."
+       },
+       {
+        "ic": [
+         "girl",
+         "socks"
+        ],
+        "en": "His friend Ari helped him. \"You should put on my extra socks. And you shouldn't walk in the snow in trainers!\"",
+        "es": "Su amiga Ari lo ayudó. «Ponete mis medias de repuesto. ¡Y no tendrías que caminar en la nieve con zapatillas!»"
+       },
+       {
+        "ic": [
+         "boots",
+         "happy"
+        ],
+        "en": "The next day Nico borrowed snow boots from the hotel. They were ugly, but his feet were warm and dry.",
+        "es": "Al día siguiente Nico pidió prestadas unas botas en el hotel. Eran feas, pero tenía los pies calentitos y secos."
+       },
+       {
+        "ic": [
+         "boy",
+         "sun"
+        ],
+        "en": "Now Nico gives advice to everybody: \"You should always listen to your mum… well, sometimes!\"",
+        "es": "Ahora Nico les da consejos a todos: «Siempre tendrían que hacerle caso a su mamá… bueno, ¡a veces!»"
+       }
+      ],
+      "preguntas": [
+       {
+        "en": "What should Nico take to Bariloche?",
+        "es": "¿Qué tendría que llevar Nico a Bariloche?",
+        "ok": "Snow boots."
+       },
+       {
+        "en": "What was the matter on the first day?",
+        "es": "¿Qué le pasó el primer día?",
+        "ok": "His feet were wet and he was freezing."
+       },
+       {
+        "en": "Who helped him?",
+        "es": "¿Quién lo ayudó?",
+        "ok": "His friend Ari."
+       }
+      ],
+      "id": "g7-u3-cuento"
+     }
     },
     {
      "u": 4,
@@ -25451,7 +32216,135 @@ window.BIBLIA = {
         }
        }
       }
-     ]
+     ],
+     "flash": [
+      {
+       "ic": "bread",
+       "en": "bread"
+      },
+      {
+       "ic": "mug",
+       "en": "mug"
+      },
+      {
+       "ic": "plate",
+       "en": "plate"
+      },
+      {
+       "ic": "alfajor",
+       "en": "alfajor"
+      },
+      {
+       "ic": "boy",
+       "en": "boy"
+      },
+      {
+       "ic": "kitchen",
+       "en": "kitchen"
+      },
+      {
+       "ic": "milanesa",
+       "en": "milanesa"
+      },
+      {
+       "ic": "sad",
+       "en": "sad"
+      },
+      {
+       "ic": "dad",
+       "en": "dad"
+      },
+      {
+       "ic": "water",
+       "en": "water"
+      },
+      {
+       "ic": "grandma",
+       "en": "grandma"
+      },
+      {
+       "ic": "heart",
+       "en": "heart"
+      },
+      {
+       "ic": "happy",
+       "en": "happy"
+      }
+     ],
+     "cuento": {
+      "grado": 7,
+      "u": 4,
+      "titulo_en": "Grandma's secret",
+      "titulo_es": "El secreto de la abuela",
+      "paginas": [
+       {
+        "ic": [
+         "boy",
+         "kitchen"
+        ],
+        "en": "Last Sunday I cooked lunch for my family for the first time. I made milanesas with potatoes.",
+        "es": "El domingo pasado cociné el almuerzo para mi familia por primera vez. Hice milanesas con papas."
+       },
+       {
+        "ic": [
+         "milanesa",
+         "sad"
+        ],
+        "en": "It wasn't a great lunch. I put too much salt on the potatoes and the milanesas were black!",
+        "es": "No fue un gran almuerzo. Les puse demasiada sal a las papas ¡y las milanesas quedaron negras!"
+       },
+       {
+        "ic": [
+         "dad",
+         "water"
+        ],
+        "en": "My dad ate one and drank three glasses of water. Even our dog didn't want one!",
+        "es": "Mi papá se comió una y se tomó tres vasos de agua. ¡Ni nuestro perro quiso una!"
+       },
+       {
+        "ic": [
+         "grandma"
+        ],
+        "en": "Then Grandma had an idea. \"Next Sunday we're going to cook together. I'm going to show you my secret.\"",
+        "es": "Entonces la abuela tuvo una idea. «El domingo que viene vamos a cocinar juntos. Te voy a mostrar mi secreto.»"
+       },
+       {
+        "ic": [
+         "grandma",
+         "boy",
+         "milanesa"
+        ],
+        "en": "So next Sunday we're going to make milanesas again. I'm going to listen carefully, and I'm not going to put a lot of salt on anything!",
+        "es": "Así que el domingo que viene vamos a hacer milanesas otra vez. Voy a escuchar con atención ¡y no le voy a poner mucha sal a nada!"
+       },
+       {
+        "ic": [
+         "heart",
+         "happy"
+        ],
+        "en": "And the secret? Grandma says it's patience… and a little love.",
+        "es": "¿Y el secreto? La abuela dice que es paciencia… y un poquito de amor."
+       }
+      ],
+      "preguntas": [
+       {
+        "en": "What did the boy cook last Sunday?",
+        "es": "¿Qué cocinó el chico el domingo pasado?",
+        "ok": "Milanesas with potatoes."
+       },
+       {
+        "en": "What was the problem with the lunch?",
+        "es": "¿Cuál fue el problema del almuerzo?",
+        "ok": "Too much salt on the potatoes, and the milanesas were black."
+       },
+       {
+        "en": "What are they going to do next Sunday?",
+        "es": "¿Qué van a hacer el domingo que viene?",
+        "ok": "They're going to cook milanesas with Grandma."
+       }
+      ],
+      "id": "g7-u4-cuento"
+     }
     },
     {
      "u": 5,
@@ -25883,7 +32776,110 @@ window.BIBLIA = {
         }
        }
       }
-     ]
+     ],
+     "flash": [
+      {
+       "ic": "girl",
+       "en": "girl"
+      },
+      {
+       "ic": "bus",
+       "en": "bus"
+      },
+      {
+       "ic": "sad",
+       "en": "sad"
+      },
+      {
+       "ic": "grandpa",
+       "en": "grandpa"
+      },
+      {
+       "ic": "hand",
+       "en": "hand"
+      },
+      {
+       "ic": "icecream",
+       "en": "ice cream"
+      },
+      {
+       "ic": "happy",
+       "en": "happy"
+      }
+     ],
+     "cuento": {
+      "grado": 7,
+      "u": 5,
+      "titulo_en": "The old man and the ice cream",
+      "titulo_es": "El señor y el helado",
+      "paginas": [
+       {
+        "ic": [
+         "girl",
+         "bus"
+        ],
+        "en": "Last Saturday my cousin Lali and I visited Córdoba city. Our plan? See the old buildings and eat the best ice cream in town.",
+        "es": "El sábado pasado mi prima Lali y yo visitamos la ciudad de Córdoba. ¿El plan? Ver los edificios antiguos y tomar el mejor helado de la ciudad."
+       },
+       {
+        "ic": [
+         "girl",
+         "sad"
+        ],
+        "en": "But after lunch Lali's phone died and we didn't have a map. Where was the ice cream shop?",
+        "es": "Pero después de almorzar el celular de Lali se quedó sin batería y no teníamos mapa. ¿Dónde estaba la heladería?"
+       },
+       {
+        "ic": [
+         "grandpa"
+        ],
+        "en": "We asked an old man: \"Can you tell me the way to the ice cream shop?\" \"Go along this avenue until you get to the traffic lights.\"",
+        "es": "Le preguntamos a un señor mayor: «¿Me dice cómo llego a la heladería?». «Sigan por esta avenida hasta el semáforo.»"
+       },
+       {
+        "ic": [
+         "grandpa",
+         "hand"
+        ],
+        "en": "\"Then take the second street on the left and go past the museum. It's at the end of the street. You can't miss it!\"",
+        "es": "«Después agarren la segunda calle a la izquierda y pasen el museo. Está al final de la calle. ¡No tiene pérdida!»"
+       },
+       {
+        "ic": [
+         "icecream",
+         "happy"
+        ],
+        "en": "We followed his directions and there it was! The ice cream was delicious.",
+        "es": "Seguimos sus indicaciones ¡y ahí estaba! El helado era riquísimo."
+       },
+       {
+        "ic": [
+         "grandpa",
+         "icecream"
+        ],
+        "en": "Ten minutes later the old man came in. \"It's my shop!\" he laughed. \"You should try the dulce de leche!\"",
+        "es": "Diez minutos después entró el señor. «¡La heladería es mía!», se rió. «¡Tienen que probar el de dulce de leche!»"
+       }
+      ],
+      "preguntas": [
+       {
+        "en": "What did the girls want to eat?",
+        "es": "¿Qué querían comer las chicas?",
+        "ok": "The best ice cream in town."
+       },
+       {
+        "en": "Which street do they take after the traffic lights?",
+        "es": "¿Qué calle agarran después del semáforo?",
+        "ok": "The second street on the left."
+       },
+       {
+        "en": "Who was the owner of the ice cream shop?",
+        "es": "¿Quién era el dueño de la heladería?",
+        "ok": "The old man."
+       }
+      ],
+      "id": "g7-u5-cuento"
+     }
     },
     {
      "u": 6,
@@ -26329,7 +33325,123 @@ window.BIBLIA = {
         }
        }
       }
-     ]
+     ],
+     "flash": [
+      {
+       "ic": "whale",
+       "en": "whale"
+      },
+      {
+       "ic": "giraffe",
+       "en": "giraffe"
+      },
+      {
+       "ic": "capybara",
+       "en": "capybara"
+      },
+      {
+       "ic": "bird",
+       "en": "bird"
+      },
+      {
+       "ic": "beach",
+       "en": "beach"
+      },
+      {
+       "ic": "sad",
+       "en": "sad"
+      },
+      {
+       "ic": "penguin",
+       "en": "penguin"
+      },
+      {
+       "ic": "hand",
+       "en": "hand"
+      },
+      {
+       "ic": "box",
+       "en": "box"
+      },
+      {
+       "ic": "happy",
+       "en": "happy"
+      }
+     ],
+     "cuento": {
+      "grado": 7,
+      "u": 6,
+      "titulo_en": "The beach at Puerto Madryn",
+      "titulo_es": "La playa de Puerto Madryn",
+      "paginas": [
+       {
+        "ic": [
+         "beach",
+         "whale"
+        ],
+        "en": "Last winter our class visited Puerto Madryn. We wanted to see the southern right whale, one of the biggest animals in the sea.",
+        "es": "El invierno pasado nuestro grado visitó Puerto Madryn. Queríamos ver la ballena franca austral, uno de los animales más grandes del mar."
+       },
+       {
+        "ic": [
+         "beach",
+         "sad"
+        ],
+        "en": "But on the beach we saw a lot of plastic: bottles, bags and old toys. It was the dirtiest beach of our trip!",
+        "es": "Pero en la playa vimos un montón de plástico: botellas, bolsas y juguetes viejos. ¡Era la playa más sucia del viaje!"
+       },
+       {
+        "ic": [
+         "penguin",
+         "sad"
+        ],
+        "en": "Then we saw a little penguin with a plastic bag around its leg. It couldn't walk well.",
+        "es": "Entonces vimos un pingüino chiquito con una bolsa de plástico enganchada en la pata. No podía caminar bien."
+       },
+       {
+        "ic": [
+         "penguin",
+         "hand"
+        ],
+        "en": "Our guide helped it carefully, and the penguin walked back to the sea. We were so happy!",
+        "es": "Nuestra guía lo ayudó con mucho cuidado y el pingüino volvió caminando al mar. ¡Estábamos tan contentos!"
+       },
+       {
+        "ic": [
+         "box",
+         "beach"
+        ],
+        "en": "So we cleaned the beach. In two hours we collected twenty bags of rubbish to recycle!",
+        "es": "Entonces limpiamos la playa. ¡En dos horas juntamos veinte bolsas de basura para reciclar!"
+       },
+       {
+        "ic": [
+         "whale",
+         "happy"
+        ],
+        "en": "And then a whale jumped out of the water! Our teacher smiled: \"We should protect this place. It's one of the most beautiful places in the world.\"",
+        "es": "¡Y entonces una ballena saltó fuera del agua! Nuestra maestra sonrió: «Tenemos que cuidar este lugar. Es uno de los lugares más lindos del mundo»."
+       }
+      ],
+      "preguntas": [
+       {
+        "en": "What animal did the class want to see?",
+        "es": "¿Qué animal quería ver el grado?",
+        "ok": "The southern right whale."
+       },
+       {
+        "en": "What was the problem with the penguin?",
+        "es": "¿Qué problema tenía el pingüino?",
+        "ok": "It had a plastic bag around its leg."
+       },
+       {
+        "en": "What did the class do on the beach?",
+        "es": "¿Qué hizo el grado en la playa?",
+        "ok": "They cleaned it. They collected twenty bags of rubbish."
+       }
+      ],
+      "id": "g7-u6-cuento"
+     }
     },
     {
      "u": 7,
@@ -26748,7 +33860,144 @@ window.BIBLIA = {
         }
        }
       }
-     ]
+     ],
+     "flash": [
+      {
+       "ic": "heart",
+       "en": "heart"
+      },
+      {
+       "ic": "book",
+       "en": "book"
+      },
+      {
+       "ic": "ball",
+       "en": "ball"
+      },
+      {
+       "ic": "park",
+       "en": "park"
+      },
+      {
+       "ic": "kite",
+       "en": "kite"
+      },
+      {
+       "ic": "boy",
+       "en": "boy"
+      },
+      {
+       "ic": "art",
+       "en": "art"
+      },
+      {
+       "ic": "girl",
+       "en": "girl"
+      },
+      {
+       "ic": "music",
+       "en": "music"
+      },
+      {
+       "ic": "scared",
+       "en": "scared"
+      },
+      {
+       "ic": "guitar",
+       "en": "guitar"
+      },
+      {
+       "ic": "board",
+       "en": "board"
+      },
+      {
+       "ic": "capybara",
+       "en": "capybara"
+      },
+      {
+       "ic": "star",
+       "en": "star"
+      },
+      {
+       "ic": "happy",
+       "en": "happy"
+      }
+     ],
+     "cuento": {
+      "grado": 7,
+      "u": 7,
+      "titulo_en": "The talent show",
+      "titulo_es": "El show de talentos",
+      "paginas": [
+       {
+        "ic": [
+         "boy",
+         "art"
+        ],
+        "en": "My name is Joaco and I love drawing. I hate singing and I don't mind dancing… but only in my room!",
+        "es": "Me llamo Joaco y me encanta dibujar. Odio cantar y bailar no me molesta… ¡pero solo en mi cuarto!"
+       },
+       {
+        "ic": [
+         "girl",
+         "music"
+        ],
+        "en": "Next Friday there's a talent show at school. My friend Mora is going to sing. \"What are you going to do, Joaco?\"",
+        "es": "El viernes que viene hay un show de talentos en la escuela. Mi amiga Mora va a cantar. «¿Y vos qué vas a hacer, Joaco?»"
+       },
+       {
+        "ic": [
+         "boy",
+         "scared"
+        ],
+        "en": "\"I'm not going to do anything,\" I said. I hate being on stage. My legs shake!",
+        "es": "«No voy a hacer nada», le dije. Odio estar arriba del escenario. ¡Me tiemblan las piernas!"
+       },
+       {
+        "ic": [
+         "girl",
+         "guitar",
+         "board"
+        ],
+        "en": "Mora had an idea. \"You're going to draw on the board while I sing!\"",
+        "es": "Mora tuvo una idea. «¡Vos vas a dibujar en el pizarrón mientras yo canto!»"
+       },
+       {
+        "ic": [
+         "capybara",
+         "guitar"
+        ],
+        "en": "On Friday Mora sang and I drew a big capybara playing the guitar. Everybody laughed and clapped.",
+        "es": "El viernes Mora cantó y yo dibujé un carpincho grande tocando la guitarra. Todos se rieron y aplaudieron."
+       },
+       {
+        "ic": [
+         "star",
+         "happy"
+        ],
+        "en": "Now I don't mind being on stage. Next year we're going to organise the talent show!",
+        "es": "Ahora no me molesta estar en el escenario. ¡El año que viene vamos a organizar el show de talentos!"
+       }
+      ],
+      "preguntas": [
+       {
+        "en": "What does Joaco love doing?",
+        "es": "¿Qué le encanta hacer a Joaco?",
+        "ok": "Drawing."
+       },
+       {
+        "en": "What is Mora going to do at the talent show?",
+        "es": "¿Qué va a hacer Mora en el show de talentos?",
+        "ok": "She's going to sing."
+       },
+       {
+        "en": "What did Joaco draw?",
+        "es": "¿Qué dibujó Joaco?",
+        "ok": "A capybara playing the guitar."
+       }
+      ],
+      "id": "g7-u7-cuento"
+     }
     },
     {
      "u": 8,
@@ -27177,6 +34426,8760 @@ window.BIBLIA = {
          "como": "Should va con el verbo base, sin to: you should listen. Big es corto: the biggest (the most es para los largos: the most exciting)."
         }
        }
+      }
+     ],
+     "flash": [
+      {
+       "ic": "bus",
+       "en": "bus"
+      },
+      {
+       "ic": "school",
+       "en": "school"
+      },
+      {
+       "ic": "music",
+       "en": "music"
+      },
+      {
+       "ic": "box",
+       "en": "box"
+      },
+      {
+       "ic": "library",
+       "en": "library"
+      },
+      {
+       "ic": "camera",
+       "en": "camera"
+      },
+      {
+       "ic": "book",
+       "en": "book"
+      },
+      {
+       "ic": "girl",
+       "en": "girl"
+      },
+      {
+       "ic": "pen",
+       "en": "pen"
+      },
+      {
+       "ic": "happy",
+       "en": "happy"
+      },
+      {
+       "ic": "pencil",
+       "en": "pencil"
+      },
+      {
+       "ic": "heart",
+       "en": "heart"
+      },
+      {
+       "ic": "star",
+       "en": "star"
+      }
+     ],
+     "cuento": {
+      "grado": 7,
+      "u": 8,
+      "titulo_en": "The box in the library",
+      "titulo_es": "La caja de la biblioteca",
+      "paginas": [
+       {
+        "ic": [
+         "box",
+         "library"
+        ],
+        "en": "In December our class found an old box in the school library. On it there was a note: \"From seventh grade to seventh grade. Open in twenty years!\"",
+        "es": "En diciembre nuestro grado encontró una caja vieja en la biblioteca de la escuela. Arriba había una nota: «De séptimo grado a séptimo grado. ¡Abrir dentro de veinte años!»"
+       },
+       {
+        "ic": [
+         "camera",
+         "book"
+        ],
+        "en": "Inside there were old photos, a football shirt and some letters. We read them in silence.",
+        "es": "Adentro había fotos viejas, una camiseta de fútbol y algunas cartas. Las leímos en silencio."
+       },
+       {
+        "ic": [
+         "girl",
+         "pen"
+        ],
+        "en": "One letter said: \"Next year we're going to start secondary school. You shouldn't be nervous. It's going to be great!\"",
+        "es": "Una carta decía: «El año que viene vamos a empezar la secundaria. No tienen que ponerse nerviosos. ¡Va a estar genial!»"
+       },
+       {
+        "ic": [
+         "girl",
+         "happy"
+        ],
+        "en": "And the name at the end of the letter? Paula Ríos… our teacher! She was in seventh grade at this school, too!",
+        "es": "¿Y el nombre al final de la carta? Paula Ríos… ¡nuestra maestra! ¡Ella también había hecho séptimo en esta escuela!"
+       },
+       {
+        "ic": [
+         "box",
+         "pencil"
+        ],
+        "en": "So we made a new time capsule. We wrote about our best memories and our plans for the future.",
+        "es": "Así que armamos una cápsula del tiempo nueva. Escribimos sobre nuestros mejores recuerdos y nuestros planes para el futuro."
+       },
+       {
+        "ic": [
+         "heart",
+         "star"
+        ],
+        "en": "My advice for the next seventh grade? You should enjoy every day. The year goes very fast!",
+        "es": "¿Mi consejo para el próximo séptimo grado? Disfruten cada día. ¡El año pasa volando!"
+       }
+      ],
+      "preguntas": [
+       {
+        "en": "Where did the class find the box?",
+        "es": "¿Dónde encontró el grado la caja?",
+        "ok": "In the school library."
+       },
+       {
+        "en": "Who wrote the letter?",
+        "es": "¿Quién escribió la carta?",
+        "ok": "Their teacher, Paula Ríos."
+       },
+       {
+        "en": "What did the class make?",
+        "es": "¿Qué armó el grado?",
+        "ok": "A new time capsule."
+       }
+      ],
+      "id": "g7-u8-cuento"
+     }
+    }
+   ]
+  }
+ ],
+ "bonus": [
+  {
+   "id": "b1",
+   "titulo": "Primera Semana Lista™",
+   "bajada": "Un diagnóstico corto por grado y 2 clases de arranque, para entrar en marzo sin conocer al grupo.",
+   "secciones": [
+    {
+     "titulo": "Cómo usar este bonus",
+     "imprimible": false,
+     "bloques": [
+      {
+       "t": "p",
+       "txt": "La primera semana de marzo no sabés quién sabe qué. Este bonus te resuelve eso en dos clases por grado: en la primera conocés al grupo y tomás el diagnóstico; en la segunda ya das una clase con la rutina de siempre y cada chico trabaja en su nivel."
+      },
+      {
+       "t": "lista",
+       "items": [
+        "Imprimí el diagnóstico del grado (1 hoja A4, blanco y negro). Si no hay fotocopias, copiá las consignas en el pizarrón: todas están pensadas para que se puedan hacer en el cuaderno.",
+        "El diagnóstico NO se pone nota. Es para vos: te dice en qué nivel arranca cada chico (1 · Apoyo, 2 o 3 · Desafío).",
+        "Corregilo esa misma tarde con la tabla «Cómo corregirlo». Tardás 15 minutos por grado: no corrijas errores de ortografía, solo mirá qué puede hacer.",
+        "Anotá el nivel de cada chico en la planilla del final. Ese número te sirve para todo el año: es el nivel de hoja que le das en Play.",
+        "Las 2 clases tienen la rutina de la App: Hello (5' de juego) → Show → Play (hoja o consigna en 3 niveles) → Bye (1' pregunta de salida)."
+       ]
+      },
+      {
+       "t": "nota",
+       "txt": "Si das varios grados o vas a varias escuelas: el diagnóstico de 4.º y el de 7.º sirven también para grupos que arrancan inglés desde cero ese año. La tabla de corrección te dice qué hacer en ese caso."
+      },
+      {
+       "t": "frase",
+       "en": "Don't worry! This is not a test. It's a game.",
+       "es": "¡Tranqui! No es una prueba. Es un juego. (Decilo antes de repartir la hoja.)"
+      }
+     ]
+    },
+    {
+     "titulo": "1.º grado · Diagnóstico (hoja del alumno)",
+     "imprimible": true,
+     "bloques": [
+      {
+       "t": "lineas",
+       "n": 1,
+       "prompt": "NAME: ________________________   (si no sabe escribirlo, lo escribís vos)"
+      },
+      {
+       "t": "p",
+       "txt": "1. LISTEN AND COLOUR.  (La docente dice: «Number one, red». Pintan el círculo.)"
+      },
+      {
+       "t": "tabla",
+       "cab": [
+        "1",
+        "2",
+        "3",
+        "4"
+       ],
+       "filas": [
+        [
+         "◯",
+         "◯",
+         "◯",
+         "◯"
+        ]
+       ]
+      },
+      {
+       "t": "p",
+       "txt": "2. HOW MANY?  COUNT AND CIRCLE.  (La docente pregunta: «How many stars?»)"
+      },
+      {
+       "t": "tabla",
+       "cab": [
+        "",
+        "",
+        "",
+        ""
+       ],
+       "filas": [
+        [
+         "★ ★",
+         "1",
+         "2",
+         "3"
+        ],
+        [
+         "★ ★ ★ ★",
+         "3",
+         "4",
+         "5"
+        ]
+       ]
+      },
+      {
+       "t": "p",
+       "txt": "3. LISTEN AND DRAW.  (La docente dice: «Draw a sun!» y después «Draw a ball!»)"
+      },
+      {
+       "t": "lineas",
+       "n": 4,
+       "prompt": "SUN  /  BALL"
+      },
+      {
+       "t": "p",
+       "txt": "4. TRACE.  (Repasá.)"
+      },
+      {
+       "t": "lineas",
+       "n": 1,
+       "prompt": "H E L L O        H E L L O"
+      },
+      {
+       "t": "p",
+       "txt": "5. HOW DO YOU FEEL TODAY?  CIRCLE.  (¿Cómo te sentís hoy? Rodeá.)"
+      },
+      {
+       "t": "tabla",
+       "cab": [
+        "",
+        ""
+       ],
+       "filas": [
+        [
+         "☺",
+         "☹"
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "titulo": "1.º grado · Cómo corregirlo y 2 clases de arranque",
+     "imprimible": false,
+     "bloques": [
+      {
+       "t": "p",
+       "txt": "En 1.º el diagnóstico es casi todo oral: mirá si entienden la consigna con tu gesto, no si escriben. Pasá por los bancos mientras trabajan y anotá en el momento."
+      },
+      {
+       "t": "tabla",
+       "cab": [
+        "Si en el diagnóstico…",
+        "Arranca en",
+        "Las primeras semanas"
+       ],
+       "filas": [
+        [
+         "No pinta según el número, no cuenta o no se anima a repasar.",
+         "Nivel 1 · Apoyo",
+         "Sentalo cerca tuyo. Consignas con gesto y modelo. Hojas de dibujo y trazo."
+        ],
+        [
+         "Pinta casi todo bien, cuenta hasta 4 y repasa HELLO.",
+         "Nivel 2",
+         "Va con el grupo. Ya puede copiar palabras sueltas."
+        ],
+        [
+         "Entiende sin gesto, ya conoce colores en inglés o escribe su nombre solo.",
+         "Nivel 3 · Desafío",
+         "Dale el nivel 3 y el rol de «ayudante del día» (modela para los demás)."
+        ]
+       ]
+      },
+      {
+       "t": "p",
+       "txt": "Clase 1 · «Hello, I'm…» (conocerse + diagnóstico)"
+      },
+      {
+       "t": "pasos",
+       "items": [
+        {
+         "en": "Hello! Hello! Hello!",
+         "es": "HELLO (5'): saludá con la mano y una voz distinta cada vez (bajito, fuerte, de ratón). Ellos te copian la voz."
+        },
+        {
+         "en": "I'm (tu nombre). Hello!",
+         "es": "SHOW: tocate el pecho y decí tu nombre. Después «Hello, row one!» fila por fila: contestan «Hello!»."
+        },
+        {
+         "en": "Red! Blue! Yellow! Green!",
+         "es": "SHOW: señalá cosas del aula de esos colores. Ellos solo señalan; nadie tiene que hablar todavía."
+        },
+        {
+         "en": "Listen and colour.",
+         "es": "PLAY: el diagnóstico. Leé cada consigna dos veces con gesto. Mientras trabajan, recorré y anotá."
+        },
+        {
+         "en": "Goodbye! What's your name?",
+         "es": "BYE (1'): a 3 chicos al azar: «What's your name?». Basta con que digan su nombre."
+        }
+       ]
+      },
+      {
+       "t": "p",
+       "txt": "Clase 2 · «Colours everywhere» (primera clase con niveles)"
+      },
+      {
+       "t": "pasos",
+       "items": [
+        {
+         "en": "Touch something red!",
+         "es": "HELLO (5'): todos se levantan y tocan algo de ese color en su ropa o el banco. Cambiá de color rápido."
+        },
+        {
+         "en": "It's red.",
+         "es": "SHOW: levantá un lápiz, una goma y un cuaderno. Decí «It's red. It's blue.» y lo repiten en coro."
+        },
+        {
+         "en": "Draw and colour.",
+         "es": "PLAY en 3 niveles: Nivel 1 dibuja un globo y lo pinta del color que vos digas. Nivel 2 dibuja 3 globos y pinta según tu dictado. Nivel 3 dibuja 4 globos y copia debajo RED, BLUE… del pizarrón."
+        },
+        {
+         "en": "What colour is it?",
+         "es": "BYE (1'): mostrá algo y preguntá. Que contesten en coro el color."
+        }
+       ]
+      },
+      {
+       "t": "nota",
+       "txt": "En 1.º la clase dura poco en la cabeza de ellos: si a los 20 minutos se dispersan, cortá con otro juego de 2 minutos del Bonus 2 y volvé."
+      }
+     ]
+    },
+    {
+     "titulo": "2.º grado · Diagnóstico (hoja del alumno)",
+     "imprimible": true,
+     "bloques": [
+      {
+       "t": "lineas",
+       "n": 1,
+       "prompt": "NAME: ________________________"
+      },
+      {
+       "t": "p",
+       "txt": "1. LISTEN AND COLOUR.  (La docente dice: «One, red. Two, blue. Three, yellow. Four, green».)"
+      },
+      {
+       "t": "tabla",
+       "cab": [
+        "1",
+        "2",
+        "3",
+        "4"
+       ],
+       "filas": [
+        [
+         "◯",
+         "◯",
+         "◯",
+         "◯"
+        ]
+       ]
+      },
+      {
+       "t": "p",
+       "txt": "2. COUNT AND WRITE THE NUMBER.  (Contá y escribí el número.)"
+      },
+      {
+       "t": "tabla",
+       "cab": [
+        "",
+        "",
+        ""
+       ],
+       "filas": [
+        [
+         "★ ★ ★  = ____",
+         "★ ★ ★ ★ ★  = ____",
+         "★ ★ ★ ★ ★ ★ ★  = ____"
+        ]
+       ]
+      },
+      {
+       "t": "p",
+       "txt": "3. LOOK AND COPY.  (Mirá el pizarrón y copiá: PENCIL · BOOK · BAG.)"
+      },
+      {
+       "t": "lineas",
+       "n": 2,
+       "prompt": "______________   ______________   ______________"
+      },
+      {
+       "t": "p",
+       "txt": "4. LISTEN AND DRAW.  (La docente dice: «Draw your bag. Draw a pencil in your bag.»)"
+      },
+      {
+       "t": "lineas",
+       "n": 4,
+       "prompt": ""
+      },
+      {
+       "t": "p",
+       "txt": "5. WRITE YOUR NAME.  HELLO, I'M …"
+      },
+      {
+       "t": "lineas",
+       "n": 1,
+       "prompt": "HELLO, I'M ______________________"
+      }
+     ]
+    },
+    {
+     "titulo": "2.º grado · Cómo corregirlo y 2 clases de arranque",
+     "imprimible": false,
+     "bloques": [
+      {
+       "t": "p",
+       "txt": "En 2.º ya tienen un año de inglés (o ninguno, depende de la escuela). Mirá colores, números hasta 7 y si copian del pizarrón."
+      },
+      {
+       "t": "tabla",
+       "cab": [
+        "Si en el diagnóstico…",
+        "Arranca en",
+        "Las primeras semanas"
+       ],
+       "filas": [
+        [
+         "Confunde colores, no escribe el número o no copia.",
+         "Nivel 1 · Apoyo",
+         "Colores y números con objetos reales. Copia de a una palabra, con tu modelo en su cuaderno."
+        ],
+        [
+         "Colores y números bien, copia con algún error.",
+         "Nivel 2",
+         "Va con el grupo."
+        ],
+        [
+         "Todo bien y escribe «HELLO, I'M…» completo solo.",
+         "Nivel 3 · Desafío",
+         "Nivel 3 y que te ayude a repartir y nombrar materiales en inglés."
+        ]
+       ]
+      },
+      {
+       "t": "p",
+       "txt": "Clase 1 · «My school bag» (conocerse + diagnóstico)"
+      },
+      {
+       "t": "pasos",
+       "items": [
+        {
+         "en": "Show me three!",
+         "es": "HELLO (5'): decí un número del 1 al 10 y lo muestran con los dedos, todos a la vez. Subí la velocidad."
+        },
+        {
+         "en": "Hello! I'm (tu nombre). What's your name?",
+         "es": "SHOW: presentate y preguntá a 5 chicos. Ellos contestan «I'm ___»."
+        },
+        {
+         "en": "This is a pencil. This is a book.",
+         "es": "SHOW: sacá cosas de tu cartera y nombralas. Ellos levantan la misma cosa de su mochila."
+        },
+        {
+         "en": "Listen, count and write.",
+         "es": "PLAY: el diagnóstico. Leé cada consigna dos veces."
+        },
+        {
+         "en": "How many fingers?",
+         "es": "BYE (1'): mostrá dedos y que digan el número en coro."
+        }
+       ]
+      },
+      {
+       "t": "p",
+       "txt": "Clase 2 · «What colour is it?» (primera clase con niveles)"
+      },
+      {
+       "t": "pasos",
+       "items": [
+        {
+         "en": "Rainbow rows!",
+         "es": "HELLO (5'): cada fila es un color. «Red row, stand up! Blue row, clap!». Cambiá rápido."
+        },
+        {
+         "en": "What colour is it? It's orange.",
+         "es": "SHOW: pregunta y respuesta con 4 colores nuevos (orange, purple, pink, brown). Vos preguntás, ellos contestan en coro."
+        },
+        {
+         "en": "Draw your crayons.",
+         "es": "PLAY en 3 niveles en el cuaderno: Nivel 1 dibuja 3 crayones y los pinta según tu dictado. Nivel 2 dibuja 5 y escribe el número al lado. Nivel 3 dibuja 5, los pinta y copia el color de cada uno."
+        },
+        {
+         "en": "What colour is your bag?",
+         "es": "BYE (1'): 3 chicos al azar. Vale «Red!» o «It's red»."
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "titulo": "3.º grado · Diagnóstico (hoja del alumno)",
+     "imprimible": true,
+     "bloques": [
+      {
+       "t": "lineas",
+       "n": 1,
+       "prompt": "Name: ________________________     Date: ____________"
+      },
+      {
+       "t": "p",
+       "txt": "1. Listen and write the letter.  (La docente dice 5 letras sueltas: B, E, G, I, J.)"
+      },
+      {
+       "t": "lineas",
+       "n": 1,
+       "prompt": "1. ___    2. ___    3. ___    4. ___    5. ___"
+      },
+      {
+       "t": "p",
+       "txt": "2. Count and write.  (Escribí el número con cifras.)"
+      },
+      {
+       "t": "tabla",
+       "cab": [
+        "eight",
+        "eleven",
+        "fifteen",
+        "twenty"
+       ],
+       "filas": [
+        [
+         "____",
+         "____",
+         "____",
+         "____"
+        ]
+       ]
+      },
+      {
+       "t": "p",
+       "txt": "3. Complete the words.  (Completá las letras que faltan.)"
+      },
+      {
+       "t": "tabla",
+       "cab": [
+        "",
+        "",
+        "",
+        ""
+       ],
+       "filas": [
+        [
+         "p _ n c i l",
+         "b _ o k",
+         "r u l _ r",
+         "c r _ y o n"
+        ]
+       ]
+      },
+      {
+       "t": "p",
+       "txt": "4. Read and colour.  (Leé y pintá en tu cabeza: rodeá el color correcto.)"
+      },
+      {
+       "t": "tabla",
+       "cab": [
+        "",
+        "",
+        ""
+       ],
+       "filas": [
+        [
+         "The sun is …",
+         "yellow",
+         "blue"
+        ],
+        [
+         "The grass is …",
+         "red",
+         "green"
+        ],
+        [
+         "A banana is …",
+         "yellow",
+         "purple"
+        ]
+       ]
+      },
+      {
+       "t": "p",
+       "txt": "5. Write about you.  (Escribí sobre vos.)"
+      },
+      {
+       "t": "lineas",
+       "n": 1,
+       "prompt": "Hello! I'm ____________________ ."
+      },
+      {
+       "t": "lineas",
+       "n": 1,
+       "prompt": "My favourite colour is ____________________ ."
+      }
+     ]
+    },
+    {
+     "titulo": "3.º grado · Cómo corregirlo y 2 clases de arranque",
+     "imprimible": false,
+     "bloques": [
+      {
+       "t": "p",
+       "txt": "En 3.º empieza la lectura de frases. Mirá sobre todo los puntos 4 y 5: si leen solos y si completan con modelo."
+      },
+      {
+       "t": "tabla",
+       "cab": [
+        "Si en el diagnóstico…",
+        "Arranca en",
+        "Las primeras semanas"
+       ],
+       "filas": [
+        [
+         "Hizo 1 y 2 a medias, no leyó el 4.",
+         "Nivel 1 · Apoyo",
+         "Consignas leídas por vos. Completar palabras con banco de palabras a la vista."
+        ],
+        [
+         "1 a 4 casi bien, el 5 con ayuda.",
+         "Nivel 2",
+         "Va con el grupo. Frases con modelo en el pizarrón."
+        ],
+        [
+         "Todo solo, incluso el 5.",
+         "Nivel 3 · Desafío",
+         "Nivel 3: escribe 2 frases propias en vez de completar."
+        ]
+       ]
+      },
+      {
+       "t": "p",
+       "txt": "Clase 1 · «Spell your name» (conocerse + diagnóstico)"
+      },
+      {
+       "t": "pasos",
+       "items": [
+        {
+         "en": "A, B, C… Stand up on B!",
+         "es": "HELLO (5'): recitás el abecedario; cuando digas la primera letra de su nombre, se paran. Todos participan."
+        },
+        {
+         "en": "My name is Ana. A-N-A.",
+         "es": "SHOW: deletreá tu nombre escribiéndolo en el pizarrón. Después «How do you spell it?» a 4 chicos."
+        },
+        {
+         "en": "Listen and write.",
+         "es": "PLAY: el diagnóstico. El punto 1 lo dictás dos veces cada letra."
+        },
+        {
+         "en": "How do you spell 'red'?",
+         "es": "BYE (1'): deletrean en coro un color. Después uno solo, el que quiera."
+        }
+       ]
+      },
+      {
+       "t": "p",
+       "txt": "Clase 2 · «What's this?» (primera clase con niveles)"
+      },
+      {
+       "t": "pasos",
+       "items": [
+        {
+         "en": "Point to the door!",
+         "es": "HELLO (5'): nombrás cosas del aula (door, window, board, clock, desk, chair) y todos señalan. Cada vez más rápido."
+        },
+        {
+         "en": "What's this? It's a clock.",
+         "es": "SHOW: señalás y preguntás; contestan en coro. Escribí las 6 palabras en el pizarrón con un dibujito."
+        },
+        {
+         "en": "Draw and write.",
+         "es": "PLAY en 3 niveles: Nivel 1 dibuja 3 cosas del aula y copia el nombre. Nivel 2 dibuja 4 y escribe «It's a ___». Nivel 3 escribe 3 frases: «There is a clock. There are 30 chairs.»"
+        },
+        {
+         "en": "What's this?",
+         "es": "BYE (1'): señalás algo; el que quiera contesta con frase completa."
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "titulo": "4.º grado · Diagnóstico (hoja del alumno)",
+     "imprimible": true,
+     "bloques": [
+      {
+       "t": "lineas",
+       "n": 1,
+       "prompt": "Name: ________________________     Date: ____________"
+      },
+      {
+       "t": "p",
+       "txt": "1. Listen and tick (✓).  (La docente lee: «Good morning! My name is Lucas. My favourite subject is Art.»)"
+      },
+      {
+       "t": "tabla",
+       "cab": [
+        "",
+        "a",
+        "b"
+       ],
+       "filas": [
+        [
+         "His name is…",
+         "Lucas",
+         "Luis"
+        ],
+        [
+         "He says…",
+         "Good night",
+         "Good morning"
+        ],
+        [
+         "His favourite subject is…",
+         "Art",
+         "Maths"
+        ]
+       ]
+      },
+      {
+       "t": "p",
+       "txt": "2. Match.  (Uní la palabra con su significado.)"
+      },
+      {
+       "t": "tabla",
+       "cab": [
+        "English",
+        "Castellano"
+       ],
+       "filas": [
+        [
+         "Maths  •",
+         "•  Educación Física"
+        ],
+        [
+         "Science  •",
+         "•  Matemática"
+        ],
+        [
+         "PE  •",
+         "•  Música"
+        ],
+        [
+         "Music  •",
+         "•  Ciencias"
+        ]
+       ]
+      },
+      {
+       "t": "lineas",
+       "n": 1,
+       "prompt": "3. Complete with is / are:   There ______ one board.   There ______ two windows."
+      },
+      {
+       "t": "p",
+       "txt": "4. Answer.  (Contestá con una frase.)"
+      },
+      {
+       "t": "lineas",
+       "n": 1,
+       "prompt": "What's your name?  ______________________________________"
+      },
+      {
+       "t": "lineas",
+       "n": 1,
+       "prompt": "What's your favourite subject?  ______________________________"
+      },
+      {
+       "t": "lineas",
+       "n": 1,
+       "prompt": "5. Write 3 words you know in English (las que sepas):  ____________  ____________  ____________"
+      }
+     ]
+    },
+    {
+     "titulo": "4.º grado · Cómo corregirlo y 2 clases de arranque",
+     "imprimible": false,
+     "bloques": [
+      {
+       "t": "p",
+       "txt": "En muchas provincias el inglés arranca en 4.º. Si el grupo nunca tuvo inglés, hacé solo los puntos 1, 2 y 5 (los leés vos) y tomá el punto 5 como dato: te dice qué traen de la calle, los juegos y las canciones."
+      },
+      {
+       "t": "tabla",
+       "cab": [
+        "Si en el diagnóstico…",
+        "Arranca en",
+        "Las primeras semanas"
+       ],
+       "filas": [
+        [
+         "Solo el 1 con ayuda, o escribió 0-1 palabras en el 5.",
+         "Nivel 1 · Apoyo",
+         "Arranca desde cero: saludos, materias y aula con mucho oral. Escritura copiada."
+        ],
+        [
+         "1, 2 y 5 bien; 3 y 4 con errores.",
+         "Nivel 2",
+         "Va con el grupo. Oraciones cortas con modelo."
+        ],
+        [
+         "Todo bien, contesta el 4 con frase completa.",
+         "Nivel 3 · Desafío",
+         "Nivel 3: escribe sin modelo. Pedile que arme las preguntas para la clase."
+        ]
+       ]
+      },
+      {
+       "t": "p",
+       "txt": "Clase 1 · «Good morning!» (conocerse + diagnóstico)"
+      },
+      {
+       "t": "pasos",
+       "items": [
+        {
+         "en": "Good morning, class!",
+         "es": "HELLO (5'): saludo con voces distintas (de abuelo, de robot, cantando). Contestan «Good morning, teacher!» con la misma voz."
+        },
+        {
+         "en": "My name is… What's your name?",
+         "es": "SHOW: preguntá en cadena por filas: uno pregunta al de al lado, el otro contesta y sigue."
+        },
+        {
+         "en": "Listen and tick.",
+         "es": "PLAY: el diagnóstico. Leé el punto 1 dos veces, despacio."
+        },
+        {
+         "en": "What's your favourite subject?",
+         "es": "BYE (1'): 3 chicos. Vale contestar solo la materia."
+        }
+       ]
+      },
+      {
+       "t": "p",
+       "txt": "Clase 2 · «My favourite subject» (primera clase con niveles)"
+      },
+      {
+       "t": "pasos",
+       "items": [
+        {
+         "en": "Stand up if you like PE!",
+         "es": "HELLO (5'): «Stand up if you like…» con cada materia. Se paran y se sientan. Todos participan."
+        },
+        {
+         "en": "My favourite subject is Art.",
+         "es": "SHOW: escribí las 8 materias en el pizarrón con dibujito. Modelo: «My favourite subject is…» y 5 chicos lo dicen."
+        },
+        {
+         "en": "Write about your timetable.",
+         "es": "PLAY en 3 niveles: Nivel 1 copia las 8 materias y pinta su favorita. Nivel 2 completa «My favourite subject is ___» y «I don't like ___». Nivel 3 escribe 3 frases sobre las materias y por qué (because)."
+        },
+        {
+         "en": "What's your favourite subject? Why?",
+         "es": "BYE (1'): 3 chicos. El que quiera agrega «because»."
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "titulo": "5.º grado · Diagnóstico (hoja del alumno)",
+     "imprimible": true,
+     "bloques": [
+      {
+       "t": "lineas",
+       "n": 1,
+       "prompt": "Name: ________________________     Date: ____________"
+      },
+      {
+       "t": "p",
+       "txt": "1. Put the days in order.  (Numerá del 1 al 7.)"
+      },
+      {
+       "t": "tabla",
+       "cab": [
+        "Friday",
+        "Monday",
+        "Sunday",
+        "Wednesday",
+        "Tuesday",
+        "Saturday",
+        "Thursday"
+       ],
+       "filas": [
+        [
+         "___",
+         "___",
+         "___",
+         "___",
+         "___",
+         "___",
+         "___"
+        ]
+       ]
+      },
+      {
+       "t": "p",
+       "txt": "2. Read and answer: True or False?"
+      },
+      {
+       "t": "tabla",
+       "cab": [
+        "",
+        "T / F"
+       ],
+       "filas": [
+        [
+         "Mia is 10. She likes Science. She doesn't like Music. On Monday she has PE.",
+         ""
+        ],
+        [
+         "a. Mia likes Music.",
+         "____"
+        ],
+        [
+         "b. Mia has PE on Monday.",
+         "____"
+        ],
+        [
+         "c. Mia likes Science.",
+         "____"
+        ]
+       ]
+      },
+      {
+       "t": "p",
+       "txt": "3. Complete.  (Completá con like · likes · doesn't like)"
+      },
+      {
+       "t": "lineas",
+       "n": 1,
+       "prompt": "I ____________ pizza.   My friend ____________ football.   She ____________ homework."
+      },
+      {
+       "t": "p",
+       "txt": "4. Answer about you."
+      },
+      {
+       "t": "lineas",
+       "n": 1,
+       "prompt": "What day is it today?  ______________________________________"
+      },
+      {
+       "t": "lineas",
+       "n": 1,
+       "prompt": "Do you like English?  ______________________________________"
+      },
+      {
+       "t": "p",
+       "txt": "5. Write 2 or 3 sentences about you.  (Nombre, edad, qué te gusta.)"
+      },
+      {
+       "t": "lineas",
+       "n": 3,
+       "prompt": ""
+      }
+     ]
+    },
+    {
+     "titulo": "5.º grado · Cómo corregirlo y 2 clases de arranque",
+     "imprimible": false,
+     "bloques": [
+      {
+       "t": "p",
+       "txt": "En 5.º mirá dos cosas: si leen un texto corto solos (punto 2) y si escriben un párrafo mínimo (punto 5)."
+      },
+      {
+       "t": "tabla",
+       "cab": [
+        "Si en el diagnóstico…",
+        "Arranca en",
+        "Las primeras semanas"
+       ],
+       "filas": [
+        [
+         "No ordena los días o no lee el punto 2.",
+         "Nivel 1 · Apoyo",
+         "Días y materias con canción y tarjetas del pizarrón. Completar con banco de palabras."
+        ],
+        [
+         "1 a 4 bien, el 5 con una sola frase.",
+         "Nivel 2",
+         "Va con el grupo. Párrafo corto con modelo."
+        ],
+        [
+         "Todo bien y el 5 con 3 frases propias.",
+         "Nivel 3 · Desafío",
+         "Nivel 3: párrafo sin modelo, con «but» y «because»."
+        ]
+       ]
+      },
+      {
+       "t": "p",
+       "txt": "Clase 1 · «What day is it today?» (conocerse + diagnóstico)"
+      },
+      {
+       "t": "pasos",
+       "items": [
+        {
+         "en": "Monday, Tuesday… Clap on Friday!",
+         "es": "HELLO (5'): recitan los días en coro; en el viernes aplauden y en el domingo se estiran como si durmieran."
+        },
+        {
+         "en": "Today is Monday. Tomorrow is…",
+         "es": "SHOW: preguntá «What day is it today?» y «What day is it tomorrow?». Escribí la fecha en inglés: así se hace todo el año."
+        },
+        {
+         "en": "Read and answer.",
+         "es": "PLAY: el diagnóstico. El texto del punto 2 leelo una vez en voz alta antes."
+        },
+        {
+         "en": "What day is your favourite? Why?",
+         "es": "BYE (1'): 3 chicos. Vale «Saturday! No school!»."
+        }
+       ]
+      },
+      {
+       "t": "p",
+       "txt": "Clase 2 · «My week» (primera clase con niveles)"
+      },
+      {
+       "t": "pasos",
+       "items": [
+        {
+         "en": "Stand up, Wednesday row!",
+         "es": "HELLO (5'): cada fila es un día. Preguntás «What day is after Tuesday?» y se para esa fila."
+        },
+        {
+         "en": "On Monday I have Maths and English.",
+         "es": "SHOW: armá en el pizarrón el horario real del grado con ellos, en inglés."
+        },
+        {
+         "en": "Write about your week.",
+         "es": "PLAY en 3 niveles: Nivel 1 copia el horario y pinta los días con inglés. Nivel 2 escribe 3 frases «On ___ I have ___». Nivel 3 escribe su semana ideal con «I like… but I don't like…»."
+        },
+        {
+         "en": "What do you have on Friday?",
+         "es": "BYE (1'): 3 chicos al azar."
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "titulo": "6.º grado · Diagnóstico (hoja del alumno)",
+     "imprimible": true,
+     "bloques": [
+      {
+       "t": "lineas",
+       "n": 1,
+       "prompt": "Name: ________________________     Date: ____________"
+      },
+      {
+       "t": "p",
+       "txt": "1. Read the text.  «Hi! I'm Bruno. I'm eleven and I live in Córdoba with my mum and my sister. I've got a cat called Mora. My favourite subject is PE and I love basketball. I don't like Maths.»"
+      },
+      {
+       "t": "p",
+       "txt": "2. Answer the questions."
+      },
+      {
+       "t": "lineas",
+       "n": 1,
+       "prompt": "a. How old is Bruno?  ______________________________________"
+      },
+      {
+       "t": "lineas",
+       "n": 1,
+       "prompt": "b. Where does he live?  ______________________________________"
+      },
+      {
+       "t": "lineas",
+       "n": 1,
+       "prompt": "c. Has he got a pet?  ______________________________________"
+      },
+      {
+       "t": "p",
+       "txt": "3. Write the question for each answer.  (Escribí la pregunta.)"
+      },
+      {
+       "t": "lineas",
+       "n": 1,
+       "prompt": "______________________________________ ?   I'm eleven."
+      },
+      {
+       "t": "lineas",
+       "n": 1,
+       "prompt": "______________________________________ ?   I live in Salta."
+      },
+      {
+       "t": "lineas",
+       "n": 1,
+       "prompt": "4. Complete (library · playground · dining room):  Books are in the ________ .  We play in the ________ .  We eat in the ________ ."
+      },
+      {
+       "t": "p",
+       "txt": "5. Write about you (4 or 5 sentences): name, age, city, family, likes."
+      },
+      {
+       "t": "lineas",
+       "n": 4,
+       "prompt": ""
+      }
+     ]
+    },
+    {
+     "titulo": "6.º grado · Cómo corregirlo y 2 clases de arranque",
+     "imprimible": false,
+     "bloques": [
+      {
+       "t": "p",
+       "txt": "En 6.º el punto clave es el 5: un párrafo corto propio. Contá cuántas frases tiene sentido escribió, no los errores."
+      },
+      {
+       "t": "tabla",
+       "cab": [
+        "Si en el diagnóstico…",
+        "Arranca en",
+        "Las primeras semanas"
+       ],
+       "filas": [
+        [
+         "Contesta el 2 con una palabra o lo deja vacío; el 5 con 0-1 frase.",
+         "Nivel 1 · Apoyo",
+         "Párrafo con huecos para completar. Preguntas personales en coro hasta que salgan solas."
+        ],
+        [
+         "2 bien, 3 con errores, el 5 con 2-3 frases.",
+         "Nivel 2",
+         "Va con el grupo. Párrafo corto con modelo."
+        ],
+        [
+         "Todo bien y el 5 con 4-5 frases.",
+         "Nivel 3 · Desafío",
+         "Nivel 3: textos más largos, con conectores. Que entreviste a otro y escriba sobre él."
+        ]
+       ]
+      },
+      {
+       "t": "p",
+       "txt": "Clase 1 · «All about me» (conocerse + diagnóstico)"
+      },
+      {
+       "t": "pasos",
+       "items": [
+        {
+         "en": "Stand up if you've got a dog!",
+         "es": "HELLO (5'): «Stand up if…» con datos personales (you're 11, you live near the school, you've got a brother). Todos se paran y se sientan."
+        },
+        {
+         "en": "I'm (tu nombre). I live in… I've got…",
+         "es": "SHOW: presentate en 4 frases y escribilas en el pizarrón como modelo. Marcá con color las palabras que cambian."
+        },
+        {
+         "en": "Read and answer.",
+         "es": "PLAY: el diagnóstico. El texto de Bruno leelo una vez en voz alta."
+        },
+        {
+         "en": "Where do you live?",
+         "es": "BYE (1'): 3 chicos. Vale el barrio o la ciudad."
+        }
+       ]
+      },
+      {
+       "t": "p",
+       "txt": "Clase 2 · «Interview a friend» (primera clase con niveles)"
+      },
+      {
+       "t": "pasos",
+       "items": [
+        {
+         "en": "What's your name? How old are you?",
+         "es": "HELLO (5'): pelota de preguntas sin pelota. Vos tirás una pregunta a una fila y la fila contesta en coro."
+        },
+        {
+         "en": "Where do you live? Have you got a pet?",
+         "es": "SHOW: escribí 5 preguntas en el pizarrón. Practicalas en coro con dos voces: una mitad pregunta, la otra contesta."
+        },
+        {
+         "en": "Interview and write.",
+         "es": "PLAY en 3 niveles: Nivel 1 hace 2 preguntas a un compañero y completa «His/Her name is ___. He/She is ___.». Nivel 2 hace las 5 preguntas y escribe 4 frases. Nivel 3 escribe un párrafo sobre el compañero con «and» y «but»."
+        },
+        {
+         "en": "Tell me one thing about your friend.",
+         "es": "BYE (1'): 3 chicos. «Her name is… She's got…»."
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "titulo": "7.º grado · Diagnóstico (hoja del alumno)",
+     "imprimible": true,
+     "bloques": [
+      {
+       "t": "lineas",
+       "n": 1,
+       "prompt": "Name: ________________________     Date: ____________"
+      },
+      {
+       "t": "p",
+       "txt": "1. Read.  «Last summer I went to the beach with my family. We stayed in Mar del Plata for a week. I swam in the sea every day and I ate a lot of ice cream. One day it rained, so we watched films. It was great!»"
+      },
+      {
+       "t": "p",
+       "txt": "2. True or False?   a. They went to the mountains. ____   b. They stayed for a week. ____   c. It rained every day. ____"
+      },
+      {
+       "t": "p",
+       "txt": "3. Write the past.  (Escribí el pasado.)"
+      },
+      {
+       "t": "tabla",
+       "cab": [
+        "go",
+        "eat",
+        "swim",
+        "play",
+        "visit",
+        "see"
+       ],
+       "filas": [
+        [
+         "______",
+         "______",
+         "______",
+         "______",
+         "______",
+         "______"
+        ]
+       ]
+      },
+      {
+       "t": "p",
+       "txt": "4. Order the words.  (Ordená la oración.)"
+      },
+      {
+       "t": "lineas",
+       "n": 1,
+       "prompt": "football / I / my / with / played / friends  →  ______________________________________"
+      },
+      {
+       "t": "p",
+       "txt": "5. Write about your summer (5 or 6 sentences). Use First… Then… Finally…"
+      },
+      {
+       "t": "lineas",
+       "n": 6,
+       "prompt": ""
+      }
+     ]
+    },
+    {
+     "titulo": "7.º grado · Cómo corregirlo y 2 clases de arranque",
+     "imprimible": false,
+     "bloques": [
+      {
+       "t": "p",
+       "txt": "En 7.º tenés de todo: chicos que vienen de años de inglés y chicos que arrancan de cero. Mirá el punto 3 (pasado) y el 5 (texto propio). Si el grupo arranca de cero, hacé solo el 1 y el 2 leídos por vos, y el 5 en castellano con 3 palabras en inglés."
+      },
+      {
+       "t": "tabla",
+       "cab": [
+        "Si en el diagnóstico…",
+        "Arranca en",
+        "Las primeras semanas"
+       ],
+       "filas": [
+        [
+         "El 3 con 0-2 verbos y el 5 en castellano o con 1-2 frases.",
+         "Nivel 1 · Apoyo",
+         "Pasado de a pocos verbos (went, ate, played). Texto con huecos y banco de palabras."
+        ],
+        [
+         "El 3 con 3-5 verbos y el 5 con 3-4 frases.",
+         "Nivel 2",
+         "Va con el grupo. Texto propio con modelo y conectores."
+        ],
+        [
+         "El 3 completo y el 5 con 5-6 frases ordenadas.",
+         "Nivel 3 · Desafío",
+         "Nivel 3: textos con «because» y «so». Que corrija con vos el texto de un compañero."
+        ]
+       ]
+      },
+      {
+       "t": "p",
+       "txt": "Clase 1 · «Last summer» (conocerse + diagnóstico)"
+      },
+      {
+       "t": "pasos",
+       "items": [
+        {
+         "en": "Stand up if you went to the beach!",
+         "es": "HELLO (5'): «Stand up if you… went to the beach / visited your grandma / played football / stayed at home». Todos participan."
+        },
+        {
+         "en": "Last summer I went to… I ate… I saw…",
+         "es": "SHOW: contá tu verano en 5 frases y escribí los verbos en el pizarrón en dos columnas: -ed y especiales."
+        },
+        {
+         "en": "Read and write.",
+         "es": "PLAY: el diagnóstico. Leé el texto una vez antes."
+        },
+        {
+         "en": "Tell me one thing you did last summer.",
+         "es": "BYE (1'): 3 chicos. Vale una frase."
+        }
+       ]
+      },
+      {
+       "t": "p",
+       "txt": "Clase 2 · «My summer in 3 pictures» (primera clase con niveles)"
+      },
+      {
+       "t": "pasos",
+       "items": [
+        {
+         "en": "Go! Went! Eat! Ate!",
+         "es": "HELLO (5'): decís el verbo y contestan el pasado en coro. Los irregulares con un pisotón, los -ed con un aplauso."
+        },
+        {
+         "en": "First… Then… Finally…",
+         "es": "SHOW: armá con ellos un texto de 4 frases en el pizarrón usando First, Then y Finally."
+        },
+        {
+         "en": "Draw and write.",
+         "es": "PLAY en 3 niveles: Nivel 1 dibuja 3 escenas del verano y escribe una frase debajo de cada una con banco de verbos. Nivel 2 escribe 5 frases con First, Then, Finally. Nivel 3 escribe un texto de 6-8 frases con «because» y «so»."
+        },
+        {
+         "en": "What was the best part of your summer?",
+         "es": "BYE (1'): 3 chicos. «The best part was…»."
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "titulo": "Planilla del grupo · Niveles de arranque",
+     "imprimible": true,
+     "bloques": [
+      {
+       "t": "lineas",
+       "n": 1,
+       "prompt": "Escuela: ____________________   Grado: ______   Turno: ______"
+      },
+      {
+       "t": "tabla",
+       "cab": [
+        "N.º",
+        "Nombre",
+        "Nivel",
+        "N.º",
+        "Nombre",
+        "Nivel"
+       ],
+       "filas": [
+        [
+         "1",
+         "",
+         "",
+         "16",
+         "",
+         ""
+        ],
+        [
+         "2",
+         "",
+         "",
+         "17",
+         "",
+         ""
+        ],
+        [
+         "3",
+         "",
+         "",
+         "18",
+         "",
+         ""
+        ],
+        [
+         "4",
+         "",
+         "",
+         "19",
+         "",
+         ""
+        ],
+        [
+         "5",
+         "",
+         "",
+         "20",
+         "",
+         ""
+        ],
+        [
+         "6",
+         "",
+         "",
+         "21",
+         "",
+         ""
+        ],
+        [
+         "7",
+         "",
+         "",
+         "22",
+         "",
+         ""
+        ],
+        [
+         "8",
+         "",
+         "",
+         "23",
+         "",
+         ""
+        ],
+        [
+         "9",
+         "",
+         "",
+         "24",
+         "",
+         ""
+        ],
+        [
+         "10",
+         "",
+         "",
+         "25",
+         "",
+         ""
+        ],
+        [
+         "11",
+         "",
+         "",
+         "26",
+         "",
+         ""
+        ],
+        [
+         "12",
+         "",
+         "",
+         "27",
+         "",
+         ""
+        ],
+        [
+         "13",
+         "",
+         "",
+         "28",
+         "",
+         ""
+        ],
+        [
+         "14",
+         "",
+         "",
+         "29",
+         "",
+         ""
+        ],
+        [
+         "15",
+         "",
+         "",
+         "30",
+         "",
+         ""
+        ]
+       ]
+      },
+      {
+       "t": "p",
+       "txt": "Revisá los niveles en mayo y en julio (diagnóstico de mitad de año del Bonus 3)."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "b2",
+   "titulo": "Banco de 40 Arranques sin Materiales™",
+   "bajada": "Juegos de 5 minutos para que te escuchen, separados por edad (1.º-3.º, 4.º-5.º, 6.º-7.º).",
+   "secciones": [
+    {
+     "titulo": "Cómo usar el banco",
+     "imprimible": false,
+     "bloques": [
+      {
+       "t": "p",
+       "txt": "Estos 40 juegos son para el Hello de la clase: 5 minutos para que te escuchen antes de arrancar. Ninguno necesita fotocopias ni materiales; como mucho, el pizarrón. Casi todos los hace el grado entero a la vez, con el cuerpo o con la voz, así nadie se queda esperando turno con 30 chicos en el aula."
+      },
+      {
+       "t": "lista",
+       "items": [
+        "Elegí uno que use el vocabulario de la unidad que estás dando: el juego ya te sirve de repaso.",
+        "Repetí el mismo juego 2 o 3 clases seguidas: la primera vez se aprenden las reglas; las siguientes, ya juegan en inglés.",
+        "Cortá siempre en lo mejor (a los 5 minutos). Si se quedan con ganas, al día siguiente arrancan solos.",
+        "Cada juego trae una versión sin competir: usala en grupos con conflictos, después de un recreo movido o cuando hay chicos a los que perder les cuesta mucho."
+       ]
+      },
+      {
+       "t": "frase",
+       "en": "One, two, three, eyes on me!",
+       "es": "Uno, dos, tres, ojos en mí. (Para pedir silencio en cualquier juego: ellos contestan «One, two, eyes on you!».)"
+      },
+      {
+       "t": "nota",
+       "txt": "Los juegos de una franja sirven también para la de al lado: un juego de 1.º-3.º funciona en 4.º si le sumás una frase completa; uno de 6.º-7.º funciona en 5.º con el modelo escrito en el pizarrón."
+      },
+      {
+       "t": "tabla",
+       "cab": [
+        "N.º",
+        "Juego",
+        "Franja",
+        "Practica"
+       ],
+       "filas": [
+        [
+         "1",
+         "Colour Statues",
+         "1.º-3.º",
+         "colores"
+        ],
+        [
+         "2",
+         "Whisper, Shout",
+         "1.º-3.º",
+         "pronunciación de cualquier palabra"
+        ],
+        [
+         "3",
+         "Robot Teacher",
+         "1.º-3.º",
+         "órdenes del aula: stand up, sit down, walk, stop, turn around"
+        ],
+        [
+         "4",
+         "Sleepy Lions",
+         "1.º-3.º",
+         "escuchar una palabra clave entre otras"
+        ],
+        [
+         "5",
+         "Funny Voices",
+         "1.º-3.º",
+         "frases modelo de la unidad"
+        ],
+        [
+         "6",
+         "Thumbs Up, Thumbs Down",
+         "1.º-3.º",
+         "verdadero / falso oral con vocabulario"
+        ],
+        [
+         "7",
+         "Be an Animal!",
+         "1.º-3.º",
+         "animales y acciones"
+        ],
+        [
+         "8",
+         "Clap and Stomp",
+         "1.º-3.º",
+         "números del 1 al 20"
+        ],
+        [
+         "9",
+         "Point Fast",
+         "1.º-3.º",
+         "objetos del aula y del cuerpo"
+        ],
+        [
+         "10",
+         "Rainbow Rows",
+         "1.º-3.º",
+         "colores y órdenes"
+        ],
+        [
+         "11",
+         "Body Letters",
+         "1.º-3.º",
+         "abecedario y deletreo (3.º)"
+        ],
+        [
+         "12",
+         "Mystery Mouth",
+         "1.º-3.º",
+         "vocabulario de la unidad"
+        ],
+        [
+         "13",
+         "Feelings Faces",
+         "1.º-3.º",
+         "emociones: happy, sad, tired, angry, scared, hungry"
+        ],
+        [
+         "14",
+         "Touch and Freeze",
+         "1.º-3.º",
+         "partes del cuerpo"
+        ],
+        [
+         "15",
+         "Invisible Ball",
+         "1.º-3.º",
+         "categorías de vocabulario"
+        ],
+        [
+         "16",
+         "Stand Up If…",
+         "4.º-5.º",
+         "like / have / can con información personal"
+        ],
+        [
+         "17",
+         "Point to the Corner",
+         "4.º-5.º",
+         "materias, comidas o deportes favoritos"
+        ],
+        [
+         "18",
+         "Spelling Wave",
+         "4.º-5.º",
+         "deletreo"
+        ],
+        [
+         "19",
+         "Odd One Out",
+         "4.º-5.º",
+         "categorías de vocabulario"
+        ],
+        [
+         "20",
+         "Mime My Day",
+         "4.º-5.º",
+         "rutina diaria (get up, have breakfast, brush my teeth, go to school)"
+        ],
+        [
+         "21",
+         "Arm Clocks",
+         "4.º-5.º",
+         "la hora (o'clock, half past)"
+        ],
+        [
+         "22",
+         "Back Writing",
+         "4.º-5.º",
+         "deletreo y vocabulario"
+        ],
+        [
+         "23",
+         "Silent Seven",
+         "4.º-5.º",
+         "números hasta 100"
+        ],
+        [
+         "24",
+         "Opposites",
+         "4.º-5.º",
+         "adjetivos opuestos"
+        ],
+        [
+         "25",
+         "Category Record",
+         "4.º-5.º",
+         "vocabulario de la unidad"
+        ],
+        [
+         "26",
+         "Day Rows",
+         "4.º-5.º",
+         "días de la semana, before / after"
+        ],
+        [
+         "27",
+         "Guess My Animal",
+         "4.º-5.º",
+         "preguntas de sí/no: Can it…? Is it…? Has it got…?"
+        ],
+        [
+         "28",
+         "Air Drawing",
+         "4.º-5.º",
+         "vocabulario de la unidad"
+        ],
+        [
+         "29",
+         "Find the Fib",
+         "6.º-7.º",
+         "pasado simple o información personal"
+        ],
+        [
+         "30",
+         "Three Words",
+         "6.º-7.º",
+         "pasado simple, hacer oraciones"
+        ],
+        [
+         "31",
+         "Word Chain",
+         "6.º-7.º",
+         "vocabulario y ortografía"
+        ],
+        [
+         "32",
+         "Would You Rather?",
+         "6.º-7.º",
+         "I'd rather… because…, opiniones"
+        ],
+        [
+         "33",
+         "Verb Beat",
+         "6.º-7.º",
+         "pasado de verbos regulares e irregulares"
+        ],
+        [
+         "34",
+         "Turn Left!",
+         "6.º-7.º",
+         "indicaciones: turn left / right, go straight on, stop"
+        ],
+        [
+         "35",
+         "Describe It",
+         "6.º-7.º",
+         "describir sin nombrar (comparativos, can, has got)"
+        ],
+        [
+         "36",
+         "Who's Wearing…?",
+         "6.º-7.º",
+         "ropa y colores, presente continuo"
+        ],
+        [
+         "37",
+         "Five-Second Lists",
+         "6.º-7.º",
+         "vocabulario rápido"
+        ],
+        [
+         "38",
+         "Agree or Disagree",
+         "6.º-7.º",
+         "opiniones, because"
+        ],
+        [
+         "39",
+         "Mime the Plan",
+         "6.º-7.º",
+         "going to (planes del finde)"
+        ],
+        [
+         "40",
+         "Question Tennis",
+         "6.º-7.º",
+         "hacer preguntas personales"
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "titulo": "1.º a 3.º grado · Juegos 1 a 5",
+     "imprimible": false,
+     "bloques": [
+      {
+       "t": "p",
+       "txt": "Juegos con el cuerpo, la voz y los colores. Instrucciones cortas, mucho gesto y nadie queda afuera."
+      },
+      {
+       "t": "p",
+       "txt": "Juego 1 · Colour Statues (Estatuas de colores) — Practica: colores. Participan: cuerpo · todos a la vez."
+      },
+      {
+       "t": "pasos",
+       "items": [
+        {
+         "en": "Walk, walk, walk…",
+         "es": "Todos se paran al lado del banco y caminan en el lugar."
+        },
+        {
+         "en": "Freeze! Touch something blue!",
+         "es": "Decís un color. Se congelan tocando algo de ese color: su ropa, el banco, la cartuchera."
+        },
+        {
+         "en": "Well done! Walk again…",
+         "es": "Revisás con la mirada y repetís con otro color. Subí la velocidad."
+        }
+       ]
+      },
+      {
+       "t": "frase",
+       "en": "Touch something red!",
+       "es": "¡Toquen algo rojo!"
+      },
+      {
+       "t": "nota",
+       "txt": "Versión sin competir: Nadie queda afuera: al final contás en voz alta cuántas estatuas lo lograron («Twenty-five statues! Great!») y se proponen superar la marca."
+      },
+      {
+       "t": "p",
+       "txt": "Juego 2 · Whisper, Shout (Susurro y grito) — Practica: pronunciación de cualquier palabra. Participan: voz · todos a la vez."
+      },
+      {
+       "t": "pasos",
+       "items": [
+        {
+         "en": "(susurrando) Banana…",
+         "es": "Decís una palabra de la unidad muy bajito."
+        },
+        {
+         "en": "BANANA!",
+         "es": "Ellos la repiten fuerte (sin gritar de verdad: «voz de cancha chiquita»)."
+        },
+        {
+         "en": "(fuerte) APPLE!",
+         "es": "Ahora al revés: vos fuerte, ellos en susurro. Tu mano arriba = fuerte, abajo = bajito."
+        }
+       ]
+      },
+      {
+       "t": "frase",
+       "en": "Say it quietly. Now say it loudly!",
+       "es": "Díganlo bajito. ¡Ahora fuerte!"
+      },
+      {
+       "t": "nota",
+       "txt": "Versión sin competir: Ya es cooperativo. Para cerrar, que la clase entera diga la palabra bajando la voz de a poco hasta el silencio total."
+      },
+      {
+       "t": "p",
+       "txt": "Juego 3 · Robot Teacher (La seño robot) — Practica: órdenes del aula: stand up, sit down, walk, stop, turn around. Participan: voz · todos a la vez."
+      },
+      {
+       "t": "pasos",
+       "items": [
+        {
+         "en": "I'm a robot. Give me orders!",
+         "es": "Te ponés en modo robot (brazos rígidos). Solo te movés si la clase te da una orden en inglés y en coro."
+        },
+        {
+         "en": "Walk! Stop! Turn around!",
+         "es": "Escribí 4 órdenes en el pizarrón con un dibujito. La clase las grita juntas y vos obedecés."
+        },
+        {
+         "en": "Now you are robots!",
+         "es": "Cambio: ellos son robots y vos das las órdenes."
+        }
+       ]
+      },
+      {
+       "t": "frase",
+       "en": "Stand up! Sit down! Stop!",
+       "es": "¡Párense! ¡Siéntense! ¡Alto!"
+      },
+      {
+       "t": "nota",
+       "txt": "Versión sin competir: Sin ganadores: si alguien se equivoca, el robot «se descompone» y todos hacen ruido de robot roto. Se ríen y sigue."
+      },
+      {
+       "t": "p",
+       "txt": "Juego 4 · Sleepy Lions (Leones dormidos) — Practica: escuchar una palabra clave entre otras. Participan: cuerpo y voz · todos a la vez."
+      },
+      {
+       "t": "pasos",
+       "items": [
+        {
+         "en": "Sleep, lions, sleep…",
+         "es": "Todos apoyan la cabeza en los brazos sobre el banco, ojos cerrados."
+        },
+        {
+         "en": "Red… blue… cat… YELLOW!",
+         "es": "Decís palabras de la unidad despacio. La palabra mágica es la que anunciaste (por ejemplo YELLOW)."
+        },
+        {
+         "en": "ROAR!",
+         "es": "Cuando la escuchan, se despiertan y rugen. Si se despiertan con otra palabra, se vuelven a dormir sin problema."
+        }
+       ]
+      },
+      {
+       "t": "frase",
+       "en": "Wake up, lions!",
+       "es": "¡Despiértense, leones!"
+      },
+      {
+       "t": "nota",
+       "txt": "Versión sin competir: No hay eliminados: el juego es lograr que TODA la clase ruja junta en el momento justo. Contalo como logro del grupo."
+      },
+      {
+       "t": "p",
+       "txt": "Juego 5 · Funny Voices (Voces locas) — Practica: frases modelo de la unidad. Participan: voz · todos a la vez."
+      },
+      {
+       "t": "pasos",
+       "items": [
+        {
+         "en": "Hello! I'm a mouse!",
+         "es": "Decís una frase de la unidad con voz de ratón (finita)."
+        },
+        {
+         "en": "Hello! I'm a mouse!",
+         "es": "La repiten igual, misma voz."
+        },
+        {
+         "en": "Now a giant! Now a baby! Now a robot!",
+         "es": "Cambiás de voz: gigante, bebé, robot, abuela. Siempre la misma frase."
+        }
+       ]
+      },
+      {
+       "t": "frase",
+       "en": "Repeat with my voice.",
+       "es": "Repitan con mi voz."
+      },
+      {
+       "t": "nota",
+       "txt": "Versión sin competir: Es cooperativo por naturaleza. Dejá que un chico elija la próxima voz (en castellano está bien: vos la traducís)."
+      }
+     ]
+    },
+    {
+     "titulo": "1.º a 3.º grado · Juegos 6 a 10",
+     "imprimible": false,
+     "bloques": [
+      {
+       "t": "p",
+       "txt": "Juego 6 · Thumbs Up, Thumbs Down (Pulgar arriba, pulgar abajo) — Practica: verdadero / falso oral con vocabulario. Participan: cuerpo · todos a la vez."
+      },
+      {
+       "t": "pasos",
+       "items": [
+        {
+         "en": "Look. It's a window.",
+         "es": "Señalás algo del aula y decís una frase verdadera o falsa."
+        },
+        {
+         "en": "Thumbs up or thumbs down?",
+         "es": "Todos muestran pulgar arriba (verdad) o abajo (mentira), a la vez."
+        },
+        {
+         "en": "Yes! It's a door!",
+         "es": "Corregís en voz alta las falsas y la repiten."
+        }
+       ]
+      },
+      {
+       "t": "frase",
+       "en": "Thumbs up if it's true!",
+       "es": "¡Pulgar arriba si es verdad!"
+      },
+      {
+       "t": "nota",
+       "txt": "Versión sin competir: Nadie pierde. Hacé que voten con los ojos cerrados: así cada uno contesta lo suyo sin copiar al de al lado."
+      },
+      {
+       "t": "p",
+       "txt": "Juego 7 · Be an Animal! (¡Sé un animal!) — Practica: animales y acciones. Participan: cuerpo · todos a la vez."
+      },
+      {
+       "t": "pasos",
+       "items": [
+        {
+         "en": "Be a cat!",
+         "es": "Decís un animal; todos lo imitan en el lugar (movimiento y sonido)."
+        },
+        {
+         "en": "Freeze!",
+         "es": "Se congelan en la pose."
+        },
+        {
+         "en": "Be a frog! Jump!",
+         "es": "En 2.º-3.º sumás la acción: «Be a bird. Fly!», «Be a fish. Swim!»."
+        }
+       ]
+      },
+      {
+       "t": "frase",
+       "en": "Be a monkey! Freeze!",
+       "es": "¡Sean monos! ¡Congelados!"
+      },
+      {
+       "t": "nota",
+       "txt": "Versión sin competir: Sin competir: al final cada fila inventa un animal mezclado («a cat-fish!») y el resto lo imita."
+      },
+      {
+       "t": "p",
+       "txt": "Juego 8 · Clap and Stomp (Aplauso y pisotón) — Practica: números del 1 al 20. Participan: cuerpo y voz · todos a la vez."
+      },
+      {
+       "t": "pasos",
+       "items": [
+        {
+         "en": "One, two, three…",
+         "es": "Cuentan en coro del 1 al 10 (o al 20) aplaudiendo en cada número."
+        },
+        {
+         "en": "Stomp on three!",
+         "es": "Elegís un número especial: en ese, en vez de aplaudir, pisan fuerte."
+        },
+        {
+         "en": "Stomp on three and six!",
+         "es": "Agregás más números especiales. En 3.º: todos los que terminan en 5."
+        }
+       ]
+      },
+      {
+       "t": "frase",
+       "en": "Count with me!",
+       "es": "¡Cuenten conmigo!"
+      },
+      {
+       "t": "nota",
+       "txt": "Versión sin competir: Objetivo de grupo: llegar al 20 sin que nadie se equivoque. Si alguien se equivoca, se vuelve a empezar todos juntos, sin señalar."
+      },
+      {
+       "t": "p",
+       "txt": "Juego 9 · Point Fast (Señalá rápido) — Practica: objetos del aula y del cuerpo. Participan: cuerpo · todos a la vez."
+      },
+      {
+       "t": "pasos",
+       "items": [
+        {
+         "en": "Point to the board!",
+         "es": "Nombrás algo del aula; todos señalan."
+        },
+        {
+         "en": "Point to the window! The door! The clock!",
+         "es": "Cada vez más rápido."
+        },
+        {
+         "en": "Point to your nose! Your ear!",
+         "es": "Mezclás aula y cuerpo para que estén atentos."
+        }
+       ]
+      },
+      {
+       "t": "frase",
+       "en": "Point to the door!",
+       "es": "¡Señalen la puerta!"
+      },
+      {
+       "t": "nota",
+       "txt": "Versión sin competir: Sin competir: de vez en cuando señalás vos algo equivocado a propósito; la clase te corrige en coro («No! The window!»)."
+      },
+      {
+       "t": "p",
+       "txt": "Juego 10 · Rainbow Rows (Filas arcoíris) — Practica: colores y órdenes. Participan: cuerpo · por grupos, todos atentos."
+      },
+      {
+       "t": "pasos",
+       "items": [
+        {
+         "en": "This row is red. This row is blue…",
+         "es": "Cada fila recibe un color. Lo repiten para acordarse."
+        },
+        {
+         "en": "Red row, stand up! Blue row, wave!",
+         "es": "Llamás a un color y una acción. Solo esa fila la hace."
+        },
+        {
+         "en": "All the colours, jump!",
+         "es": "Cada tanto llamás a todos juntos."
+        }
+       ]
+      },
+      {
+       "t": "frase",
+       "en": "Green row, sit down!",
+       "es": "¡Fila verde, siéntense!"
+      },
+      {
+       "t": "nota",
+       "txt": "Versión sin competir: Sin puntos: la meta es que el aula parezca un arcoíris que se mueve. Al final todas las filas hacen la ola de colores."
+      }
+     ]
+    },
+    {
+     "titulo": "1.º a 3.º grado · Juegos 11 a 15",
+     "imprimible": false,
+     "bloques": [
+      {
+       "t": "p",
+       "txt": "Juego 11 · Body Letters (Letras con el cuerpo) — Practica: abecedario y deletreo (3.º). Participan: cuerpo · todos a la vez."
+      },
+      {
+       "t": "pasos",
+       "items": [
+        {
+         "en": "Make a T!",
+         "es": "Decís una letra; todos la forman con los brazos y el cuerpo, parados en su lugar."
+        },
+        {
+         "en": "C-A-T. Cat!",
+         "es": "Deletreás una palabra corta; hacen cada letra mientras la decís."
+        },
+        {
+         "en": "Now you spell. I make the letters.",
+         "es": "Al revés: la clase deletrea en coro una palabra y vos formás las letras."
+        }
+       ]
+      },
+      {
+       "t": "frase",
+       "en": "Make the letter with your body.",
+       "es": "Hagan la letra con el cuerpo."
+      },
+      {
+       "t": "nota",
+       "txt": "Versión sin competir: Sin competir: en parejas, uno hace una letra con el cuerpo y el otro la adivina. Después cambian."
+      },
+      {
+       "t": "p",
+       "txt": "Juego 12 · Mystery Mouth (Boca misteriosa) — Practica: vocabulario de la unidad. Participan: voz · todos a la vez."
+      },
+      {
+       "t": "pasos",
+       "items": [
+        {
+         "en": "Watch my mouth.",
+         "es": "Movés la boca diciendo una palabra sin sonido, bien exagerado."
+        },
+        {
+         "en": "What's the word?",
+         "es": "Cuando creen saberla, se tocan la nariz. A la cuenta de 3 la dicen todos juntos en voz alta."
+        },
+        {
+         "en": "Yes! Pencil!",
+         "es": "Confirmás y la repiten una vez más con la voz bien clara."
+        }
+       ]
+      },
+      {
+       "t": "frase",
+       "en": "Watch my mouth. What's the word?",
+       "es": "Miren mi boca. ¿Qué palabra es?"
+      },
+      {
+       "t": "nota",
+       "txt": "Versión sin competir: Ya es sin competir porque contestan todos juntos a la cuenta de 3. En parejas: uno hace la boca muda y el otro adivina."
+      },
+      {
+       "t": "p",
+       "txt": "Juego 13 · Feelings Faces (Caras de emociones) — Practica: emociones: happy, sad, tired, angry, scared, hungry. Participan: cuerpo y voz · todos a la vez."
+      },
+      {
+       "t": "pasos",
+       "items": [
+        {
+         "en": "I'm happy!",
+         "es": "Decís una emoción con cara y cuerpo exagerados."
+        },
+        {
+         "en": "Show me sad!",
+         "es": "Todos ponen esa cara a la vez y dicen «I'm sad»."
+        },
+        {
+         "en": "How do you feel?",
+         "es": "Al final cada uno muestra cómo se siente de verdad hoy. Vos lo nombrás en inglés."
+        }
+       ]
+      },
+      {
+       "t": "frase",
+       "en": "Show me happy!",
+       "es": "¡Muéstrenme contentos!"
+      },
+      {
+       "t": "nota",
+       "txt": "Versión sin competir: No hay forma de perder. Sirve para tomar la temperatura del grupo antes de la clase."
+      },
+      {
+       "t": "p",
+       "txt": "Juego 14 · Touch and Freeze (Tocá y congelá) — Practica: partes del cuerpo. Participan: cuerpo · todos a la vez."
+      },
+      {
+       "t": "pasos",
+       "items": [
+        {
+         "en": "Touch your head!",
+         "es": "Todos tocan la parte del cuerpo que decís."
+        },
+        {
+         "en": "Touch your nose and your ear!",
+         "es": "Combinás dos partes, con una mano en cada una."
+        },
+        {
+         "en": "Freeze!",
+         "es": "Se quedan quietos en la pose rara que les quedó. Mirás y te reís con ellos."
+        }
+       ]
+      },
+      {
+       "t": "frase",
+       "en": "Touch your knees!",
+       "es": "¡Tóquense las rodillas!"
+      },
+      {
+       "t": "nota",
+       "txt": "Versión sin competir: Sin competir: cerrás con «Touch your friend's shoulder» (hombro del compañero), todos en ronda de filas."
+      },
+      {
+       "t": "p",
+       "txt": "Juego 15 · Invisible Ball (La pelota invisible) — Practica: categorías de vocabulario. Participan: voz · por filas en coro."
+      },
+      {
+       "t": "pasos",
+       "items": [
+        {
+         "en": "I've got an invisible ball. Catch!",
+         "es": "Hacés como que tirás una pelota a una fila. La fila la «atrapa» con las manos."
+        },
+        {
+         "en": "Colours!",
+         "es": "Decís una categoría. La fila que atrapó dice una palabra de esa categoría en coro."
+        },
+        {
+         "en": "Throw it to another row!",
+         "es": "La fila tira la pelota invisible a otra fila, que dice otra palabra."
+        }
+       ]
+      },
+      {
+       "t": "frase",
+       "en": "Catch the ball! Say a colour!",
+       "es": "¡Atrapen la pelota! ¡Digan un color!"
+      },
+      {
+       "t": "nota",
+       "txt": "Versión sin competir: Meta del grupo: cuántas palabras distintas dicen sin repetir. Anotá el número en la esquina del pizarrón y superenlo la próxima."
+      }
+     ]
+    },
+    {
+     "titulo": "4.º y 5.º grado · Juegos 16 a 20",
+     "imprimible": false,
+     "bloques": [
+      {
+       "t": "p",
+       "txt": "Juegos para que empiecen a armar frases: like, can, días, horas, rutina."
+      },
+      {
+       "t": "p",
+       "txt": "Juego 16 · Stand Up If… (Parate si…) — Practica: like / have / can con información personal. Participan: cuerpo · todos a la vez."
+      },
+      {
+       "t": "pasos",
+       "items": [
+        {
+         "en": "Stand up if you like pizza!",
+         "es": "Decís una frase. Se paran los que es verdad para ellos."
+        },
+        {
+         "en": "Sit down. Stand up if you've got a dog!",
+         "es": "Se sientan y seguís con otra."
+        },
+        {
+         "en": "Your turn. Make a sentence.",
+         "es": "Un chico inventa la próxima frase «Stand up if…»."
+        }
+       ]
+      },
+      {
+       "t": "frase",
+       "en": "Stand up if you like football!",
+       "es": "¡Párense si les gusta el fútbol!"
+      },
+      {
+       "t": "nota",
+       "txt": "Versión sin competir: Ya es sin competir. Cerrá con una frase que incluya a todos («Stand up if you're in 5.º!») para terminar arriba."
+      },
+      {
+       "t": "p",
+       "txt": "Juego 17 · Point to the Corner (Señalá el rincón) — Practica: materias, comidas o deportes favoritos. Participan: cuerpo y voz · todos a la vez."
+      },
+      {
+       "t": "pasos",
+       "items": [
+        {
+         "en": "This corner is Maths. This one is Art…",
+         "es": "Cada rincón del aula es una opción. Escribilas en el pizarrón."
+        },
+        {
+         "en": "Point to your favourite!",
+         "es": "Sin moverse del banco, todos señalan su rincón favorito a la vez."
+        },
+        {
+         "en": "Maths people, say it!",
+         "es": "Cada grupo dice en coro «My favourite subject is Maths!»."
+        }
+       ]
+      },
+      {
+       "t": "frase",
+       "en": "Point to your favourite subject!",
+       "es": "¡Señalen su materia favorita!"
+      },
+      {
+       "t": "nota",
+       "txt": "Versión sin competir: Sin competir: contás cuántos señalan cada rincón y lo escriben como mini encuesta del grado («Twelve people like PE»)."
+      },
+      {
+       "t": "p",
+       "txt": "Juego 18 · Spelling Wave (La ola deletreada) — Practica: deletreo. Participan: cuerpo y voz · por filas."
+      },
+      {
+       "t": "pasos",
+       "items": [
+        {
+         "en": "Spell 'Monday'.",
+         "es": "Decís una palabra a una fila."
+        },
+        {
+         "en": "M! O! N!…",
+         "es": "Cada chico de la fila dice una letra y se para, como la ola de la cancha."
+        },
+        {
+         "en": "Monday!",
+         "es": "Al terminar, toda la fila dice la palabra junta y se sienta."
+        }
+       ]
+      },
+      {
+       "t": "frase",
+       "en": "Let's make a spelling wave!",
+       "es": "¡Hagamos una ola deletreada!"
+      },
+      {
+       "t": "nota",
+       "txt": "Versión sin competir: Sin competir: si una letra sale mal, la fila vuelve a empezar con ayuda de todo el grado. La meta es que todas las filas completen su ola."
+      },
+      {
+       "t": "p",
+       "txt": "Juego 19 · Odd One Out (El que no va) — Practica: categorías de vocabulario. Participan: cuerpo · todos a la vez."
+      },
+      {
+       "t": "pasos",
+       "items": [
+        {
+         "en": "Listen: apple, banana, chair, pear.",
+         "es": "Decís 4 palabras; una no pertenece."
+        },
+        {
+         "en": "Show me with your fingers!",
+         "es": "Todos muestran con los dedos la posición de la que no va (1, 2, 3 o 4)."
+        },
+        {
+         "en": "Number three! A chair is not a fruit.",
+         "es": "Explicás en una frase y la repiten."
+        }
+       ]
+      },
+      {
+       "t": "frase",
+       "en": "Which one is different?",
+       "es": "¿Cuál es distinta?"
+      },
+      {
+       "t": "nota",
+       "txt": "Versión sin competir: Sin competir: alguien da una razón distinta para elegir otra palabra y, si tiene sentido, también vale."
+      },
+      {
+       "t": "p",
+       "txt": "Juego 20 · Mime My Day (Mimá mi día) — Practica: rutina diaria (get up, have breakfast, brush my teeth, go to school). Participan: cuerpo y voz · todos a la vez."
+      },
+      {
+       "t": "pasos",
+       "items": [
+        {
+         "en": "Seven o'clock. I get up!",
+         "es": "Decís una hora y una acción; todos la miman."
+        },
+        {
+         "en": "What am I doing?",
+         "es": "Al revés: vos mimás y ellos dicen en coro «You're having breakfast!» (o «Breakfast!»)."
+        },
+        {
+         "en": "Fast! Get up, shower, eat, run!",
+         "es": "Cerrás con toda la mañana a toda velocidad."
+        }
+       ]
+      },
+      {
+       "t": "frase",
+       "en": "Show me: I brush my teeth.",
+       "es": "Muéstrenme: me lavo los dientes."
+      },
+      {
+       "t": "nota",
+       "txt": "Versión sin competir: Sin competir: en parejas, uno mima su mañana y el otro la cuenta en voz alta."
+      }
+     ]
+    },
+    {
+     "titulo": "4.º y 5.º grado · Juegos 21 a 25",
+     "imprimible": false,
+     "bloques": [
+      {
+       "t": "p",
+       "txt": "Juego 21 · Arm Clocks (Relojes con los brazos) — Practica: la hora (o'clock, half past). Participan: cuerpo · todos a la vez."
+      },
+      {
+       "t": "pasos",
+       "items": [
+        {
+         "en": "You are clocks!",
+         "es": "Parados, los brazos son las agujas: un brazo largo (minutos) y otro corto (hora)."
+        },
+        {
+         "en": "It's three o'clock!",
+         "es": "Decís una hora; todos la arman con los brazos."
+        },
+        {
+         "en": "What time is it?",
+         "es": "Al revés: vos ponés los brazos y ellos dicen la hora en coro."
+        }
+       ]
+      },
+      {
+       "t": "frase",
+       "en": "What time is it? It's nine o'clock.",
+       "es": "¿Qué hora es? Son las nueve."
+      },
+      {
+       "t": "nota",
+       "txt": "Versión sin competir: Sin competir: en parejas, uno arma una hora y el otro la dice. Después cambian."
+      },
+      {
+       "t": "p",
+       "txt": "Juego 22 · Back Writing (Escritura en la espalda) — Practica: deletreo y vocabulario. Participan: cuerpo · en parejas, todos a la vez."
+      },
+      {
+       "t": "pasos",
+       "items": [
+        {
+         "en": "Sit back to back.",
+         "es": "En parejas: uno de espaldas al otro."
+        },
+        {
+         "en": "Write a letter on your friend's back.",
+         "es": "Con el dedo, uno escribe una letra (o palabra corta en 5.º) en la espalda del otro."
+        },
+        {
+         "en": "What is it? Change!",
+         "es": "El otro adivina en inglés. Después cambian de rol."
+        }
+       ]
+      },
+      {
+       "t": "frase",
+       "en": "Write a word on your friend's back.",
+       "es": "Escribí una palabra en la espalda de tu compañero."
+      },
+      {
+       "t": "nota",
+       "txt": "Versión sin competir: Ya es sin competir. Pedí que escriban con dedo suave y que pregunten «Can I?» antes de tocar."
+      },
+      {
+       "t": "p",
+       "txt": "Juego 23 · Silent Seven (El siete mudo) — Practica: números hasta 100. Participan: voz y cuerpo · todos a la vez."
+      },
+      {
+       "t": "pasos",
+       "items": [
+        {
+         "en": "Let's count to fifty.",
+         "es": "Cuentan en coro, en voz alta."
+        },
+        {
+         "en": "On seven, clap! Don't say it!",
+         "es": "En el 7, en los que terminan en 7 y en los múltiplos de 7 no dicen el número: aplauden."
+        },
+        {
+         "en": "Now count in tens!",
+         "es": "En 5.º: contar de 10 en 10 hasta 100 y después hacia atrás."
+        }
+       ]
+      },
+      {
+       "t": "frase",
+       "en": "Count with me. Clap on seven!",
+       "es": "Cuenten conmigo. ¡Aplaudan en el siete!"
+      },
+      {
+       "t": "nota",
+       "txt": "Versión sin competir: Meta de grupo: llegar al 50 sin error. Si alguien se equivoca, se arranca de nuevo todos juntos, sin señalar a nadie."
+      },
+      {
+       "t": "p",
+       "txt": "Juego 24 · Opposites (Los opuestos) — Practica: adjetivos opuestos. Participan: cuerpo y voz · todos a la vez."
+      },
+      {
+       "t": "pasos",
+       "items": [
+        {
+         "en": "Big!",
+         "es": "Decís un adjetivo con gesto (brazos grandes)."
+        },
+        {
+         "en": "Small!",
+         "es": "Ellos dicen el opuesto con el gesto contrario."
+        },
+        {
+         "en": "Happy! Hot! Tall! Fast!",
+         "es": "Seguís rápido: happy/sad, hot/cold, tall/short, fast/slow, old/new."
+        }
+       ]
+      },
+      {
+       "t": "frase",
+       "en": "Tell me the opposite!",
+       "es": "¡Díganme el opuesto!"
+      },
+      {
+       "t": "nota",
+       "txt": "Versión sin competir: Sin competir: al final la clase inventa gestos nuevos para un par de opuestos y lo adoptan para todo el año."
+      },
+      {
+       "t": "p",
+       "txt": "Juego 25 · Category Record (Récord de la categoría) — Practica: vocabulario de la unidad. Participan: voz · por filas, todos atentos."
+      },
+      {
+       "t": "pasos",
+       "items": [
+        {
+         "en": "Food! Row one, go!",
+         "es": "Decís una categoría. La fila 1 dice una palabra en coro."
+        },
+        {
+         "en": "Row two!",
+         "es": "La fila 2 dice otra, y así, sin repetir."
+        },
+        {
+         "en": "Twenty-three words! New record?",
+         "es": "Contás cuántas salieron entre todos."
+        }
+       ]
+      },
+      {
+       "t": "frase",
+       "en": "Say a word. Don't repeat!",
+       "es": "Digan una palabra. ¡No repitan!"
+      },
+      {
+       "t": "nota",
+       "txt": "Versión sin competir: Es un récord del grado contra sí mismo, no de una fila contra otra. Anotalo y en la próxima clase intentan superarlo."
+      }
+     ]
+    },
+    {
+     "titulo": "4.º y 5.º grado · Juegos 26 a 28",
+     "imprimible": false,
+     "bloques": [
+      {
+       "t": "p",
+       "txt": "Juego 26 · Day Rows (Filas de los días) — Practica: días de la semana, before / after. Participan: cuerpo · por filas."
+      },
+      {
+       "t": "pasos",
+       "items": [
+        {
+         "en": "This row is Monday. This row is Tuesday…",
+         "es": "Repartís los días entre las filas (si hay menos filas, días dobles)."
+        },
+        {
+         "en": "What day is after Tuesday?",
+         "es": "Hacés la pregunta; la fila que es ese día se para y dice «Wednesday!»."
+        },
+        {
+         "en": "What day is before Saturday?",
+         "es": "Mezclás before y after. Al final todas las filas se paran en orden de la semana."
+        }
+       ]
+      },
+      {
+       "t": "frase",
+       "en": "What day is after Monday?",
+       "es": "¿Qué día viene después del lunes?"
+      },
+      {
+       "t": "nota",
+       "txt": "Versión sin competir: Sin competir: el objetivo es que la semana salga completa y en orden, como una ola de lunes a domingo."
+      },
+      {
+       "t": "p",
+       "txt": "Juego 27 · Guess My Animal (Adiviná mi animal) — Practica: preguntas de sí/no: Can it…? Is it…? Has it got…?. Participan: voz · todos a la vez."
+      },
+      {
+       "t": "pasos",
+       "items": [
+        {
+         "en": "I'm thinking of an animal.",
+         "es": "Pensás un animal (no lo decís). Escribí en el pizarrón: Can it…? Is it…? Has it got…?"
+        },
+        {
+         "en": "Can it fly? No, it can't.",
+         "es": "La clase te hace preguntas de sí/no, levantando la mano. Solo contestás yes o no."
+        },
+        {
+         "en": "Is it a capybara? Yes!",
+         "es": "Cuando adivinan, todos imitan al animal."
+        }
+       ]
+      },
+      {
+       "t": "frase",
+       "en": "Ask me a question!",
+       "es": "¡Háganme una pregunta!"
+      },
+      {
+       "t": "nota",
+       "txt": "Versión sin competir: Sin competir: la clase tiene que adivinar en menos de 10 preguntas, todos juntos contra «el reloj de preguntas»."
+      },
+      {
+       "t": "p",
+       "txt": "Juego 28 · Air Drawing (Dibujar en el aire) — Practica: vocabulario de la unidad. Participan: cuerpo y voz · todos a la vez."
+      },
+      {
+       "t": "pasos",
+       "items": [
+        {
+         "en": "Watch my finger.",
+         "es": "Dibujás un objeto en el aire, grande y lento."
+        },
+        {
+         "en": "What is it?",
+         "es": "Cuando creen saber, se tocan la oreja. A la cuenta de 3, todos dicen la palabra."
+        },
+        {
+         "en": "Now you draw a sun!",
+         "es": "Al revés: decís una palabra y todos la dibujan en el aire a la vez."
+        }
+       ]
+      },
+      {
+       "t": "frase",
+       "en": "Draw it in the air!",
+       "es": "¡Dibújenlo en el aire!"
+      },
+      {
+       "t": "nota",
+       "txt": "Versión sin competir: Ya es sin competir. En parejas: uno dibuja en el aire y el otro adivina."
+      }
+     ]
+    },
+    {
+     "titulo": "6.º y 7.º grado · Juegos 29 a 33",
+     "imprimible": false,
+     "bloques": [
+      {
+       "t": "p",
+       "txt": "Juegos con opinión, pasado y planes. Les gusta hablar de ellos: aprovechalo."
+      },
+      {
+       "t": "p",
+       "txt": "Juego 29 · Find the Fib (Encontrá la mentira) — Practica: pasado simple o información personal. Participan: voz y cuerpo · todos a la vez."
+      },
+      {
+       "t": "pasos",
+       "items": [
+        {
+         "en": "Three sentences. One is not true.",
+         "es": "Decís 3 frases sobre vos (por ejemplo «Last summer I went to Bariloche. I ate a snake. I visited my grandma.»)."
+        },
+        {
+         "en": "Show me 1, 2 or 3!",
+         "es": "Todos muestran con los dedos cuál es la mentira, a la vez."
+        },
+        {
+         "en": "Number two! I didn't eat a snake!",
+         "es": "Revelás con la forma negativa y la repiten."
+        }
+       ]
+      },
+      {
+       "t": "frase",
+       "en": "Which one is not true?",
+       "es": "¿Cuál no es verdad?"
+      },
+      {
+       "t": "nota",
+       "txt": "Versión sin competir: Sin competir: en parejas, cada uno dice 3 frases y el otro adivina. Nadie suma puntos."
+      },
+      {
+       "t": "p",
+       "txt": "Juego 30 · Three Words (Tres palabras) — Practica: pasado simple, hacer oraciones. Participan: voz · en parejas, todos a la vez."
+      },
+      {
+       "t": "pasos",
+       "items": [
+        {
+         "en": "Weekend: football, pizza, cousins.",
+         "es": "Decís 3 palabras sobre tu fin de semana."
+        },
+        {
+         "en": "You played football. You ate pizza…",
+         "es": "La clase arma oraciones con esas palabras en pasado, en coro."
+        },
+        {
+         "en": "Now in pairs.",
+         "es": "En parejas: uno dice 3 palabras de su finde y el otro arma las oraciones."
+        }
+       ]
+      },
+      {
+       "t": "frase",
+       "en": "Tell me three words about your weekend.",
+       "es": "Decime tres palabras sobre tu fin de semana."
+      },
+      {
+       "t": "nota",
+       "txt": "Versión sin competir: Ya es sin competir. Variante para el grupo: cada fila elige 3 palabras y otra fila arma la historia."
+      },
+      {
+       "t": "p",
+       "txt": "Juego 31 · Word Chain (Cadena de palabras) — Practica: vocabulario y ortografía. Participan: voz · por filas."
+      },
+      {
+       "t": "pasos",
+       "items": [
+        {
+         "en": "Apple!",
+         "es": "Decís una palabra."
+        },
+        {
+         "en": "Elephant!",
+         "es": "La primera fila dice una palabra que empieza con la última letra de la tuya (apple → elephant)."
+        },
+        {
+         "en": "Tiger! Rain! …",
+         "es": "Sigue la próxima fila. Anotás las palabras en el pizarrón."
+        }
+       ]
+      },
+      {
+       "t": "frase",
+       "en": "Start with the last letter.",
+       "es": "Empiecen con la última letra."
+      },
+      {
+       "t": "nota",
+       "txt": "Versión sin competir: Meta del grado: armar la cadena más larga posible. Si una fila se traba, cualquier compañero puede ayudar."
+      },
+      {
+       "t": "p",
+       "txt": "Juego 32 · Would You Rather? (¿Qué preferís?) — Practica: I'd rather… because…, opiniones. Participan: cuerpo y voz · todos a la vez."
+      },
+      {
+       "t": "pasos",
+       "items": [
+        {
+         "en": "Would you rather be a bird or a fish?",
+         "es": "Hacés la pregunta con dos opciones. Escribí «I'd rather… because…» en el pizarrón."
+        },
+        {
+         "en": "Bird, point left. Fish, point right!",
+         "es": "Todos señalan su opción a la vez."
+        },
+        {
+         "en": "Why?",
+         "es": "Dos o tres chicos dicen su razón: «I'd rather be a bird because I love flying.»"
+        }
+       ]
+      },
+      {
+       "t": "frase",
+       "en": "Would you rather…? Why?",
+       "es": "¿Qué preferirías…? ¿Por qué?"
+      },
+      {
+       "t": "nota",
+       "txt": "Versión sin competir: Ya es sin competir. Que un chico invente la próxima pregunta."
+      },
+      {
+       "t": "p",
+       "txt": "Juego 33 · Verb Beat (El ritmo de los verbos) — Practica: pasado de verbos regulares e irregulares. Participan: cuerpo y voz · todos a la vez."
+      },
+      {
+       "t": "pasos",
+       "items": [
+        {
+         "en": "Play!",
+         "es": "Decís un verbo en presente."
+        },
+        {
+         "en": "Played! (clap)",
+         "es": "Contestan el pasado en coro: si es -ed, aplauden; si es especial, pisan fuerte."
+        },
+        {
+         "en": "Go! … Went! (stomp)",
+         "es": "Mezclás regulares e irregulares cada vez más rápido."
+        }
+       ]
+      },
+      {
+       "t": "frase",
+       "en": "What's the past of 'go'?",
+       "es": "¿Cuál es el pasado de «go»?"
+      },
+      {
+       "t": "nota",
+       "txt": "Versión sin competir: Sin competir: al final arman entre todos una frase con los 3 últimos verbos que salieron."
+      }
+     ]
+    },
+    {
+     "titulo": "6.º y 7.º grado · Juegos 34 a 38",
+     "imprimible": false,
+     "bloques": [
+      {
+       "t": "p",
+       "txt": "Juego 34 · Turn Left! (¡Doblá a la izquierda!) — Practica: indicaciones: turn left / right, go straight on, stop. Participan: cuerpo · todos a la vez."
+      },
+      {
+       "t": "pasos",
+       "items": [
+        {
+         "en": "Stand up next to your chair.",
+         "es": "Todos parados al lado de su banco."
+        },
+        {
+         "en": "Turn left! Turn right! Go straight on… Stop!",
+         "es": "Das indicaciones; giran en el lugar y dan un paso adelante en «go straight on»."
+        },
+        {
+         "en": "Turn around! Stop!",
+         "es": "Sumás «turn around» y aceleras. Ojo con el espacio: un paso como máximo."
+        }
+       ]
+      },
+      {
+       "t": "frase",
+       "en": "Go straight on and turn left.",
+       "es": "Sigan derecho y doblen a la izquierda."
+      },
+      {
+       "t": "nota",
+       "txt": "Versión sin competir: Sin competir: el que se equivoca de lado no sale, sigue. Al final un chico da las indicaciones y vos las seguís."
+      },
+      {
+       "t": "p",
+       "txt": "Juego 35 · Describe It (Describilo) — Practica: describir sin nombrar (comparativos, can, has got). Participan: voz · todos a la vez."
+      },
+      {
+       "t": "pasos",
+       "items": [
+        {
+         "en": "It's an animal. It's bigger than a horse. It's grey.",
+         "es": "Describís algo sin decir qué es."
+        },
+        {
+         "en": "Is it an elephant?",
+         "es": "Levantan la mano para adivinar con pregunta completa."
+        },
+        {
+         "en": "Your turn. Describe a food.",
+         "es": "Un chico (o una fila, en grupo) describe otra cosa."
+        }
+       ]
+      },
+      {
+       "t": "frase",
+       "en": "Describe it. Don't say the word!",
+       "es": "Descríbanlo. ¡No digan la palabra!"
+      },
+      {
+       "t": "nota",
+       "txt": "Versión sin competir: Sin competir: en parejas, uno describe y el otro adivina. Cambian cada 1 minuto."
+      },
+      {
+       "t": "p",
+       "txt": "Juego 36 · Who's Wearing…? (¿Quién tiene puesto…?) — Practica: ropa y colores, presente continuo. Participan: voz · todos a la vez."
+      },
+      {
+       "t": "pasos",
+       "items": [
+        {
+         "en": "This person is wearing a green jumper and black trainers.",
+         "es": "Describís la ropa de alguien del aula (SOLO la ropa, nunca el cuerpo)."
+        },
+        {
+         "en": "Is it Lucía?",
+         "es": "Adivinan con pregunta completa."
+        },
+        {
+         "en": "Yes! Now you describe someone.",
+         "es": "El que adivinó describe a otro compañero."
+        }
+       ]
+      },
+      {
+       "t": "frase",
+       "en": "Who's wearing a red jumper?",
+       "es": "¿Quién tiene puesto un buzo rojo?"
+      },
+      {
+       "t": "nota",
+       "txt": "Versión sin competir: Sin competir: describís a todo el grado como grupo («Twenty people are wearing a school coat!») y cuentan entre todos."
+      },
+      {
+       "t": "p",
+       "txt": "Juego 37 · Five-Second Lists (Listas de 5 segundos) — Practica: vocabulario rápido. Participan: voz · en parejas, todos a la vez."
+      },
+      {
+       "t": "pasos",
+       "items": [
+        {
+         "en": "Three sports! Five seconds! Go!",
+         "es": "Decís una categoría y un número. Contás 5 en voz alta."
+        },
+        {
+         "en": "Football, tennis, hockey!",
+         "es": "En parejas, uno dice las palabras antes de que termines de contar."
+        },
+        {
+         "en": "Change! Three fruits!",
+         "es": "Cambia el que habla. Seguís con otra categoría."
+        }
+       ]
+      },
+      {
+       "t": "frase",
+       "en": "Tell your partner three…",
+       "es": "Decile a tu compañero tres…"
+      },
+      {
+       "t": "nota",
+       "txt": "Versión sin competir: Sin competir: si no llegan en 5 segundos, tienen 10. Lo que importa es decirlas, no ganar."
+      },
+      {
+       "t": "p",
+       "txt": "Juego 38 · Agree or Disagree (De acuerdo o no) — Practica: opiniones, because. Participan: cuerpo y voz · todos a la vez."
+      },
+      {
+       "t": "pasos",
+       "items": [
+        {
+         "en": "Homework is fun.",
+         "es": "Decís una frase para opinar."
+        },
+        {
+         "en": "Agree? Stand up. Disagree? Stay sitting.",
+         "es": "Todos eligen a la vez."
+        },
+        {
+         "en": "Why? Because…",
+         "es": "Dos chicos de cada lado dan su razón con «I agree / I disagree because…»."
+        }
+       ]
+      },
+      {
+       "t": "frase",
+       "en": "Do you agree or disagree?",
+       "es": "¿Están de acuerdo o no?"
+      },
+      {
+       "t": "nota",
+       "txt": "Versión sin competir: Ya es sin competir. Elegí frases que no lastimen a nadie (comida, deportes, escuela, música)."
+      }
+     ]
+    },
+    {
+     "titulo": "6.º y 7.º grado · Juegos 39 a 40",
+     "imprimible": false,
+     "bloques": [
+      {
+       "t": "p",
+       "txt": "Juego 39 · Mime the Plan (Mimá el plan) — Practica: going to (planes del finde). Participan: cuerpo y voz · en parejas, todos a la vez."
+      },
+      {
+       "t": "pasos",
+       "items": [
+        {
+         "en": "This weekend I'm going to…",
+         "es": "Mimás lo que vas a hacer el fin de semana."
+        },
+        {
+         "en": "You're going to swim!",
+         "es": "La clase adivina en coro con la frase completa."
+        },
+        {
+         "en": "Now in pairs.",
+         "es": "En parejas: uno mima su plan y el otro lo adivina con «You're going to…»."
+        }
+       ]
+      },
+      {
+       "t": "frase",
+       "en": "What are you going to do this weekend?",
+       "es": "¿Qué vas a hacer este fin de semana?"
+      },
+      {
+       "t": "nota",
+       "txt": "Versión sin competir: Ya es sin competir. Cerrá con 2 chicos que cuenten el plan de su compañero al grado."
+      },
+      {
+       "t": "p",
+       "txt": "Juego 40 · Question Tennis (Tenis de preguntas) — Practica: hacer preguntas personales. Participan: voz · en parejas, todos a la vez."
+      },
+      {
+       "t": "pasos",
+       "items": [
+        {
+         "en": "Where do you live?",
+         "es": "Modelás con un chico: solo se puede contestar con otra pregunta, como un peloteo."
+        },
+        {
+         "en": "Why do you want to know? / Do you live near here?",
+         "es": "La pareja sigue el peloteo de preguntas el mayor tiempo posible."
+        },
+        {
+         "en": "How many questions? Count them!",
+         "es": "Al minuto, cada pareja dice cuántas preguntas se hicieron."
+        }
+       ]
+      },
+      {
+       "t": "frase",
+       "en": "Answer with a question!",
+       "es": "¡Contestá con una pregunta!"
+      },
+      {
+       "t": "nota",
+       "txt": "Versión sin competir: Sin competir: la pareja suma sus preguntas como equipo. La clase entera suma todas y ve el total del grado."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "b3",
+   "titulo": "Kit Suplencias y Mitad de Año™",
+   "bajada": "Diagnóstico de mitad de año, una clase puente por grado y clases de emergencia sin fotocopias.",
+   "secciones": [
+    {
+     "titulo": "Cómo usar este kit",
+     "imprimible": false,
+     "bloques": [
+      {
+       "t": "p",
+       "txt": "Este kit te cubre dos momentos del año que siempre te agarran a las corridas: la vuelta del receso de invierno y el día que no podés ir (o que te toca cubrir un grado que no es tuyo)."
+      },
+      {
+       "t": "lista",
+       "items": [
+        "Diagnóstico de mitad de año: 1 hoja por grado sobre las unidades 1 a 4 (marzo a junio). Tomalo en la última semana de junio o en la primera clase después del receso. Te dice si cada chico sigue en el mismo nivel o hay que moverlo.",
+        "Clase puente: una por grado. Es la primera clase después de las vacaciones de invierno: repasa U1-U4 jugando y te deja al grupo listo para la Unidad 5 (agosto).",
+        "Clases de emergencia: 6 clases que se dan solo con pizarrón y tiza, sin fotocopias. Están escritas para que las dé una suplente que no conoce al grupo. Dejá impresa la «Hoja para la suplente» con la clase que corresponda."
+       ]
+      },
+      {
+       "t": "nota",
+       "txt": "El diagnóstico no se pone nota. Si querés usarlo para el informe del primer cuatrimestre, usá la columna «Nivel» de la tabla de corrección como dato, no el puntaje."
+      },
+      {
+       "t": "frase",
+       "en": "Welcome back! Did you have a good holiday?",
+       "es": "¡Bienvenidos! ¿Tuvieron buenas vacaciones? (Para arrancar la clase puente.)"
+      }
+     ]
+    },
+    {
+     "titulo": "1.º grado · Diagnóstico de mitad de año",
+     "imprimible": true,
+     "bloques": [
+      {
+       "t": "lineas",
+       "n": 1,
+       "prompt": "NAME: ________________________   (si no sabe, lo escribís vos)"
+      },
+      {
+       "t": "p",
+       "txt": "1. LISTEN AND COLOUR.  (La docente dice: «One, red. Two, green. Three, yellow».)  U1"
+      },
+      {
+       "t": "tabla",
+       "cab": [
+        "1",
+        "2",
+        "3"
+       ],
+       "filas": [
+        [
+         "◯",
+         "◯",
+         "◯"
+        ]
+       ]
+      },
+      {
+       "t": "p",
+       "txt": "2. LISTEN AND DRAW.  (La docente dice: «Draw your mum. Draw her eyes, her nose and her mouth».)  U2"
+      },
+      {
+       "t": "lineas",
+       "n": 4,
+       "prompt": ""
+      },
+      {
+       "t": "p",
+       "txt": "3. HOW DO YOU FEEL?  LISTEN AND CIRCLE.  (La docente dice: «Circle happy».)  U3"
+      },
+      {
+       "t": "tabla",
+       "cab": [
+        "",
+        ""
+       ],
+       "filas": [
+        [
+         "☺",
+         "☹"
+        ]
+       ]
+      },
+      {
+       "t": "p",
+       "txt": "4. I LIKE APPLES!  DRAW YOUR FAVOURITE FRUIT.  (Dibujá tu fruta favorita.)  U4"
+      },
+      {
+       "t": "lineas",
+       "n": 3,
+       "prompt": ""
+      },
+      {
+       "t": "p",
+       "txt": "5. TRACE AND COPY.  (Repasá y copiá.)"
+      },
+      {
+       "t": "lineas",
+       "n": 1,
+       "prompt": "A P P L E    ____________        R E D    ____________"
+      }
+     ]
+    },
+    {
+     "titulo": "2.º grado · Diagnóstico de mitad de año",
+     "imprimible": true,
+     "bloques": [
+      {
+       "t": "lineas",
+       "n": 1,
+       "prompt": "Name: ________________________     Date: ____________"
+      },
+      {
+       "t": "p",
+       "txt": "1. COUNT AND WRITE.  (Contá y escribí el número en inglés.)  U1"
+      },
+      {
+       "t": "tabla",
+       "cab": [
+        "★ ★ ★",
+        "★ ★ ★ ★ ★",
+        "★ ★ ★ ★ ★ ★ ★ ★"
+       ],
+       "filas": [
+        [
+         "__________",
+         "__________",
+         "__________"
+        ]
+       ]
+      },
+      {
+       "t": "p",
+       "txt": "2. LOOK AND WRITE.  (Completá con: head · eyes · legs · arms)  U2"
+      },
+      {
+       "t": "lineas",
+       "n": 1,
+       "prompt": "I've got two __________ .   I've got one __________ ."
+      },
+      {
+       "t": "lineas",
+       "n": 1,
+       "prompt": "I've got two __________ .   I've got two __________ ."
+      },
+      {
+       "t": "p",
+       "txt": "3. LISTEN AND CIRCLE.  (La docente dice: «Put on your jacket! Put on your boots!»)  U3"
+      },
+      {
+       "t": "tabla",
+       "cab": [
+        "",
+        "",
+        "",
+        ""
+       ],
+       "filas": [
+        [
+         "jacket",
+         "skirt",
+         "boots",
+         "shorts"
+        ]
+       ]
+      },
+      {
+       "t": "p",
+       "txt": "4. DO YOU LIKE…?  TICK (✓) OR CROSS (✗).  U4"
+      },
+      {
+       "t": "tabla",
+       "cab": [
+        "bananas",
+        "milk",
+        "carrots",
+        "bread"
+       ],
+       "filas": [
+        [
+         "____",
+         "____",
+         "____",
+         "____"
+        ]
+       ]
+      },
+      {
+       "t": "p",
+       "txt": "5. COMPLETE ABOUT YOU."
+      },
+      {
+       "t": "lineas",
+       "n": 1,
+       "prompt": "I like ______________ .   I don't like ______________ ."
+      }
+     ]
+    },
+    {
+     "titulo": "3.º grado · Diagnóstico de mitad de año",
+     "imprimible": true,
+     "bloques": [
+      {
+       "t": "lineas",
+       "n": 1,
+       "prompt": "Name: ________________________     Date: ____________"
+      },
+      {
+       "t": "p",
+       "txt": "1. Listen and write the word.  (La docente deletrea: D-E-S-K · C-L-O-C-K · C-H-A-I-R)  U1"
+      },
+      {
+       "t": "lineas",
+       "n": 1,
+       "prompt": "1. ______________   2. ______________   3. ______________"
+      },
+      {
+       "t": "p",
+       "txt": "2. Read and write the number.  thirteen ____   seventeen ____   twenty ____  U1"
+      },
+      {
+       "t": "p",
+       "txt": "3. Read and complete.  (has got · is wearing)  U2-U3"
+      },
+      {
+       "t": "lineas",
+       "n": 1,
+       "prompt": "My grandma ______________ glasses.   My brother ______________ a red jumper."
+      },
+      {
+       "t": "p",
+       "txt": "4. How do they feel?  Match.  U3"
+      },
+      {
+       "t": "tabla",
+       "cab": [
+        "I'm tired because…",
+        "I'm happy because…",
+        "I'm scared because…"
+       ],
+       "filas": [
+        [
+         "it's my birthday!",
+         "there's a big dog!",
+         "it's very late."
+        ]
+       ]
+      },
+      {
+       "t": "p",
+       "txt": "5. Write.  (¿Qué te gusta y qué no?)  U4"
+      },
+      {
+       "t": "lineas",
+       "n": 1,
+       "prompt": "I like ______________ .   I don't like ______________ ."
+      },
+      {
+       "t": "lineas",
+       "n": 1,
+       "prompt": "Can I have ______________ , please?"
+      }
+     ]
+    },
+    {
+     "titulo": "4.º grado · Diagnóstico de mitad de año",
+     "imprimible": true,
+     "bloques": [
+      {
+       "t": "lineas",
+       "n": 1,
+       "prompt": "Name: ________________________     Date: ____________"
+      },
+      {
+       "t": "p",
+       "txt": "1. Read.  «My name is Abril. I'm in 4.º. My favourite subject is Science. I've got a brother, Fede. He's tall and he's got short black hair. Today I'm wearing my school coat and trainers. I feel happy because it's Friday! For breakfast I have milk and toast.»"
+      },
+      {
+       "t": "p",
+       "txt": "2. True or False?   a. Abril's favourite subject is Art. ____   b. Fede has got long hair. ____   c. Abril feels happy. ____"
+      },
+      {
+       "t": "p",
+       "txt": "3. Answer."
+      },
+      {
+       "t": "lineas",
+       "n": 1,
+       "prompt": "What does Abril have for breakfast?  ______________________________"
+      },
+      {
+       "t": "lineas",
+       "n": 1,
+       "prompt": "Why does Abril feel happy?  ______________________________"
+      },
+      {
+       "t": "p",
+       "txt": "4. Complete with: There is · There are"
+      },
+      {
+       "t": "lineas",
+       "n": 1,
+       "prompt": "______________ a board.   ______________ twenty-five chairs."
+      },
+      {
+       "t": "p",
+       "txt": "5. Write about you: your family, what you're wearing today and how you feel (3 or 4 sentences)."
+      },
+      {
+       "t": "lineas",
+       "n": 4,
+       "prompt": ""
+      }
+     ]
+    },
+    {
+     "titulo": "5.º grado · Diagnóstico de mitad de año",
+     "imprimible": true,
+     "bloques": [
+      {
+       "t": "lineas",
+       "n": 1,
+       "prompt": "Name: ________________________     Date: ____________"
+      },
+      {
+       "t": "p",
+       "txt": "1. Read the menu.  «Kiosco Don Pepe — Sandwich: 900 pesos · Empanada: 600 pesos · Orange juice: 450 pesos · Alfajor: 300 pesos»"
+      },
+      {
+       "t": "p",
+       "txt": "2. Answer."
+      },
+      {
+       "t": "lineas",
+       "n": 1,
+       "prompt": "How much is an empanada?  ______________________________"
+      },
+      {
+       "t": "lineas",
+       "n": 1,
+       "prompt": "How much are two alfajores?  ______________________________"
+      },
+      {
+       "t": "p",
+       "txt": "3. Write the dialogue.  (Pedí algo en el kiosco.)"
+      },
+      {
+       "t": "lineas",
+       "n": 1,
+       "prompt": "You: Can I have ______________________________ , please?"
+      },
+      {
+       "t": "lineas",
+       "n": 1,
+       "prompt": "Don Pepe: Here you are. That's ______________ pesos."
+      },
+      {
+       "t": "p",
+       "txt": "4. Complete with: always · never · friendly · funny"
+      },
+      {
+       "t": "lineas",
+       "n": 1,
+       "prompt": "My cousin is very ______________ . I ______________ wear a hat in winter."
+      },
+      {
+       "t": "p",
+       "txt": "5. Write about a person in your family: who, personality, what he/she likes and doesn't like (4 sentences)."
+      },
+      {
+       "t": "lineas",
+       "n": 4,
+       "prompt": ""
+      }
+     ]
+    },
+    {
+     "titulo": "6.º grado · Diagnóstico de mitad de año",
+     "imprimible": true,
+     "bloques": [
+      {
+       "t": "lineas",
+       "n": 1,
+       "prompt": "Name: ________________________     Date: ____________"
+      },
+      {
+       "t": "p",
+       "txt": "1. Read.  «Hi, I'm Lola. I'm twelve and I live in Neuquén. My sister's name is Pilar. She's friendly and she's got curly hair. Today I'm at home because I've got a cold and a sore throat. My mum is making soup. We need two carrots, three potatoes and a lot of water!»"
+      },
+      {
+       "t": "p",
+       "txt": "2. Answer."
+      },
+      {
+       "t": "lineas",
+       "n": 1,
+       "prompt": "a. What's the matter with Lola?  ______________________________"
+      },
+      {
+       "t": "lineas",
+       "n": 1,
+       "prompt": "b. What does Pilar look like?  ______________________________"
+      },
+      {
+       "t": "lineas",
+       "n": 1,
+       "prompt": "c. How many potatoes do they need?  ______________________________"
+      },
+      {
+       "t": "p",
+       "txt": "3. Complete with: How much · How many"
+      },
+      {
+       "t": "lineas",
+       "n": 1,
+       "prompt": "______________ eggs do we need?   ______________ milk do we need?"
+      },
+      {
+       "t": "p",
+       "txt": "4. Write about your family with 's (Ej.: My dad's name is…)  — 2 sentences."
+      },
+      {
+       "t": "lineas",
+       "n": 2,
+       "prompt": ""
+      },
+      {
+       "t": "p",
+       "txt": "5. Write a recipe for your favourite food: what we need and 3 steps."
+      },
+      {
+       "t": "lineas",
+       "n": 4,
+       "prompt": ""
+      }
+     ]
+    },
+    {
+     "titulo": "7.º grado · Diagnóstico de mitad de año",
+     "imprimible": true,
+     "bloques": [
+      {
+       "t": "lineas",
+       "n": 1,
+       "prompt": "Name: ________________________     Date: ____________"
+      },
+      {
+       "t": "p",
+       "txt": "1. Read.  «Last Saturday my family had a big lunch. My uncle cooked asado and I made a salad. My cousin Tomás is taller than me, but I'm the oldest! After lunch I had a stomach ache because I ate too much. My grandma said: You should rest. Next Saturday we're going to cook pizza.»"
+      },
+      {
+       "t": "p",
+       "txt": "2. True or False?   a. The uncle made a salad. ____   b. Tomás is taller. ____   c. Next Saturday they're going to cook asado. ____"
+      },
+      {
+       "t": "p",
+       "txt": "3. Complete with the comparative or superlative."
+      },
+      {
+       "t": "lineas",
+       "n": 1,
+       "prompt": "A whale is ______________ (big) than a horse.   It's the ______________ (big) animal in the sea."
+      },
+      {
+       "t": "p",
+       "txt": "4. Give advice with should."
+      },
+      {
+       "t": "lineas",
+       "n": 1,
+       "prompt": "I've got a headache.  →  You ______________________________ ."
+      },
+      {
+       "t": "p",
+       "txt": "5. Write two short paragraphs: what you ate last weekend, and what you're going to cook next weekend."
+      },
+      {
+       "t": "lineas",
+       "n": 6,
+       "prompt": ""
+      }
+     ]
+    },
+    {
+     "titulo": "1.º grado · Corrección y clase puente",
+     "imprimible": false,
+     "bloques": [
+      {
+       "t": "tabla",
+       "cab": [
+        "Si en el diagnóstico…",
+        "Nivel para el 2.º cuatrimestre",
+        "Qué hacés"
+       ],
+       "filas": [
+        [
+         "No sigue el dictado de colores ni dibuja la cara.",
+         "Nivel 1 · Apoyo",
+         "Retomá colores y cuerpo con juegos (Bonus 2: Touch and Freeze) antes de la Unidad 5."
+        ],
+        [
+         "Sigue casi todo con tu gesto y repasa.",
+         "Nivel 2",
+         "Sigue igual."
+        ],
+        [
+         "Lo hace sin gesto y copia solo.",
+         "Nivel 3 · Desafío",
+         "Pasalo al nivel 3 en la Unidad 5 si estaba en 2."
+        ]
+       ]
+      },
+      {
+       "t": "p",
+       "txt": "Clase puente · «Welcome back, friends!»"
+      },
+      {
+       "t": "pasos",
+       "items": [
+        {
+         "en": "Welcome back! Touch your head! Touch something red!",
+         "es": "HELLO (5'): mezclás órdenes de cuerpo (U2) y colores (U1). Todos a la vez."
+        },
+        {
+         "en": "I'm happy! I'm tired! I'm hungry!",
+         "es": "SHOW: repasá emociones (U3) con cara exagerada y comida (U4): «I'm hungry! I like apples!»."
+        },
+        {
+         "en": "Draw your holiday.",
+         "es": "PLAY en 3 niveles: Nivel 1 dibuja algo de sus vacaciones y lo pinta como le dictás. Nivel 2 dibuja y copia una palabra (HAPPY, MUM, APPLE). Nivel 3 dibuja y copia «I'M HAPPY» o «I LIKE ___»."
+        },
+        {
+         "en": "How do you feel today?",
+         "es": "BYE (1'): cada fila muestra su cara y la nombra en coro."
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "titulo": "2.º grado · Corrección y clase puente",
+     "imprimible": false,
+     "bloques": [
+      {
+       "t": "tabla",
+       "cab": [
+        "Si en el diagnóstico…",
+        "Nivel para el 2.º cuatrimestre",
+        "Qué hacés"
+       ],
+       "filas": [
+        [
+         "Errores en 1 y 2, no copia el 5.",
+         "Nivel 1 · Apoyo",
+         "Números y cuerpo con juegos. Frases del 5 con modelo escrito en su cuaderno."
+        ],
+        [
+         "1 a 4 bien, el 5 con un error.",
+         "Nivel 2",
+         "Sigue igual."
+        ],
+        [
+         "Todo bien y completa el 5 solo.",
+         "Nivel 3 · Desafío",
+         "Pasa a nivel 3 en la Unidad 5."
+        ]
+       ]
+      },
+      {
+       "t": "p",
+       "txt": "Clase puente · «Back to school, back to English!»"
+      },
+      {
+       "t": "pasos",
+       "items": [
+        {
+         "en": "Show me seven! Touch your ears!",
+         "es": "HELLO (5'): números con los dedos (U1) y partes del cuerpo (U2), cada vez más rápido."
+        },
+        {
+         "en": "Put on your jacket! Put on your boots!",
+         "es": "SHOW: mimás vestirte para el frío (U3) y ellos te copian. Después «Do you like hot chocolate?» (U4)."
+        },
+        {
+         "en": "Draw and write.",
+         "es": "PLAY en 3 niveles: Nivel 1 dibuja su ropa de invierno y la pinta. Nivel 2 dibuja y escribe 2 prendas. Nivel 3 escribe 2 frases: «I've got a jacket. I like milk.»"
+        },
+        {
+         "en": "Do you like winter?",
+         "es": "BYE (1'): todos contestan con el pulgar y 3 dicen «Yes, I do / No, I don't»."
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "titulo": "3.º grado · Corrección y clase puente",
+     "imprimible": false,
+     "bloques": [
+      {
+       "t": "tabla",
+       "cab": [
+        "Si en el diagnóstico…",
+        "Nivel para el 2.º cuatrimestre",
+        "Qué hacés"
+       ],
+       "filas": [
+        [
+         "No escribe el 1 o deja vacíos el 3 y el 5.",
+         "Nivel 1 · Apoyo",
+         "Deletreo con Body Letters (Bonus 2) y frases con banco de palabras."
+        ],
+        [
+         "Casi todo bien, el 5 con errores menores.",
+         "Nivel 2",
+         "Sigue igual."
+        ],
+        [
+         "Todo bien, frases completas.",
+         "Nivel 3 · Desafío",
+         "Nivel 3 en la Unidad 5: frases propias sin modelo."
+        ]
+       ]
+      },
+      {
+       "t": "p",
+       "txt": "Clase puente · «Holiday news»"
+      },
+      {
+       "t": "pasos",
+       "items": [
+        {
+         "en": "How do you spell 'happy'?",
+         "es": "HELLO (5'): deletrean en coro palabras de U1-U4 (happy, desk, jumper, juice) mientras vos escribís."
+        },
+        {
+         "en": "He's wearing a jumper. He's got glasses.",
+         "es": "SHOW: describís a un personaje que dibujás en el pizarrón. Ellos te dictan qué agregarle."
+        },
+        {
+         "en": "Draw and describe.",
+         "es": "PLAY en 3 niveles: Nivel 1 dibuja a alguien de su familia y copia «He's / She's wearing…». Nivel 2 escribe 2 frases sobre esa persona. Nivel 3 escribe 3 frases con has got, is wearing y how he/she feels."
+        },
+        {
+         "en": "What's your favourite winter food?",
+         "es": "BYE (1'): 3 chicos. «I like…»."
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "titulo": "4.º grado · Corrección y clase puente",
+     "imprimible": false,
+     "bloques": [
+      {
+       "t": "tabla",
+       "cab": [
+        "Si en el diagnóstico…",
+        "Nivel para el 2.º cuatrimestre",
+        "Qué hacés"
+       ],
+       "filas": [
+        [
+         "Contesta mal el 2 y el 3, el 5 con 0-1 frase.",
+         "Nivel 1 · Apoyo",
+         "Lectura guiada por vos. Escritura con modelo y huecos."
+        ],
+        [
+         "2 a 4 bien, el 5 con 2-3 frases.",
+         "Nivel 2",
+         "Sigue igual."
+        ],
+        [
+         "Todo bien y el 5 con «because».",
+         "Nivel 3 · Desafío",
+         "Nivel 3 en la Unidad 5."
+        ]
+       ]
+      },
+      {
+       "t": "p",
+       "txt": "Clase puente · «Back with a smile»"
+      },
+      {
+       "t": "pasos",
+       "items": [
+        {
+         "en": "Stand up if you're wearing a jumper!",
+         "es": "HELLO (5'): «Stand up if…» con ropa (U3), desayuno (U4) y familia (U2)."
+        },
+        {
+         "en": "I feel happy because… I have toast for breakfast.",
+         "es": "SHOW: contá cómo te sentís hoy y por qué, qué desayunaste y qué tenés puesto. Escribí las 3 frases."
+        },
+        {
+         "en": "Write about your holidays.",
+         "es": "PLAY en 3 niveles: Nivel 1 completa 3 frases del pizarrón con su info. Nivel 2 escribe 4 frases propias con el modelo. Nivel 3 escribe un párrafo de 5-6 frases con because."
+        },
+        {
+         "en": "How do you feel today? Why?",
+         "es": "BYE (1'): 3 chicos con «because»."
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "titulo": "5.º grado · Corrección y clase puente",
+     "imprimible": false,
+     "bloques": [
+      {
+       "t": "tabla",
+       "cab": [
+        "Si en el diagnóstico…",
+        "Nivel para el 2.º cuatrimestre",
+        "Qué hacés"
+       ],
+       "filas": [
+        [
+         "No resuelve el 2 o el 3 (precios y pedido).",
+         "Nivel 1 · Apoyo",
+         "Números hasta 100 con Silent Seven (Bonus 2). Diálogos con huecos."
+        ],
+        [
+         "1 a 4 bien, el 5 con 2-3 frases.",
+         "Nivel 2",
+         "Sigue igual."
+        ],
+        [
+         "Todo bien y el 5 con 4 frases propias.",
+         "Nivel 3 · Desafío",
+         "Nivel 3 en la Unidad 5: textos con but y because."
+        ]
+       ]
+      },
+      {
+       "t": "p",
+       "txt": "Clase puente · «The winter kiosk»"
+      },
+      {
+       "t": "pasos",
+       "items": [
+        {
+         "en": "Count in tens to a hundred!",
+         "es": "HELLO (5'): cuentan de 10 en 10 en coro, ida y vuelta. Después «How much is…?» con precios que inventás."
+        },
+        {
+         "en": "Can I have a hot chocolate, please? That's 500 pesos.",
+         "es": "SHOW: armá en el pizarrón el menú de un kiosco de invierno con 5 cosas y precios. Representá el diálogo con un chico."
+        },
+        {
+         "en": "Write the dialogue.",
+         "es": "PLAY en 3 niveles: Nivel 1 copia el diálogo y cambia la comida. Nivel 2 escribe un diálogo propio con 2 cosas y el total. Nivel 3 escribe el diálogo y una crítica del kiosco: «It's friendly. I always…»."
+        },
+        {
+         "en": "How much is an alfajor?",
+         "es": "BYE (1'): 3 chicos con precio en inglés."
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "titulo": "6.º grado · Corrección y clase puente",
+     "imprimible": false,
+     "bloques": [
+      {
+       "t": "tabla",
+       "cab": [
+        "Si en el diagnóstico…",
+        "Nivel para el 2.º cuatrimestre",
+        "Qué hacés"
+       ],
+       "filas": [
+        [
+         "Contesta 0-1 en el 2 y deja vacío el 5.",
+         "Nivel 1 · Apoyo",
+         "Lectura en voz alta con vos. Receta con banco de palabras."
+        ],
+        [
+         "2 y 3 bien, la receta con 1-2 pasos.",
+         "Nivel 2",
+         "Sigue igual."
+        ],
+        [
+         "Todo bien y receta completa.",
+         "Nivel 3 · Desafío",
+         "Nivel 3 en la Unidad 5: indicaciones y textos más largos."
+        ]
+       ]
+      },
+      {
+       "t": "p",
+       "txt": "Clase puente · «Winter soup»"
+      },
+      {
+       "t": "pasos",
+       "items": [
+        {
+         "en": "What's the matter? I've got a cold!",
+         "es": "HELLO (5'): mimás malestares (cold, headache, sore throat) y adivinan en coro. Después ellos miman y vos adivinás."
+        },
+        {
+         "en": "We need three carrots. How many potatoes?",
+         "es": "SHOW: armá en el pizarrón la receta de una sopa de invierno entre todos: ingredientes con cantidades y 4 pasos."
+        },
+        {
+         "en": "Write your recipe.",
+         "es": "PLAY en 3 niveles: Nivel 1 copia la receta y cambia 2 ingredientes. Nivel 2 escribe una receta propia con 3 pasos. Nivel 3 escribe receta + quién de su familia la cocina, con 's (My grandma's soup…)."
+        },
+        {
+         "en": "What do we need for your recipe?",
+         "es": "BYE (1'): 3 chicos dicen un ingrediente con cantidad."
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "titulo": "7.º grado · Corrección y clase puente",
+     "imprimible": false,
+     "bloques": [
+      {
+       "t": "tabla",
+       "cab": [
+        "Si en el diagnóstico…",
+        "Nivel para el 2.º cuatrimestre",
+        "Qué hacés"
+       ],
+       "filas": [
+        [
+         "Errores en 3 y 4, texto del 5 con 0-2 frases.",
+         "Nivel 1 · Apoyo",
+         "Comparativos y should con modelo. Texto con huecos y banco de verbos."
+        ],
+        [
+         "Casi todo bien, el 5 con un solo párrafo.",
+         "Nivel 2",
+         "Sigue igual."
+        ],
+        [
+         "Todo bien y los dos párrafos con pasado y going to.",
+         "Nivel 3 · Desafío",
+         "Nivel 3 en la Unidad 5: planes con going to y textos de opinión."
+        ]
+       ]
+      },
+      {
+       "t": "p",
+       "txt": "Clase puente · «Winter break: then and next»"
+      },
+      {
+       "t": "pasos",
+       "items": [
+        {
+         "en": "Go! Went! Eat! Ate!",
+         "es": "HELLO (5'): Verb Beat (Bonus 2) con los verbos del primer cuatrimestre."
+        },
+        {
+         "en": "In the holidays I watched… Next weekend I'm going to…",
+         "es": "SHOW: escribí dos columnas en el pizarrón, LAST WEEK y NEXT WEEK, y completalas con tus vacaciones y tus planes."
+        },
+        {
+         "en": "Write: then and next.",
+         "es": "PLAY en 3 niveles: Nivel 1 escribe 2 frases en pasado y 2 con going to, con el modelo. Nivel 2 escribe dos párrafos cortos. Nivel 3 compara sus vacaciones con las de un compañero (better, the best) y da un consejo con should."
+        },
+        {
+         "en": "What are you going to do this weekend?",
+         "es": "BYE (1'): 3 chicos con going to."
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "titulo": "Hoja para la suplente",
+     "imprimible": true,
+     "bloques": [
+      {
+       "t": "p",
+       "txt": "¡Gracias por cubrirme! Esta clase se da solo con pizarrón: no hace falta fotocopiar nada."
+      },
+      {
+       "t": "lineas",
+       "n": 1,
+       "prompt": "Escuela: ____________________   Grado: ______   Horario: ______________"
+      },
+      {
+       "t": "lineas",
+       "n": 1,
+       "prompt": "Unidad que estamos dando: ______________________________________"
+      },
+      {
+       "t": "lineas",
+       "n": 1,
+       "prompt": "Clase de emergencia que te dejo: N.º ______  (está impresa abajo)"
+      },
+      {
+       "t": "lineas",
+       "n": 1,
+       "prompt": "Chicos que pueden ayudarte (ayudantes del día): ______________________________"
+      },
+      {
+       "t": "lineas",
+       "n": 2,
+       "prompt": "Chicos que necesitan apoyo o atención especial: ______________________________"
+      },
+      {
+       "t": "lineas",
+       "n": 1,
+       "prompt": "Dónde están las tizas / fibrones y el cuaderno de inglés: ______________________________"
+      },
+      {
+       "t": "p",
+       "txt": "La rutina que ya conocen:  Hello (5' de juego) → Show (lo nuevo, en el pizarrón) → Play (trabajo en 3 niveles) → Bye (1 pregunta de salida)."
+      },
+      {
+       "t": "frase",
+       "en": "One, two, three, eyes on me!",
+       "es": "Para pedir silencio. Ellos contestan: «One, two, eyes on you!»."
+      },
+      {
+       "t": "p",
+       "txt": "Los niveles: cada chico sabe si trabaja en nivel 1, 2 o 3. Si alguno no se acuerda, que haga el 2 y, si termina, el 3."
+      },
+      {
+       "t": "lineas",
+       "n": 2,
+       "prompt": "Notas para mí (qué hicieron, quién faltó, algo que pasó): ______________________________"
+      }
+     ]
+    },
+    {
+     "titulo": "Emergencia 1 · My Monster (1.º a 3.º)",
+     "imprimible": true,
+     "bloques": [
+      {
+       "t": "p",
+       "txt": "Practica: cuerpo, colores y números. Dura 40 minutos. Material: pizarrón."
+      },
+      {
+       "t": "lista",
+       "items": [
+        "Copiá en el pizarrón: head · eyes · nose · mouth · ears · arms · legs (con un dibujito al lado de cada una).",
+        "Abajo: It's got ___ eyes. · It's ___ (colour)."
+       ]
+      },
+      {
+       "t": "pasos",
+       "items": [
+        {
+         "en": "Touch your head! Touch your nose!",
+         "es": "HELLO (5'): todos tocan la parte del cuerpo que decís. Cada vez más rápido."
+        },
+        {
+         "en": "This is my monster. It's got three eyes. It's green.",
+         "es": "SHOW: dibujá un monstruo en el pizarrón mientras lo describís. Que cuenten en coro los ojos, brazos y piernas."
+        },
+        {
+         "en": "Listen and draw.",
+         "es": "PLAY en 3 niveles: Nivel 1 dibuja el monstruo que dictás (4 frases) y lo pinta. Nivel 2 dibuja su propio monstruo y copia las partes. Nivel 3 dibuja su monstruo y escribe 3 frases: «It's got… It's…»."
+        },
+        {
+         "en": "How many eyes has your monster got?",
+         "es": "BYE (1'): 3 chicos muestran su monstruo y dicen el número."
+        }
+       ]
+      },
+      {
+       "t": "nota",
+       "txt": "Si sobra tiempo: los chicos de nivel 3 dictan su monstruo y el grado lo dibuja en el aire."
+      }
+     ]
+    },
+    {
+     "titulo": "Emergencia 2 · The Class Zoo (1.º a 3.º)",
+     "imprimible": true,
+     "bloques": [
+      {
+       "t": "p",
+       "txt": "Practica: animales, can / can't, big / small. Dura 40 minutos. Material: pizarrón."
+      },
+      {
+       "t": "lista",
+       "items": [
+        "Copiá en el pizarrón: cat · dog · bird · fish · frog · horse · monkey · capybara (con dibujito).",
+        "Abajo: It can ___ (fly · swim · jump · run). · It's big / small."
+       ]
+      },
+      {
+       "t": "pasos",
+       "items": [
+        {
+         "en": "Be a frog! Jump! Freeze!",
+         "es": "HELLO (5'): nombrás un animal, todos lo imitan en el lugar; «Freeze!» y se congelan."
+        },
+        {
+         "en": "A bird can fly. A fish can swim. A fish can't fly!",
+         "es": "SHOW: señalá cada animal del pizarrón y decí qué puede hacer. Ellos te corrigen si mentís a propósito."
+        },
+        {
+         "en": "Draw your zoo.",
+         "es": "PLAY en 3 niveles: Nivel 1 dibuja 3 animales y copia sus nombres. Nivel 2 dibuja 4 animales y escribe «It can ___». Nivel 3 inventa un animal nuevo y escribe 3 frases: «It's big. It can fly and swim. It can't run.»"
+        },
+        {
+         "en": "Can a capybara swim?",
+         "es": "BYE (1'): todos contestan con pulgar arriba o abajo; 2 chicos lo dicen («Yes, it can!»)."
+        }
+       ]
+      },
+      {
+       "t": "nota",
+       "txt": "Si sobra tiempo: «Guess My Animal» del Bonus 2, con el animal inventado por un chico de nivel 3."
+      }
+     ]
+    },
+    {
+     "titulo": "Emergencia 3 · My Perfect Lunchbox (3.º a 5.º)",
+     "imprimible": true,
+     "bloques": [
+      {
+       "t": "p",
+       "txt": "Practica: comida, like / don't like, I've got. Dura 40 minutos. Material: pizarrón."
+      },
+      {
+       "t": "lista",
+       "items": [
+        "Copiá en el pizarrón dos columnas: FOOD (sandwich, apple, banana, cheese, empanada, alfajor) y DRINKS (water, juice, milk).",
+        "Abajo: In my lunchbox I've got… · I like… · I don't like…"
+       ]
+      },
+      {
+       "t": "pasos",
+       "items": [
+        {
+         "en": "Stand up if you like bananas!",
+         "es": "HELLO (5'): «Stand up if you like…» con la comida del pizarrón. Se paran y se sientan."
+        },
+        {
+         "en": "In my lunchbox I've got a sandwich and an apple.",
+         "es": "SHOW: dibujá una vianda (un rectángulo) y llenala mientras hablás. Preguntá «Do you like cheese?» a 4 chicos."
+        },
+        {
+         "en": "Draw and write your lunchbox.",
+         "es": "PLAY en 3 niveles: Nivel 1 dibuja su vianda y copia 3 comidas. Nivel 2 escribe «In my lunchbox I've got…» con 4 cosas. Nivel 3 escribe 4 frases con «I like… but I don't like…» y qué cambiaría."
+        },
+        {
+         "en": "What's in your lunchbox?",
+         "es": "BYE (1'): 3 chicos dicen una cosa de su vianda."
+        }
+       ]
+      },
+      {
+       "t": "nota",
+       "txt": "Si sobra tiempo: «Category Record» del Bonus 2 con la categoría comida."
+      }
+     ]
+    },
+    {
+     "titulo": "Emergencia 4 · Our Class in Numbers (4.º a 5.º)",
+     "imprimible": true,
+     "bloques": [
+      {
+       "t": "p",
+       "txt": "Practica: números, likes, there are, preguntas Do you…? Dura 40 minutos. Material: pizarrón."
+      },
+      {
+       "t": "lista",
+       "items": [
+        "Copiá en el pizarrón una tabla de 4 filas: Do you like football? · Do you like pizza? · Have you got a pet? · Do you like English?",
+        "Al lado, dos columnas: YES · NO."
+       ]
+      },
+      {
+       "t": "pasos",
+       "items": [
+        {
+         "en": "Count with me to thirty!",
+         "es": "HELLO (5'): cuentan en coro hasta el número de chicos que hay hoy. «There are ___ students today!»."
+        },
+        {
+         "en": "Stand up if you like football. One, two, three…",
+         "es": "SHOW: hacé cada pregunta, que se paren los que dicen sí, cuéntenlos en coro y anotá el número en la tabla."
+        },
+        {
+         "en": "Write about our class.",
+         "es": "PLAY en 3 niveles: Nivel 1 copia la tabla con los números. Nivel 2 escribe 4 frases: «Twelve students like pizza.» Nivel 3 escribe 4 frases y una conclusión: «Most students like… Only ___ students…»."
+        },
+        {
+         "en": "How many students have got a pet?",
+         "es": "BYE (1'): contestan en coro con el número de la tabla."
+        }
+       ]
+      },
+      {
+       "t": "nota",
+       "txt": "Si sobra tiempo: que cada fila invente una pregunta nueva y la encuesta sigue."
+      }
+     ]
+    },
+    {
+     "titulo": "Emergencia 5 · My Dream School (5.º a 7.º)",
+     "imprimible": true,
+     "bloques": [
+      {
+       "t": "p",
+       "txt": "Practica: materias, there is / there are, can, (en 7.º) comparativos. Dura 40 minutos. Material: pizarrón."
+      },
+      {
+       "t": "lista",
+       "items": [
+        "Copiá en el pizarrón: In my dream school… · there is a… · there are… · we can… · we have ___ on Monday.",
+        "Palabras de ayuda: swimming pool, garden, cinema, music room, robots, pets, a big playground."
+       ]
+      },
+      {
+       "t": "pasos",
+       "items": [
+        {
+         "en": "Would you rather have Maths or Art every day?",
+         "es": "HELLO (5'): «Would you rather…?» con materias; señalan izquierda o derecha."
+        },
+        {
+         "en": "In my dream school there is a swimming pool. We can bring our pets!",
+         "es": "SHOW: contá tu escuela soñada en 4 frases y escribilas. Preguntá a 3 chicos qué agregarían."
+        },
+        {
+         "en": "Write about your dream school.",
+         "es": "PLAY en 3 niveles: Nivel 1 dibuja su escuela soñada y copia 3 frases cambiando una palabra. Nivel 2 escribe 4-5 frases y su horario del lunes. Nivel 3 escribe un párrafo comparando su escuela real con la soñada (bigger, better, more fun)."
+        },
+        {
+         "en": "What's in your dream school?",
+         "es": "BYE (1'): 3 chicos dicen una frase."
+        }
+       ]
+      },
+      {
+       "t": "nota",
+       "txt": "Si sobra tiempo: votación a mano alzada de la mejor idea de escuela soñada, escrita en el pizarrón."
+      }
+     ]
+    },
+    {
+     "titulo": "Emergencia 6 · A Day to Remember (6.º a 7.º)",
+     "imprimible": true,
+     "bloques": [
+      {
+       "t": "p",
+       "txt": "Practica: pasado simple, First / Then / Finally. Dura 40 minutos. Material: pizarrón."
+      },
+      {
+       "t": "lista",
+       "items": [
+        "Copiá en el pizarrón dos columnas de verbos: -ED (played, visited, watched, stayed, walked) y ESPECIALES (went, ate, saw, had, swam, made).",
+        "Abajo: First… · Then… · After that… · Finally…"
+       ]
+      },
+      {
+       "t": "pasos",
+       "items": [
+        {
+         "en": "Play! Played! Go! Went!",
+         "es": "HELLO (5'): Verb Beat: decís el verbo y contestan el pasado; aplauso para -ed, pisotón para especiales."
+        },
+        {
+         "en": "First, I went to the park. Then, I saw a big dog…",
+         "es": "SHOW: armá con el grado una historia en el pizarrón: cada fila agrega una frase con un verbo distinto. Vos la escribís."
+        },
+        {
+         "en": "Write your day to remember.",
+         "es": "PLAY en 3 niveles: Nivel 1 copia la historia del grado y cambia 3 palabras. Nivel 2 escribe 5 frases sobre un día especial suyo con First, Then, Finally. Nivel 3 escribe 7-8 frases con because y so, y un final sorpresa."
+        },
+        {
+         "en": "Tell me one thing you did yesterday.",
+         "es": "BYE (1'): 3 chicos con una frase en pasado."
+        }
+       ]
+      },
+      {
+       "t": "nota",
+       "txt": "Si sobra tiempo: «Find the Fib» del Bonus 2 con frases en pasado de la suplente."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "b4",
+   "titulo": "Frases para el Boletín por Eje™",
+   "bajada": "Frases en castellano por eje y nivel de logro, para copiar en los informes.",
+   "secciones": [
+    {
+     "titulo": "Cómo usar este bonus",
+     "imprimible": false,
+     "bloques": [
+      {
+       "t": "p",
+       "txt": "Acá tenés frases listas para los informes de inglés, ordenadas por los ejes de los NAP de Lenguas Extranjeras más uno de actitud y participación. Están separadas en dos ciclos (1.º a 3.º y 4.º a 7.º) porque no se mira lo mismo en un chico que recién copia palabras que en uno que ya escribe un párrafo."
+      },
+      {
+       "t": "p",
+       "txt": "Usamos 3 niveles de logro, los mismos en todos los ejes:"
+      },
+      {
+       "t": "tabla",
+       "cab": [
+        "Nivel",
+        "Qué quiere decir",
+        "Cuándo lo elegís"
+       ],
+       "filas": [
+        [
+         "Logrado",
+         "Lo hace de manera autónoma y sostenida.",
+         "Lo viste varias veces, en distintas actividades, sin que tuvieras que intervenir."
+        ],
+        [
+         "En proceso",
+         "Lo hace a veces, o con un apoyo chico (un ejemplo, una segunda escucha).",
+         "Aparece, pero todavía no siempre, o necesita un empujoncito."
+        ],
+        [
+         "Con ayuda",
+         "Lo logra cuando tiene apoyo: tuyo, de una imagen, de un modelo o de un compañero.",
+         "Con ese apoyo lo hace. Sin él, todavía no."
+        ]
+       ]
+      },
+      {
+       "t": "p",
+       "txt": "Si tu escuela usa otra escala (por ejemplo «Avanzado, Suficiente, En proceso, Inicial», o conceptos como «Muy bueno»), equivalé así: lo más alto con Logrado, lo intermedio con En proceso y lo inicial con Con ayuda. Las frases sirven igual."
+      },
+      {
+       "t": "lista",
+       "items": [
+        "Elegí 1 frase por eje que quieras contar (no hace falta usar los 7 ejes en cada informe: 3 o 4 alcanzan).",
+        "Sumale un ejemplo concreto de tu clase: «…como cuando presentó a su familia en la unidad 2».",
+        "Cerrá con un próximo paso (al pie de cada tabla tenés ideas).",
+        "Las frases no tienen género ni nombre: pegalas tal cual o agregale el nombre adelante."
+       ]
+      },
+      {
+       "t": "nota",
+       "txt": "Regla de oro: el informe cuenta lo que el chico HACE y cómo lo hace, nunca cómo ES. «Participa con más seguridad en grupos chicos» describe una situación; «es tímido» le pone una etiqueta. Por eso todas las frases están escritas en positivo, incluso las de Con ayuda."
+      }
+     ]
+    },
+    {
+     "titulo": "La fórmula del informe en 3 frases",
+     "imprimible": false,
+     "bloques": [
+      {
+       "t": "p",
+       "txt": "Un buen informe de inglés entra en 3 o 4 líneas y se arma con la misma receta:"
+      },
+      {
+       "t": "tabla",
+       "cab": [
+        "Paso",
+        "Qué escribís",
+        "Ejemplo"
+       ],
+       "filas": [
+        [
+         "1. Lo que ya logra",
+         "Una frase de Logrado o En proceso del eje más fuerte.",
+         "Comprende las consignas de rutina en inglés y responde con la acción."
+        ],
+        [
+         "2. Un dato de tu clase",
+         "Algo que viste vos, con unidad o actividad.",
+         "En la unidad de los animales describió su mascota frente al grado."
+        ],
+        [
+         "3. Lo que está construyendo",
+         "Una frase de En proceso o Con ayuda, en positivo.",
+         "Escribe palabras conocidas con un banco de palabras a la vista."
+        ],
+        [
+         "4. El próximo paso",
+         "Qué van a trabajar, en primera persona del plural.",
+         "Vamos a seguir practicando la escritura de frases cortas."
+        ]
+       ]
+      },
+      {
+       "t": "p",
+       "txt": "Así la familia sabe qué logró su hijo, que lo conocés de verdad y qué viene. Y vos no escribís lo mismo para 30 chicos."
+      },
+      {
+       "t": "nota",
+       "txt": "Un truco para ahorrar tiempo: elegí para cada chico un eje fuerte y un eje para seguir trabajando. Con eso ya tenés un informe personal y no genérico."
+      }
+     ]
+    },
+    {
+     "titulo": "1.º a 3.º · Comprensión oral",
+     "imprimible": true,
+     "bloques": [
+      {
+       "t": "p",
+       "txt": "Qué mirás: si entiende las consignas de la clase, el vocabulario de la unidad en canciones y audios, y si sigue un cuento corto."
+      },
+      {
+       "t": "tabla",
+       "cab": [
+        "Nivel de logro",
+        "Frase para copiar"
+       ],
+       "filas": [
+        [
+         "Logrado",
+         "Comprende las consignas de rutina en inglés (Stand up, Listen, Colour) y responde con la acción, sin necesidad de traducción."
+        ],
+        [
+         "Logrado",
+         "Reconoce al oído el vocabulario de las unidades trabajadas en canciones, cuentos y audios."
+        ],
+        [
+         "Logrado",
+         "Sigue un cuento breve leído en voz alta y señala en la imagen lo que se va nombrando."
+        ],
+        [
+         "En proceso",
+         "Comprende las consignas de rutina cuando van acompañadas de un gesto o una demostración."
+        ],
+        [
+         "En proceso",
+         "Reconoce buena parte del vocabulario trabajado; le sirve escuchar el audio una segunda vez."
+        ],
+        [
+         "En proceso",
+         "Sigue cuentos breves apoyándose en las imágenes y en lo que hacen sus compañeros."
+        ],
+        [
+         "Con ayuda",
+         "Responde a las consignas orales cuando se las acompaña con gesto, imagen y ejemplo."
+        ],
+        [
+         "Con ayuda",
+         "Reconoce palabras conocidas (colores, números, objetos) cuando se las muestra con una tarjeta."
+        ],
+        [
+         "Con ayuda",
+         "Disfruta de las canciones y los cuentos y participa con gestos; está ampliando las palabras que reconoce al oído."
+        ]
+       ]
+      },
+      {
+       "t": "nota",
+       "txt": "Para sumar un próximo paso: «Vamos a seguir jugando con consignas en inglés para que las reconozca cada vez con menos apoyo visual.»"
+      }
+     ]
+    },
+    {
+     "titulo": "1.º a 3.º · Lectura",
+     "imprimible": true,
+     "bloques": [
+      {
+       "t": "p",
+       "txt": "Qué mirás: si reconoce palabras escritas que ya conoce de forma oral y si lee frases cortas apoyándose en el dibujo. En 1.º es muy inicial: está bien que casi todo sea Con ayuda o En proceso."
+      },
+      {
+       "t": "tabla",
+       "cab": [
+        "Nivel de logro",
+        "Frase para copiar"
+       ],
+       "filas": [
+        [
+         "Logrado",
+         "Reconoce y lee palabras conocidas y las asocia con su imagen."
+        ],
+        [
+         "Logrado",
+         "Lee frases cortas de las unidades (It's red. I like apples.) con ayuda del dibujo."
+        ],
+        [
+         "Logrado",
+         "Busca palabras conocidas en los cuentos ilustrados y las lee con entusiasmo."
+        ],
+        [
+         "En proceso",
+         "Reconoce palabras conocidas cuando están junto a su imagen."
+        ],
+        [
+         "En proceso",
+         "Lee frases cortas siguiendo el modelo que leyó antes la docente."
+        ],
+        [
+         "En proceso",
+         "Se interesa por los textos ilustrados y reconoce algunas palabras."
+        ],
+        [
+         "Con ayuda",
+         "Asocia palabras conocidas con su imagen cuando se las lee primero en voz alta."
+        ],
+        [
+         "Con ayuda",
+         "Reconoce la letra inicial o el dibujo de palabras trabajadas en clase."
+        ],
+        [
+         "Con ayuda",
+         "Participa de la lectura compartida señalando las imágenes."
+        ]
+       ]
+      },
+      {
+       "t": "nota",
+       "txt": "Para sumar un próximo paso: «Vamos a seguir leyendo cuentos cortos juntos para que reconozca más palabras escritas.»"
+      }
+     ]
+    },
+    {
+     "titulo": "1.º a 3.º · Producción oral",
+     "imprimible": true,
+     "bloques": [
+      {
+       "t": "p",
+       "txt": "Qué mirás: si saluda y se presenta, si nombra el vocabulario y si participa de canciones, rimas y juegos."
+      },
+      {
+       "t": "tabla",
+       "cab": [
+        "Nivel de logro",
+        "Frase para copiar"
+       ],
+       "filas": [
+        [
+         "Logrado",
+         "Saluda, se presenta y nombra el vocabulario de las unidades con seguridad."
+        ],
+        [
+         "Logrado",
+         "Participa de canciones, rimas y juegos orales con buena pronunciación."
+        ],
+        [
+         "Logrado",
+         "Responde preguntas sencillas con palabras o frases cortas (It's blue. Yes, I do.)."
+        ],
+        [
+         "En proceso",
+         "Nombra el vocabulario de la unidad cuando tiene una imagen de apoyo."
+        ],
+        [
+         "En proceso",
+         "Participa de canciones y juegos en grupo y se anima cada vez más a hablar."
+        ],
+        [
+         "En proceso",
+         "Responde preguntas sencillas con una palabra."
+        ],
+        [
+         "Con ayuda",
+         "Repite palabras y frases después del modelo de la docente."
+        ],
+        [
+         "Con ayuda",
+         "Participa en coro y con gestos en canciones y rimas."
+        ],
+        [
+         "Con ayuda",
+         "Responde preguntas sencillas eligiendo entre dos opciones que se le ofrecen (Red or blue?)."
+        ]
+       ]
+      },
+      {
+       "t": "nota",
+       "txt": "Para sumar un próximo paso: «Vamos a seguir dándole oportunidades de hablar en parejas y en grupos chicos, donde se anima más.»"
+      }
+     ]
+    },
+    {
+     "titulo": "1.º a 3.º · Escritura",
+     "imprimible": true,
+     "bloques": [
+      {
+       "t": "p",
+       "txt": "Qué mirás: si copia palabras con modelo, si completa letras o palabras y si rotula dibujos. En 1.º y 2.º se escribe en imprenta mayúscula."
+      },
+      {
+       "t": "tabla",
+       "cab": [
+        "Nivel de logro",
+        "Frase para copiar"
+       ],
+       "filas": [
+        [
+         "Logrado",
+         "Copia palabras y frases cortas en imprenta con prolijidad."
+        ],
+        [
+         "Logrado",
+         "Escribe palabras conocidas para rotular un dibujo o completar una frase."
+        ],
+        [
+         "Logrado",
+         "Completa frases sencillas con el vocabulario de la unidad."
+        ],
+        [
+         "En proceso",
+         "Copia palabras del pizarrón o de un modelo cercano."
+        ],
+        [
+         "En proceso",
+         "Completa palabras conocidas con las letras que faltan."
+        ],
+        [
+         "En proceso",
+         "Escribe palabras conocidas con un banco de palabras a la vista."
+        ],
+        [
+         "Con ayuda",
+         "Repasa y copia palabras sueltas con el modelo al lado."
+        ],
+        [
+         "Con ayuda",
+         "Rotula dibujos con palabras de un banco, con acompañamiento."
+        ],
+        [
+         "Con ayuda",
+         "Comunica lo que sabe a través del dibujo y empieza a acompañarlo con palabras."
+        ]
+       ]
+      },
+      {
+       "t": "nota",
+       "txt": "Para sumar un próximo paso: «Vamos a seguir copiando y completando palabras de la unidad para ganar confianza al escribir.»"
+      }
+     ]
+    },
+    {
+     "titulo": "1.º a 3.º · Reflexión sobre la lengua",
+     "imprimible": true,
+     "bloques": [
+      {
+       "t": "p",
+       "txt": "Qué mirás: si nota que el inglés suena y se escribe distinto del castellano, y si descubre palabras parecidas."
+      },
+      {
+       "t": "tabla",
+       "cab": [
+        "Nivel de logro",
+        "Frase para copiar"
+       ],
+       "filas": [
+        [
+         "Logrado",
+         "Nota sonidos del inglés que no están en castellano y los reproduce en canciones y juegos."
+        ],
+        [
+         "Logrado",
+         "Descubre palabras parecidas en inglés y en castellano (pizza, banana, animal) y las comenta."
+        ],
+        [
+         "Logrado",
+         "Reconoce que en inglés muchas palabras se escriben distinto de como suenan."
+        ],
+        [
+         "En proceso",
+         "Empieza a notar diferencias de sonido entre el inglés y el castellano."
+        ],
+        [
+         "En proceso",
+         "Reconoce palabras parecidas entre las dos lenguas cuando se las señala."
+        ],
+        [
+         "En proceso",
+         "Observa con atención cómo se escriben las palabras conocidas."
+        ],
+        [
+         "Con ayuda",
+         "Juega con los sonidos del inglés en canciones y rimas."
+        ],
+        [
+         "Con ayuda",
+         "Reconoce palabras parecidas entre lenguas con la guía de la docente."
+        ],
+        [
+         "Con ayuda",
+         "Muestra interés por cómo suenan y cómo se escriben las palabras nuevas."
+        ]
+       ]
+      },
+      {
+       "t": "nota",
+       "txt": "Para sumar un próximo paso: «Vamos a seguir jugando con sonidos y rimas para que descubra cómo funciona el inglés.»"
+      }
+     ]
+    },
+    {
+     "titulo": "1.º a 3.º · Reflexión intercultural",
+     "imprimible": true,
+     "bloques": [
+      {
+       "t": "p",
+       "txt": "Qué mirás: curiosidad por otros lugares y costumbres, comparación con lo propio y respeto por las lenguas de sus compañeros."
+      },
+      {
+       "t": "tabla",
+       "cab": [
+        "Nivel de logro",
+        "Frase para copiar"
+       ],
+       "filas": [
+        [
+         "Logrado",
+         "Muestra curiosidad por cómo viven chicos y chicas de otros lugares del mundo."
+        ],
+        [
+         "Logrado",
+         "Compara celebraciones y costumbres de países de habla inglesa con las propias."
+        ],
+        [
+         "Logrado",
+         "Valora las distintas lenguas y costumbres de sus compañeros y sus familias."
+        ],
+        [
+         "En proceso",
+         "Se interesa por las costumbres de otros países cuando se trabajan en clase."
+        ],
+        [
+         "En proceso",
+         "Encuentra alguna semejanza o diferencia entre una celebración de otro país y la propia."
+        ],
+        [
+         "En proceso",
+         "Escucha con respeto lo que cuentan sus compañeros sobre sus familias y costumbres."
+        ],
+        [
+         "Con ayuda",
+         "Participa de las actividades sobre otros países a partir de imágenes y canciones."
+        ],
+        [
+         "Con ayuda",
+         "Reconoce, con preguntas guía, que en otros lugares se festeja de otra manera."
+        ],
+        [
+         "Con ayuda",
+         "Comparte algo de su familia o de su barrio cuando se le propone."
+        ]
+       ]
+      },
+      {
+       "t": "nota",
+       "txt": "Para sumar un próximo paso: «Vamos a seguir conociendo cómo viven chicos de otros países y comparándolo con lo nuestro.»"
+      }
+     ]
+    },
+    {
+     "titulo": "1.º a 3.º · Actitud y participación",
+     "imprimible": true,
+     "bloques": [
+      {
+       "t": "p",
+       "txt": "Qué mirás: participación, rutinas, turnos y trabajo con otros. Describí la situación, no el carácter."
+      },
+      {
+       "t": "tabla",
+       "cab": [
+        "Nivel de logro",
+        "Frase para copiar"
+       ],
+       "filas": [
+        [
+         "Logrado",
+         "Participa con entusiasmo en las canciones, los juegos y las actividades de la clase."
+        ],
+        [
+         "Logrado",
+         "Respeta los turnos y las rutinas de la clase de inglés."
+        ],
+        [
+         "Logrado",
+         "Colabora con sus compañeros y cuida los materiales compartidos."
+        ],
+        [
+         "En proceso",
+         "Participa cada vez con más confianza en las actividades orales."
+        ],
+        [
+         "En proceso",
+         "Va incorporando las rutinas de la clase (saludo, turnos, orden)."
+        ],
+        [
+         "En proceso",
+         "Colabora en el trabajo en pareja cuando tiene una tarea clara."
+        ],
+        [
+         "Con ayuda",
+         "Participa con más seguridad cuando sabe de antemano qué va a pasar en la clase."
+        ],
+        [
+         "Con ayuda",
+         "Respeta los turnos con ayuda de recordatorios visuales."
+        ],
+        [
+         "Con ayuda",
+         "Se suma al trabajo en grupo cuando tiene un rol claro y acotado."
+        ]
+       ]
+      },
+      {
+       "t": "nota",
+       "txt": "Para sumar un próximo paso: «Vamos a seguir anticipando la rutina de la clase para que participe con más tranquilidad.»"
+      }
+     ]
+    },
+    {
+     "titulo": "4.º a 7.º · Comprensión oral",
+     "imprimible": true,
+     "bloques": [
+      {
+       "t": "p",
+       "txt": "Qué mirás: consignas y explicaciones en inglés, información puntual en audios y el sentido general de diálogos breves."
+      },
+      {
+       "t": "tabla",
+       "cab": [
+        "Nivel de logro",
+        "Frase para copiar"
+       ],
+       "filas": [
+        [
+         "Logrado",
+         "Comprende las consignas y las explicaciones breves que se dan en inglés durante la clase."
+        ],
+        [
+         "Logrado",
+         "Identifica información específica (nombres, números, horarios, lugares) en audios y diálogos."
+        ],
+        [
+         "Logrado",
+         "Comprende el sentido general de textos orales breves sobre los temas trabajados."
+        ],
+        [
+         "En proceso",
+         "Comprende las consignas en inglés; en las explicaciones más largas se apoya en las palabras clave."
+        ],
+        [
+         "En proceso",
+         "Identifica información puntual en audios cuando sabe de antemano qué tiene que buscar."
+        ],
+        [
+         "En proceso",
+         "Comprende la idea general de diálogos breves con dos escuchas."
+        ],
+        [
+         "Con ayuda",
+         "Comprende las consignas de clase cuando se las acompaña con un ejemplo o una imagen."
+        ],
+        [
+         "Con ayuda",
+         "Identifica palabras y datos sueltos en audios breves con una guía de lo que tiene que escuchar."
+        ],
+        [
+         "Con ayuda",
+         "Comprende diálogos breves con apoyo de imágenes, gestos o una síntesis en castellano."
+        ]
+       ]
+      },
+      {
+       "t": "nota",
+       "txt": "Para sumar un próximo paso: «Vamos a seguir escuchando audios con una pregunta guía antes de cada escucha.»"
+      }
+     ]
+    },
+    {
+     "titulo": "4.º a 7.º · Lectura",
+     "imprimible": true,
+     "bloques": [
+      {
+       "t": "p",
+       "txt": "Qué mirás: comprensión de textos breves (descripciones, mensajes, diálogos), búsqueda de información y uso del contexto."
+      },
+      {
+       "t": "tabla",
+       "cab": [
+        "Nivel de logro",
+        "Frase para copiar"
+       ],
+       "filas": [
+        [
+         "Logrado",
+         "Lee y comprende textos breves (descripciones, mensajes, diálogos) sobre los temas trabajados."
+        ],
+        [
+         "Logrado",
+         "Encuentra información específica en un texto y la usa para resolver la actividad."
+        ],
+        [
+         "Logrado",
+         "Deduce el significado de palabras nuevas a partir del contexto y las imágenes."
+        ],
+        [
+         "En proceso",
+         "Comprende textos breves cuando se trabajan antes las palabras clave."
+        ],
+        [
+         "En proceso",
+         "Encuentra información específica con una pregunta guía."
+        ],
+        [
+         "En proceso",
+         "Usa el título y las imágenes para anticipar de qué trata un texto."
+        ],
+        [
+         "Con ayuda",
+         "Comprende oraciones breves con vocabulario conocido y apoyo de imágenes."
+        ],
+        [
+         "Con ayuda",
+         "Localiza palabras y datos puntuales con una consigna guiada (subrayá, rodeá)."
+        ],
+        [
+         "Con ayuda",
+         "Lee textos breves en pareja o después de una lectura compartida."
+        ]
+       ]
+      },
+      {
+       "t": "nota",
+       "txt": "Para sumar un próximo paso: «Vamos a seguir leyendo textos cortos con una pregunta guía para buscar la información.»"
+      }
+     ]
+    },
+    {
+     "titulo": "4.º a 7.º · Producción oral",
+     "imprimible": true,
+     "bloques": [
+      {
+       "t": "p",
+       "txt": "Qué mirás: intercambios breves sobre temas conocidos, presentaciones cortas y uso de las estructuras de la unidad."
+      },
+      {
+       "t": "tabla",
+       "cab": [
+        "Nivel de logro",
+        "Frase para copiar"
+       ],
+       "filas": [
+        [
+         "Logrado",
+         "Se comunica en intercambios breves sobre temas conocidos (presentarse, gustos, rutinas, planes)."
+        ],
+        [
+         "Logrado",
+         "Presenta oralmente un trabajo breve con claridad y con el vocabulario de la unidad."
+        ],
+        [
+         "Logrado",
+         "Formula y responde preguntas con las estructuras trabajadas."
+        ],
+        [
+         "En proceso",
+         "Participa en diálogos breves con apoyo de un modelo escrito."
+        ],
+        [
+         "En proceso",
+         "Presenta un trabajo breve apoyándose en una tarjeta con palabras clave."
+        ],
+        [
+         "En proceso",
+         "Responde preguntas con frases cortas y está empezando a formularlas."
+        ],
+        [
+         "Con ayuda",
+         "Participa en intercambios guiados repitiendo y adaptando un modelo."
+        ],
+        [
+         "Con ayuda",
+         "Comparte su trabajo con el grupo con apoyo de la docente o de un compañero."
+        ],
+        [
+         "Con ayuda",
+         "Responde preguntas sencillas con palabras sueltas o eligiendo entre opciones."
+        ]
+       ]
+      },
+      {
+       "t": "nota",
+       "txt": "Para sumar un próximo paso: «Vamos a seguir practicando diálogos en parejas antes de compartirlos con el grado.»"
+      }
+     ]
+    },
+    {
+     "titulo": "4.º a 7.º · Escritura",
+     "imprimible": true,
+     "bloques": [
+      {
+       "t": "p",
+       "txt": "Qué mirás: textos breves con modelo, orden de las ideas, conectores y revisión. El largo esperado crece de 4.º (oraciones con modelo) a 7.º (texto propio con and, because, then)."
+      },
+      {
+       "t": "tabla",
+       "cab": [
+        "Nivel de logro",
+        "Frase para copiar"
+       ],
+       "filas": [
+        [
+         "Logrado",
+         "Escribe textos breves (descripciones, mensajes, relatos) siguiendo un modelo y con ideas propias."
+        ],
+        [
+         "Logrado",
+         "Organiza sus ideas con conectores sencillos (and, but, because, then)."
+        ],
+        [
+         "Logrado",
+         "Revisa lo que escribió y corrige con ayuda de una guía."
+        ],
+        [
+         "En proceso",
+         "Escribe oraciones correctas sobre temas conocidos siguiendo un modelo."
+        ],
+        [
+         "En proceso",
+         "Usa el vocabulario de la unidad en sus producciones y está empezando a unir ideas."
+        ],
+        [
+         "En proceso",
+         "Corrige sus errores cuando se le indica dónde mirar."
+        ],
+        [
+         "Con ayuda",
+         "Completa oraciones y textos con huecos usando un banco de palabras."
+        ],
+        [
+         "Con ayuda",
+         "Escribe oraciones breves adaptando un modelo con sus propios datos."
+        ],
+        [
+         "Con ayuda",
+         "Revisa su escritura con una lista corta de cosas para controlar."
+        ]
+       ]
+      },
+      {
+       "t": "nota",
+       "txt": "Para sumar un próximo paso: «Vamos a seguir escribiendo con un modelo a la vista y una lista corta para revisar.»"
+      }
+     ]
+    },
+    {
+     "titulo": "4.º a 7.º · Reflexión sobre la lengua",
+     "imprimible": true,
+     "bloques": [
+      {
+       "t": "p",
+       "txt": "Qué mirás: si descubre regularidades del inglés y las usa. Los ejemplos de las frases son para elegir según el grado (el pasado aparece recién en 6.º y 7.º)."
+      },
+      {
+       "t": "tabla",
+       "cab": [
+        "Nivel de logro",
+        "Frase para copiar"
+       ],
+       "filas": [
+        [
+         "Logrado",
+         "Reconoce regularidades del inglés y las explica con sus palabras (el adjetivo antes del sustantivo, la -s de he/she, el pasado con -ed)."
+        ],
+        [
+         "Logrado",
+         "Compara cómo se dicen las cosas en inglés y en castellano y saca conclusiones."
+        ],
+        [
+         "Logrado",
+         "Usa lo que descubrió sobre la lengua para revisar sus propios textos."
+        ],
+        [
+         "En proceso",
+         "Reconoce regularidades de la lengua cuando se trabajan con ejemplos."
+        ],
+        [
+         "En proceso",
+         "Compara el inglés y el castellano a partir de preguntas guía."
+        ],
+        [
+         "En proceso",
+         "Aplica las reglas trabajadas en los ejercicios y está empezando a usarlas al escribir."
+        ],
+        [
+         "Con ayuda",
+         "Reconoce regularidades en ejemplos destacados con color o subrayado."
+        ],
+        [
+         "Con ayuda",
+         "Usa tablas y carteles de referencia para resolver las actividades."
+        ],
+        [
+         "Con ayuda",
+         "Participa de las comparaciones entre lenguas aportando ejemplos."
+        ]
+       ]
+      },
+      {
+       "t": "nota",
+       "txt": "Para sumar un próximo paso: «Vamos a seguir armando carteles de referencia con lo que descubrimos del inglés.»"
+      }
+     ]
+    },
+    {
+     "titulo": "4.º a 7.º · Reflexión intercultural",
+     "imprimible": true,
+     "bloques": [
+      {
+       "t": "p",
+       "txt": "Qué mirás: comparación de costumbres sin estereotipos, idea de que el inglés se habla en muchos países y respeto por la diversidad del aula."
+      },
+      {
+       "t": "tabla",
+       "cab": [
+        "Nivel de logro",
+        "Frase para copiar"
+       ],
+       "filas": [
+        [
+         "Logrado",
+         "Compara costumbres, celebraciones y formas de vida de otros países con las propias, sin estereotipos."
+        ],
+        [
+         "Logrado",
+         "Reconoce que el inglés se habla en muchos países y con distintos acentos."
+        ],
+        [
+         "Logrado",
+         "Valora la diversidad de lenguas y culturas presentes en el aula y en su comunidad."
+        ],
+        [
+         "En proceso",
+         "Encuentra semejanzas y diferencias entre costumbres de otros países y las propias."
+        ],
+        [
+         "En proceso",
+         "Reconoce algunos países donde se habla inglés."
+        ],
+        [
+         "En proceso",
+         "Escucha con respeto otras formas de vivir y de hablar."
+        ],
+        [
+         "Con ayuda",
+         "Participa de las actividades sobre otras culturas a partir de imágenes y textos breves."
+        ],
+        [
+         "Con ayuda",
+         "Reconoce, con preguntas guía, diferencias entre una costumbre de otro país y la propia."
+        ],
+        [
+         "Con ayuda",
+         "Comparte costumbres de su familia o su barrio cuando se le propone."
+        ]
+       ]
+      },
+      {
+       "t": "nota",
+       "txt": "Para sumar un próximo paso: «Vamos a seguir comparando costumbres de otros países con las nuestras en las fechas especiales.»"
+      }
+     ]
+    },
+    {
+     "titulo": "4.º a 7.º · Actitud y participación",
+     "imprimible": true,
+     "bloques": [
+      {
+       "t": "p",
+       "txt": "Qué mirás: si se anima a usar el inglés, cómo trabaja con otros y cómo organiza sus tareas. Describí la situación, no el carácter."
+      },
+      {
+       "t": "tabla",
+       "cab": [
+        "Nivel de logro",
+        "Frase para copiar"
+       ],
+       "filas": [
+        [
+         "Logrado",
+         "Participa activamente y se anima a usar el inglés aunque se equivoque."
+        ],
+        [
+         "Logrado",
+         "Trabaja de manera colaborativa y respeta las ideas de sus compañeros."
+        ],
+        [
+         "Logrado",
+         "Cumple con las tareas y mantiene organizada su carpeta de inglés."
+        ],
+        [
+         "En proceso",
+         "Participa cuando se le propone y cada vez se anima más por iniciativa propia."
+        ],
+        [
+         "En proceso",
+         "Colabora en el trabajo en grupo y está aprendiendo a integrar otras ideas."
+        ],
+        [
+         "En proceso",
+         "Cumple con la mayoría de las tareas y está organizando su carpeta."
+        ],
+        [
+         "Con ayuda",
+         "Participa con más seguridad en grupos chicos que frente a todo el grado."
+        ],
+        [
+         "Con ayuda",
+         "Trabaja en equipo cuando tiene un rol definido."
+        ],
+        [
+         "Con ayuda",
+         "Completa sus tareas con ayuda de una lista de pasos."
+        ]
+       ]
+      },
+      {
+       "t": "nota",
+       "txt": "Para sumar un próximo paso: «Vamos a seguir proponiendo trabajos en grupos chicos con roles claros.»"
+      }
+     ]
+    },
+    {
+     "titulo": "Comentario general por trimestre",
+     "imprimible": true,
+     "bloques": [
+      {
+       "t": "p",
+       "txt": "Para el renglón de «observaciones» o el comentario general. Elegí una y sumale el nombre."
+      },
+      {
+       "t": "tabla",
+       "cab": [
+        "Momento",
+        "Frase para copiar"
+       ],
+       "filas": [
+        [
+         "1.er trimestre",
+         "Se integró a la rutina de la clase de inglés y va conociendo el vocabulario de las primeras unidades."
+        ],
+        [
+         "1.er trimestre",
+         "Comenzó el año con interés por la lengua; participa de las canciones y los juegos de la clase."
+        ],
+        [
+         "1.er trimestre",
+         "Está conociendo la dinámica de la materia y va ganando confianza para participar."
+        ],
+        [
+         "2.º trimestre",
+         "Muestra avances claros respecto del inicio del año, sobre todo en la comprensión oral."
+        ],
+        [
+         "2.º trimestre",
+         "Consolida lo trabajado en el primer trimestre y se anima a usarlo en situaciones nuevas."
+        ],
+        [
+         "2.º trimestre",
+         "Sostiene su esfuerzo y su participación; vamos a seguir acompañando la escritura."
+        ],
+        [
+         "Cierre del año",
+         "Fue un año de mucho crecimiento en inglés. Logró comunicarse con frases propias sobre los temas trabajados."
+        ],
+        [
+         "Cierre del año",
+         "Termina el año con más seguridad para participar en inglés. Felicitaciones por el camino recorrido."
+        ],
+        [
+         "Cierre del año",
+         "Avanzó a su ritmo y con constancia. El año próximo va a seguir construyendo sobre lo logrado."
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "titulo": "Ideas para sugerir a las familias",
+     "imprimible": true,
+     "bloques": [
+      {
+       "t": "p",
+       "txt": "Si el boletín tiene espacio para recomendaciones, sumá una. Todas son gratis y no piden saber inglés."
+      },
+      {
+       "t": "lista",
+       "items": [
+        "Se sugiere que en casa le pidan que enseñe las canciones de la clase de inglés.",
+        "Les proponemos jugar a nombrar en inglés colores, números u objetos de la casa.",
+        "Les sugerimos preguntarle qué aprendió en inglés y pedirle que lo muestre con gestos o dibujos.",
+        "Ver dibujos animados o videos infantiles en inglés, un rato por semana, ayuda a acostumbrar el oído.",
+        "Les proponemos mirar juntos la carpeta de inglés y pedirle que lea lo que escribió.",
+        "Valorar sus intentos de hablar en inglés, aunque haya errores, lo ayuda a animarse más."
+       ]
+      },
+      {
+       "t": "nota",
+       "txt": "Evitá pedir clases particulares, libros o aplicaciones pagas en el boletín. Si creés que un chico necesita otro tipo de acompañamiento, eso se habla con la familia y el equipo de la escuela, no se escribe en el informe."
+      }
+     ]
+    },
+    {
+     "titulo": "Cómo decirlo mejor",
+     "imprimible": false,
+     "bloques": [
+      {
+       "t": "p",
+       "txt": "Algunas frases que se escriben por apuro y cómo pasarlas a una descripción concreta y respetuosa:"
+      },
+      {
+       "t": "tabla",
+       "cab": [
+        "En vez de…",
+        "Mejor…"
+       ],
+       "filas": [
+        [
+         "Es muy tímido.",
+         "Participa con más seguridad en parejas y grupos chicos."
+        ],
+        [
+         "No presta atención.",
+         "Sigue mejor las consignas cuando se le dan de a una y con un ejemplo."
+        ],
+        [
+         "Es desordenado.",
+         "Está organizando su carpeta; le sirve una lista de lo que tiene que tener."
+        ],
+        [
+         "No sabe escribir en inglés.",
+         "Escribe palabras conocidas con un banco de palabras a la vista."
+        ],
+        [
+         "Habla mucho en clase.",
+         "Disfruta del trabajo oral; vamos a seguir trabajando el respeto de los turnos."
+        ],
+        [
+         "Le cuesta todo.",
+         "Avanza cuando cuenta con apoyo visual y tiempo extra."
+        ],
+        [
+         "No le interesa la materia.",
+         "Se involucra más en las actividades de juego y movimiento."
+        ],
+        [
+         "Es lento.",
+         "Trabaja con cuidado y a su ritmo; le sirve tener un poco más de tiempo."
+        ]
+       ]
+      },
+      {
+       "t": "nota",
+       "txt": "Nunca uses en el boletín palabras de diagnóstico ni supongas uno. Eso no es tarea del informe de inglés."
+      }
+     ]
+    },
+    {
+     "titulo": "Tres informes de ejemplo",
+     "imprimible": false,
+     "bloques": [
+      {
+       "t": "p",
+       "txt": "Armados solo con las frases de este bonus y la fórmula de 3 frases. Mirá cómo cambia el tono según el ciclo y el nivel."
+      },
+      {
+       "t": "nota",
+       "txt": "2.º grado · eje fuerte: producción oral. Saluda, se presenta y nombra el vocabulario de las unidades con seguridad. En la unidad de la familia presentó a todos los suyos con una foto dibujada. Escribe palabras conocidas con un banco de palabras a la vista. Vamos a seguir copiando y completando palabras para ganar confianza al escribir."
+      },
+      {
+       "t": "nota",
+       "txt": "5.º grado · eje fuerte: lectura. Lee y comprende textos breves sobre los temas trabajados. En la unidad del barrio encontró todos los datos del plano sin ayuda. Participa en diálogos breves con apoyo de un modelo escrito. Vamos a seguir practicando diálogos en parejas antes de compartirlos con el grado."
+      },
+      {
+       "t": "nota",
+       "txt": "7.º grado · eje fuerte: actitud. Trabaja de manera colaborativa y respeta las ideas de sus compañeros. En el proyecto de las vacaciones organizó al grupo para la presentación. Escribe oraciones breves adaptando un modelo con sus propios datos. Vamos a seguir escribiendo con un modelo a la vista y una lista corta para revisar."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "b5",
+   "titulo": "Inglés para Todos: Guía de Inclusión™",
+   "bajada": "Qué ajustar en la clase de inglés para que participe todo el grado: rutina anticipada, consignas cortas y apoyo visual. Sin diagnósticos.",
+   "secciones": [
+    {
+     "titulo": "Antes de empezar: qué es y qué no es esta guía",
+     "imprimible": false,
+     "bloques": [
+      {
+       "t": "nota",
+       "txt": "Esta guía NO diagnostica, no nombra ni etiqueta trastornos para clasificar a ningún chico, no da indicaciones médicas ni terapéuticas y no reemplaza al equipo de apoyo, a la maestra integradora ni a los profesionales que acompañan a cada familia. Si algo te preocupa de un chico, eso se habla con la dirección, el equipo de la escuela y la familia, nunca se resuelve con un rótulo."
+      },
+      {
+       "t": "p",
+       "txt": "Lo que sí es: una caja de ajustes prácticos para la clase de inglés, pensados para un grado real de 30 chicos, con poco material y una sola docente. Ajustes que sirven a todos, y que para algunos chicos son la diferencia entre quedarse afuera y participar."
+      },
+      {
+       "t": "p",
+       "txt": "La idea de fondo es simple: en lugar de armar una clase y después «adaptarla» para alguien, armás desde el principio una clase a la que todos pueden entrar. Una rutina que se repite, consignas cortas, algo para mirar además de escuchar y más de una forma de mostrar lo que aprendieron."
+      },
+      {
+       "t": "lista",
+       "items": [
+        "Todo lo de esta guía se puede hacer mañana, con pizarrón, tiza y hojas.",
+        "Ningún ajuste baja lo que se espera aprender: cambia el camino, no la meta.",
+        "Los 3 niveles de cada hoja de la App (Apoyo, Medio, Desafío) ya son un ajuste: usalos."
+       ]
+      }
+     ]
+    },
+    {
+     "titulo": "Las 5 llaves de una clase para todos",
+     "imprimible": false,
+     "bloques": [
+      {
+       "t": "tabla",
+       "cab": [
+        "Llave",
+        "Qué hacés",
+        "Por qué ayuda a todos"
+       ],
+       "filas": [
+        [
+         "1. Anticipar",
+         "Mostrás al empezar qué va a pasar y en qué orden.",
+         "Saber qué viene baja la ansiedad y ordena la atención."
+        ],
+        [
+         "2. Acortar",
+         "Una consigna = un verbo. De a un paso.",
+         "Nadie se pierde en la mitad de una explicación larga."
+        ],
+        [
+         "3. Mostrar",
+         "Cada consigna va con gesto, dibujo o ejemplo hecho.",
+         "El que no entiende el inglés entiende la imagen."
+        ],
+        [
+         "4. Dar tiempo",
+         "Esperás antes de pedir la respuesta y das tiempo extra a quien lo necesita.",
+         "Pensar en otra lengua lleva más tiempo."
+        ],
+        [
+         "5. Abrir caminos",
+         "Se puede responder hablando, señalando, dibujando o escribiendo.",
+         "Cada chico muestra lo que sabe por donde puede."
+        ]
+       ]
+      },
+      {
+       "t": "nota",
+       "txt": "Si solo podés cambiar una cosa este año, que sea la primera: la rutina anticipada. Es la que más ordena la clase entera."
+      }
+     ]
+    },
+    {
+     "titulo": "La rutina anticipada: Hello · Show · Play · Bye",
+     "imprimible": false,
+     "bloques": [
+      {
+       "t": "p",
+       "txt": "Toda clase de inglés, en todos los grados, sigue los mismos 4 momentos. Cambia el contenido, nunca el orden. A las pocas semanas el grado sabe qué viene y lo hace casi solo."
+      },
+      {
+       "t": "pasos",
+       "items": [
+        {
+         "en": "Hello!",
+         "es": "Saludo con la misma canción o frase de siempre. Mostrás la agenda visual y señalás el primer momento."
+        },
+        {
+         "en": "Show!",
+         "es": "Presentás lo nuevo: palabras con dibujos en el pizarrón, gestos, el audio. Corto: 10 minutos como mucho."
+        },
+        {
+         "en": "Play!",
+         "es": "Practican: juego, hoja de la App en el nivel de cada uno, canción. Movés el clip o la flecha de la agenda."
+        },
+        {
+         "en": "Bye!",
+         "es": "Cierre: qué aprendimos hoy (una frase en coro), autoevaluación con caritas si toca, saludo de siempre."
+        }
+       ]
+      },
+      {
+       "t": "frase",
+       "en": "First Hello, then Show, then Play, and Bye!",
+       "es": "Primero saludamos, después mostramos, después jugamos y chau."
+      },
+      {
+       "t": "lista",
+       "items": [
+        "Si un día algo cambia (acto, otra aula, prueba), avisalo en el momento Hello y mostralo en la agenda: «Today: no Play. Today: test».",
+        "Al pasar de un momento a otro, usá siempre la misma señal (palmas, una campanita, la misma frase).",
+        "En 4.º a 7.º podés escribir debajo de cada momento qué se va a hacer: «Show: animals»."
+       ]
+      }
+     ]
+    },
+    {
+     "titulo": "Imprimible · Agenda visual de la clase",
+     "imprimible": true,
+     "bloques": [
+      {
+       "t": "p",
+       "txt": "Pegala en el pizarrón o en la puerta. Un broche o una flecha de cartulina marca en qué momento estamos. Los chicos dibujan el ícono de cada cuadro el primer día: así la agenda es de ellos."
+      },
+      {
+       "t": "tabla",
+       "cab": [
+        "Momento",
+        "Dibujo (lo hacen los chicos)",
+        "Qué hacemos",
+        "Listo"
+       ],
+       "filas": [
+        [
+         "HELLO!",
+         "una mano que saluda",
+         "Nos saludamos y vemos la agenda.",
+         "☐"
+        ],
+        [
+         "SHOW!",
+         "un ojo",
+         "Miramos y escuchamos algo nuevo.",
+         "☐"
+        ],
+        [
+         "PLAY!",
+         "una pelota",
+         "Jugamos, cantamos o trabajamos en la hoja.",
+         "☐"
+        ],
+        [
+         "BYE!",
+         "una puerta",
+         "Repasamos y nos despedimos.",
+         "☐"
+        ]
+       ]
+      },
+      {
+       "t": "lineas",
+       "n": 2,
+       "prompt": "Today we learn: ______________________________"
+      },
+      {
+       "t": "nota",
+       "txt": "Versión grande: copiá los 4 momentos en hojas sueltas, una por momento, y colgalas en fila. Al terminar cada momento, un chico da vuelta la hoja."
+      }
+     ]
+    },
+    {
+     "titulo": "Consignas cortas, de a un paso",
+     "imprimible": false,
+     "bloques": [
+      {
+       "t": "p",
+       "txt": "La consigna larga es la principal razón por la que un chico «no hace nada»: no sabe por dónde empezar. Partila."
+      },
+      {
+       "t": "lista",
+       "items": [
+        "Un verbo por consigna. Primero «Listen», cuando terminan, «Colour».",
+        "Decila, mostrala y hacé el primer ejemplo en el pizarrón.",
+        "Chequeá con el cuerpo: «Show me your pencil!» antes de empezar a escribir.",
+        "Escribí los pasos numerados en el pizarrón (1, 2, 3) y tachá cada uno al terminarlo.",
+        "Pedí que un chico repita la consigna con sus palabras, en castellano si hace falta."
+       ]
+      },
+      {
+       "t": "tabla",
+       "cab": [
+        "En vez de…",
+        "Mejor, de a uno…"
+       ],
+       "filas": [
+        [
+         "«Listen to the audio, colour the animals and write their names.»",
+         "1. Listen. → 2. Colour. → 3. Write."
+        ],
+        [
+         "«Open your books, find page 10 and do exercise 2 with a partner.»",
+         "1. Page 10. → 2. Exercise 2. → 3. With a partner."
+        ],
+        [
+         "«Saquen todo, copien la fecha y empiecen la hoja.»",
+         "1. Pencil out. → 2. Date. → 3. Start."
+        ]
+       ]
+      },
+      {
+       "t": "nota",
+       "txt": "Mientras la mayoría trabaja, pasá primero por los chicos que más suelen trabarse y confirmá que arrancaron. Los primeros dos minutos son los que deciden."
+      }
+     ]
+    },
+    {
+     "titulo": "Imprimible · Tarjetas de consignas cortas",
+     "imprimible": true,
+     "bloques": [
+      {
+       "t": "p",
+       "txt": "Recortá las tarjetas y dibujá el gesto en cada una. Sirven para el pizarrón, para dar en mano a un chico o para un llavero de consignas en el banco."
+      },
+      {
+       "t": "tabla",
+       "cab": [
+        "Tarjeta",
+        "Qué quiere decir",
+        "Gesto o dibujo"
+       ],
+       "filas": [
+        [
+         "Listen.",
+         "Escuchá.",
+         "mano en la oreja"
+        ],
+        [
+         "Look.",
+         "Mirá.",
+         "dedo al ojo"
+        ],
+        [
+         "Point.",
+         "Señalá.",
+         "dedo índice"
+        ],
+        [
+         "Colour.",
+         "Pintá.",
+         "crayón"
+        ],
+        [
+         "Write.",
+         "Escribí.",
+         "lápiz"
+        ],
+        [
+         "Circle.",
+         "Rodeá.",
+         "un círculo en el aire"
+        ],
+        [
+         "Match.",
+         "Uní.",
+         "una línea entre dos puntos"
+        ],
+        [
+         "Say.",
+         "Decí.",
+         "boca abierta"
+        ],
+        [
+         "Stop.",
+         "Pará.",
+         "mano abierta adelante"
+        ],
+        [
+         "Work with a partner.",
+         "Trabajá con tu compañero.",
+         "dos dedos juntos"
+        ],
+        [
+         "Hands up.",
+         "Levantá la mano.",
+         "mano arriba"
+        ],
+        [
+         "Quiet voice, please.",
+         "Voz bajita, por favor.",
+         "dedo en los labios"
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "titulo": "Apoyo visual con lo que hay",
+     "imprimible": false,
+     "bloques": [
+      {
+       "t": "p",
+       "txt": "No hace falta proyector ni láminas compradas. El apoyo visual que más rinde es el que hacés en el momento."
+      },
+      {
+       "t": "lista",
+       "items": [
+        "Dibujo rápido en el pizarrón al lado de cada palabra nueva. Feo pero claro es mejor que lindo y tarde.",
+        "Un gesto fijo para cada palabra de la unidad (siempre el mismo): el grado lo hace mientras la dice.",
+        "Colores fijos: por ejemplo, lo que se lee siempre en azul y lo que se escribe en rojo.",
+        "El ejemplo hecho: antes de que empiecen, mostrás una hoja ya resuelta (la tuya).",
+        "Las flashcards de la App: imprimilas una vez, plastificalas con cinta ancha y te duran todo el año.",
+        "Un rincón del pizarrón fijo con el vocabulario de la unidad, que no se borra hasta que termina."
+       ]
+      },
+      {
+       "t": "frase",
+       "en": "Look at the board. What's this?",
+       "es": "Miren el pizarrón. ¿Qué es esto? (y señalás el dibujo)"
+      }
+     ]
+    },
+    {
+     "titulo": "Tiempos y ritmo",
+     "imprimible": false,
+     "bloques": [
+      {
+       "t": "lista",
+       "items": [
+        "Bloques cortos: ninguna actividad quieta más de 10 a 15 minutos en 1.º a 3.º, ni más de 20 en 4.º a 7.º.",
+        "Pausa de movimiento entre bloques: un minuto de «Stand up, touch your nose, sit down».",
+        "Tiempo de espera: hacé la pregunta, contá mentalmente hasta 5 y recién ahí pedí la respuesta.",
+        "Tiempo extra sin marcarlo: el que necesita más tiempo hace los ejercicios 1 y 2; el resto sigue con el 3.",
+        "Para los que terminan antes: siempre la misma tarea fija (dibujar y rotular algo de la unidad, ayudar como «teacher's helper»).",
+        "Avisá el final: «Two minutes!» con dos dedos arriba. El corte sin aviso desordena a muchos."
+       ]
+      },
+      {
+       "t": "frase",
+       "en": "Two more minutes!",
+       "es": "¡Dos minutos más!"
+      }
+     ]
+    },
+    {
+     "titulo": "Ruido, espacio y lugar",
+     "imprimible": false,
+     "bloques": [
+      {
+       "t": "lista",
+       "items": [
+        "Una señal de silencio fija y sin gritar: mano levantada, el grado la copia y se va haciendo silencio.",
+        "Escala de voz dibujada en el pizarrón: 0 silencio, 1 susurro, 2 voz de pareja, 3 voz para todo el grado. Antes de cada actividad: «Voice 1, please».",
+        "Antes de un audio o una canción fuerte, avisá: «Music now!». Hay chicos a los que el sonido sorpresa les cuesta mucho.",
+        "Ubicación: cerca tuyo y del pizarrón, lejos de la puerta y la ventana, para quien se distrae o se angustia con el movimiento.",
+        "Un lugar tranquilo dentro del aula (un banco al fondo, una esquina) para ir unos minutos a calmarse. Es un lugar para descansar, nunca un castigo.",
+        "Si podés, ofrecé trabajar de pie o cambiar de lugar a mitad de la clase."
+       ]
+      },
+      {
+       "t": "frase",
+       "en": "Voice zero, please. Thank you!",
+       "es": "Silencio, por favor. ¡Gracias!"
+      },
+      {
+       "t": "nota",
+       "txt": "Cuando un chico necesita un ajuste más específico (auriculares, un objeto para manipular, salir del aula), eso lo acuerdan la familia y el equipo de apoyo. Vos preguntá qué ya se usa en el grado y sostenelo en tu hora."
+      }
+     ]
+    },
+    {
+     "titulo": "Roles: que todos tengan algo que hacer",
+     "imprimible": true,
+     "bloques": [
+      {
+       "t": "p",
+       "txt": "Un rol claro le da a cada chico un lugar en la clase. Rotalos cada semana y anotalos en un rincón del pizarrón."
+      },
+      {
+       "t": "tabla",
+       "cab": [
+        "Rol (en inglés)",
+        "Qué hace",
+        "Nombre"
+       ],
+       "filas": [
+        [
+         "Teacher's helper",
+         "Reparte y junta las hojas.",
+         ""
+        ],
+        [
+         "Board boss",
+         "Mueve la flecha de la agenda visual y borra el pizarrón.",
+         ""
+        ],
+        [
+         "Word keeper",
+         "Muestra la tarjeta de la palabra cuando la docente la nombra.",
+         ""
+        ],
+        [
+         "Time keeper",
+         "Avisa «Two minutes!» con el reloj del aula.",
+         ""
+        ],
+        [
+         "Music captain",
+         "Arranca la canción de Hello y de Bye.",
+         ""
+        ],
+        [
+         "Quiet captain",
+         "Levanta la señal de silencio para empezar cada momento.",
+         ""
+        ]
+       ]
+      },
+      {
+       "t": "nota",
+       "txt": "Los roles sin hablar (Board boss, Word keeper) son una puerta de entrada ideal para quien todavía no se anima a hablar en inglés frente a todos."
+      }
+     ]
+    },
+    {
+     "titulo": "Participar de muchas formas",
+     "imprimible": false,
+     "bloques": [
+      {
+       "t": "p",
+       "txt": "Hablar solo frente a 30 compañeros es lo más difícil que se le puede pedir a alguien en otra lengua. Antes de llegar ahí, hay muchas formas de participar:"
+      },
+      {
+       "t": "tabla",
+       "cab": [
+        "Forma",
+        "Ejemplo en clase"
+       ],
+       "filas": [
+        [
+         "Con el cuerpo",
+         "«Stand up if you like bananas!»"
+        ],
+        [
+         "Señalando",
+         "«Point to the red pencil!»"
+        ],
+        [
+         "Con tarjetas Sí / No",
+         "Cada uno tiene una tarjeta YES y una NO y la levanta."
+        ],
+        [
+         "En coro",
+         "Todo el grado repite; nadie queda expuesto."
+        ],
+        [
+         "En pareja",
+         "Primero se lo dicen al compañero, después quien quiera lo dice fuerte."
+        ],
+        [
+         "Dibujando",
+         "«Draw a big dog» en lugar de describirlo."
+        ],
+        [
+         "Eligiendo",
+         "«Is it a cat or a dog?»: la respuesta ya está en la pregunta."
+        ]
+       ]
+      },
+      {
+       "t": "nota",
+       "txt": "Nunca obligues a un chico a hablar solo frente al grado. Invitá, ofrecé la pareja o el coro, y celebrá cualquier forma de participar."
+      }
+     ]
+    },
+    {
+     "titulo": "Evaluación flexible",
+     "imprimible": false,
+     "bloques": [
+      {
+       "t": "p",
+       "txt": "Evaluar con flexibilidad no es regalar la nota: es dejar que cada chico muestre lo que aprendió por el camino que puede. El objetivo es el mismo para todos; cambian el formato, el apoyo y el tiempo."
+      },
+      {
+       "t": "tabla",
+       "cab": [
+        "Si el objetivo es…",
+        "Se puede mostrar…"
+       ],
+       "filas": [
+        [
+         "Reconocer los colores",
+         "señalando, pintando, uniendo o diciéndolos."
+        ],
+        [
+         "Presentar a la familia",
+         "en voz alta, en pareja, con un dibujo rotulado o grabando un audio con la docente."
+        ],
+        [
+         "Comprender un texto",
+         "respondiendo por escrito, oralmente o marcando verdadero o falso."
+        ]
+       ]
+      },
+      {
+       "t": "lista",
+       "items": [
+        "Usá los 3 niveles de las hojas de la App: el nivel 1 también evalúa el contenido, con más apoyo.",
+        "Leé las consignas en voz alta a todo el grado, siempre, también en las pruebas.",
+        "Mirá también la evidencia oral: lo que el chico dijo en clase vale tanto como lo que escribió.",
+        "Anotá lo que ves en la clase (una planilla con los nombres y 3 columnas alcanza): eso es evaluación.",
+        "Para el boletín, usá las frases del bonus «Frases para el Boletín por Eje»: están escritas en positivo."
+       ]
+      }
+     ]
+    },
+    {
+     "titulo": "Imprimible · Autoevaluación con caritas",
+     "imprimible": true,
+     "bloques": [
+      {
+       "t": "p",
+       "txt": "Name: ______________________   Date: __________"
+      },
+      {
+       "t": "p",
+       "txt": "How do I feel? Colour a face. · ¿Cómo me fue? Pintá una carita."
+      },
+      {
+       "t": "tabla",
+       "cab": [
+        "Today in English…",
+        "Hoy en inglés…",
+        "☺ Yes!",
+        "≈ A bit",
+        "☹ Not yet"
+       ],
+       "filas": [
+        [
+         "I can listen.",
+         "Puedo escuchar.",
+         "☐",
+         "☐",
+         "☐"
+        ],
+        [
+         "I can say new words.",
+         "Puedo decir palabras nuevas.",
+         "☐",
+         "☐",
+         "☐"
+        ],
+        [
+         "I can sing the song.",
+         "Puedo cantar la canción.",
+         "☐",
+         "☐",
+         "☐"
+        ],
+        [
+         "I can read the words.",
+         "Puedo leer las palabras.",
+         "☐",
+         "☐",
+         "☐"
+        ],
+        [
+         "I can write the words.",
+         "Puedo escribir las palabras.",
+         "☐",
+         "☐",
+         "☐"
+        ],
+        [
+         "I can work with a partner.",
+         "Puedo trabajar con un compañero.",
+         "☐",
+         "☐",
+         "☐"
+        ]
+       ]
+      },
+      {
+       "t": "lineas",
+       "n": 2,
+       "prompt": "My favourite part / Lo que más me gustó: ______________________"
+      },
+      {
+       "t": "nota",
+       "txt": "En 1.º y 2.º leé cada fila en voz alta y que marquen de a una. En 4.º a 7.º pueden escribir abajo una frase propia («I can…»). «Not yet» quiere decir «todavía no»: lo leemos siempre así, como algo que va a llegar."
+      }
+     ]
+    },
+    {
+     "titulo": "Trabajo con la familia",
+     "imprimible": false,
+     "bloques": [
+      {
+       "t": "p",
+       "txt": "La familia conoce a su hijo mejor que nadie. Preguntarle qué le sirve en casa te ahorra semanas de prueba y error."
+      },
+      {
+       "t": "lista",
+       "items": [
+        "Preguntá qué lo ayuda a concentrarse, a calmarse y a animarse, y qué cosas le cuestan mucho.",
+        "Contá en qué consiste la clase de inglés y la rutina Hello · Show · Play · Bye: así pueden anticiparla en casa.",
+        "Mandá las canciones o el vocabulario de la unidad antes de empezarla, para que le suenen conocidos.",
+        "Contá logros concretos, no solo dificultades: «Hoy cantó toda la canción del Hello».",
+        "No pidas materiales extra ni actividades especiales en casa: que el inglés no sea una carga más."
+       ]
+      },
+      {
+       "t": "nota",
+       "txt": "Mensaje modelo para el cuaderno: «Hola, familia. En inglés vamos a trabajar este mes «Me and my family». Si quieren, pueden escuchar juntos la canción de la unidad. Cualquier cosa que nos ayude a acompañarlo mejor, nos encanta saberla. ¡Gracias!»"
+      }
+     ]
+    },
+    {
+     "titulo": "Trabajo con el equipo de apoyo y la maestra integradora",
+     "imprimible": false,
+     "bloques": [
+      {
+       "t": "p",
+       "txt": "La maestra integradora, el equipo de orientación escolar o los profesionales externos que acompañan a un chico ya saben qué ajustes le sirven. Tu clase dura poco: lo más útil es sumarte a lo que ya funciona, no inventar algo nuevo."
+      },
+      {
+       "t": "lista",
+       "items": [
+        "Pedí un rato de charla al principio del año: qué ajustes ya se usan en el grado y cuáles conviene sostener en inglés.",
+        "Compartí tu planificación con anticipación (el plan del año de la App alcanza): unidades, vocabulario y canciones.",
+        "Acordá las consignas y gestos: que en inglés se usen los mismos apoyos que en el resto de las materias.",
+        "Si la maestra integradora está en tu hora, acordá qué hace ella y qué hacés vos; no le dejes «al chico» a cargo.",
+        "Preguntá antes de cambiar algo importante (de lugar, de rutina, de forma de evaluar).",
+        "Si notás algo que te preocupa, contalo como observación concreta («en inglés se tapa los oídos con la música fuerte»), sin ponerle nombre."
+       ]
+      },
+      {
+       "t": "nota",
+       "txt": "Las decisiones sobre apoyos específicos, adecuaciones formales del currículo o intervenciones terapéuticas son del equipo de la escuela, la familia y los profesionales. Vos aportás lo que ves en tu clase."
+      }
+     ]
+    },
+    {
+     "titulo": "Imprimible · Lista rápida antes de la clase",
+     "imprimible": true,
+     "bloques": [
+      {
+       "t": "p",
+       "txt": "Para pegar en la tapa de la carpeta. Un minuto antes de entrar al aula:"
+      },
+      {
+       "t": "tabla",
+       "cab": [
+        "Antes de entrar",
+        "☐"
+       ],
+       "filas": [
+        [
+         "¿Tengo la agenda Hello · Show · Play · Bye lista para mostrar?",
+         "☐"
+        ],
+        [
+         "¿Sé qué va en cada momento hoy?",
+         "☐"
+        ],
+        [
+         "¿Cada consigna tiene un verbo y un gesto o dibujo?",
+         "☐"
+        ],
+        [
+         "¿Tengo el ejemplo hecho para mostrar?",
+         "☐"
+        ],
+        [
+         "¿Sé qué hacen los que terminan antes?",
+         "☐"
+        ],
+        [
+         "¿Hay una forma de participar sin hablar solo frente a todos?",
+         "☐"
+        ],
+        [
+         "¿Avisé si hoy cambia algo de la rutina?",
+         "☐"
+        ],
+        [
+         "¿Están repartidos los roles de la semana?",
+         "☐"
+        ],
+        [
+         "¿Hay algo acordado con la maestra integradora para hoy?",
+         "☐"
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "titulo": "Si algo no funciona",
+     "imprimible": false,
+     "bloques": [
+      {
+       "t": "p",
+       "txt": "Cuando una actividad no sale, antes de pensar en el chico, revisá la actividad. Estas preguntas resuelven la mayoría de los casos:"
+      },
+      {
+       "t": "lista",
+       "items": [
+        "¿La consigna era corta y de un solo paso?",
+        "¿Había algo para mirar además de escuchar?",
+        "¿Era muy largo el tiempo quieto?",
+        "¿Había mucho ruido o movimiento alrededor?",
+        "¿Sabía qué venía después?",
+        "¿Tenía otra forma de responder además de hablar o escribir?"
+       ]
+      },
+      {
+       "t": "p",
+       "txt": "Si después de revisar todo esto un chico sigue sin poder participar, no es algo para resolver sola desde inglés: compartilo con la maestra de grado, el equipo de orientación o la dirección, y sumate a lo que se decida."
+      },
+      {
+       "t": "frase",
+       "en": "Well done, everybody!",
+       "es": "¡Muy bien, todos! (Y lo decís seguido.)"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "b6",
+   "titulo": "Actos y Fechas en Inglés™",
+   "bajada": "25 de Mayo, 20 de Junio, 9 de Julio, 17 de Agosto, Día del Maestro, Easter, Earth Day, Halloween y Christmas: una pieza corta y una clase por fecha.",
+   "secciones": [
+    {
+     "titulo": "Cómo usar este bonus",
+     "imprimible": false,
+     "bloques": [
+      {
+       "t": "p",
+       "txt": "Para cada fecha tenés dos cosas: una pieza corta (rima, canción o diálogo) en inglés con su traducción, para el acto o para el aula, y una clase paso a paso de 40 minutos con adaptación para los chicos (1.º a 3.º) y los grandes (4.º a 7.º). Están en el orden en que aparecen en el año escolar."
+      },
+      {
+       "t": "tabla",
+       "cab": [
+        "Fecha",
+        "Cuándo",
+        "Pieza"
+       ],
+       "filas": [
+        [
+         "Easter",
+         "Marzo o abril (cambia cada año)",
+         "Rima «Where's the egg?»"
+        ],
+        [
+         "Earth Day",
+         "22 de abril",
+         "Canción con la melodía de «Row, Row, Row Your Boat»"
+        ],
+        [
+         "25 de Mayo",
+         "25 de mayo",
+         "Diálogo breve en la plaza, 1810"
+        ],
+        [
+         "Día de la Bandera",
+         "20 de junio",
+         "Canción con la melodía de «Frère Jacques»"
+        ],
+        [
+         "Día de la Independencia",
+         "9 de julio",
+         "Rima «Ninth of July»"
+        ],
+        [
+         "San Martín",
+         "17 de agosto",
+         "Canción con la melodía de «The Wheels on the Bus»"
+        ],
+        [
+         "Día del Maestro",
+         "11 de septiembre",
+         "Canción con la melodía de «Twinkle, Twinkle, Little Star»"
+        ],
+        [
+         "Halloween",
+         "31 de octubre (opcional)",
+         "Diálogo «Knock, knock!»"
+        ],
+        [
+         "Christmas",
+         "Última semana de clases",
+         "Canción con la melodía de «Jingle Bells»"
+        ]
+       ]
+      },
+      {
+       "t": "lista",
+       "items": [
+        "Las melodías son tradicionales y de dominio público: las letras son nuevas y propias de esta App.",
+        "En los actos patrios el inglés suma una parte corta: acordá con la dirección y la maestra de grado cuánto dura (2 o 3 minutos alcanzan).",
+        "Fijate el calendario escolar de tu provincia: el 9 de Julio suele caer en el receso de invierno y el 17 de Agosto a veces se traslada. El acto se hace el día hábil más cercano.",
+        "Easter y Christmas se trabajan desde las costumbres (comidas, clima, juegos), sin contenido religioso. Halloween es optativo y siempre sin sustos.",
+        "Los datos históricos están contados en castellano y simples: sirven para que vos los cuentes en 2 minutos antes de pasar al inglés."
+       ]
+      },
+      {
+       "t": "nota",
+       "txt": "En 1.º a 5.º las frases en pasado de las fechas patrias («People met in the square») se enseñan como frase hecha, sin explicar el pasado. Recién en 6.º y 7.º se trabajan como gramática."
+      }
+     ]
+    },
+    {
+     "titulo": "Easter · Pieza: rima «Where's the egg?»",
+     "imprimible": true,
+     "bloques": [
+      {
+       "t": "p",
+       "txt": "Rima para el aula o para una muestra. Se dice con ritmo de palmas. Una mitad del grado pregunta y la otra responde."
+      },
+      {
+       "t": "tabla",
+       "cab": [
+        "In English",
+        "En castellano"
+       ],
+       "filas": [
+        [
+         "Where's the egg? Where's the egg?",
+         "¿Dónde está el huevo? ¿Dónde está el huevo?"
+        ],
+        [
+         "Is it in the box?",
+         "¿Está en la caja?"
+        ],
+        [
+         "No, no, no! It isn't in the box!",
+         "¡No, no, no! ¡No está en la caja!"
+        ],
+        [
+         "Where's the egg? Where's the egg?",
+         "¿Dónde está el huevo? ¿Dónde está el huevo?"
+        ],
+        [
+         "Is it on the chair?",
+         "¿Está sobre la silla?"
+        ],
+        [
+         "No, no, no! It isn't on the chair!",
+         "¡No, no, no! ¡No está sobre la silla!"
+        ],
+        [
+         "Where's the egg? Where's the egg?",
+         "¿Dónde está el huevo? ¿Dónde está el huevo?"
+        ],
+        [
+         "Is it under the bag?",
+         "¿Está debajo de la mochila?"
+        ],
+        [
+         "Yes, yes, yes! Here it is! Yum, yum!",
+         "¡Sí, sí, sí! ¡Acá está! ¡Qué rico!"
+        ]
+       ]
+      },
+      {
+       "t": "nota",
+       "txt": "Cómo decirla: con «in» las manos hacen una caja, con «on» una mano arriba de la otra, con «under» una mano abajo de la otra. En 1.º dejá solo las dos primeras estrofas (in y on)."
+      }
+     ]
+    },
+    {
+     "titulo": "Easter · Clase paso a paso",
+     "imprimible": false,
+     "bloques": [
+      {
+       "t": "p",
+       "txt": "Qué es: Easter es Pascua. En el Reino Unido y en otros países del norte cae en primavera: hay flores, pollitos y búsquedas de huevos en el jardín (egg hunt). Acá cae en otoño y lo que más se ve son los huevos de chocolate y la rosca. Se trabaja desde las costumbres, sin contenido religioso."
+      },
+      {
+       "t": "pasos",
+       "items": [
+        {
+         "en": "Look! What's this? It's an egg!",
+         "es": "Dibujás un huevo grande en el pizarrón con rayas y puntos. Presentás egg, rabbit, chick, basket, chocolate, con un dibujo rápido cada una."
+        },
+        {
+         "en": "In the UK, Easter is in spring.",
+         "es": "Contás en castellano: allá es primavera; acá, otoño. Preguntá qué comen en sus casas en esos días. Comparan en el pizarrón: UK / Argentina."
+        },
+        {
+         "en": "Listen and say.",
+         "es": "Enseñás la rima de a dos renglones, con los gestos de in, on y under."
+        },
+        {
+         "en": "Egg hunt! Close your eyes!",
+         "es": "Escondés un huevo de papel en el aula mientras el grado cierra los ojos. Preguntan «Is it in / on / under the…?» y vos respondés «Yes!» o «No!» hasta que lo encuentran."
+        },
+        {
+         "en": "Draw and decorate your egg.",
+         "es": "Cada uno dibuja un huevo grande y lo decora con un patrón: «Red stripes! Blue spots!»."
+        },
+        {
+         "en": "Bye, rabbit! Bye, chick!",
+         "es": "Cierre: la rima en coro, mitad del grado pregunta y mitad responde."
+        }
+       ]
+      },
+      {
+       "t": "lista",
+       "items": [
+        "1.º a 3.º: En 1.º solo in y on, y responden «Yes» o «No». En 2.º y 3.º suman under y dicen el color de su huevo: «It's red and blue».",
+        "4.º a 7.º: Esconden el huevo ellos y escriben la pista: «It's next to the door». En 6.º y 7.º escriben las instrucciones de una búsqueda: «Go to the window. Turn left. Look under the desk»."
+       ]
+      },
+      {
+       "t": "nota",
+       "txt": "Si en el grado hay familias que no festejan Pascua, la clase funciona igual como juego de «Where's the…?»: no hace falta nombrar la fiesta para jugar."
+      }
+     ]
+    },
+    {
+     "titulo": "Earth Day · Pieza: canción «Save the Earth»",
+     "imprimible": true,
+     "bloques": [
+      {
+       "t": "p",
+       "txt": "Con la melodía de «Row, Row, Row Your Boat». Cada acción va con un gesto: apagar la luz, juntar un papel, plantar un árbol."
+      },
+      {
+       "t": "tabla",
+       "cab": [
+        "In English",
+        "En castellano"
+       ],
+       "filas": [
+        [
+         "Save, save, save the Earth,",
+         "Cuidá, cuidá, cuidá la Tierra,"
+        ],
+        [
+         "help it every day.",
+         "ayudala todos los días."
+        ],
+        [
+         "Turn it off, pick it up, plant a tree, save the sea,",
+         "Apagala, levantalo, plantá un árbol, cuidá el mar,"
+        ],
+        [
+         "we can do it, hey!",
+         "¡podemos hacerlo, ey!"
+        ],
+        [
+         "Turn, turn, turn it off,",
+         "Cerrá, cerrá, cerrá la canilla,"
+        ],
+        [
+         "don't let water run.",
+         "no dejes correr el agua."
+        ],
+        [
+         "Drip, drop, drip, drop, drip, drop, drip, drop, drip, drop, drip, drop,",
+         "Gota, gota, gota, gota…"
+        ],
+        [
+         "save it, everyone!",
+         "¡cuidémosla todos!"
+        ]
+       ]
+      },
+      {
+       "t": "nota",
+       "txt": "Para el acto o una muestra: el grado canta en dos grupos, uno la primera estrofa y otro la segunda. Al final, cada chico levanta el cartel con su promesa (paso 5 de la clase)."
+      }
+     ]
+    },
+    {
+     "titulo": "Earth Day · Clase paso a paso",
+     "imprimible": false,
+     "bloques": [
+      {
+       "t": "p",
+       "txt": "Qué es: Earth Day es el Día de la Tierra, el 22 de abril. Se celebra desde 1970 y hoy se festeja en casi todo el mundo para pensar cómo cuidar el planeta."
+      },
+      {
+       "t": "pasos",
+       "items": [
+        {
+         "en": "Look! This is the Earth.",
+         "es": "Dibujás el planeta. Presentás tree, water, light, paper, rubbish, recycle, con un dibujo cada una."
+        },
+        {
+         "en": "Good for the Earth? Thumbs up or thumbs down?",
+         "es": "Hacés mímica de acciones (tirar un papel al piso, apagar la luz, cerrar la canilla) y el grado responde con el pulgar."
+        },
+        {
+         "en": "Let's sing!",
+         "es": "Enseñás la canción con los gestos, de a una estrofa."
+        },
+        {
+         "en": "Pick up the rubbish!",
+         "es": "Tirás bollos de hojas de borrador por el aula. «Pick up the white paper! Put it in the box!» Juntan y clasifican en dos cajas o en dos rincones."
+        },
+        {
+         "en": "My Earth promise.",
+         "es": "Cada uno dibuja su promesa en media hoja y la escribe. Las pegan en un mural: «Our Earth promises»."
+        },
+        {
+         "en": "Bye, Earth!",
+         "es": "Cierre: la canción en coro, de pie."
+        }
+       ]
+      },
+      {
+       "t": "lista",
+       "items": [
+        "1.º a 3.º: La promesa se dibuja y se rotula con una palabra (TREE, WATER, LIGHT). En 3.º pueden copiar «I turn off the light».",
+        "4.º a 7.º: Escriben la promesa completa: «I always turn off the tap» (5.º usa always y never). En 7.º agregan un consejo con should: «We should plant trees». Pueden hacer una encuesta: «How many of us turn off the light?»."
+       ]
+      }
+     ]
+    },
+    {
+     "titulo": "25 de Mayo · Pieza: diálogo «At the square, 1810»",
+     "imprimible": true,
+     "bloques": [
+      {
+       "t": "p",
+       "txt": "Diálogo para el acto, de 1 a 2 minutos. Cuatro personajes (chicos de 4.º a 7.º) y un coro (1.º a 3.º) que dice las partes de TODOS."
+      },
+      {
+       "t": "tabla",
+       "cab": [
+        "In English",
+        "En castellano"
+       ],
+       "filas": [
+        [
+         "ANA: Good morning, Tomás!",
+         "ANA: ¡Buen día, Tomás!"
+        ],
+        [
+         "TOMÁS: Good morning, Ana! Look! A lot of people!",
+         "TOMÁS: ¡Buen día, Ana! ¡Mirá! ¡Cuánta gente!"
+        ],
+        [
+         "ANA: Yes! They're at the Cabildo.",
+         "ANA: ¡Sí! Están en el Cabildo."
+        ],
+        [
+         "TOMÁS: What do they want?",
+         "TOMÁS: ¿Qué quieren?"
+        ],
+        [
+         "ANA: A new government. Our own government!",
+         "ANA: Un gobierno nuevo. ¡Nuestro propio gobierno!"
+        ],
+        [
+         "SELLER: Pastelitos! Hot pastelitos!",
+         "VENDEDORA: ¡Pastelitos! ¡Pastelitos calientes!"
+        ],
+        [
+         "TOMÁS: Two, please! It's cold today!",
+         "TOMÁS: ¡Dos, por favor! ¡Hoy hace frío!"
+        ],
+        [
+         "SELLER: Here you are!",
+         "VENDEDORA: ¡Acá tenés!"
+        ],
+        [
+         "ANA and TOMÁS: Thank you!",
+         "ANA y TOMÁS: ¡Gracias!"
+        ],
+        [
+         "ALL: Hooray for the 25th of May!",
+         "TODOS: ¡Viva el 25 de Mayo!"
+        ]
+       ]
+      },
+      {
+       "t": "nota",
+       "txt": "Vestuario con lo que hay: una bufanda, un pañuelo en la cabeza, una canasta. La vendedora puede ser un vendedor. El coro de los chicos dice «Pastelitos!» junto con la vendedora y el «Hooray!» final."
+      }
+     ]
+    },
+    {
+     "titulo": "25 de Mayo · Clase paso a paso",
+     "imprimible": false,
+     "bloques": [
+      {
+       "t": "p",
+       "txt": "Qué se recuerda: el 25 de mayo de 1810, en Buenos Aires, después de un cabildo abierto, se formó la Primera Junta, el primer gobierno patrio, presidido por Cornelio Saavedra. La gente se reunió en la plaza frente al Cabildo (hoy, Plaza de Mayo). Fue el primer paso del camino que terminó en la independencia de 1816."
+      },
+      {
+       "t": "pasos",
+       "items": [
+        {
+         "en": "Look! This is the Cabildo.",
+         "es": "Dibujás el Cabildo: un edificio blanco con arcos y una torre con reloj. Contás en castellano, en 2 minutos, qué pasó en 1810."
+        },
+        {
+         "en": "In 1810, people met in the square.",
+         "es": "Lo dicen en coro como frase hecha, con un gesto de muchas personas juntas."
+        },
+        {
+         "en": "What is she wearing? A long dress!",
+         "es": "Mostrás (dibujadas) a una señora y un señor de 1810. Repasan la ropa: dress, hat, jacket, shoes, scarf. Engancha con la unidad de mayo."
+        },
+        {
+         "en": "Practise the dialogue.",
+         "es": "Leen el diálogo en parejas. Los más chicos practican las partes del coro."
+        },
+        {
+         "en": "Dress up the people!",
+         "es": "En una hoja dibujan a una persona de 1810 y rotulan su ropa."
+        },
+        {
+         "en": "Hooray for the 25th of May!",
+         "es": "Cierre: lo dicen todos juntos, de pie."
+        }
+       ]
+      },
+      {
+       "t": "lista",
+       "items": [
+        "1.º a 3.º: Dicen las partes del coro del diálogo y rotulan la ropa del dibujo con un banco de palabras (DRESS, HAT, SHOES).",
+        "4.º a 7.º: Hacen el diálogo completo. En 6.º y 7.º escriben 3 oraciones en pasado: «On 25th May 1810, people met in the square. They wanted a new government. It was cold»."
+       ]
+      }
+     ]
+    },
+    {
+     "titulo": "20 de Junio · Pieza: canción «Light blue and white»",
+     "imprimible": true,
+     "bloques": [
+      {
+       "t": "p",
+       "txt": "Con la melodía de «Frère Jacques». Se canta en canon si el grado ya la sabe: un grupo empieza y el otro entra en el segundo renglón."
+      },
+      {
+       "t": "tabla",
+       "cab": [
+        "In English",
+        "En castellano"
+       ],
+       "filas": [
+        [
+         "Light blue and white,",
+         "Celeste y blanca,"
+        ],
+        [
+         "light blue and white,",
+         "celeste y blanca,"
+        ],
+        [
+         "with the sun,",
+         "con el sol,"
+        ],
+        [
+         "with the sun.",
+         "con el sol."
+        ],
+        [
+         "Belgrano made our flag,",
+         "Belgrano hizo nuestra bandera,"
+        ],
+        [
+         "Belgrano made our flag.",
+         "Belgrano hizo nuestra bandera."
+        ],
+        [
+         "Wave it high!",
+         "¡Flamea alto!"
+        ],
+        [
+         "Wave it high!",
+         "¡Flamea alto!"
+        ]
+       ]
+      },
+      {
+       "t": "nota",
+       "txt": "Para el acto: cada chico tiene una banderita de papel (media hoja pintada) y la levanta en «Wave it high!». En inglés el celeste de la bandera es «light blue»: no «sky blue» ni «blue» a secas."
+      }
+     ]
+    },
+    {
+     "titulo": "20 de Junio · Clase paso a paso",
+     "imprimible": false,
+     "bloques": [
+      {
+       "t": "p",
+       "txt": "Qué se recuerda: Manuel Belgrano creó la bandera y la izó por primera vez el 27 de febrero de 1812, en Rosario, a orillas del río Paraná. El Día de la Bandera es el 20 de junio porque ese día, en 1820, murió Belgrano."
+      },
+      {
+       "t": "pasos",
+       "items": [
+        {
+         "en": "What colour is it? It's light blue and white.",
+         "es": "Mostrás la bandera del aula. Repasan light blue, white y yellow (el sol)."
+        },
+        {
+         "en": "This is Belgrano.",
+         "es": "Contás en castellano quién fue, dónde izó la bandera y por qué la fecha es el 20 de junio."
+        },
+        {
+         "en": "Let's sing!",
+         "es": "Enseñás la canción con el gesto de flamear la bandera."
+        },
+        {
+         "en": "This is the flag of the UK. What colours?",
+         "es": "Dibujás banderas de otros países (Reino Unido, Brasil, Japón) con tiza o las describís. El grado dice los colores. Comparan: ¿cuál tiene sol? ¿cuál tiene estrellas?"
+        },
+        {
+         "en": "Draw and say.",
+         "es": "Cada uno dibuja nuestra bandera y la presenta: «This is my flag. It's light blue and white»."
+        },
+        {
+         "en": "Bye, flag!",
+         "es": "Cierre: la canción con las banderitas."
+        }
+       ]
+      },
+      {
+       "t": "lista",
+       "items": [
+        "1.º a 3.º: Colores y «It's light blue and white». En 1.º pintan siguiendo un dictado: «Colour the sun yellow».",
+        "4.º a 7.º: Comparan banderas con have got: «Our flag has got a sun. The flag of Brazil has got stars». En 6.º y 7.º escriben una mini biografía: «Belgrano created the flag in 1812. He raised it in Rosario»."
+       ]
+      }
+     ]
+    },
+    {
+     "titulo": "9 de Julio · Pieza: rima «Ninth of July»",
+     "imprimible": true,
+     "bloques": [
+      {
+       "t": "p",
+       "txt": "Rima para el acto o el aula. Los dos últimos renglones los grita todo el grado."
+      },
+      {
+       "t": "tabla",
+       "cab": [
+        "In English",
+        "En castellano"
+       ],
+       "filas": [
+        [
+         "Ninth of July, ninth of July,",
+         "Nueve de julio, nueve de julio,"
+        ],
+        [
+         "our flag is flying way up high.",
+         "nuestra bandera flamea bien alto."
+        ],
+        [
+         "Eighteen-sixteen, a house so white,",
+         "Mil ochocientos dieciséis, una casa tan blanca,"
+        ],
+        [
+         "«We are free!» What a happy sight!",
+         "«¡Somos libres!» ¡Qué hermoso momento!"
+        ],
+        [
+         "Happy birthday, Argentina!",
+         "¡Feliz cumpleaños, Argentina!"
+        ],
+        [
+         "Hip, hip, hooray!",
+         "¡Hip, hip, hurra!"
+        ]
+       ]
+      },
+      {
+       "t": "nota",
+       "txt": "Para el acto: un chico por renglón en los cuatro primeros, y todos juntos en los dos últimos. Si se puede, que el último renglón vaya con aplausos."
+      }
+     ]
+    },
+    {
+     "titulo": "9 de Julio · Clase paso a paso",
+     "imprimible": false,
+     "bloques": [
+      {
+       "t": "p",
+       "txt": "Qué se recuerda: el 9 de julio de 1816, en San Miguel de Tucumán, el Congreso declaró la independencia: las Provincias Unidas en Sudamérica pasaron a ser un país libre, que ya no dependía de España ni de ningún otro país. Fue en una casa que hoy se llama Casa Histórica de Tucumán. Muchas veces esta fecha cae en el receso: la clase se da la semana anterior o la posterior."
+      },
+      {
+       "t": "pasos",
+       "items": [
+        {
+         "en": "Look! This is the house in Tucumán.",
+         "es": "Dibujás la Casa Histórica: una casa blanca con una puerta grande y dos columnas a los costados. Repasan house, door, window, white."
+        },
+        {
+         "en": "In 1816, Argentina said: We are free!",
+         "es": "Contás en castellano qué pasó, en 2 minutos. Lo dicen en coro como frase hecha."
+        },
+        {
+         "en": "Listen and say.",
+         "es": "Enseñás la rima de a dos renglones."
+        },
+        {
+         "en": "How old is Argentina?",
+         "es": "Hacen la cuenta en el pizarrón: 2027 menos 1816. «Argentina is 211!» Los chicos cuentan de diez en diez hasta donde lleguen."
+        },
+        {
+         "en": "A birthday cake for Argentina!",
+         "es": "Dibujan una torta celeste y blanca. Debajo, la comida del día patrio: «We eat locro and empanadas. Yum!»."
+        },
+        {
+         "en": "Happy birthday, Argentina!",
+         "es": "Cierre: la rima en coro con aplausos."
+        }
+       ]
+      },
+      {
+       "t": "lista",
+       "items": [
+        "1.º a 3.º: Dibujan la torta y copian «HAPPY BIRTHDAY, ARGENTINA!». En 2.º y 3.º dicen la edad con números grandes como frase hecha y repasan los colores.",
+        "4.º a 7.º: Escriben una invitación al cumpleaños del país: «Come to Argentina's birthday party! Date: 9th July. Food: locro and empanadas». En 6.º y 7.º: «In 1816, people declared independence in Tucumán»."
+       ]
+      }
+     ]
+    },
+    {
+     "titulo": "17 de Agosto · Pieza: canción «Across the Andes»",
+     "imprimible": true,
+     "bloques": [
+      {
+       "t": "p",
+       "txt": "Con la melodía de «The Wheels on the Bus». Cada estrofa tiene su gesto: pasos en el lugar, viento con los brazos, frío con el cuerpo, brazo adelante."
+      },
+      {
+       "t": "tabla",
+       "cab": [
+        "In English",
+        "En castellano"
+       ],
+       "filas": [
+        [
+         "The mules on the path go step, step, step,",
+         "Las mulas en el camino van paso, paso, paso,"
+        ],
+        [
+         "step, step, step, step, step, step,",
+         "paso, paso, paso, paso, paso, paso,"
+        ],
+        [
+         "the mules on the path go step, step, step,",
+         "las mulas en el camino van paso, paso, paso,"
+        ],
+        [
+         "all through the snow.",
+         "por toda la nieve."
+        ],
+        [
+         "The wind in the Andes goes whoosh, whoosh, whoosh… all through the snow.",
+         "El viento en los Andes hace fiu, fiu, fiu… por toda la nieve."
+        ],
+        [
+         "The soldiers are cold and go brrr, brrr, brrr… all through the snow.",
+         "Los soldados tienen frío y hacen brrr, brrr, brrr… por toda la nieve."
+        ],
+        [
+         "San Martín says «Let's go, let's go!»",
+         "San Martín dice: «¡Vamos, vamos!»"
+        ],
+        [
+         "«Let's go, let's go! Let's go, let's go!»",
+         "«¡Vamos, vamos! ¡Vamos, vamos!»"
+        ],
+        [
+         "San Martín says «Let's go, let's go!»",
+         "San Martín dice: «¡Vamos, vamos!»"
+        ],
+        [
+         "to Chile and Peru!",
+         "¡a Chile y a Perú!"
+        ]
+       ]
+      },
+      {
+       "t": "nota",
+       "txt": "Las estrofas 2 y 3 se cantan igual que la primera: el sonido se repite como en «step, step, step». Para el acto, el grado puede cantar marchando en el lugar."
+      }
+     ]
+    },
+    {
+     "titulo": "17 de Agosto · Clase paso a paso",
+     "imprimible": false,
+     "bloques": [
+      {
+       "t": "p",
+       "txt": "Qué se recuerda: José de San Martín nació en Yapeyú (Corrientes) en 1778. En 1817 cruzó la Cordillera de los Andes con el Ejército de los Andes y ayudó a la independencia de la Argentina, Chile y Perú. Se lo recuerda el 17 de agosto porque ese día, en 1850, murió en Francia. El feriado a veces se traslada: el acto se hace en esa semana."
+      },
+      {
+       "t": "pasos",
+       "items": [
+        {
+         "en": "Look! Mountains! The Andes!",
+         "es": "Dibujás la cordillera con nieve arriba. Presentás mountain, snow, cold, wind, horse, mule (una mula es como un caballo chico y fuerte)."
+        },
+        {
+         "en": "San Martín crossed the Andes.",
+         "es": "Contás en castellano el cruce: frío, nieve, caminos angostos, mulas. Lo dicen en coro como frase hecha."
+        },
+        {
+         "en": "Let's sing!",
+         "es": "Enseñás la canción, de a una estrofa, con los gestos."
+        },
+        {
+         "en": "Pack the bag! It's cold!",
+         "es": "¿Qué hay que llevar para cruzar? Dictás y dibujan en una mochila: jacket, hat, gloves, scarf, boots, water. «Put the gloves in the bag!»."
+        },
+        {
+         "en": "Where's Chile? It's next to Argentina.",
+         "es": "Dibujás un mapa simple con Argentina, Chile y Perú. Señalan y nombran."
+        },
+        {
+         "en": "Let's go, let's go!",
+         "es": "Cierre: la canción marchando en el lugar."
+        }
+       ]
+      },
+      {
+       "t": "lista",
+       "items": [
+        "1.º a 3.º: Ropa de abrigo y clima: «It's cold. It's snowy». Rotulan la mochila con un banco de palabras.",
+        "4.º a 7.º: Describen el cruce: «It's cold in the mountains. The soldiers need jackets and boots». En 6.º y 7.º escriben una mini biografía: «He was born in Yapeyú in 1778. He crossed the Andes in 1817. He died in France in 1850»."
+       ]
+      }
+     ]
+    },
+    {
+     "titulo": "Día del Maestro · Pieza: canción «Thank you, teacher»",
+     "imprimible": true,
+     "bloques": [
+      {
+       "t": "p",
+       "txt": "Con la melodía de «Twinkle, Twinkle, Little Star». Para que el grado se la cante a su maestra de grado, a la dirección o a otros docentes de la escuela."
+      },
+      {
+       "t": "tabla",
+       "cab": [
+        "In English",
+        "En castellano"
+       ],
+       "filas": [
+        [
+         "Thank you, thank you, teacher dear,",
+         "Gracias, gracias, querida maestra,"
+        ],
+        [
+         "you help us learn every year.",
+         "nos ayudás a aprender cada año."
+        ],
+        [
+         "Reading, writing, one, two, three,",
+         "Leer, escribir, uno, dos, tres,"
+        ],
+        [
+         "you are very kind to me.",
+         "sos muy buena conmigo."
+        ],
+        [
+         "Thank you, thank you, teacher dear,",
+         "Gracias, gracias, querida maestra,"
+        ],
+        [
+         "you help us learn every year!",
+         "¡nos ayudás a aprender cada año!"
+        ]
+       ]
+      },
+      {
+       "t": "nota",
+       "txt": "«Teacher» sirve para maestra y para maestro: la canción va para todos. Si la cantan en la puerta de otra aula, que la cierren con un aplauso y «Happy Teachers' Day!»."
+      }
+     ]
+    },
+    {
+     "titulo": "Día del Maestro · Clase paso a paso",
+     "imprimible": false,
+     "bloques": [
+      {
+       "t": "p",
+       "txt": "Qué se recuerda: el 11 de septiembre es el Día del Maestro porque ese día, en 1888, murió Domingo Faustino Sarmiento. Fue presidente de la Argentina y trabajó toda su vida por la educación pública: abrió escuelas y escuelas para formar maestros."
+      },
+      {
+       "t": "pasos",
+       "items": [
+        {
+         "en": "Who is this? It's Sarmiento.",
+         "es": "Contás en castellano quién fue y por qué hoy es el Día del Maestro."
+        },
+        {
+         "en": "What does a teacher do?",
+         "es": "Juntan verbos con mímica: read, write, sing, draw, count, help, play. «A teacher helps!»."
+        },
+        {
+         "en": "Let's sing!",
+         "es": "Enseñás la canción, de a dos renglones."
+        },
+        {
+         "en": "Make a thank you card.",
+         "es": "Doblan una hoja al medio. Afuera: «THANK YOU!» y un dibujo. Adentro: «Dear ___, thank you! From ___»."
+        },
+        {
+         "en": "Let's visit a teacher!",
+         "es": "Si se puede, van a cantar a otra aula o a la dirección y entregan las tarjetas."
+        },
+        {
+         "en": "Happy Teachers' Day!",
+         "es": "Cierre: lo dicen en coro."
+        }
+       ]
+      },
+      {
+       "t": "lista",
+       "items": [
+        "1.º a 3.º: Dibujo y copia de «THANK YOU!». El nombre del docente lo escriben con ayuda.",
+        "4.º a 7.º: La tarjeta lleva una razón: «Thank you because you help me with maths». En 6.º y 7.º entrevistan a un docente de la escuela con 3 preguntas: «Did you like school when you were a child? What was your favourite subject?»."
+       ]
+      }
+     ]
+    },
+    {
+     "titulo": "Halloween · Pieza: diálogo «Knock, knock!»",
+     "imprimible": true,
+     "bloques": [
+      {
+       "t": "p",
+       "txt": "Diálogo corto para el aula. Un chico hace de dueño de casa detrás de la puerta del aula; tres chicos disfrazados con lo que haya (orejas de papel, una sábana vieja, una gorra naranja) golpean."
+      },
+      {
+       "t": "tabla",
+       "cab": [
+        "In English",
+        "En castellano"
+       ],
+       "filas": [
+        [
+         "ALL: Knock, knock!",
+         "TODOS: ¡Toc, toc!"
+        ],
+        [
+         "HOUSE: Who's there?",
+         "CASA: ¿Quién es?"
+        ],
+        [
+         "KID 1: A cat! Miaow!",
+         "CHICO 1: ¡Un gato! ¡Miau!"
+        ],
+        [
+         "KID 2: A happy pumpkin!",
+         "CHICO 2: ¡Una calabaza contenta!"
+        ],
+        [
+         "KID 3: A funny ghost! Boo! Ha, ha, ha!",
+         "CHICO 3: ¡Un fantasma gracioso! ¡Bu! ¡Ja, ja, ja!"
+        ],
+        [
+         "ALL: Trick or treat?",
+         "TODOS: ¿Truco o dulce?"
+        ],
+        [
+         "HOUSE: Treat! Here you are.",
+         "CASA: ¡Dulce! Acá tienen."
+        ],
+        [
+         "ALL: Thank you! Happy Halloween!",
+         "TODOS: ¡Gracias! ¡Feliz Halloween!"
+        ]
+       ]
+      },
+      {
+       "t": "nota",
+       "txt": "El «dulce» puede ser una figurita dibujada o un sticker hecho por el grado: no hace falta comprar golosinas. Cambien los disfraces cada vez que lo representan: a dog, a bat, a princess, a superhero."
+      }
+     ]
+    },
+    {
+     "titulo": "Halloween · Clase paso a paso",
+     "imprimible": false,
+     "bloques": [
+      {
+       "t": "p",
+       "txt": "Qué es: Halloween se festeja el 31 de octubre en Irlanda, el Reino Unido y Estados Unidos, entre otros países. Los chicos se disfrazan, tallan calabazas y van de casa en casa diciendo «Trick or treat!» para pedir golosinas. Es optativo: acordalo con la escuela. Y siempre sin sustos."
+      },
+      {
+       "t": "pasos",
+       "items": [
+        {
+         "en": "Look! A pumpkin!",
+         "es": "Dibujás una calabaza sonriente. Presentás pumpkin, cat, bat, ghost, costume, sweets, con dibujos amables."
+        },
+        {
+         "en": "Halloween in the UK. And here?",
+         "es": "Contás en castellano cómo se festeja allá y preguntás: ¿qué fiesta nuestra tiene disfraces? (Carnaval). Comparan."
+        },
+        {
+         "en": "Draw a happy pumpkin.",
+         "es": "Dictado de cara: «Draw two big eyes. Draw a nose. Draw a happy mouth. Colour it orange»."
+        },
+        {
+         "en": "How does the pumpkin feel?",
+         "es": "Dibujás calabazas con caras distintas: happy, sad, tired, hungry, angry. «Point to the happy pumpkin!»."
+        },
+        {
+         "en": "Knock, knock!",
+         "es": "Representan el diálogo en grupos de cuatro, usando la puerta del aula."
+        },
+        {
+         "en": "Happy Halloween! Bye!",
+         "es": "Cierre: cada uno muestra su calabaza y dice cómo se siente."
+        }
+       ]
+      },
+      {
+       "t": "lista",
+       "items": [
+        "1.º a 3.º: Calabaza dictada, partes de la cara y sentimientos (happy, sad). Representan el diálogo con las partes de TODOS en coro.",
+        "4.º a 7.º: Describen su disfraz con la ropa de la unidad: «I'm a cat. I'm wearing a black T-shirt and ears». En 6.º escriben la receta de una sopa de calabaza con cantidades; en 7.º comparan Halloween y Carnaval en 4 oraciones."
+       ]
+      },
+      {
+       "t": "nota",
+       "txt": "Nada de sangre, monstruos, imágenes que asusten, luces apagadas ni ruidos sorpresa. Si la escuela o alguna familia prefiere no festejarlo, da la misma clase como «Pumpkin faces» (caras y sentimientos) sin nombrar la fiesta."
+      }
+     ]
+    },
+    {
+     "titulo": "Christmas · Pieza: canción «Christmas in the sun»",
+     "imprimible": true,
+     "bloques": [
+      {
+       "t": "p",
+       "txt": "Con la melodía del estribillo de «Jingle Bells». Ideal para el acto de fin de año: dos estrofas y listo."
+      },
+      {
+       "t": "tabla",
+       "cab": [
+        "In English",
+        "En castellano"
+       ],
+       "filas": [
+        [
+         "Summer sun, summer sun, Christmas in the sun!",
+         "Sol de verano, sol de verano, ¡Navidad con sol!"
+        ],
+        [
+         "In the UK it's cold and white, here it's hot and fun. Hey!",
+         "En el Reino Unido hace frío y está todo blanco; acá hace calor y es divertido. ¡Ey!"
+        ],
+        [
+         "Summer sun, summer sun, ice cream for everyone!",
+         "Sol de verano, sol de verano, ¡helado para todos!"
+        ],
+        [
+         "Presents, family and friends, Christmas in the sun!",
+         "Regalos, familia y amigos, ¡Navidad con sol!"
+        ]
+       ]
+      },
+      {
+       "t": "nota",
+       "txt": "Para el acto: los chicos levantan un sol de papel en «summer sun» y se abanican en «hot». Si en el grado hay familias que no festejan Navidad, cantá solo la segunda estrofa y cambiá el último renglón por «Summer holidays in the sun!»."
+      }
+     ]
+    },
+    {
+     "titulo": "Christmas · Clase paso a paso",
+     "imprimible": false,
+     "bloques": [
+      {
+       "t": "p",
+       "txt": "Qué es: Christmas es la Navidad. En el Reino Unido cae en pleno invierno: hace frío, oscurece temprano y a veces nieva. Allá se mandan tarjetas, se arma el árbol y se come Christmas pudding. Acá es verano: pan dulce, cena de noche, calor y vacaciones. Se trabaja desde las costumbres y el clima, sin contenido religioso. Como las clases terminan antes, va en la última semana."
+      },
+      {
+       "t": "pasos",
+       "items": [
+        {
+         "en": "Is it hot or cold?",
+         "es": "Dibujás dos escenas lado a lado: una casa con nieve (UK) y un patio con sol (Argentina). El grado dice «Hot!» o «Cold!»."
+        },
+        {
+         "en": "In the UK, Christmas is in winter. In Argentina, it's in summer.",
+         "es": "Contás en castellano las diferencias. Presentás tree, star, present, card, snow, sun, ice cream."
+        },
+        {
+         "en": "Let's sing!",
+         "es": "Enseñás la canción, de a un renglón."
+        },
+        {
+         "en": "UK or Argentina?",
+         "es": "Decís una costumbre («snow», «ice cream», «a hot day», «a cold night») y el grado señala la escena que corresponde."
+        },
+        {
+         "en": "Make a card.",
+         "es": "Doblan una hoja: afuera un dibujo de verano; adentro «Happy holidays! Have a great summer! From ___». Para la familia o para un compañero."
+        },
+        {
+         "en": "Goodbye, class! Have a great summer!",
+         "es": "Cierre del año: la canción y el saludo de despedida."
+        }
+       ]
+      },
+      {
+       "t": "lista",
+       "items": [
+        "1.º a 3.º: Hot y cold, el dibujo de la tarjeta y la copia de «HAPPY HOLIDAYS!». La canción, con los gestos.",
+        "4.º a 7.º: Completan una tabla «In the UK… / In Argentina…» con 4 diferencias. En 7.º escriben qué van a hacer en el verano: «I'm going to swim in the river»."
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "b7",
+   "titulo": "Agenda del Teacher 2027™",
+   "bajada": "Para imprimir: horarios de varias escuelas, tus grados, calendario y un registro rápido.",
+   "secciones": [
+    {
+     "titulo": "Cómo usar tu agenda",
+     "imprimible": false,
+     "bloques": [
+      {
+       "t": "p",
+       "txt": "Imprimí solo lo que vas a usar. Todo sale en blanco y negro y entra en una carpeta de dos anillos o abrochado."
+      },
+      {
+       "t": "lista",
+       "items": [
+        "Mis escuelas: una fila por escuela, con dirección, turno y a quién llamar.",
+        "Mi semana: tu horario con las escuelas mezcladas. Escribí escuela + grado en cada cuadrito (por ejemplo «Esc. 12 · 4.º B»).",
+        "Mis grados: una hoja por grado, con la unidad en la que vas y lo que quedó pendiente.",
+        "Registro rápido: una hoja por grado con la lista y una tilde por clase. Lo llenás en el minuto de Bye.",
+        "Calendario 2027: un mes por hoja con los feriados nacionales. ★ feriado · ☆ trasladable (confirmá la fecha) · • fecha escolar."
+       ]
+      },
+      {
+       "t": "nota",
+       "txt": "Los feriados trasladables y el calendario escolar de cada provincia se publican durante el año: anotá los días de tu jurisdicción a mano."
+      }
+     ]
+    },
+    {
+     "titulo": "Mis datos y mis escuelas",
+     "imprimible": true,
+     "bloques": [
+      {
+       "t": "lineas",
+       "n": 1,
+       "prompt": "Nombre: ______________________   Teléfono: ______________"
+      },
+      {
+       "t": "tabla",
+       "cab": [
+        "Escuela",
+        "Dirección",
+        "Turno",
+        "Grados",
+        "Contacto"
+       ],
+       "filas": [
+        [
+         "",
+         "",
+         "",
+         "",
+         ""
+        ],
+        [
+         "",
+         "",
+         "",
+         "",
+         ""
+        ],
+        [
+         "",
+         "",
+         "",
+         "",
+         ""
+        ],
+        [
+         "",
+         "",
+         "",
+         "",
+         ""
+        ],
+        [
+         "",
+         "",
+         "",
+         "",
+         ""
+        ],
+        [
+         "",
+         "",
+         "",
+         "",
+         ""
+        ]
+       ]
+      },
+      {
+       "t": "lineas",
+       "n": 3,
+       "prompt": "Fechas importantes del año (reuniones, entrega de informes, actos):"
+      }
+     ]
+    },
+    {
+     "titulo": "Mi semana · horario",
+     "imprimible": true,
+     "bloques": [
+      {
+       "t": "tabla",
+       "cab": [
+        "",
+        "Lunes",
+        "Martes",
+        "Miércoles",
+        "Jueves",
+        "Viernes"
+       ],
+       "filas": [
+        [
+         "1.ª hora",
+         "",
+         "",
+         "",
+         "",
+         ""
+        ],
+        [
+         "2.ª hora",
+         "",
+         "",
+         "",
+         "",
+         ""
+        ],
+        [
+         "3.ª hora",
+         "",
+         "",
+         "",
+         "",
+         ""
+        ],
+        [
+         "4.ª hora",
+         "",
+         "",
+         "",
+         "",
+         ""
+        ],
+        [
+         "5.ª hora",
+         "",
+         "",
+         "",
+         "",
+         ""
+        ],
+        [
+         "6.ª hora",
+         "",
+         "",
+         "",
+         "",
+         ""
+        ],
+        [
+         "7.ª hora",
+         "",
+         "",
+         "",
+         "",
+         ""
+        ],
+        [
+         "8.ª hora",
+         "",
+         "",
+         "",
+         "",
+         ""
+        ]
+       ]
+      },
+      {
+       "t": "nota",
+       "txt": "Pintá cada escuela con un color o una marca distinta para ver de un vistazo dónde estás cada día."
+      }
+     ]
+    },
+    {
+     "titulo": "Mis grados · hoja 1",
+     "imprimible": true,
+     "bloques": [
+      {
+       "t": "lineas",
+       "n": 1,
+       "prompt": "Grado y sección: ________  Escuela: ________________  Días: ________"
+      },
+      {
+       "t": "tabla",
+       "cab": [
+        "Mes",
+        "Unidad",
+        "Hojas dadas",
+        "Pendiente",
+        "Notas"
+       ],
+       "filas": [
+        [
+         "Mar",
+         "U1",
+         "",
+         "",
+         ""
+        ],
+        [
+         "Abr",
+         "U2",
+         "",
+         "",
+         ""
+        ],
+        [
+         "May",
+         "U3",
+         "",
+         "",
+         ""
+        ],
+        [
+         "Jun",
+         "U4",
+         "",
+         "",
+         ""
+        ],
+        [
+         "Ago",
+         "U5",
+         "",
+         "",
+         ""
+        ],
+        [
+         "Sep",
+         "U6",
+         "",
+         "",
+         ""
+        ],
+        [
+         "Oct",
+         "U7",
+         "",
+         "",
+         ""
+        ],
+        [
+         "Nov",
+         "U8",
+         "",
+         "",
+         ""
+        ]
+       ]
+      },
+      {
+       "t": "lineas",
+       "n": 3,
+       "prompt": "Chicos que necesitan algo distinto (sin diagnósticos: qué ayuda les sirve):"
+      }
+     ]
+    },
+    {
+     "titulo": "Mis grados · hoja 2",
+     "imprimible": true,
+     "bloques": [
+      {
+       "t": "lineas",
+       "n": 1,
+       "prompt": "Grado y sección: ________  Escuela: ________________  Días: ________"
+      },
+      {
+       "t": "tabla",
+       "cab": [
+        "Mes",
+        "Unidad",
+        "Hojas dadas",
+        "Pendiente",
+        "Notas"
+       ],
+       "filas": [
+        [
+         "Mar",
+         "U1",
+         "",
+         "",
+         ""
+        ],
+        [
+         "Abr",
+         "U2",
+         "",
+         "",
+         ""
+        ],
+        [
+         "May",
+         "U3",
+         "",
+         "",
+         ""
+        ],
+        [
+         "Jun",
+         "U4",
+         "",
+         "",
+         ""
+        ],
+        [
+         "Ago",
+         "U5",
+         "",
+         "",
+         ""
+        ],
+        [
+         "Sep",
+         "U6",
+         "",
+         "",
+         ""
+        ],
+        [
+         "Oct",
+         "U7",
+         "",
+         "",
+         ""
+        ],
+        [
+         "Nov",
+         "U8",
+         "",
+         "",
+         ""
+        ]
+       ]
+      },
+      {
+       "t": "lineas",
+       "n": 3,
+       "prompt": "Chicos que necesitan algo distinto (sin diagnósticos: qué ayuda les sirve):"
+      }
+     ]
+    },
+    {
+     "titulo": "Registro rápido",
+     "imprimible": true,
+     "bloques": [
+      {
+       "t": "lineas",
+       "n": 1,
+       "prompt": "Grado: ______  Mes: ______   ✓ participó · ½ con ayuda · A ausente"
+      },
+      {
+       "t": "tabla",
+       "cab": [
+        "Alumno/a",
+        "1",
+        "2",
+        "3",
+        "4",
+        "5",
+        "6",
+        "7",
+        "8"
+       ],
+       "filas": [
+        [
+         "1.",
+         "",
+         "",
+         "",
+         "",
+         "",
+         "",
+         "",
+         ""
+        ],
+        [
+         "2.",
+         "",
+         "",
+         "",
+         "",
+         "",
+         "",
+         "",
+         ""
+        ],
+        [
+         "3.",
+         "",
+         "",
+         "",
+         "",
+         "",
+         "",
+         "",
+         ""
+        ],
+        [
+         "4.",
+         "",
+         "",
+         "",
+         "",
+         "",
+         "",
+         "",
+         ""
+        ],
+        [
+         "5.",
+         "",
+         "",
+         "",
+         "",
+         "",
+         "",
+         "",
+         ""
+        ],
+        [
+         "6.",
+         "",
+         "",
+         "",
+         "",
+         "",
+         "",
+         "",
+         ""
+        ],
+        [
+         "7.",
+         "",
+         "",
+         "",
+         "",
+         "",
+         "",
+         "",
+         ""
+        ],
+        [
+         "8.",
+         "",
+         "",
+         "",
+         "",
+         "",
+         "",
+         "",
+         ""
+        ],
+        [
+         "9.",
+         "",
+         "",
+         "",
+         "",
+         "",
+         "",
+         "",
+         ""
+        ],
+        [
+         "10.",
+         "",
+         "",
+         "",
+         "",
+         "",
+         "",
+         "",
+         ""
+        ],
+        [
+         "11.",
+         "",
+         "",
+         "",
+         "",
+         "",
+         "",
+         "",
+         ""
+        ],
+        [
+         "12.",
+         "",
+         "",
+         "",
+         "",
+         "",
+         "",
+         "",
+         ""
+        ],
+        [
+         "13.",
+         "",
+         "",
+         "",
+         "",
+         "",
+         "",
+         "",
+         ""
+        ],
+        [
+         "14.",
+         "",
+         "",
+         "",
+         "",
+         "",
+         "",
+         "",
+         ""
+        ],
+        [
+         "15.",
+         "",
+         "",
+         "",
+         "",
+         "",
+         "",
+         "",
+         ""
+        ],
+        [
+         "16.",
+         "",
+         "",
+         "",
+         "",
+         "",
+         "",
+         "",
+         ""
+        ],
+        [
+         "17.",
+         "",
+         "",
+         "",
+         "",
+         "",
+         "",
+         "",
+         ""
+        ],
+        [
+         "18.",
+         "",
+         "",
+         "",
+         "",
+         "",
+         "",
+         "",
+         ""
+        ],
+        [
+         "19.",
+         "",
+         "",
+         "",
+         "",
+         "",
+         "",
+         "",
+         ""
+        ],
+        [
+         "20.",
+         "",
+         "",
+         "",
+         "",
+         "",
+         "",
+         "",
+         ""
+        ],
+        [
+         "21.",
+         "",
+         "",
+         "",
+         "",
+         "",
+         "",
+         "",
+         ""
+        ],
+        [
+         "22.",
+         "",
+         "",
+         "",
+         "",
+         "",
+         "",
+         "",
+         ""
+        ],
+        [
+         "23.",
+         "",
+         "",
+         "",
+         "",
+         "",
+         "",
+         "",
+         ""
+        ],
+        [
+         "24.",
+         "",
+         "",
+         "",
+         "",
+         "",
+         "",
+         "",
+         ""
+        ],
+        [
+         "25.",
+         "",
+         "",
+         "",
+         "",
+         "",
+         "",
+         "",
+         ""
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "titulo": "Plan de la semana",
+     "imprimible": true,
+     "bloques": [
+      {
+       "t": "tabla",
+       "cab": [
+        "Día",
+        "Escuela · grado",
+        "Unidad · hoja",
+        "Hello (juego)",
+        "Llevar"
+       ],
+       "filas": [
+        [
+         "Lunes",
+         "",
+         "",
+         "",
+         ""
+        ],
+        [
+         "Lunes",
+         "",
+         "",
+         "",
+         ""
+        ],
+        [
+         "Martes",
+         "",
+         "",
+         "",
+         ""
+        ],
+        [
+         "Martes",
+         "",
+         "",
+         "",
+         ""
+        ],
+        [
+         "Miércoles",
+         "",
+         "",
+         "",
+         ""
+        ],
+        [
+         "Miércoles",
+         "",
+         "",
+         "",
+         ""
+        ],
+        [
+         "Jueves",
+         "",
+         "",
+         "",
+         ""
+        ],
+        [
+         "Jueves",
+         "",
+         "",
+         "",
+         ""
+        ],
+        [
+         "Viernes",
+         "",
+         "",
+         "",
+         ""
+        ],
+        [
+         "Viernes",
+         "",
+         "",
+         "",
+         ""
+        ]
+       ]
+      },
+      {
+       "t": "lineas",
+       "n": 2,
+       "prompt": "Fotocopias para pedir:"
+      }
+     ]
+    },
+    {
+     "titulo": "Enero 2027",
+     "imprimible": true,
+     "bloques": [
+      {
+       "t": "tabla",
+       "cab": [
+        "Lu",
+        "Ma",
+        "Mi",
+        "Ju",
+        "Vi",
+        "Sá",
+        "Do"
+       ],
+       "filas": [
+        [
+         "",
+         "",
+         "",
+         "",
+         "1 ★",
+         "2",
+         "3"
+        ],
+        [
+         "4",
+         "5",
+         "6",
+         "7",
+         "8",
+         "9",
+         "10"
+        ],
+        [
+         "11",
+         "12",
+         "13",
+         "14",
+         "15",
+         "16",
+         "17"
+        ],
+        [
+         "18",
+         "19",
+         "20",
+         "21",
+         "22",
+         "23",
+         "24"
+        ],
+        [
+         "25",
+         "26",
+         "27",
+         "28",
+         "29",
+         "30",
+         "31"
+        ]
+       ]
+      },
+      {
+       "t": "lista",
+       "items": [
+        "1 · Año Nuevo"
+       ]
+      },
+      {
+       "t": "lineas",
+       "n": 4,
+       "prompt": "Para acordarme este mes:"
+      }
+     ]
+    },
+    {
+     "titulo": "Febrero 2027",
+     "imprimible": true,
+     "bloques": [
+      {
+       "t": "tabla",
+       "cab": [
+        "Lu",
+        "Ma",
+        "Mi",
+        "Ju",
+        "Vi",
+        "Sá",
+        "Do"
+       ],
+       "filas": [
+        [
+         "1",
+         "2",
+         "3",
+         "4",
+         "5",
+         "6",
+         "7"
+        ],
+        [
+         "8 ★",
+         "9 ★",
+         "10",
+         "11",
+         "12",
+         "13",
+         "14"
+        ],
+        [
+         "15",
+         "16",
+         "17",
+         "18",
+         "19",
+         "20",
+         "21"
+        ],
+        [
+         "22",
+         "23",
+         "24",
+         "25",
+         "26",
+         "27",
+         "28"
+        ]
+       ]
+      },
+      {
+       "t": "lista",
+       "items": [
+        "8 · Carnaval",
+        "9 · Carnaval"
+       ]
+      },
+      {
+       "t": "lineas",
+       "n": 4,
+       "prompt": "Para acordarme este mes:"
+      }
+     ]
+    },
+    {
+     "titulo": "Marzo 2027",
+     "imprimible": true,
+     "bloques": [
+      {
+       "t": "tabla",
+       "cab": [
+        "Lu",
+        "Ma",
+        "Mi",
+        "Ju",
+        "Vi",
+        "Sá",
+        "Do"
+       ],
+       "filas": [
+        [
+         "1",
+         "2",
+         "3",
+         "4",
+         "5",
+         "6",
+         "7"
+        ],
+        [
+         "8",
+         "9",
+         "10",
+         "11",
+         "12",
+         "13",
+         "14"
+        ],
+        [
+         "15",
+         "16",
+         "17",
+         "18",
+         "19",
+         "20",
+         "21"
+        ],
+        [
+         "22",
+         "23",
+         "24 ★",
+         "25 ★",
+         "26 ★",
+         "27",
+         "28"
+        ],
+        [
+         "29",
+         "30",
+         "31",
+         "",
+         "",
+         "",
+         ""
+        ]
+       ]
+      },
+      {
+       "t": "lista",
+       "items": [
+        "24 · Día de la Memoria",
+        "25 · Jueves Santo (no laborable)",
+        "26 · Viernes Santo"
+       ]
+      },
+      {
+       "t": "lineas",
+       "n": 4,
+       "prompt": "Para acordarme este mes:"
+      }
+     ]
+    },
+    {
+     "titulo": "Abril 2027",
+     "imprimible": true,
+     "bloques": [
+      {
+       "t": "tabla",
+       "cab": [
+        "Lu",
+        "Ma",
+        "Mi",
+        "Ju",
+        "Vi",
+        "Sá",
+        "Do"
+       ],
+       "filas": [
+        [
+         "",
+         "",
+         "",
+         "1",
+         "2 ★",
+         "3",
+         "4"
+        ],
+        [
+         "5",
+         "6",
+         "7",
+         "8",
+         "9",
+         "10",
+         "11"
+        ],
+        [
+         "12",
+         "13",
+         "14",
+         "15",
+         "16",
+         "17",
+         "18"
+        ],
+        [
+         "19",
+         "20",
+         "21",
+         "22 •",
+         "23",
+         "24",
+         "25"
+        ],
+        [
+         "26",
+         "27",
+         "28",
+         "29",
+         "30",
+         "",
+         ""
+        ]
+       ]
+      },
+      {
+       "t": "lista",
+       "items": [
+        "2 · Malvinas",
+        "22 · Earth Day"
+       ]
+      },
+      {
+       "t": "lineas",
+       "n": 4,
+       "prompt": "Para acordarme este mes:"
+      }
+     ]
+    },
+    {
+     "titulo": "Mayo 2027",
+     "imprimible": true,
+     "bloques": [
+      {
+       "t": "tabla",
+       "cab": [
+        "Lu",
+        "Ma",
+        "Mi",
+        "Ju",
+        "Vi",
+        "Sá",
+        "Do"
+       ],
+       "filas": [
+        [
+         "",
+         "",
+         "",
+         "",
+         "",
+         "1 ★",
+         "2"
+        ],
+        [
+         "3",
+         "4",
+         "5",
+         "6",
+         "7",
+         "8",
+         "9"
+        ],
+        [
+         "10",
+         "11",
+         "12",
+         "13",
+         "14",
+         "15",
+         "16"
+        ],
+        [
+         "17",
+         "18",
+         "19",
+         "20",
+         "21",
+         "22",
+         "23"
+        ],
+        [
+         "24",
+         "25 ★",
+         "26",
+         "27",
+         "28",
+         "29",
+         "30"
+        ],
+        [
+         "31",
+         "",
+         "",
+         "",
+         "",
+         "",
+         ""
+        ]
+       ]
+      },
+      {
+       "t": "lista",
+       "items": [
+        "1 · Día del Trabajador",
+        "25 · Revolución de Mayo"
+       ]
+      },
+      {
+       "t": "lineas",
+       "n": 4,
+       "prompt": "Para acordarme este mes:"
+      }
+     ]
+    },
+    {
+     "titulo": "Junio 2027",
+     "imprimible": true,
+     "bloques": [
+      {
+       "t": "tabla",
+       "cab": [
+        "Lu",
+        "Ma",
+        "Mi",
+        "Ju",
+        "Vi",
+        "Sá",
+        "Do"
+       ],
+       "filas": [
+        [
+         "",
+         "1",
+         "2",
+         "3",
+         "4",
+         "5",
+         "6"
+        ],
+        [
+         "7",
+         "8",
+         "9",
+         "10",
+         "11",
+         "12",
+         "13"
+        ],
+        [
+         "14",
+         "15",
+         "16",
+         "17 ☆",
+         "18",
+         "19",
+         "20 ★"
+        ],
+        [
+         "21",
+         "22",
+         "23",
+         "24",
+         "25",
+         "26",
+         "27"
+        ],
+        [
+         "28",
+         "29",
+         "30",
+         "",
+         "",
+         "",
+         ""
+        ]
+       ]
+      },
+      {
+       "t": "lista",
+       "items": [
+        "20 · Día de la Bandera (Belgrano)",
+        "17 · Güemes (trasladable: confirmá la fecha con el decreto)"
+       ]
+      },
+      {
+       "t": "lineas",
+       "n": 4,
+       "prompt": "Para acordarme este mes:"
+      }
+     ]
+    },
+    {
+     "titulo": "Julio 2027",
+     "imprimible": true,
+     "bloques": [
+      {
+       "t": "tabla",
+       "cab": [
+        "Lu",
+        "Ma",
+        "Mi",
+        "Ju",
+        "Vi",
+        "Sá",
+        "Do"
+       ],
+       "filas": [
+        [
+         "",
+         "",
+         "",
+         "1",
+         "2",
+         "3",
+         "4"
+        ],
+        [
+         "5",
+         "6",
+         "7",
+         "8",
+         "9 ★",
+         "10",
+         "11"
+        ],
+        [
+         "12",
+         "13",
+         "14",
+         "15",
+         "16",
+         "17",
+         "18"
+        ],
+        [
+         "19",
+         "20",
+         "21",
+         "22",
+         "23",
+         "24",
+         "25"
+        ],
+        [
+         "26",
+         "27",
+         "28",
+         "29",
+         "30",
+         "31",
+         ""
+        ]
+       ]
+      },
+      {
+       "t": "lista",
+       "items": [
+        "9 · Independencia"
+       ]
+      },
+      {
+       "t": "lineas",
+       "n": 4,
+       "prompt": "Para acordarme este mes:"
+      }
+     ]
+    },
+    {
+     "titulo": "Agosto 2027",
+     "imprimible": true,
+     "bloques": [
+      {
+       "t": "tabla",
+       "cab": [
+        "Lu",
+        "Ma",
+        "Mi",
+        "Ju",
+        "Vi",
+        "Sá",
+        "Do"
+       ],
+       "filas": [
+        [
+         "",
+         "",
+         "",
+         "",
+         "",
+         "",
+         "1"
+        ],
+        [
+         "2",
+         "3",
+         "4",
+         "5",
+         "6",
+         "7",
+         "8"
+        ],
+        [
+         "9",
+         "10",
+         "11",
+         "12",
+         "13",
+         "14",
+         "15"
+        ],
+        [
+         "16",
+         "17 ☆",
+         "18",
+         "19",
+         "20",
+         "21",
+         "22"
+        ],
+        [
+         "23",
+         "24",
+         "25",
+         "26",
+         "27",
+         "28",
+         "29"
+        ],
+        [
+         "30",
+         "31",
+         "",
+         "",
+         "",
+         "",
+         ""
+        ]
+       ]
+      },
+      {
+       "t": "lista",
+       "items": [
+        "17 · San Martín (trasladable: confirmá la fecha con el decreto)"
+       ]
+      },
+      {
+       "t": "lineas",
+       "n": 4,
+       "prompt": "Para acordarme este mes:"
+      }
+     ]
+    },
+    {
+     "titulo": "Septiembre 2027",
+     "imprimible": true,
+     "bloques": [
+      {
+       "t": "tabla",
+       "cab": [
+        "Lu",
+        "Ma",
+        "Mi",
+        "Ju",
+        "Vi",
+        "Sá",
+        "Do"
+       ],
+       "filas": [
+        [
+         "",
+         "",
+         "1",
+         "2",
+         "3",
+         "4",
+         "5"
+        ],
+        [
+         "6",
+         "7",
+         "8",
+         "9",
+         "10",
+         "11 •",
+         "12"
+        ],
+        [
+         "13",
+         "14",
+         "15",
+         "16",
+         "17",
+         "18",
+         "19"
+        ],
+        [
+         "20",
+         "21 •",
+         "22",
+         "23",
+         "24",
+         "25",
+         "26"
+        ],
+        [
+         "27",
+         "28",
+         "29",
+         "30",
+         "",
+         "",
+         ""
+        ]
+       ]
+      },
+      {
+       "t": "lista",
+       "items": [
+        "11 · Día del Maestro",
+        "21 · Día del Estudiante (primavera)"
+       ]
+      },
+      {
+       "t": "lineas",
+       "n": 4,
+       "prompt": "Para acordarme este mes:"
+      }
+     ]
+    },
+    {
+     "titulo": "Octubre 2027",
+     "imprimible": true,
+     "bloques": [
+      {
+       "t": "tabla",
+       "cab": [
+        "Lu",
+        "Ma",
+        "Mi",
+        "Ju",
+        "Vi",
+        "Sá",
+        "Do"
+       ],
+       "filas": [
+        [
+         "",
+         "",
+         "",
+         "",
+         "1",
+         "2",
+         "3"
+        ],
+        [
+         "4",
+         "5",
+         "6",
+         "7",
+         "8",
+         "9",
+         "10"
+        ],
+        [
+         "11",
+         "12 ☆",
+         "13",
+         "14",
+         "15",
+         "16",
+         "17"
+        ],
+        [
+         "18",
+         "19",
+         "20",
+         "21",
+         "22",
+         "23",
+         "24"
+        ],
+        [
+         "25",
+         "26",
+         "27",
+         "28",
+         "29",
+         "30",
+         "31 •"
+        ]
+       ]
+      },
+      {
+       "t": "lista",
+       "items": [
+        "12 · Diversidad Cultural (trasladable: confirmá la fecha con el decreto)",
+        "31 · Halloween"
+       ]
+      },
+      {
+       "t": "lineas",
+       "n": 4,
+       "prompt": "Para acordarme este mes:"
+      }
+     ]
+    },
+    {
+     "titulo": "Noviembre 2027",
+     "imprimible": true,
+     "bloques": [
+      {
+       "t": "tabla",
+       "cab": [
+        "Lu",
+        "Ma",
+        "Mi",
+        "Ju",
+        "Vi",
+        "Sá",
+        "Do"
+       ],
+       "filas": [
+        [
+         "1",
+         "2",
+         "3",
+         "4",
+         "5",
+         "6",
+         "7"
+        ],
+        [
+         "8",
+         "9",
+         "10",
+         "11",
+         "12",
+         "13",
+         "14"
+        ],
+        [
+         "15",
+         "16",
+         "17",
+         "18",
+         "19",
+         "20 ☆",
+         "21"
+        ],
+        [
+         "22",
+         "23",
+         "24",
+         "25",
+         "26",
+         "27",
+         "28"
+        ],
+        [
+         "29",
+         "30",
+         "",
+         "",
+         "",
+         "",
+         ""
+        ]
+       ]
+      },
+      {
+       "t": "lista",
+       "items": [
+        "20 · Soberanía Nacional (trasladable: confirmá la fecha con el decreto)"
+       ]
+      },
+      {
+       "t": "lineas",
+       "n": 4,
+       "prompt": "Para acordarme este mes:"
+      }
+     ]
+    },
+    {
+     "titulo": "Diciembre 2027",
+     "imprimible": true,
+     "bloques": [
+      {
+       "t": "tabla",
+       "cab": [
+        "Lu",
+        "Ma",
+        "Mi",
+        "Ju",
+        "Vi",
+        "Sá",
+        "Do"
+       ],
+       "filas": [
+        [
+         "",
+         "",
+         "1",
+         "2",
+         "3",
+         "4",
+         "5"
+        ],
+        [
+         "6",
+         "7",
+         "8 ★",
+         "9",
+         "10",
+         "11",
+         "12"
+        ],
+        [
+         "13",
+         "14",
+         "15",
+         "16",
+         "17",
+         "18",
+         "19"
+        ],
+        [
+         "20",
+         "21",
+         "22",
+         "23",
+         "24",
+         "25 ★",
+         "26"
+        ],
+        [
+         "27",
+         "28",
+         "29",
+         "30",
+         "31",
+         "",
+         ""
+        ]
+       ]
+      },
+      {
+       "t": "lista",
+       "items": [
+        "8 · Inmaculada Concepción",
+        "25 · Navidad"
+       ]
+      },
+      {
+       "t": "lineas",
+       "n": 4,
+       "prompt": "Para acordarme este mes:"
       }
      ]
     }

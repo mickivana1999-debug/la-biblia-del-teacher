@@ -142,7 +142,22 @@
     return '';
   }
 
+  function pasosConsigna(s) {
+    return s.split(/\.\s+|\. Después,? |\s*Después,? /).map(function (x) { return x.replace(/\.$/, '').trim(); }).filter(Boolean);
+  }
+  function hojaAdaptada(g, u, hoja, nh) {
+    var niv = hoja.niveles[0];
+    return '<article class="hoja-papel adaptada">' +
+      '<header class="hp-cab"><div class="hp-datos"><span>Name: <i></i></span></div>' +
+      '<div class="hp-qr">' + qrSVG(urlAudio(hoja.id)) + '<small>Listen<br>Escuchá</small></div></header>' +
+      '<ol class="agenda-visual"><li>' + window.icono('ear') + '<b>1 · Escucho</b></li><li>' + window.icono('eye') + '<b>2 · Miro</b></li><li>' + window.icono('pencil') + '<b>3 · Hago</b></li><li>' + window.icono('happy') + '<b>4 · ¡Listo!</b></li></ol>' +
+      '<div class="hp-titulo"><h2>' + esc(hoja.titulo_en) + '</h2><span class="hp-nivel">Adaptada</span></div>' +
+      '<ol class="consigna-pasos">' + pasosConsigna(niv.consigna_es).map(function (p) { return '<li>' + esc(p) + '</li>'; }).join('') + '</ol>' +
+      niv.bloques.map(bloque).join('') +
+      '<footer class="hp-pie">La Biblia del Teacher 2027 · ' + esc(g.titulo) + ' · Unit ' + u.u + ' · Hoja ' + nh + ' · Adaptada</footer></article>';
+  }
   function hojaHTML(g, u, hoja, nh, k) {
+    if (k === 3) return hojaAdaptada(g, u, hoja, nh);
     var niv = hoja.niveles[k];
     return '<article class="hoja-papel">' +
       '<header class="hp-cab"><div class="hp-datos"><span>Name: <i></i></span><span>Date: <i></i></span></div>' +
@@ -169,6 +184,7 @@
     });
     h += '<a class="tile plan" href="#/plan"><span class="tile-t">Planificación<br>anual</span>' + ICO.bajar + '</a></div>' +
       '<a class="aviso-mes" href="#/g/1/u1"><b>Marzo · Unidad 1 · Hello, school!</b><span>El mismo tema en todos los grados: con un solo tema por mes, tus flashcards y afiches sirven para todas tus escuelas.</span></a>' +
+      '<a class="card-bonus" href="#/bonus"><b>Tus 7 bonus</b><span>Primera semana · 40 arranques · suplencias · boletín · inclusión · actos · agenda</span>' + ICO.flecha + '</a>' +
       '<a class="card-secundaria" href="#/secundaria">' + ICO.candado + '<div><b>Secundaria (1.º a 6.º año)</b><span>Sumala a tu Biblia</span></div>' + ICO.flecha + '</a>' +
       '</main>';
     $app.innerHTML = h;
@@ -197,11 +213,15 @@
     var u = unidad(g, k); if (!u) return pantallaGrado(n);
     var h = barra('Unidad ' + u.u + ' · ' + esc(u.tema_en), '#/g/' + n, esc(g.titulo) + ' · ' + esc(u.mes)) + '<main class="contenido">' +
       '<section class="caja-info"><h3>Frases de la unidad</h3><ul>' + u.frases.map(function (f) { return '<li>' + esc(f) + '</li>'; }).join('') + '</ul>' +
-      '<h3>Vocabulario</h3><p>' + esc(u.vocabulario) + '</p></section><h2 class="titulo-sec">Las ' + u.hojas.length + ' hojas (una por clase)</h2>';
+      '<h3>Vocabulario</h3><p>' + esc(u.vocabulario) + '</p></section>' +
+      '<div class="extras-unidad">' +
+      (u.flash && u.flash.length ? '<a class="extra azul" href="#/g/' + n + '/u' + u.u + '/flash"><b>Flashcards</b><span>' + u.flash.length + ' tarjetas · en pantalla o impresas</span></a>' : '') +
+      (u.cuento ? '<a class="extra rojo" href="#/g/' + n + '/u' + u.u + '/cuento"><b>Cuento</b><span>' + esc(u.cuento.titulo_en) + ' · con audio</span></a>' : '') +
+      '</div><h2 class="titulo-sec">Las ' + u.hojas.length + ' hojas (una por clase)</h2>';
     u.hojas.forEach(function (hj, i) {
       h += '<a class="hoja-card" href="#/g/' + n + '/h/' + hj.id + '"><span class="hn ' + COLORES[i] + '">' + (i + 1) + '</span><div><b>' + esc(hj.titulo_en) + '</b><span>' + esc(hj.titulo_es) + ' · ' + esc(hj.clase.objetivo) + '</span></div>' + ICO.flecha + '</a>';
     });
-    $app.innerHTML = h + '<p class="nota">Cada hoja trae: la clase paso a paso, la hoja para imprimir en 3 niveles, su audio con QR y la guía con respuestas.</p></main>';
+    $app.innerHTML = h + '<p class="nota">Cada hoja trae: la clase paso a paso, la hoja para imprimir en 3 niveles y en versión adaptada, su audio con QR y la guía con respuestas.</p></main>';
   }
 
   var TABS = [['clase', 'Clase'], ['hoja', 'Hoja'], ['audio', 'Audio'], ['respuestas', 'Respuestas']];
@@ -240,8 +260,9 @@
   function vistaHoja(g, u, hoja, nh) {
     var h = '<div class="niveles" role="group" aria-label="Nivel">';
     hoja.niveles.forEach(function (nv, k) { h += '<button data-k="' + k + '"' + (k === nivelElegido ? ' class="on"' : '') + '>' + esc(nv.nombre) + '</button>'; });
-    h += '</div><p class="nota">Mismo ejercicio en 3 niveles: el que no llega y el que se aburre trabajan a la vez. Blanco y negro, para fotocopiar.</p>' +
-      '<div class="acciones"><button class="boton" id="btnImprimir">' + ICO.imprimir + ' Imprimir este nivel</button><button class="boton secundario" id="btnImprimir3">Imprimir los 3</button></div>' +
+    h += '<button data-k="3"' + (nivelElegido === 3 ? ' class="on"' : '') + '>Adaptada</button>';
+    h += '</div><p class="nota">Mismo ejercicio en 3 niveles y una versión adaptada (letra grande, consigna en pasos y la rutina a la vista). Blanco y negro, para fotocopiar.</p>' +
+      '<div class="acciones"><button class="boton" id="btnImprimir">' + ICO.imprimir + ' Imprimir este nivel</button><button class="boton secundario" id="btnImprimir3">Imprimir las 4</button></div>' +
       '<div class="vista-previa" id="vistaPrevia">' + hojaHTML(g, u, hoja, nh, nivelElegido) + '</div>';
     return h;
   }
@@ -254,7 +275,7 @@
       };
     });
     document.getElementById('btnImprimir').onclick = function () { imprimir([hojaHTML(g, u, hoja, nh, nivelElegido)]); };
-    document.getElementById('btnImprimir3').onclick = function () { imprimir([0, 1, 2].map(function (k) { return hojaHTML(g, u, hoja, nh, k); })); };
+    document.getElementById('btnImprimir3').onclick = function () { imprimir([0, 1, 2, 3].map(function (k) { return hojaHTML(g, u, hoja, nh, k); })); };
   }
   function imprimir(hojas) {
     $imp.innerHTML = hojas.join('');
@@ -274,6 +295,100 @@
       return '<section class="caja-info"><h3>' + esc(nv.nombre) + '</h3><p class="cons"><b>' + esc(nv.consigna_en) + '</b> · ' + esc(nv.consigna_es) + '</p><ul>' +
         nv.respuestas.map(function (r) { return '<li>' + esc(r) + '</li>'; }).join('') + '</ul></section>';
     }).join('') + '<section class="error-tipico"><h3>Al corregir</h3><p>' + esc(hoja.clase.error.que) + ' ' + esc(hoja.clase.error.como) + '</p></section>';
+  }
+
+  /* ------------------------------------------------ flashcards */
+  function cartaFlash(f, grande) {
+    return '<div class="flash' + (grande ? ' grande' : '') + '">' + window.icono(f.ic, 'grande') + '<b>' + esc(f.en) + '</b></div>';
+  }
+  function pantallaFlash(n, k) {
+    var g = grado(n), u = g && unidad(g, k); if (!u) return inicio();
+    var h = barra('Flashcards · ' + esc(u.tema_en), '#/g/' + n + '/u' + k, esc(g.titulo) + ' · Unidad ' + k) + '<main class="contenido">' +
+      '<div class="acciones"><button class="boton" id="btnMostrar">Mostrar en pantalla</button><button class="boton secundario" id="btnImpFlash">' + ICO.imprimir + ' Imprimir (4 por hoja)</button></div>' +
+      '<p class="nota">Para el aula sin proyector: «Mostrar en pantalla» las pasa de a una, grandes, tocando para avanzar. Impresas salen para recortar y pintar.</p>' +
+      '<div class="flash-grilla">' + u.flash.map(function (f) { return cartaFlash(f); }).join('') + '</div></main>';
+    $app.innerHTML = h;
+    document.getElementById('btnImpFlash').onclick = function () {
+      var hojas = [];
+      for (var i = 0; i < u.flash.length; i += 4) hojas.push('<article class="hoja-papel flash-papel">' + u.flash.slice(i, i + 4).map(function (f) { return cartaFlash(f, true); }).join('') + '</article>');
+      imprimir(hojas);
+    };
+    document.getElementById('btnMostrar').onclick = function () { mostrarEnPantalla(u.flash.map(function (f) { return cartaFlash(f, true); })); };
+  }
+  function mostrarEnPantalla(cartas) {
+    var i = 0, d = document.createElement('div');
+    d.className = 'pantalla-completa';
+    function pintar() { d.innerHTML = '<button class="cerrar" aria-label="Cerrar">✕</button>' + cartas[i] + '<p class="contador">' + (i + 1) + ' / ' + cartas.length + ' · tocá para seguir</p>'; }
+    d.onclick = function (e) {
+      if (e.target.closest('.cerrar')) { d.remove(); return; }
+      i = e.clientX < window.innerWidth / 3 ? Math.max(0, i - 1) : (i + 1) % cartas.length; pintar();
+    };
+    pintar(); document.body.appendChild(d);
+    if (d.requestFullscreen) d.requestFullscreen().catch(function () {});
+  }
+
+  /* ------------------------------------------------ cuento */
+  var cuentoEs = false;
+  function paginaCuento(pg, k) {
+    return '<div class="pag-cuento"><div class="dibus">' + pg.ic.map(function (ic) { return window.icono(ic, 'grande'); }).join('') + '</div>' +
+      '<p class="en">' + esc(pg.en) + '</p>' + (cuentoEs ? '<p class="es">' + esc(pg.es) + '</p>' : '') + '<small>' + (k + 1) + '</small></div>';
+  }
+  function pantallaCuento(n, k) {
+    var g = grado(n), u = g && unidad(g, k); if (!u || !u.cuento) return inicio();
+    var c = u.cuento;
+    var h = barra(esc(c.titulo_en), '#/g/' + n + '/u' + k, esc(c.titulo_es) + ' · ' + esc(g.titulo) + ' · Unidad ' + k) + '<main class="contenido">' +
+      reproductor({ id: c.id }) +
+      '<div class="acciones"><button class="boton" id="btnMostrarC">Mostrar en pantalla</button><button class="boton secundario" id="btnImpC">' + ICO.imprimir + ' Imprimir</button>' +
+      '<button class="boton secundario" id="btnEs">' + (cuentoEs ? 'Ocultar castellano' : 'Ver en castellano') + '</button></div>' +
+      '<div class="cuento">' + c.paginas.map(paginaCuento).join('') + '</div>' +
+      '<section class="caja-info"><h3>Después de leer</h3><ol>' + c.preguntas.map(function (q) { return '<li><b>' + esc(q.en) + '</b> <span class="es">' + esc(q.es) + '</span><br><small>Respuesta: ' + esc(q.ok) + '</small></li>'; }).join('') + '</ol></section>' +
+      '<section class="qr-grande">' + qrSVG(urlAudio(c.id)) + '<p>El QR del cuento: lo escanean y lo escuchan en casa.</p></section></main>';
+    $app.innerHTML = h;
+    document.getElementById('btnEs').onclick = function () { cuentoEs = !cuentoEs; pantallaCuento(n, k); };
+    document.getElementById('btnMostrarC').onclick = function () { mostrarEnPantalla(c.paginas.map(function (pg, i) { return '<div class="flash grande cuento-pc">' + paginaCuento(pg, i) + '</div>'; })); };
+    document.getElementById('btnImpC').onclick = function () {
+      imprimir(['<article class="hoja-papel cuento-papel"><header class="hp-cab"><div class="hp-titulo"><h2>' + esc(c.titulo_en) + '</h2></div><div class="hp-qr">' + qrSVG(urlAudio(c.id)) + '<small>Listen<br>Escuchá</small></div></header>' +
+        '<div class="cuento">' + c.paginas.map(function (pg, i) { return paginaCuento(pg, i); }).join('') + '</div>' +
+        '<footer class="hp-pie">La Biblia del Teacher 2027 · ' + esc(g.titulo) + ' · Unit ' + k + ' · Story</footer></article>']);
+    };
+  }
+
+  /* ------------------------------------------------ bonus */
+  function bloqueBonus(b) {
+    switch (b.t) {
+      case 'p': return '<p>' + esc(b.txt) + '</p>';
+      case 'lista': return '<ul>' + b.items.map(function (x) { return '<li>' + esc(x) + '</li>'; }).join('') + '</ul>';
+      case 'pasos': return pasos(b.items);
+      case 'tabla': return bloque({ t: 'tabla', cab: b.cab, filas: b.filas });
+      case 'frase': return '<div class="frase-aula"><b>' + esc(b.en) + '</b><span>' + esc(b.es) + '</span></div>';
+      case 'lineas': return bloque({ t: 'lineas', n: b.n, prompt: b.prompt });
+      case 'nota': return '<div class="nota-bonus">' + esc(b.txt) + '</div>';
+    }
+    return '';
+  }
+  function seccionPapel(bo, s) {
+    return '<article class="hoja-papel bonus-papel"><div class="hp-titulo"><h2>' + esc(s.titulo) + '</h2></div>' + s.bloques.map(bloqueBonus).join('') +
+      '<footer class="hp-pie">La Biblia del Teacher 2027 · ' + esc(bo.titulo) + '</footer></article>';
+  }
+  function pantallaBonus(id) {
+    if (!id) {
+      var h = barra('Tus 7 bonus', '#/', 'Para todo lo que pasa fuera de la clase') + '<main class="contenido">';
+      B.bonus.forEach(function (bo, i) {
+        h += '<a class="hoja-card" href="#/bonus/' + bo.id + '"><span class="hn ' + COLORES[i % 3] + '">' + (i + 1) + '</span><div><b>' + esc(bo.titulo) + '</b><span>' + esc(bo.bajada) + '</span></div>' + ICO.flecha + '</a>';
+      });
+      $app.innerHTML = h + '</main>'; return;
+    }
+    var bo = B.bonus.filter(function (x) { return x.id === id; })[0]; if (!bo) return pantallaBonus();
+    var imps = bo.secciones.filter(function (s) { return s.imprimible; });
+    var h2 = barra(esc(bo.titulo), '#/bonus', esc(bo.bajada)) + '<main class="contenido">' +
+      (imps.length ? '<div class="acciones"><button class="boton" id="btnImpTodo">' + ICO.imprimir + ' Imprimir todas las hojas (' + imps.length + ')</button></div>' : '');
+    bo.secciones.forEach(function (s, i) {
+      h2 += '<details class="plan-grado bonus-sec"' + (i === 0 ? ' open' : '') + '><summary>' + esc(s.titulo) + (s.imprimible ? ' · para imprimir' : '') + '</summary><div class="bonus-cuerpo">' +
+        s.bloques.map(bloqueBonus).join('') + (s.imprimible ? '<button class="boton chico" data-s="' + i + '">' + ICO.imprimir + ' Imprimir esta hoja</button>' : '') + '</div></details>';
+    });
+    $app.innerHTML = h2 + '</main>';
+    [].forEach.call(document.querySelectorAll('[data-s]'), function (b) { b.onclick = function () { imprimir([seccionPapel(bo, bo.secciones[+b.dataset.s])]); }; });
+    var bt = document.getElementById('btnImpTodo'); if (bt) bt.onclick = function () { imprimir(imps.map(function (s) { return seccionPapel(bo, s); })); };
   }
 
   function pantallaPlan() {
@@ -312,7 +427,8 @@
     if (!('caches' in window)) { est.textContent = 'Este navegador no permite guardar. Probá con Chrome.'; return; }
     est.textContent = 'Guardando…';
     caches.open('biblia-audios').then(function (c) {
-      return Promise.all(hojasDe(g).map(function (h) { return c.add('audio/' + h.id + '.mp3'); }));
+      var ids = hojasDe(g).map(function (h) { return h.id; }).concat(g.disponibles.filter(function (u) { return u.cuento; }).map(function (u) { return u.cuento.id; }));
+      return Promise.all(ids.map(function (id) { return c.add('audio/' + id + '.mp3'); }));
     }).then(function () { est.textContent = 'Listo: los audios de ' + g.titulo + ' ya andan sin internet.'; })
       .catch(function () { est.textContent = 'No se pudo guardar. Probá de nuevo con wifi.'; });
   }
@@ -340,7 +456,10 @@
     window.scrollTo(0, 0);
     document.querySelectorAll('.nav-abajo a').forEach(function (a) { a.classList.toggle('on', a.dataset.s === (p[0] || 'inicio') || (p[0] === 'g' && a.dataset.s === 'inicio')); });
     if (p[0] === 'g' && p[2] === 'h') return pantallaHoja(+p[1], p[3], p[4]);
+    if (p[0] === 'g' && /^u\d+$/.test(p[2] || '') && p[3] === 'flash') return pantallaFlash(+p[1], +p[2].slice(1));
+    if (p[0] === 'g' && /^u\d+$/.test(p[2] || '') && p[3] === 'cuento') return pantallaCuento(+p[1], +p[2].slice(1));
     if (p[0] === 'g' && /^u\d+$/.test(p[2] || '')) return pantallaUnidad(+p[1], +p[2].slice(1));
+    if (p[0] === 'bonus') return pantallaBonus(p[1]);
     if (p[0] === 'g') return pantallaGrado(+p[1]);
     if (p[0] === 'plan') return pantallaPlan();
     if (p[0] === 'secundaria') return pantallaSecundaria();

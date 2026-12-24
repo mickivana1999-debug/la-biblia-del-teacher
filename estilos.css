@@ -241,3 +241,46 @@ h1,h2,h3,h4{margin:0;line-height:1.12;font-weight:900}
 .plan-anio li.disponible a div{flex:1}
 .plan-anio li.disponible a svg{flex:none;color:var(--rojo)}
 .hoja-card .hn.azul,.hoja-card .hn.rojo{color:#fff}.hoja-card .hn.amarillo{color:var(--azul)} /* el número de la hoja se leía mal (gris sobre color) */
+
+/* 24/12: flashcards, cuento, versión adaptada y bonus */
+.extras-unidad{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin:14px 0}
+.extras-unidad .extra{display:flex;flex-direction:column;gap:2px;padding:14px;border-radius:14px;color:#fff;text-decoration:none}
+.extras-unidad .extra.azul{background:var(--azul)}.extras-unidad .extra.rojo{background:var(--rojo)}
+.extras-unidad .extra b{font-size:1.1em}.extras-unidad .extra span{font-size:.85em;opacity:.9}
+.flash-grilla{display:grid;grid-template-columns:repeat(2,1fr);gap:10px;margin-top:12px}
+.flash{border:2px solid #222;border-radius:14px;background:#fff;display:flex;flex-direction:column;align-items:center;justify-content:center;padding:10px;text-align:center}
+.flash .ic{width:72px;height:72px}.flash b{font-size:1.2em;margin-top:6px;text-transform:lowercase}
+.flash.grande .ic{width:58vmin;height:58vmin;max-width:300px;max-height:300px}.flash.grande b{font-size:2.4em}
+.pantalla-completa{position:fixed;inset:0;background:#fff;z-index:99;display:flex;flex-direction:column;align-items:center;justify-content:center;padding:20px}
+.pantalla-completa .flash{border:0;width:100%;height:80%}
+.pantalla-completa .cerrar{position:absolute;top:12px;right:12px;font-size:28px;background:none;border:0;padding:8px}
+.pantalla-completa .contador{color:#666}
+.cuento{display:grid;gap:12px;margin:12px 0}
+.pag-cuento{border:2px solid #222;border-radius:14px;padding:12px;background:#fff;position:relative}
+.pag-cuento .dibus{display:flex;justify-content:center;gap:8px}.pag-cuento .ic{width:80px;height:80px}
+.pag-cuento .en{font-size:1.15em;font-weight:700;text-align:center;margin:8px 0 2px}
+.pag-cuento .es{color:#555;text-align:center;margin:0}.pag-cuento small{position:absolute;bottom:6px;right:10px;color:#888}
+.cuento-pc .pag-cuento{border:0}.cuento-pc .pag-cuento .ic{width:30vmin;height:30vmin}.cuento-pc .pag-cuento .en{font-size:1.8em}
+.card-bonus{display:flex;flex-direction:column;gap:2px;margin:14px 0;padding:16px;border-radius:16px;background:var(--amarillo);color:var(--azul);text-decoration:none;position:relative}
+.card-bonus b{font-size:1.15em}.card-bonus span{font-size:.85em}.card-bonus svg{position:absolute;right:14px;top:50%;transform:translateY(-50%)}
+.bonus-cuerpo{padding:4px 12px 12px}.bonus-cuerpo ul{padding-left:20px}
+.frase-aula{border-left:5px solid var(--rojo);padding:6px 10px;margin:8px 0;background:#fff}
+.frase-aula b{display:block}.frase-aula span{color:#555}
+.nota-bonus{background:#fff6d6;border-radius:10px;padding:8px 12px;margin:8px 0}
+.nav-abajo a{font-size:.72em}
+.agenda-visual{display:flex;justify-content:space-between;list-style:none;padding:0;margin:6px 0 10px;gap:6px}
+.agenda-visual li{flex:1;border:2px solid #222;border-radius:10px;text-align:center;padding:4px}
+.agenda-visual .ic{width:44px;height:44px}.agenda-visual b{display:block;font-size:.85em}
+.consigna-pasos{font-size:1.25em;font-weight:700;padding-left:26px;margin:6px 0 12px}
+.consigna-pasos li{margin:4px 0}
+.hoja-papel.adaptada{font-size:1.18em;letter-spacing:.02em}
+.hoja-papel.adaptada .hp-consigna{display:none}
+@media print{
+  .flash-papel{display:grid;grid-template-columns:1fr 1fr;grid-template-rows:1fr 1fr;gap:6mm;height:260mm;zoom:1}
+  .flash-papel .flash.grande .ic{width:62mm;height:62mm}.flash-papel .flash.grande b{font-size:30px}
+  .flash-papel .flash{border:2px dashed #000}
+  .cuento-papel{zoom:1}.cuento-papel .cuento{grid-template-columns:1fr 1fr;gap:4mm}
+  .cuento-papel .pag-cuento .ic{width:24mm;height:24mm}.cuento-papel .pag-cuento .en{font-size:14px}
+  .bonus-papel{zoom:1;font-size:13px}.bonus-papel .b-tabla td,.bonus-papel .b-tabla th{padding:3px 5px}
+  .hoja-papel.adaptada{zoom:1.15}
+}
